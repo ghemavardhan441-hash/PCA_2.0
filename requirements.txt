@@ -1,0 +1,17 @@
+# Versions of the verified Stage 1 run (Google Colab, Python 3.13.18, NVIDIA T4, 2026-12-22).
+# Full `pip freeze` of that run: verified_runs/stage1/environment.txt
+# On Colab, torch is preinstalled with the matching CUDA build (2.14.1+cu130).
+torch==2.14.1
+transformers==5.24.1
+tokenizers==0.23.3
+safetensors==0.8.0
+huggingface_hub==1.33.0
+scikit-learn==1.6.1
+pandas==2.2.3
+numpy==2.4.6
+openpyxl==3.1.5
+matplotlib==3.10.0
+seaborn==0.13.2
+tqdm==4.67.3
+# Only needed for 01_annotate.py and 02_augment.py (not needed to reproduce results):
+openai==2.54.0

@@ -1,0 +1,102 @@
+{
+  "thresholds": {
+    "Functional": 0.44,
+    "Parametric": 0.2,
+    "Dependency": 0.29,
+    "Contextual": 0.67
+  },
+  "tuned_on": "validation",
+  "test_precision": {
+    "Functional": 0.7956989247311828,
+    "Parametric": 0.7076923076923077,
+    "Dependency": 0.6585365853658537,
+    "Contextual": 0.7377049180327869
+  },
+  "test_recall": {
+    "Functional": 0.9024390243902439,
+    "Parametric": 0.8518518518518519,
+    "Dependency": 0.7105263157894737,
+    "Contextual": 0.7894736842105263
+  },
+  "test_f1": {
+    "Functional": 0.8457142857142858,
+    "Parametric": 0.773109243697479,
+    "Dependency": 0.6835443037974683,
+    "Contextual": 0.7627118644067796
+  },
+  "test_f1_at_0.5": {
+    "Functional": 0.8457142857142858,
+    "Parametric": 0.7678571428571429,
+    "Dependency": 0.6285714285714286,
+    "Contextual": 0.7479674796747967
+  },
+  "test_macro_f1": 0.7662699244040032,
+  "test_macro_f1_ci95": [
+    0.716430219536982,
+    0.8084357552910413
+  ],
+  "test_f1_ci95": {
+    "Functional": [
+      0.7847977165549764,
+      0.8972972972972973
+    ],
+    "Parametric": [
+      0.6862605042016807,
+      0.8484957488554611
+    ],
+    "Dependency": [
+      0.5538157894736843,
+      0.7960204081632647
+    ],
+    "Contextual": [
+      0.6724101709649377,
+      0.8444444444444444
+    ]
+  },
+  "test_roc_auc": {
+    "Functional": 0.8007060333761232,
+    "Parametric": 0.8430134680134681,
+    "Dependency": 0.8291078305519898,
+    "Contextual": 0.8199665831244778
+  },
+  "test_ap": {
+    "Functional": 0.8482878411793089,
+    "Parametric": 0.7550859367771017,
+    "Dependency": 0.724014992753533,
+    "Contextual": 0.7849780766477821
+  },
+  "test_confusion_TN_FP_FN_TP": {
+    "Functional": [
+      19,
+      19,
+      8,
+      74
+    ],
+    "Parametric": [
+      47,
+      19,
+      8,
+      46
+    ],
+    "Dependency": [
+      68,
+      14,
+      11,
+      27
+    ],
+    "Contextual": [
+      47,
+      16,
+      12,
+      45
+    ]
+  },
+  "test_positives": {
+    "Functional": 82,
+    "Parametric": 54,
+    "Dependency": 38,
+    "Contextual": 57
+  },
+  "n_val": 120,
+  "n_test": 120
+}

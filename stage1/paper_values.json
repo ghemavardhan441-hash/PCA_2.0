@@ -1,0 +1,51 @@
+{
+  "_comment": "Stage 1 numbers exactly as printed in the submitted manuscript (INFSOF-D-26-02514). 'decimals' = precision used in the paper; 07_verify.py rounds the reproduced value to that precision before comparing.",
+  "corpus": {
+    "_source": "Section 4.2, Table 3",
+    "n_samples": 798,
+    "positives": {"Functional": 542, "Parametric": 359, "Dependency": 250, "Contextual": 375},
+    "n_with_any_ambiguity": 699
+  },
+  "split": {
+    "_source": "70/15/15 stratified, seed 42 (training code)",
+    "train": 558, "val": 120, "test": 120,
+    "test_positives": {"Functional": 82, "Parametric": 54, "Dependency": 38, "Contextual": 57}
+  },
+  "detector": {
+    "_source": "Table 4, Table 5, Section 5.1, Figure 5",
+    "thresholds": {"Functional": 0.44, "Parametric": 0.20, "Dependency": 0.29, "Contextual": 0.67},
+    "f1": {"Functional": 0.85, "Parametric": 0.77, "Dependency": 0.68, "Contextual": 0.76, "decimals": 2},
+    "macro_f1": {"value": 0.766, "decimals": 3},
+    "recall": {"Functional": 0.90, "Parametric": 0.85, "Dependency": 0.71, "Contextual": 0.79, "decimals": 2},
+    "roc_auc": {"Functional": 0.801, "Parametric": 0.843, "Dependency": 0.829, "Contextual": 0.820, "decimals": 3},
+    "average_precision": {"Functional": 0.848, "Parametric": 0.755, "Dependency": 0.724, "Contextual": 0.785, "decimals": 3},
+    "confusion_TN_FP_FN_TP": {
+      "Functional": [19, 19, 8, 74], "Parametric": [47, 19, 8, 46],
+      "Dependency": [68, 14, 11, 27], "Contextual": [47, 16, 12, 45]
+    }
+  },
+  "influence_matrix_raw": {
+    "_source": "Figure 6 (bottom-right panel); rows = resolved type, columns = influenced type, order F/P/D/C",
+    "decimals": 3,
+    "value": [[0.000, 0.254, 0.102, 0.204],
+              [0.224, 0.000, 0.082, 0.063],
+              [0.104, 0.094, 0.000, 0.346],
+              [0.179, 0.063, 0.299, 0.000]]
+  },
+  "ranking_cascade": {
+    "_source": "Section 5.2/5.3, Table 6, Figure 6",
+    "detected_instances": 1655,
+    "samples_with_detection": 705,
+    "after_topk_k3": 1517,
+    "questions_after_cascade_k3": 1014,
+    "questions_saved_k3": 503,
+    "cascade_reduction_pct": {"value": 30.4, "decimals": 1},
+    "rank_1_distribution": {"Functional": 421, "Parametric": 99, "Dependency": 73, "Contextual": 112},
+    "k_comparison": {"1": [705, 0], "2": [896, 317], "3": [1014, 503]},
+    "sensitivity_first200": {
+      "_columns": "alpha, questions_needed, questions_saved, detected",
+      "rows": [[0.3, 283, 102, 418], [0.4, 276, 109, 418], [0.5, 269, 116, 418], [0.6, 262, 123, 418],
+               [0.7, 254, 131, 418], [0.8, 256, 129, 418], [0.9, 250, 135, 418]]
+    }
+  }
+}

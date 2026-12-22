@@ -1,0 +1,7 @@
+checkpoints/*.pt
+outputs/**
+!outputs/.gitkeep
+__pycache__/
+*.pyc
+.env
+annotations_checkpoint.json
