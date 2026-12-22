@@ -29,7 +29,7 @@ CHECKPOINT_SIZE = 499_462_188
 # Public download location (GitHub Release asset). Override with the PCA_CHECKPOINT_URL environment variable.
 CHECKPOINT_URL = os.environ.get(
     "PCA_CHECKPOINT_URL",
-    "https://github.com/ghemavardhan441-hash/PCA/releases/download/stage1-checkpoint/pca_ambiguity_detector.pt")
+    "https://github.com/ghemavardhan441-hash/PCA_2.0/releases/download/stage1-checkpoint/pca_ambiguity_detector.pt")
 OUTDIR = "outputs/stage1"
 REFDIR = "reference_results/stage1"
 

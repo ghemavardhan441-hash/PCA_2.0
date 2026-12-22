@@ -11,15 +11,15 @@ PCA detects ambiguity in a programming requirement before code generation, resol
 
 ## Reproduce Stage 1 in one step
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ghemavardhan441-hash/PCA/blob/main/notebooks/Stage1_Colab.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ghemavardhan441-hash/PCA_2.0/blob/main/notebooks/Stage1_Colab.ipynb)
 
 Click the badge, choose *Runtime → Change runtime type → T4 GPU*, then *Runtime → Run all*. About 5 minutes; no Google Drive, uploads or API keys needed.
 
 Or on your own machine (Python 3.10+; a GPU is optional, CPU takes roughly 20–30 minutes):
 
 ```bash
-git clone https://github.com/ghemavardhan441-hash/PCA
-cd PCA
+git clone https://github.com/ghemavardhan441-hash/PCA_2.0
+cd PCA_2.0
 pip install -r requirements.txt
 python stage1/reproduce.py
 ```
@@ -92,7 +92,7 @@ outputs/                   written by the scripts (not stored in git)
 | File | `checkpoints/pca_ambiguity_detector.pt` (PyTorch `state_dict`) |
 | Size | 499,462,188 bytes |
 | SHA-256 | `6dad732f60e79dd9a64b5b1e0ab9b2ba000a196e6640d89a298768039283e2ab` |
-| Download | [GitHub release `stage1-checkpoint`](https://github.com/ghemavardhan441-hash/PCA/releases/tag/stage1-checkpoint) (fetched automatically by `reproduce.py`) |
+| Download | [GitHub release `stage1-checkpoint`](https://github.com/ghemavardhan441-hash/PCA_2.0/releases/tag/stage1-checkpoint) (fetched automatically by `reproduce.py`) |
 
 ## Retraining (optional)
 
