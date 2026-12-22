@@ -26,10 +26,10 @@ AUGMENTED = "data/augmented_all_combined.json"
 CHECKPOINT = "checkpoints/pca_ambiguity_detector.pt"   # originally named best_ambiguity_detector_v3.pt
 CHECKPOINT_SHA256 = "6dad732f60e79dd9a64b5b1e0ab9b2ba000a196e6640d89a298768039283e2ab"
 CHECKPOINT_SIZE = 499_462_188
-# Public download location (GitHub Release asset). Override with the PCA_CHECKPOINT_URL environment variable.
+# Public download location (Hugging Face model repository). Override with the PCA_CHECKPOINT_URL environment variable.
 CHECKPOINT_URL = os.environ.get(
     "PCA_CHECKPOINT_URL",
-    "https://github.com/ghemavardhan441-hash/PCA_2.0/releases/download/stage1-checkpoint/pca_ambiguity_detector.pt")
+    "https://huggingface.co/hemavardhang/pca-ambiguity-detector/resolve/main/pca_ambiguity_detector.pt")
 OUTDIR = "outputs/stage1"
 REFDIR = "reference_results/stage1"
 

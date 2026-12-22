@@ -92,7 +92,7 @@ outputs/                   written by the scripts (not stored in git)
 | File | `checkpoints/pca_ambiguity_detector.pt` (PyTorch `state_dict`) |
 | Size | 499,462,188 bytes |
 | SHA-256 | `6dad732f60e79dd9a64b5b1e0ab9b2ba000a196e6640d89a298768039283e2ab` |
-| Download | [GitHub release `stage1-checkpoint`](https://github.com/ghemavardhan441-hash/PCA_2.0/releases/tag/stage1-checkpoint) (fetched automatically by `reproduce.py`) |
+| Download | [huggingface.co/hemavardhang/pca-ambiguity-detector](https://huggingface.co/hemavardhang/pca-ambiguity-detector) (fetched automatically by `reproduce.py`) |
 
 ## Retraining (optional)
 
