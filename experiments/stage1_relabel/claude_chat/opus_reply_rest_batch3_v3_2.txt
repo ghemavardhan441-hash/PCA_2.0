@@ -1,0 +1,50 @@
+{"id": "R102", "func": 1, "param": 1, "dep": 0, "ctx": 0, "why": "func: unclear what to return (output, exit code) or how to handle several commands; param: unclear if command(s) is a string, a list or alternatives"}
+{"id": "R103", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: depends on Django's existing Atomic/TestCase transaction code"}
+{"id": "R104", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: output structure of dehydration not given; dep: Point interface and target structure class not described; ctx: project's serialization format"}
+{"id": "R105", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "R106", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: how to name multi-operation or fragment-less migrations is open; ctx: Django's migration naming code"}
+{"id": "R107", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: Ansible CLI API and workspace/plugin object interfaces not described; ctx: Infrared project objects and conventions"}
+{"id": "R108", "func": 1, "param": 1, "dep": 1, "ctx": 1, "why": "func: supported styles and their output not defined; param: format of pieces and style values unknown; dep: per-style render helpers not named; ctx: project's versioning scheme"}
+{"id": "R109", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: choice between supporting %V with %G year or only improving the error message; ctx: WeekArchiveView internals"}
+{"id": "R110", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: change inside Django's MigrationLoader.load_disk"}
+{"id": "R111", "func": 0, "param": 1, "dep": 0, "ctx": 1, "why": "param: inventory structure and version identifier format not given; ctx: OCFL inventory layout"}
+{"id": "R112", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: sqlsequencereset command internals"}
+{"id": "R113", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: which R options to set and their values is unknown; dep: R interface not named; ctx: project's R setup"}
+{"id": "R114", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: stdout vs stderr and always vs behind an extra option left open; ctx: Django management command code"}
+{"id": "R115", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: several possible solutions, none chosen; ctx: ManifestStaticFilesStorage internals"}
+{"id": "R116", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: inputs, outputs and exact fixes not specified; dep: shebang-parsing/executable-lookup helpers not named; ctx: project's command handling"}
+{"id": "R117", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: Ansible ConfigManager construction not described; ctx: which config file/setup the project uses"}
+{"id": "R118", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: structure of the returned dict values unspecified; ctx: project's package file layout"}
+{"id": "R119", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: no chosen way to express commas (escaping, other syntax); ctx: prepare_lookup_value and admin filter code"}
+{"id": "R120", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: BaseConstraint and subclasses' validate code"}
+{"id": "R121", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: internal converter used for the conversion not described; ctx: SQLParams in/out style internals"}
+{"id": "R122", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: how the interface stores its attributes"}
+{"id": "R123", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: which checks define a valid prior version not stated; dep: InventoryValidator interface not described; ctx: OCFL rules and validator error reporting"}
+{"id": "R124", "func": 0, "param": 1, "dep": 0, "ctx": 1, "why": "param: key may be a field name or an integer index; ctx: record's internal key storage"}
+{"id": "R125", "func": 1, "param": 0, "dep": 0, "ctx": 0, "why": "func: what type means and how the sequence is derived are unclear"}
+{"id": "R126", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: unclear what implementation in use refers to (class name or object); ctx: project's Py/Fallback naming convention"}
+{"id": "R127", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: project ValidationError construction not described; ctx: where the corresponding regex is defined"}
+{"id": "R128", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: criteria for identifying a Matrix request not given; dep: request object interface unknown; ctx: project's request handling"}
+{"id": "R129", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "R130", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: meaning of needed/present/used and the result are unclear; dep: validator error-reporting method not named; ctx: OCFL manifest structure and validator state"}
+{"id": "R131", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: FilePathField and its migration serialization code"}
+{"id": "R132", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: django.urls.path internals"}
+{"id": "R133", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: record's internal keys/values structure"}
+{"id": "R134", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "R135", "func": 1, "param": 1, "dep": 0, "ctx": 1, "why": "func: what error indices are and how they map is not stated; param: coordinate format unknown; ctx: project's error field layout"}
+{"id": "R136", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: which formats and how compression is selected (extension vs option) are open; ctx: dumpdata/loaddata code"}
+{"id": "R137", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: Django's existing window-expression filter check"}
+{"id": "R138", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: how auth middleware/context processors depend on the installed auth app"}
+{"id": "R139", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: Django's Round function and backend SQL compilation"}
+{"id": "R140", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: Django's locale prefix matching code"}
+{"id": "R141", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: attributes and behaviour disputed and left to an external spec; ctx: admin site registration internals"}
+{"id": "R142", "func": 0, "param": 1, "dep": 0, "ctx": 1, "why": "param: format of the version identifier not given; ctx: project's version naming convention"}
+{"id": "R143", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: Django's related-field lookup resolution code"}
+{"id": "R144", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: record's internal keys/values structure"}
+{"id": "R145", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: structure of the project's handler registry"}
+{"id": "R146", "func": 1, "param": 0, "dep": 0, "ctx": 0, "why": "func: extraction destination and archive formats unspecified"}
+{"id": "R147", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: converter classes and constructors not described; ctx: project's parameter-style converter hierarchy"}
+{"id": "R148", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: no task described, only a sample dict; ctx: meaning depends on unknown project"}
+{"id": "R149", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: interface introspection APIs and Invalid subclasses not described; ctx: zope.interface internals"}
+{"id": "R150", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "R151", "func": 1, "param": 1, "dep": 0, "ctx": 1, "why": "func: result on violation (raise vs return) unclear; param: format of args unknown; ctx: where minimum/maximum values are defined"}

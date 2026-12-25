@@ -1,0 +1,110 @@
+{"id": "Q0111", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "Q0112", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: how to build project Time not described; ctx: project Time class"}
+{"id": "Q0113", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "Q0114", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: which data structure is unspecified; dep: unnamed source of the structure; ctx: bughandler internals unknown"}
+{"id": "Q0115", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: how the increment file path and compression flag are stored is unknown"}
+{"id": "Q0116", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: ClockTime/DateTime/Date interfaces not described; ctx: project time classes"}
+{"id": "Q0117", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "Q0118", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: project Source class and where it lives; ctx: project class hierarchy"}
+{"id": "Q0119", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: which variables are injected and how the app is changed is unclear; dep: Complete hook class not described; ctx: krake hook mechanism"}
+{"id": "Q0120", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: location of the planb-swiftsync.new file not given"}
+{"id": "Q0121", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: what counts as enough data is unspecified; ctx: tool's data attributes unknown"}
+{"id": "Q0122", "func": 1, "param": 0, "dep": 0, "ctx": 0, "why": "func: concatenate, interleave, sorted merge or dedupe is not decided"}
+{"id": "Q0123", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: suppress-log setting and which logger to use are project specifics"}
+{"id": "Q0124", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: which checks to perform is unspecified; dep: add_shared_args not described; ctx: project CLI args"}
+{"id": "Q0125", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: how to start KSQL and its client are not named; ctx: test fixture setup of the project"}
+{"id": "Q0126", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: which configuration values to set is open; dep: SchedulerConfiguration constructor not described; ctx: project config classes"}
+{"id": "Q0127", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: validator error-reporting method not named; ctx: inventory structure and OCFL version naming rules"}
+{"id": "Q0128", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "Q0129", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "Q0130", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: the function's behaviour is not described at all; dep: unknown project units for quotas; ctx: quota/limit system of the project"}
+{"id": "Q0131", "func": 1, "param": 0, "dep": 0, "ctx": 0, "why": "func: keep order or first/last occurrence and in place vs new is not decided"}
+{"id": "Q0132", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: where the error code is stored is unknown"}
+{"id": "Q0133", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: image service client API not named; ctx: project's image metadata handling"}
+{"id": "Q0134", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: where the deployment folder is defined is unknown"}
+{"id": "Q0135", "func": 1, "param": 1, "dep": 0, "ctx": 1, "why": "func: which defaults to set is unspecified; param: expected keys of kargs unclear; ctx: Solution class attributes"}
+{"id": "Q0136", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: what to list and return/print is open; dep: storage root filesystem/object helpers not named; ctx: storage root internals"}
+{"id": "Q0137", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "Q0138", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: how the endpoint is computed and where it is registered is not stated; dep: project data model access not described; ctx: krake application status structure"}
+{"id": "Q0139", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: merge semantics (sorted merge, replace) unspecified; ctx: .cur list format and attributes"}
+{"id": "Q0140", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: what is yielded per step is unclear; ctx: graph internal structure"}
+{"id": "Q0141", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: project command-execution helper not named; ctx: shell wrapper conventions"}
+{"id": "Q0142", "func": 1, "param": 0, "dep": 0, "ctx": 0, "why": "func: return both distances or select one via a flag is not decided"}
+{"id": "Q0143", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: return type/unit of the offset is unspecified; ctx: project Clock class"}
+{"id": "Q0144", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: object validation/inventory and layout helpers not named; ctx: storage root disposition"}
+{"id": "Q0145", "func": 1, "param": 0, "dep": 1, "ctx": 0, "why": "func: how basic vs digest is chosen is unspecified; dep: auth library classes not named"}
+{"id": "Q0146", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: return format (float vs ClockTime) unspecified; ctx: project Clock class"}
+{"id": "Q0147", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: internal attribute holding the points is unknown"}
+{"id": "Q0148", "func": 1, "param": 1, "dep": 1, "ctx": 1, "why": "func: update rules for list items not stated; param: observer_schema list format unclear; dep: companion dict function not described; ctx: krake manifest/observer schema logic"}
+{"id": "Q0149", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "Q0150", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "Q0151", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: internals of the class being added to are unknown"}
+{"id": "Q0152", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: what 'resolved to the list' means is unclear; ctx: which list/validator in the project"}
+{"id": "Q0153", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "Q0154", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: where server metadata is stored"}
+{"id": "Q0155", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: cache API not named; ctx: what bug keys are and project cache"}
+{"id": "Q0156", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "Q0157", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: RdiffDirEntry constructor not described; ctx: project repository classes"}
+{"id": "Q0158", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: interface extension check method not named; ctx: interface specification internals"}
+{"id": "Q0159", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: project command-execution helper not named; ctx: shell wrapper conventions"}
+{"id": "Q0160", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: DateTime interface/conversion not described; ctx: project DateTime internals"}
+{"id": "Q0161", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "Q0162", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: which directory attribute to clean up"}
+{"id": "Q0163", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "Q0164", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: internal attribute names for points and context"}
+{"id": "Q0165", "func": 1, "param": 1, "dep": 1, "ctx": 1, "why": "func: return a slice object vs sliced spectrograms; param: spectrogram object type unclear; dep: spectrogram class interface not described; ctx: project spectrogram class"}
+{"id": "Q0166", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "Q0167", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: which dates count as last known is unclear; ctx: where backup dates are stored"}
+{"id": "Q0168", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: where tags are stored in the project"}
+{"id": "Q0169", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: mirror marker format and location"}
+{"id": "Q0170", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: DateTime construction interface not described; ctx: project DateTime internals"}
+{"id": "Q0171", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: payload building/signing steps unspecified; dep: protocol signing/encryption helpers not named; ctx: federation protocol entities"}
+{"id": "Q0172", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "Q0173", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: frame/tagged-data storage mechanism not described; ctx: interface definition internals"}
+{"id": "Q0174", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: unquoting helper not named; ctx: repository encoding and quoting rules"}
+{"id": "Q0175", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: interface extends method not described; ctx: specification internals"}
+{"id": "Q0176", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: output format of description is open; ctx: configuration record fields"}
+{"id": "Q0177", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "Q0178", "func": 0, "param": 1, "dep": 0, "ctx": 0, "why": "param: sleeptime_s_max unit (seconds vs ms) and whether it is a max or total is contradictory"}
+{"id": "Q0179", "func": 1, "param": 0, "dep": 0, "ctx": 0, "why": "func: what string is appended and where is undecided"}
+{"id": "Q0180", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: zone's transition lookup helpers not named; ctx: tz class internals"}
+{"id": "Q0181", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: profile retrieval/parsing function not named; ctx: project's profile handling"}
+{"id": "Q0182", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: check time file path/read and frequency parsing helpers not named; ctx: check time file location rules"}
+{"id": "Q0183", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: how the background is computed from the sample is unspecified; ctx: data object internals"}
+{"id": "Q0184", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: expression internal structure (args)"}
+{"id": "Q0185", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: RecordsContext and role/binding classes not described; ctx: project RBAC test setup"}
+{"id": "Q0186", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: data/context splitting helper not named; ctx: graph internals and context handling"}
+{"id": "Q0187", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: previous relative to what is unclear; ctx: where backup dates are stored"}
+{"id": "Q0188", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: repository storage and records to remove"}
+{"id": "Q0189", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: what 'most human' representation means is open; ctx: repository name storage"}
+{"id": "Q0190", "func": 1, "param": 1, "dep": 0, "ctx": 1, "why": "func: what version info to return is unspecified; param: git keywords format unclear; ctx: versioning conventions such as tag prefix"}
+{"id": "Q0191", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: which properties and conversions are unspecified; ctx: types the volume service expects"}
+{"id": "Q0192", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: Time interface/conversion not described; ctx: project Time internals"}
+{"id": "Q0193", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: mapping mechanism and names unspecified; ctx: local attribute names"}
+{"id": "Q0194", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: what counts as enough and what is returned is unclear; ctx: ystridx/mstridx/dstridx internals"}
+{"id": "Q0195", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: specification internal structure"}
+{"id": "Q0196", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: ClockTime/DateTime interfaces not described; ctx: project time classes"}
+{"id": "Q0197", "func": 0, "param": 1, "dep": 1, "ctx": 1, "why": "param: address, auth and pool_config formats undocumented; dep: handshake/socket helpers and AsyncBolt not described; ctx: Bolt protocol implementation"}
+{"id": "Q0198", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "Q0199", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: allowed-options source not named; ctx: which search options are valid for non-admin"}
+{"id": "Q0200", "func": 1, "param": 1, "dep": 1, "ctx": 1, "why": "func: what is mounted to what is unclear; param: args format unclear; dep: command-execution helper not named; ctx: shell wrapper conventions"}
+{"id": "Q0201", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "Q0202", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: which config values to generate is open; dep: HooksConfiguration and PublicKeyRepository interfaces not described; ctx: krake hooks configuration"}
+{"id": "Q0203", "func": 0, "param": 1, "dep": 1, "ctx": 1, "why": "param: what 'new data' contains is unclear; dep: image service API not named; ctx: project image handling"}
+{"id": "Q0204", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "Q0205", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: Date/Duration constructors not described; ctx: project date classes"}
+{"id": "Q0206", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "Q0207", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "Q0208", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: resolution-order helper not named; ctx: Interface class hierarchy"}
+{"id": "Q0209", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: project command-execution helper not named; ctx: shell wrapper conventions"}
+{"id": "Q0210", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "Q0211", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "Q0212", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "Q0213", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: project's own configuration loader not named; ctx: include mechanism and loader"}
+{"id": "Q0214", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: source and parsing of the tuple are unspecified; ctx: filename format of the project"}
+{"id": "Q0215", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "Q0216", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: download mechanism and ProcessRecordFailure not described; ctx: record structure and cleanup"}
+{"id": "Q0217", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: project command-execution helper not named; ctx: shell wrapper conventions"}
+{"id": "Q0218", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "Q0219", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: Duration constructor signature not described; ctx: project Duration internals"}
+{"id": "Q0220", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: parsing a date-with-time string but returning Time is contradictory; dep: Time construction not described; ctx: project Time class"}

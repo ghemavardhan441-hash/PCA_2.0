@@ -1,0 +1,85 @@
+{"id": "S446", "func": 0, "param": 1, "dep": 1, "ctx": 1, "why": "param: structure of config transformation rules undefined; dep: validation schema, date parser, session manager and reference service not named or described; ctx: depends on project globals and target DB setup"}
+{"id": "S447", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "S448", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: config loader and standard formatter not named; ctx: project logging config and pipeline conventions"}
+{"id": "S449", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: which profile fields to normalize and keep is open; dep: api_client and cache_manager interfaces not described; ctx: project error-handling conventions and utilities"}
+{"id": "S450", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "S451", "func": 1, "param": 0, "dep": 0, "ctx": 0, "why": "func: weighted sum vs weight-normalized average not decided"}
+{"id": "S452", "func": 1, "param": 1, "dep": 1, "ctx": 1, "why": "func: authentication logic per method open; param: credentials structure unspecified; dep: token_storage interface and libraries unknown; ctx: project auth setup"}
+{"id": "S453", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: ORM model, serializer and validator not named; ctx: project models and database"}
+{"id": "S454", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: log parser, formatter and validate_log_entry interfaces not described; ctx: ProcessedLogEntry and log format are project-defined"}
+{"id": "S455", "func": 1, "param": 1, "dep": 1, "ctx": 1, "why": "func: transformations and output undefined; param: input_source kind and config keys unknown; dep: ingestion and transform libraries unnamed; ctx: project transformation rules"}
+{"id": "S456", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: auth token validator not named; ctx: Request, UnauthorizedError, request context and header convention are project-specific"}
+{"id": "S457", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: preprocessing pipeline, model factory and callbacks not described; ctx: config.yaml, training conventions and logging format"}
+{"id": "S458", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "S459", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: abort with 403 vs return False conflict; dep: app_config and abort mechanism not described; ctx: project session and config setup"}
+{"id": "S460", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: which cache backend to use not named; ctx: the project's cache is unknown"}
+{"id": "S461", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: compress_files interface not described; ctx: archive naming convention, LOG_FILE_PATTERN and core logger"}
+{"id": "S462", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: global cache client API not described; ctx: cache.settings and errors.py conventions"}
+{"id": "S463", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: parser_utils interface not described; ctx: legacy .conf format, mandatory fields and ConfigError"}
+{"id": "S464", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "S465", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: when to append vs update handlers, and their order, is open; dep: Structure, Registry and Config interfaces not described; ctx: project-specific classes"}
+{"id": "S466", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "S467", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "S468", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "S469", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "S470", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: centralized logging config loader not named; ctx: AppLoggerConfig schema, global verbosity flags and error class"}
+{"id": "S471", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: preprocessing pipeline and training utilities not named; ctx: ModelResult and project model setup"}
+{"id": "S472", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: Structure, Registry and Handler interfaces not described; ctx: project pipeline classes"}
+{"id": "S473", "func": 1, "param": 0, "dep": 0, "ctx": 0, "why": "func: whether max_entries limits processing or only the returned messages"}
+{"id": "S474", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "S475", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "S476", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: cache, DB client and CacheEntry construction not described; ctx: project cache-key scheme and classes"}
+{"id": "S477", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "S478", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "S479", "func": 1, "param": 1, "dep": 1, "ctx": 1, "why": "func: requirement to rotate by both size and time is unclear; param: config file format (JSON, YAML or INI) unknown; dep: standard config validator not named; ctx: ConfigError and project conventions"}
+{"id": "S480", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "S481", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: utils.parsers tokenizer and config.get_log_filters interfaces not described; ctx: log entry schema, error docs and project logger"}
+{"id": "S482", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: async DB client and transaction manager not described; ctx: db_errors.py pattern and config_loader row map"}
+{"id": "S483", "func": 1, "param": 1, "dep": 1, "ctx": 1, "why": "func: processing and aggregation undefined; param: file format and options structure unknown; dep: decoding and cleaning utilities unnamed; ctx: project processing setup"}
+{"id": "S484", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: Aggregator and Report interfaces not described; ctx: project Aggregator and Report classes and logger"}
+{"id": "S485", "func": 1, "param": 0, "dep": 0, "ctx": 0, "why": "func: averaging method for precision, recall and F1 not specified"}
+{"id": "S486", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "S487", "func": 0, "param": 1, "dep": 1, "ctx": 1, "why": "param: user_identifier could be a username, email or ID; dep: HTTP client and session interface unnamed; ctx: endpoint URL configured elsewhere"}
+{"id": "S488", "func": 1, "param": 1, "dep": 0, "ctx": 0, "why": "func: structure of the result summary undefined; param: test_suite format and meaning of retries unclear"}
+{"id": "S489", "func": 1, "param": 1, "dep": 1, "ctx": 1, "why": "func: what counts as an anomaly and what the Report holds is open; param: filters keys and formats undefined; dep: parser and filtering utilities unnamed; ctx: Report class is project-defined"}
+{"id": "S490", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "S491", "func": 1, "param": 0, "dep": 0, "ctx": 0, "why": "func: how to compare the function result with the string expected_output"}
+{"id": "S492", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: utils.parsers and storage_manager interfaces not described; ctx: conventions, error format and STORAGE_SCHEMA"}
+{"id": "S493", "func": 0, "param": 1, "dep": 1, "ctx": 1, "why": "param: transform step identifiers and aggregation_method values undefined; dep: validation mechanism and transform functions not named; ctx: Summary, DataValidationError and pipeline registry"}
+{"id": "S494", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: get_db_session interface and activity models not described; ctx: reporting schema and error format"}
+{"id": "S495", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: access to the global logging config not described; ctx: project_prefix and environment overrides"}
+{"id": "S496", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "S497", "func": 1, "param": 1, "dep": 0, "ctx": 0, "why": "func: structure of the result summary open; param: test case format unknown"}
+{"id": "S498", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: what counts as invalid and which metadata to add is open; dep: cache_manager and normalization helpers not described; ctx: pipeline standards"}
+{"id": "S499", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: auth_utils and session helpers not described; ctx: config values and token conventions"}
+{"id": "S500", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: get_api_client and retry_backoff interfaces not described; ctx: StandardResponse, logging setup and endpoint"}
+{"id": "S501", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "S502", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "S503", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: config loader and training loop not described; ctx: data format, custom_model architecture and logger"}
+{"id": "S504", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: DB session manager, log_error and auth_utils not described; ctx: schema, global filters and permissions model"}
+{"id": "S505", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "S506", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "S507", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "S508", "func": 0, "param": 1, "dep": 1, "ctx": 1, "why": "param: table and filters format unknown; dep: DB client or ORM not named; ctx: project database"}
+{"id": "S509", "func": 1, "param": 1, "dep": 0, "ctx": 0, "why": "func: which formats to support is open; param: meaning of the format value unclear"}
+{"id": "S510", "func": 1, "param": 1, "dep": 0, "ctx": 0, "why": "func: transformations undefined; param: records, mode and config meaning unknown"}
+{"id": "S511", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "S512", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: what processing beyond validation and logging is open; dep: validate_form and log_action interfaces not described; ctx: USER_ROLES structure and permission rules"}
+{"id": "S513", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: http_client interface not described; ctx: auth config endpoint, AuthError and token schema"}
+{"id": "S514", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: query builder, paginator and DB connection not named; ctx: ActivityRecord and logging conventions"}
+{"id": "S515", "func": 1, "param": 1, "dep": 1, "ctx": 1, "why": "func: how to authenticate and what max_attempts means is open; param: credentials format unknown; dep: auth backend not named; ctx: system user store"}
+{"id": "S516", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: token service client, user ID validator and config loader not described; ctx: auth flow and rate limiting"}
+{"id": "S517", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: serializer helpers not described; ctx: UserProfile and serializer mappings"}
+{"id": "S518", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: DB connection or client not named; ctx: project database access"}
+{"id": "S519", "func": 1, "param": 1, "dep": 1, "ctx": 1, "why": "func: authentication logic and attempt handling open; param: credentials format unknown; dep: auth backend not named; ctx: project user store"}
+{"id": "S520", "func": 1, "param": 0, "dep": 0, "ctx": 0, "why": "func: generation strategy (random vs boundary) and number of cases open"}
+{"id": "S521", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: load_dataset, CustomModel, compute_metrics, optimizer and loss interfaces not described; ctx: project environment"}
+{"id": "S522", "func": 0, "param": 1, "dep": 0, "ctx": 0, "why": "param: types of level and output unspecified"}
+{"id": "S523", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "S524", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "S525", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: schema validator, API client and token manager not described; ctx: retry policy, SyncResult and system logger"}
+{"id": "S526", "func": 1, "param": 0, "dep": 0, "ctx": 0, "why": "func: root element name for a dict with several keys not specified"}
+{"id": "S527", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: orders table and column names not given"}
+{"id": "S528", "func": 1, "param": 1, "dep": 1, "ctx": 1, "why": "func: which mocks and services to prepare is open; param: contents of config_data unknown; dep: initializer and mock helpers not named; ctx: project test setup"}
+{"id": "S529", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "S530", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: serialization schema and metadata extractor not described; ctx: project schema and API response format"}

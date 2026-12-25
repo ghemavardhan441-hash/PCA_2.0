@@ -1,0 +1,50 @@
+{"id": "P01", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: project's key regex and ValidationError not given"}
+{"id": "P02", "func": 1, "param": 1, "dep": 0, "ctx": 1, "why": "func: extraction rules and return form undecided; param: format of issue contents unknown; ctx: number/suppl conventions are project-specific"}
+{"id": "P03", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: underlying container class and its storage not given"}
+{"id": "P04", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: existing Django deletion and signal code not shown"}
+{"id": "P05", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: existing Django autoreloader code not shown"}
+{"id": "P06", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: project's label regexes and ValidationError not given"}
+{"id": "P07", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: project's histogram and graph classes not given"}
+{"id": "P08", "func": 0, "param": 1, "dep": 1, "ctx": 1, "why": "param: spec_content could be raw text, stream or parsed data; dep: YAML parser library not named; ctx: required fields and IRValidatorException not given"}
+{"id": "P09", "func": 1, "param": 1, "dep": 0, "ctx": 1, "why": "func: behaviour of absolute_max and its interaction with max_num not stated; param: absolute_max default and valid range undefined; ctx: existing Django formset code not shown"}
+{"id": "P10", "func": 0, "param": 1, "dep": 0, "ctx": 1, "why": "param: coord may be scalar or tuple depending on dimension; ctx: histogram class structure not given"}
+{"id": "P11", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: project's in-style definitions and regex conventions not given"}
+{"id": "P12", "func": 1, "param": 1, "dep": 0, "ctx": 1, "why": "func: what counts as silenced is undecided; param: type and structure of args unknown; ctx: project's silenced-argument convention not given"}
+{"id": "P13", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: existing Django ModelAdmin code not shown"}
+{"id": "P14", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: existing Django json_script code and docs not shown"}
+{"id": "P15", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: how the latest migration is merged, named or guarded is left open; ctx: existing makemigrations code not shown"}
+{"id": "P16", "func": 0, "param": 1, "dep": 1, "ctx": 1, "why": "param: host may be a bare domain or a URL with scheme; dep: XRD parsing library not named; ctx: project's retrieval conventions and Diaspora host-meta location not given"}
+{"id": "P17", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: whether to include other descriptors is left open; ctx: existing Django admindocs code not shown"}
+{"id": "P18", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: existing Django field and Choices code not shown"}
+{"id": "P19", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: project's plugin manager and where it is stored not given"}
+{"id": "P20", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: which subparsers and options to build is unspecified; ctx: project's command-line interface not given"}
+{"id": "P21", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: project's Bolt connection, output queue and Response class not given"}
+{"id": "P22", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: project's spec structure for commands and options not given"}
+{"id": "P23", "func": 1, "param": 0, "dep": 0, "ctx": 0, "why": "func: meaning of minimum equivalent and resulting order undecided"}
+{"id": "P24", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: which arguments to define and whether to return parser or namespace is unclear; ctx: script's expected flags not given"}
+{"id": "P25", "func": 1, "param": 1, "dep": 0, "ctx": 1, "why": "func: contents of the returned dict not stated; param: handle format not specified; ctx: Diaspora webfinger document structure and project helpers not given"}
+{"id": "P26", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: rest of Django ASGI handler code not shown"}
+{"id": "P27", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: project's value regex and ValidationError not given"}
+{"id": "P28", "func": 0, "param": 1, "dep": 0, "ctx": 1, "why": "param: before/after may be single bytes, a sequence or None; ctx: file slicer class and its attributes not given"}
+{"id": "P29", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: project's option specification structure not given"}
+{"id": "P30", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: graph class attributes and context structure not given"}
+{"id": "P31", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: skip flag or graceful failure left open; ctx: existing makemigrations code not shown"}
+{"id": "P32", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: allowed name pattern not stated; ctx: Krake resource naming rules not given"}
+{"id": "P33", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: existing Django admin options code not shown"}
+{"id": "P34", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: existing Django QuerySet iterator and prefetch code not shown"}
+{"id": "P35", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: identifying fields and observer_schema conventions not given"}
+{"id": "P36", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: what is reset and to what state is undecided; ctx: object and its attributes not given"}
+{"id": "P37", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: existing Django management command and color code not shown"}
+{"id": "P38", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: name, fields and behaviour of the subclass undecided; ctx: project's Point class not given"}
+{"id": "P39", "func": 1, "param": 1, "dep": 0, "ctx": 1, "why": "func: title asks for db_default while the diff reuses default, so behaviour is open; param: accepted db_default values (literals or expressions) not stated; ctx: existing Django field and schema code not shown"}
+{"id": "P40", "func": 1, "param": 0, "dep": 0, "ctx": 0, "why": "func: dict values (element or text) and duplicate tag handling undecided"}
+{"id": "P41", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: project's subparser and requested-action conventions not given"}
+{"id": "P42", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: project's workspace manager and where it is stored not given"}
+{"id": "P43", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: existing Django sensitive_variables and authenticate code not shown"}
+{"id": "P44", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "P45", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: project's Bookmarks class and its internals not given"}
+{"id": "P46", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: existing Django json_script code not shown"}
+{"id": "P47", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: SQLParams class, its styles and converters not given"}
+{"id": "P48", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: existing Django ManyToManyField code and checks not shown"}
+{"id": "P49", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "P50", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: existing Django postgresql dbshell client code not shown"}

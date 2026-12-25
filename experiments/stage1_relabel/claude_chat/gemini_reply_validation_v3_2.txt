@@ -1,0 +1,50 @@
+{"id": "V01", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: existing Django never_cache implementation is not shown"}
+{"id": "V02", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: warning condition, mechanism, and message are unspecified; ctx: Django makemigrations and autodetector internals are not shown"}
+{"id": "V03", "func": 1, "param": 0, "dep": 0, "ctx": 0, "why": "func: return type, deduplication, and whether to include the root class are unspecified"}
+{"id": "V04", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: exception type and exact validation checks are unspecified; ctx: Django mail_admins/mail_managers code and expected ADMINS/MANAGERS format are not shown"}
+{"id": "V05", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "V06", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "V07", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: validation outcome (return value, exception, or error recording) is unspecified; ctx: inventory, fixity block schema, and manifest structure are not provided"}
+{"id": "V08", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: Django on_commit internals and exception logging conventions are not shown"}
+{"id": "V09", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: must use Django management command, migration loader, optimizer, and writer classes not described; ctx: Django management command and migration framework internals are not shown"}
+{"id": "V10", "func": 1, "param": 0, "dep": 0, "ctx": 0, "why": "func: unclear whether to evaluate a PDF, sample a random value, or return a distribution"}
+{"id": "V11", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: unclear whether Python None or string 'None' should emit SameSite=None; ctx: Django set_cookie and set_signed_cookie implementations are not shown"}
+{"id": "V12", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "V13", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: IDeclaration interface and construction are not described; ctx: zope.interface internal storage of direct declarations is not shown"}
+{"id": "V14", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: Django global settings and language cookie setting code are not shown"}
+{"id": "V15", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: mechanism for passfile support is still open for discussion; ctx: Django PostgreSQL DatabaseClient and settings_to_cmd_args_env internals are not shown"}
+{"id": "V16", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: Time class constructor and interface are not described; ctx: project-specific Time class definition is not provided"}
+{"id": "V17", "func": 0, "param": 1, "dep": 0, "ctx": 0, "why": "param: supported time units, abbreviations, singular/plural, and number formats of frequency string are unspecified"}
+{"id": "V18", "func": 1, "param": 0, "dep": 0, "ctx": 0, "why": "func: LFU eviction tie-breaking policy and wrapper API details are unspecified"}
+{"id": "V19", "func": 1, "param": 0, "dep": 0, "ctx": 0, "why": "func: behaviour when obj is not a string is unspecified"}
+{"id": "V20", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: exact output dict keys, values, and grouping rules are unspecified; ctx: package zip layout and expected data format are not provided"}
+{"id": "V21", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: return container type and deduplication behaviour are unspecified; dep: Declaration, interface, and implements spec types are not described; ctx: repository interface declaration model is not shown"}
+{"id": "V22", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: FillRequest, FillRequestSeq, and Source interfaces are not described; ctx: repository definitions of FillRequest and Source sequence are not provided"}
+{"id": "V23", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: final field/Meta API and migration/backend scope are open; ctx: Django ORM, migrations, and database schema editor internals are not shown"}
+{"id": "V24", "func": 1, "param": 1, "dep": 1, "ctx": 1, "why": "func: unclear whether args are implicitly ANDed or ORed and whether absorption repeats; param: representation/format of expressions in args is unspecified; dep: expression classes and constructors are not described; ctx: repository boolean expression model is not shown"}
+{"id": "V25", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: must query an unnamed parser or schema object for argument types; ctx: repository parser definitions and type-casting rules are not provided"}
+{"id": "V26", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: API design and behaviour for custom collations are explicitly open; ctx: Django ORM fields, migrations, and backend internals are not shown"}
+{"id": "V27", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: target directory, sort order, and definition of ignored files are unspecified; ctx: repository directory and ignore rules are not provided"}
+{"id": "V28", "func": 1, "param": 1, "dep": 0, "ctx": 0, "why": "func: exception type and failure condition are unspecified; param: unclear whether root is a prefix argument or filesystem root"}
+{"id": "V29", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: what amendments to make and whether to mutate or return are unspecified; ctx: repository Bugzilla parameter structure and rules are not provided"}
+{"id": "V30", "func": 1, "param": 1, "dep": 0, "ctx": 1, "why": "func: unclear whether key or value is replaced, in-place vs new dict, and nesting depth; param: structure of flow_params dictionary is unspecified; ctx: repository flow_params schema is not provided"}
+{"id": "V31", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: CLI flag vs default output change and exact stdout/stderr format are open; ctx: Django makemigrations command internals are not shown"}
+{"id": "V32", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: validation action (return, raise, or print only) and output format are unspecified; ctx: repository deprecated arguments list and conventions are not provided"}
+{"id": "V33", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: internal data structure of Django's OrderedSet is not shown"}
+{"id": "V34", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: handling of missing inventories, return value, and how differing digests are recorded are unspecified; dep: inventory loader/validator class interface is not described; ctx: repository inventory layout and validation state are not shown"}
+{"id": "V35", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: unclear whether to configure/return a logger, log a message, or define a logger wrapper; ctx: application logging format, level, and destination conventions are not provided"}
+{"id": "V36", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: tie-breaking policy among equally least-frequently-used items is unspecified; ctx: class internal frequency and storage structures are not shown"}
+{"id": "V37", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: FillRequest, FillRequestSeq, and Source interfaces are not described; ctx: repository definitions of FillRequest and Source sequence are not provided"}
+{"id": "V38", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: explicitly open between catching ValueError in code or only updating docs; ctx: Django URL resolver _reverse_with_prefix and converter code are not shown"}
+{"id": "V39", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: exact scope across tags, storages, and URL settings is open; dep: must use an unnamed script-prefix helper (e.g. get_script_prefix) outside request context; ctx: Django static tags and storage implementations are not shown"}
+{"id": "V40", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: class internal storage structure for looking up a key's index is not shown"}
+{"id": "V41", "func": 1, "param": 1, "dep": 1, "ctx": 1, "why": "func: return value, error handling, and CLI invocation details are unspecified; param: format of verbose and ansible_args is unspecified; dep: Infrared Workspace and InfraredPlugin interfaces are not described; ctx: Infrared repository conventions and classes are not shown"}
+{"id": "V42", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: Django DEBUG ALLOWED_HOSTS handling code is not shown"}
+{"id": "V43", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: parameter name, default behaviour, and which aggregates to support are open; dep: must use Django's Coalesce expression class not described; ctx: Django Aggregate and Sum ORM internals are not shown"}
+{"id": "V44", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: Django through_defaults handling in ManyRelatedManager is not shown"}
+{"id": "V45", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: fallback datetime when default is None is unspecified; dep: _parse() and ParserError interfaces are not described; ctx: dateutil parser internals are not shown"}
+{"id": "V46", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: behaviour when required arguments are missing (return bool, raise, or log) is unspecified; ctx: repository definition of required and provided arguments is not shown"}
+{"id": "V47", "func": 1, "param": 0, "dep": 0, "ctx": 0, "why": "func: how to report duplicates and what verbose output to produce are unspecified"}
+{"id": "V48", "func": 1, "param": 1, "dep": 0, "ctx": 1, "why": "func: conflict resolution, deep vs shallow merge, and in-place vs new dict are unspecified; param: format of items in extra_vars list is unspecified; ctx: repository extra-vars syntax and merging conventions are not provided"}
+{"id": "V49", "func": 1, "param": 0, "dep": 0, "ctx": 0, "why": "func: target collection, in-place vs copy, and determinism mechanism (seed or hash) are unspecified"}
+{"id": "V50", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: Django MigrationLoader and test database creation internals are not shown"}

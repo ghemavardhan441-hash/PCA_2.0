@@ -1,0 +1,581 @@
+You are annotating code-generation prompts for four types of ambiguity. You see ONLY the prompt text: no code, no function signature, no repository.
+
+Core test for every type: a type is present (1) only if a competent developer who receives just this prompt would have to ask a clarifying question of that type before writing correct code, AND different plausible answers to that question would lead to different code. If a reasonable developer would simply make the obvious choice, mark 0. Shortness alone is never ambiguity. Judge each type on its own; a prompt can have several types or none.
+
+1. Functional (func). Question: "What exactly should the code do?"
+   Mark 1 only when the MAIN behaviour is open: for ordinary, valid input, at least two plausible implementations would return different results or have different side effects (for example: which order, which items to keep, what exactly to return), and the prompt does not decide between them.
+   Do NOT count: unstated error handling, behaviour on invalid, missing or empty input, rare edge cases, or the exact names of things the developer creates, unless the prompt itself raises them or they are central to the task. Also mark 0 when the only open points are about inputs (param), code units to use (dep) or project conventions (ctx).
+   1 e.g. "Remove duplicates from the list" (keep the first or the last occurrence? modify the list in place?).
+   0 e.g. "Return the squares of the numbers in a list, in the same order"; "Return the user's age in whole years from their birth date" (what to do with a missing birth date is an edge case, not the main behaviour).
+
+2. Parametric (param). Question: "What exactly does this input mean?"
+   Mark 1 only when the meaning of an input the prompt mentions cannot be inferred from its name, its description and the task, and plausible readings would change the main code (for example: its unit or scale, its format, or which of several kinds of value it is).
+   Do NOT count: a missing type annotation when the name and the task make the type clear; whether an input may also be None or empty (that is an edge case); the default value of an option, unless the main behaviour depends on it. Mark 0 when the prompt mentions no inputs.
+   1 e.g. "Keep only the results above the threshold" (a percentage, a count or a score?).
+   0 e.g. "Given a list of integers, return their sum"; "Download the page at the given url and return its HTML" (url is clearly a URL string).
+
+3. Dependency (dep). Question: "Which existing function, class, module or utility should the code use, and how is it called?"
+   Mark 1 when a correct solution must use an existing code unit (in the project or in a library) that the prompt does not name, OR that the prompt names but whose interface (arguments, return value, behaviour) the solution needs and the prompt does not describe.
+   Mark 0 when the task can be written with the language and its standard library alone; when every code unit the solution needs is named and described well enough to use; or when the code only uses the obvious standard behaviour of the object it belongs to (for example a dict-like class removing one of its own items).
+   1 e.g. "Validate the request body before saving it" (with which existing validator?); "Wrap the rows in a ResultSet and return it" (ResultSet is named but how to build one is not described).
+   0 e.g. "Return the larger of two numbers using the built-in max function".
+
+4. Contextual (ctx). Question: "What do I need to know about this repository that the prompt does not give me?"
+   Mark 1 when correct code depends on repository-level knowledge that the prompt does not provide: the project's own classes, functions, attributes or data structures that the code must use or change, the existing project code being modified, or the project's conventions, data formats, configuration, naming rules, error or logging style, or domain rules.
+   Mark 0 when the task is self-contained: a competent developer could write correct code from the prompt alone, using the language, its standard library and well-known public libraries.
+   1 e.g. "Return the error in the service's standard error format"; "Wrap the rows in a ResultSet and return it" (how the project's ResultSet is built is not given); "Make the cache drop stale entries on reload" (the project's cache code is not shown).
+   0 e.g. "Return the number of words in a sentence, splitting on whitespace".
+
+Boundary between dep and ctx: dep is about a specific code unit the solution must call or build that the prompt does not name or does not describe; ctx is about repository knowledge the prompt does not provide, including the project's own code. A named project class or function whose interface is not described is therefore both dep and ctx. A project convention, format or rule with no single code unit is ctx only.
+
+Issue reports about an existing project (for example a ticket in a large framework):
+   The code to be changed is the target of the task, not a dependency.
+   func = 1 only if the issue leaves the desired behaviour open (several options, or no concrete outcome); 0 if the expected behaviour is stated.
+   param: apply the normal test to the values, options and settings the issue mentions.
+   dep = 1 only if the fix must call or build another existing function, class or module that the issue does not name or describe.
+   ctx = 1 whenever a correct fix depends on how the existing project code works, which is the normal case for a change inside a large project; ctx = 0 only if the issue itself fully describes what to write.
+
+TASK
+Below are 50 code-generation prompts, each starting with a line "### R152", ... Label every prompt independently, using only its own text and the rules above. Apply the core test to each type separately. Do not let earlier prompts influence later ones, and do not look for patterns across the list.
+
+OUTPUT
+Reply with exactly 50 lines and nothing else (no introduction, no markdown fences, no summary). One JSON object per line, in order R152 to R201:
+{"id": "R152", "func": 0 or 1, "param": 0 or 1, "dep": 0 or 1, "ctx": 0 or 1, "why": "one short phrase for each type marked 1"}
+
+PROMPTS
+
+### R152
+Session ID should be cleansed from error reporting
+Description
+
+the session ID should be cleansed when reporting errors, just like other credentials. A patch is available at ​https://github.com/django/django/pull/15352.
+See also #29714 and ​https://groups.google.com/g/django-developers/c/H5hJxpwYFcw.
+A quick github search yielded multiple occasions where session IDs ended up in public bug reports:
+​https://github.com/GibbsConsulting/django-plotly-dash/issues/376
+​https://github.com/ome/omero-mapr/issues/42
+​https://github.com/jhelbert/great_teaching_network/issues/220
+​https://github.com/dzone/osqa/issues/355
+I am sure you could find many more. This could potentially be exploited by automatically searching for such requests and hijacking the associated accounts.
+
+### R153
+Return a bash completion script for the borgmatic command. Produce this by introspecting
+borgmatic's command-line argument parsers.
+
+### R154
+Loads & validates that a YAML file has all required fields
+
+:param yaml_file: Path to YAML file
+:raise IRValidatorException: when mandatory data is missing in file
+:return: Dictionary with data loaded from a YAML file
+
+### R155
+Add a hook to customize the admin's formsets parameters
+Description
+
+New feature that adds a method on InlineModelAdmin for providing initial data for the inline formset. By default there is no implementation, although one could be implemented to use GET parameters like get_changeform_initial_data, but it wouldn't be trivial due to the list nature of formset initial data.
+
+### R156
+Return the C optimization module, if available, otherwise
+a false value.
+
+If the optimizations are required but not available, this
+raises the ImportError.
+
+This does not say whether they should be used or not.
+
+### R157
+Make Sitemap's protocol default to "https".
+Description
+
+I think it is time to change the default of Sitemap.protocol to https.
+​https://docs.djangoproject.com/en/3.1/ref/contrib/sitemaps/#django.contrib.sitemaps.Sitemap.protocol
+Of course slowly with a clear deprecation timeline.
+What do you think?
+
+### R158
+Validate OCFL object at path or pyfs root.
+
+Returns True if valid (warnings permitted), False otherwise.
+
+### R159
+Process links in text, adding some attributes and linkifying textual links.
+
+### R160
+Convert human readable file size to bytes.
+
+Resulting value is an approximation as input value is in most case rounded.
+
+Args:
+    size: A string representing a human readable file size (eg: '500K')
+
+Returns:
+    A decimal representation of file size
+
+    Examples::
+
+        >>> size_to_bytes("500")
+        500
+        >>> size_to_bytes("1K")
+        1000
+
+### R161
+Remove and return the `(key, value)` pair first inserted.
+
+### R162
+Remove and return the `(key, value)` pair most recently used.
+
+### R163
+Add --skip-checks option to the runserver command.
+Description
+
+Rationale:
+It would be consistent with other management commands performing system checks
+It would help people like me who would rather have checks enabled exclusively in CI/CD than wait 15-20 seconds for each project reload during development
+Related StackOverflow question:
+​https://stackoverflow.com/questions/41438593/skip-system-checks-on-django-server-in-debug-mode-in-pycharm/41725866
+
+### R164
+Find tags in text.
+
+Tries to ignore tags inside code blocks.
+
+Optionally, if passed a "replacer", will also replace the tag word with the result
+of the replacer function called with the tag word.
+
+Returns a set of tags and the original or replaced text.
+
+### R165
+Helper method to send a document via POST.
+
+Additional ``*args`` and ``**kwargs`` will be passed on to ``requests.post``.
+
+:arg url: Full url to send to, including protocol
+:arg data: Dictionary (will be form-encoded), bytes, or file-like object to send in the body
+:arg timeout: Seconds to wait for response (defaults to 10)
+:arg method: Method to use, defaults to post
+:returns: Tuple of status code (int or None) and error (exception class instance or None)
+
+### R166
+New template filter `escapeseq`
+Description
+
+Following #34574, and after some conversations within the security team, it seems appropriate to provide a new template filter escapeseq which would be to escape what safeseq is to safe. An example of usage would be:
+{{ some_list|escapeseq|join:"," }}
+where each item of some_list is escaped before applying the join operation. This usage makes sense in a context where autoescape is off.
+
+### R167
+Return a dictionary of available Bolt protocol handlers,
+keyed by version tuple. If an explicit protocol version is
+provided, the dictionary will contain either zero or one items,
+depending on whether that version is supported. If no protocol
+version is provided, all available versions will be returned.
+
+:param protocol_version: tuple identifying a specific protocol
+    version (e.g. (3, 5)) or None
+:return: dictionary of version tuple to handler class for all
+    relevant and supported protocol versions
+:raise TypeError: if protocol version is not passed in a tuple
+
+### R168
+Try to identify whether this is a Diaspora request.
+
+Try first public message. Then private message. The check if this is a legacy payload.
+
+### R169
+Add "unified diff" output mode to diffsettings management command
+Description
+
+Most people are used to unified diffs vs. the somewhat strange "###" formatting of diffsettings, so this adds an optional —output=unified.
+
+### R170
+Given a target config filename and rendered config YAML, write it out to file. Create any
+containing directories as needed. But if the file already exists and overwrite is False,
+abort before writing anything.
+
+### R171
+Get or set the scale of the graph.
+
+If *other* is ``None``, return the scale of this graph.
+
+If a numeric *other* is provided, rescale to that value.
+If the graph has unknown or zero scale,
+rescaling that will raise :exc:`~.LenaValueError`.
+
+To get meaningful results, graph's fields are used.
+Only the last coordinate is rescaled.
+For example, if the graph has *x* and *y* coordinates,
+then *y* will be rescaled, and for a 3-dimensional graph
+*z* will be rescaled.
+All errors are rescaled together with their coordinate.
+
+### R172
+Create a new IniType complex type
+
+### R173
+ModelChoiceField does not provide value of invalid choice when raising ValidationError
+Description
+
+		(last modified by Aaron Wiegel)
+
+Compared with ChoiceField and others, ModelChoiceField does not show the value of the invalid choice when raising a validation error. Passing in parameters with the invalid value and modifying the default error message for the code invalid_choice should fix this.
+From source code:
+class ModelMultipleChoiceField(ModelChoiceField):
+	"""A MultipleChoiceField whose choices are a model QuerySet."""
+	widget = SelectMultiple
+	hidden_widget = MultipleHiddenInput
+	default_error_messages = {
+		'invalid_list': _('Enter a list of values.'),
+		'invalid_choice': _('Select a valid choice. %(value)s is not one of the'
+							' available choices.'),
+		'invalid_pk_value': _('“%(pk)s” is not a valid value.')
+	}
+	...
+class ModelChoiceField(ChoiceField):
+	"""A ChoiceField whose choices are a model QuerySet."""
+	# This class is a subclass of ChoiceField for purity, but it doesn't
+	# actually use any of ChoiceField's implementation.
+	default_error_messages = {
+		'invalid_choice': _('Select a valid choice. That choice is not one of'
+							' the available choices.'),
+	}
+	...
+
+### R174
+Return a string indicating the type of thing at the given path.
+
+Return values:
+    'root' - looks like an OCFL Storage Root
+    'object' - looks like an OCFL Object
+    'file' - a file, might be an inventory
+    other string explains error description
+
+Looks only at "0=*" Namaste files to determine the directory type.
+
+### R175
+Decorator to wrap a function with a memoizing callable that saves
+up to `maxsize` results based on a Most Recently Used (MRU)
+algorithm.
+
+### R176
+HttpResponse doesn't handle memoryview objects
+Description
+
+I am trying to write a BinaryField retrieved from the database into a HttpResponse. When the database is Sqlite this works correctly, but Postgresql returns the contents of the field as a memoryview object and it seems like current Django doesn't like this combination:
+from django.http import HttpResponse
+# String content
+response = HttpResponse("My Content")
+response.content
+# Out: b'My Content'
+# This is correct
+# Bytes content
+response = HttpResponse(b"My Content")
+response.content
+# Out: b'My Content'
+# This is also correct
+# memoryview content
+response = HttpResponse(memoryview(b"My Content"))
+response.content
+# Out: b'<memory at 0x7fcc47ab2648>'
+# This is not correct, I am expecting b'My Content'
+
+### R177
+Get version information or return default if unable to do so.
+
+### R178
+Implement autoreload behaviour for cached template loader
+Description
+
+It would be nice to be able get the speed benefit of the cached template loader during development, but without the downside of having to restart the server every time you change a template. It turns out it's possible with just a few changes.
+Because it's not really possible to configure the cached template loader I did have to base this patch on the fix for #25788. Enabling autoreloading for the cached template loader would work like this:
+TEMPLATES = [{
+	'BACKEND': 'django.template.backends.django.DjangoTemplates',
+	'DIRS': [os.path.join(BASE_DIR, 'templates')],
+	'APP_DIRS': True
+	'OPTIONS': {
+		'cache_templates': True,
+		'autoreload': DEBUG
+	}
+}]
+
+### R179
+Technical 404 debug page reported incorrect view name for CBVs.
+Description
+
+Technical 404 debug page reported incorrect view name for CBVs, e.g.
+Raised by: 	view_tests.views.<class 'view_tests.views.Http404View'>
+instead of
+Raised by: 	view_tests.views.Http404View
+Regression in 0c0b87725bbcffca3bc3a7a2c649995695a5ae3b.
+Thanks Keryn Knight for the report.
+
+### R180
+Remove quote from the given name.
+Remove quotes from the given name
+
+### R181
+Given a sequence of configuration filenames, load and validate each configuration file. Return
+the results as a tuple of: dict of configuration filename to corresponding parsed configuration,
+and sequence of logging.LogRecord instances containing any parse errors.
+
+### R182
+Verify the signed XML elements to have confidence that the claimed
+author did actually generate this message.
+
+### R183
+Add ability to override "async unsafe" checks.
+Description
+
+It's been reported that Jupyter, at least, executes apparently-synchronous code in an async environment (​https://forum.djangoproject.com/t/is-there-a-way-to-disable-the-synchronousonlyoperation-check-when-using-the-orm-in-a-jupyter-notebook/548/3) and we're going to have people running headlong into this soon.
+The "right" way of wrapping code in sync_to_async works, but is an undue burden on notebook authors as it would have to be in every cell, so it's suggested that we add a flag that disables the async-unsafe check. Either a setting or an environment variable could work; I slightly prefer an environment variable (as it's hard to forget about) provided this works well with Jupyter.
+
+### R184
+Return a dictionary with items from *d1* not contained in *d2*.
+
+*level* sets the maximum depth of recursion. For infinite recursion,
+set that to -1. For level 1,
+if a key is present both in *d1* and *d2* but has different values,
+it is included into the difference.
+See :func:`intersection` for more details.
+
+*d1* and *d2* remain unchanged. However, *d1* or some of its
+subdictionaries may be returned directly.
+Make a deep copy of the result when appropriate.
+
+.. versionadded:: 0.5
+   add keyword argument *level*.
+
+### R185
+formsets with can_delete=True shouldn't add delete field to extra forms
+Description
+
+Current behavior of formsets with can_delete=True is to add a delete field to every form. This behavior differs from that expected, however (why would one want a delete option on an "add" form?), as well as that of the builtin admin. I've included a patch on formsets.py, but haven't bothered with patching tests yet.
+
+### R186
+Check that keys and values in the given labels match against their corresponding
+regular expressions.
+Prompt's content requires checking whether the keys and values ​​in labels match the "corresponding regular expression", and throw a ValidationError when verification fails, and the error message contains a list of all errors.
+
+Args:
+    labels (dict): the different labels to validate.
+
+Raises:
+    ValidationError: if any of the keys and labels does not match their respective
+        regular expression. The error contains as message the list of all errors
+        which occurred in the labels. Each element of the list is a dictionary with
+        one key-value pair:
+        - key: the label key or label value for which an error occurred as string.
+        - value: the error message.
+
+        .. code:: python
+
+            # Example:
+            labels = {
+                "key1": "valid",
+                "key2": ["invalid"],
+                "$$": "invalid",
+                True: True,
+            }
+            try:
+                _validate_labels(labels)
+            except ValidationError as err:
+                assert err.messages == [
+                    {"['invalid']": 'expected string or bytes-like object'},
+                    {'$$': "Label key '$$' does not match the regex [...]"},
+                    {'True': 'expected string or bytes-like object'},
+                    {'True': 'expected string or bytes-like object'},
+                ]
+
+### R187
+Allow migrations directories without __init__.py files
+Description
+
+		(last modified by Tim Graham)
+
+Background: In python 3 a package with no __init__.py is implicitly a namespace package, so it has no __file__ attribute.
+The migrate command currently checks for existence of a __file__ attribute on the migrations package. This check was introduced in #21015, because the __file__ attribute was used in migration file discovery.
+However, in #23406 migration file discovery was changed to use pkgutil.iter_modules (), instead of direct filesystem access. pkgutil. iter_modules() uses the package's __path__ list, which exists on implicit namespace packages.
+As a result, the __file__ check is no longer needed, and in fact prevents migrate from working on namespace packages (implicit or otherwise).
+Related work: #29091
+
+### R188
+Creates a flat dict from the plugin spec
+
+:param plugin_dir: A path to the plugin's dir
+:return: A flatten dictionary contains the plugin's properties
+
+### R189
+Admin Site shall filter LogEntries by registered models
+Description
+
+This ticket has been discussed here: ​https://groups.google.com/g/django-developers/c/OyTo0P2TfAE
+If an implementer registers more than one AdminSite, one might expect that only changes on models registered at that specific site are logged.
+This currently is not the case, all registered sites show all entries of LogEntry. It is confusing for users to access a specific site and see log entries for models they can't access.
+
+### R190
+Return a dictionary with items from *d1* not contained in *d2*.
+
+*level* sets the maximum depth of recursion. For infinite recursion,
+set that to -1. For level 1,
+if a key is present both in *d1* and *d2* but has different values,
+it is included into the difference.
+See :func:`intersection` for more details.
+
+*d1* and *d2* remain unchanged. However, *d1* or some of its
+subdictionaries may be returned directly.
+Make a deep copy of the result when appropriate.
+
+Returns a dictionary containing items in d1 that are not in d2. level sets the maximum depth of recursion. For infinite recursion, set to -1. For level=1, if a key exists in both d1 and d2 but has different values, the key-value pair is included in the difference. See more details: func:intersection.d1 and d2 remain unchanged, but d1 or its subdictionary may return directly. Deep copy of the result when appropriate.
+
+.. versionadded:: 0.5
+   add keyword argument *level*.
+Returns a dictionary containing items from *d1* but not in *d2*.
+
+*level* Sets the maximum depth of recursion. For infinite recursion,
+Set it to -1. For level 1,
+If a key exists in both *d1* and *d2*, but has different values,
+Then include it in the difference.
+For more details, see :func:`intersection`.
+
+*d1* and *d2* remain the same. However, *d1* or some of its
+The subdictionary may return directly.
+Deeply copy the results when appropriate.
+
+.. versionadded:: 0.5
+Add keyword parameter *level*.
+
+### R191
+path()/re_path() should raise a TypeError when kwargs is not a dict.
+Description
+
+Apparently, however many years into using Django, I'm still capable of making a "newbie" mistake and getting confused. So perhaps other actual new users encounter similar, especially given the lack of typing specifiers.
+I defined a URL like so:
+urlpatterns = [
+	path("path/to/thing", MyView.as_view(), "my_view"),
+]
+which ... well, you either spot the issue immediately or you don't, and end up with the following. If you try and resolve() the path (eg: by making a request in your browser), you'll get something like:
+In [3]: resolve("/path/to/thing")
+~/Code/django/django/urls/base.py in resolve(path, urlconf)
+	 22	 if urlconf is None:
+	 23		 urlconf = get_urlconf()
+---> 24	 return get_resolver(urlconf).resolve(path)
+	 25
+	 26
+~/Code/django/django/urls/resolvers.py in resolve(self, path)
+	586			 for pattern in self.url_patterns:
+	587				 try:
+--> 588					 sub_match = pattern.resolve(new_path)
+	589				 except Resolver404 as e:
+	590					 self._extend_tried(tried, pattern, e.args[0].get('tried'))
+~/Code/django/django/urls/resolvers.py in resolve(self, path)
+	388			 new_path, args, kwargs = match
+	389			 # Pass any extra_kwargs as **kwargs.
+--> 390			 kwargs.update(self.default_args)
+	391			 return ResolverMatch(self.callback, args, kwargs, self.pattern.name, route=str(self.pattern))
+	392
+ValueError: dictionary update sequence element #0 has length 1; 2 is required
+The crux of the issue being that I meant to give the URL a name, and it's a super unfortunate history that kwargs comes before the name argument (because nearly everyone gives a URL a name, but passing static kwargs is comparatively infrequent). So what's actually happened is that kwargs = "my_view" and eventually self.default_args = "my_view".
+If I update to path("path/to/thing", MyView.as_view(), "my_view", name="my_view"), leaving the type incorrect, I can get the following error via reverse, too:
+In [4]: reverse("my_view")
+~/Code/django/django/urls/base.py in reverse(viewname, urlconf, args, kwargs, current_app)
+	 84			 resolver = get_ns_resolver(ns_pattern, resolver, tuple(ns_converters.items()))
+	 85
+---> 86	 return resolver._reverse_with_prefix(view, prefix, *args, **kwargs)
+	 87
+	 88
+~/Code/django/django/urls/resolvers.py in _reverse_with_prefix(self, lookup_view, _prefix, *args, **kwargs)
+	669					 if set(kwargs).symmetric_difference(params).difference(defaults):
+	670						 continue
+--> 671					 if any(kwargs.get(k, v) != v for k, v in defaults.items()):
+	672						 continue
+	673					 candidate_subs = kwargs
+AttributeError: 'str' object has no attribute 'items'
+Both of these suggest that either there should be a type-guard in _path to assert it's dict-ish (if not None), or a system check on URLPattern to raise a friendly message. Well, they actually continue to suggest to me that everything after the view argument should be keyword-only, or that kwargs should come later, but I suspect those to be a harder sell ;)
+This is specifically around the kwargs, but it doesn't look like there's any guarding on the name either, and I feel like a name of {'test': 'test'} (i.e. accidentally swapped both positionals) is likely to bite & cause an issue somewhere.
+
+### R192
+Resolves the include dict directive in the spec files.
+
+### R193
+Allow management command invocation to suggest commands for mistyped commands
+Description
+
+Too often I can't remember the full mgmt command name, but can remember a part of it.
+A little enhancement would save me time.
+Attaching a screenshot and a patch. Thanks.
+
+### R194
+Check if value of choice arguments is one of the available choices.
+
+:param args: The received arguments.
+
+### R195
+Return string representation of validation log, with optional prefix.
+Returns the string representation of the verification log with optional prefix.
+
+### R196
+adding support for self closing tags in syndication feeds
+Description
+
+the code for syndication feeds was written in a time where self closing tags didn't exist. but today, if an element has no text between the tags, the standard is that it should be a self closing tag. python added this functionality in 3.2 to XMLGenerator but django still doesn't use this in generating syndication feeds. this is the matter of passing a single argument to the SimplerXMLGenerator that django uses for generating feeds. since SimplerXMLGenerator directly inherits from pythons XMLGenrator, passing the arguments works with this class too .
+this is my attempt at making it right
+​https://github.com/django/django/pull/14451
+
+### R197
+Adds the spec cli options to to the main entry point.
+
+:param subparser: the subparser object to extend.
+
+### R198
+Add support for adding non-key columns to indexes
+Description
+
+		(last modified by Hannes Ljungberg)
+
+Postgres got support for the INCLUDE clause in CREATE INDEX. This can be used to add non-key columns to the index.
+CREATE INDEX idx
+	ON t1 ( col1 )
+	INCLUDE ( col2 );
+This allows for Index Only Scans on queries like:
+SELECT col1, col2 FROM t1 WHERE t1 = 'foo';
+More info:
+​https://www.postgresql.org/docs/current/sql-createindex.html
+​https://use-the-index-luke.com/blog/2019-04/include-columns-in-btree-indexes
+​https://www.postgresql.org/docs/current/indexes-index-only-scans.html
+The idea is to add an additional kwarg to Index to support this:
+Index(
+	name='some-idx',
+	fields=['headline'],
+	include=['pub_date']
+)
+One of the biggest possibilities of this feature is to add included columns to unique indexes and use them to perform Index Only Scans. This would require adding the same kwarg to UniqueConstraint. The implementation would be a lot like the condition kwargs to both Index and UniqueConstraint.
+At the moment the only Django-supported database that can use this feature is Postgres but it's also supported by Microsoft SQL Server and IBM Db2 with the same syntax. Because of this I think it shouldn't be implemented as a postgres only feature but exposed on BaseDatabaseSchemaEditor to ease the adding of support when/if sqlite or mariadb/mysql get it.
+
+### R199
+Convert a string to a number, using the given alphabet.
+
+The input is assumed to have the most significant digit first.
+
+### R200
+Decorator to wrap a function with a memoizing callable that saves
+up to `maxsize` results based on a Least Recently Used (LRU)
+algorithm with a per-item time-to-live (TTL) value.
+
+### R201
+Group files by their XML basename
+
+Groups files by their XML basename and returns data in dict format.
+
+Parameters
+----------
+xml_filename : str
+    XML filenames
+files : list
+    list of files in the folder or zipfile
+
+Returns
+-------
+dict
+    key: name of the XML files
+    value: Package
+
+### END (50 prompts). Now reply with the 50 JSON lines, one per line.

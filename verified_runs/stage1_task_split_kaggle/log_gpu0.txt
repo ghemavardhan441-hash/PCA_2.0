@@ -1,0 +1,54 @@
+/usr/local/lib/python3.13/dist-packages/sklearn/model_selection/_split.py:1023: UserWarning: The least populated class in y has only 7 members, which is less than n_splits=20.
+  warnings.warn(
+Building a new split with scikit-learn 1.6.1 (frozen split uses 1.6.1)
+Rows 798 -> 278 task groups
+Released split  : {"val": {"rows": 120, "tasks": 104, "rows_whose_task_is_in_train": 109, "rows_whose_prompt_text_is_in_train": 103}, "test": {"rows": 120, "tasks": 104, "rows_whose_task_is_in_train": 108, "rows_whose_prompt_text_is_in_train": 103}, "train": {"rows": 558, "tasks": 265}}
+Task-level split: {"val": {"rows": 119, "tasks": 42, "rows_whose_task_is_in_train": 0, "rows_whose_prompt_text_is_in_train": 0}, "test": {"rows": 101, "tasks": 38, "rows_whose_task_is_in_train": 0, "rows_whose_prompt_text_is_in_train": 0}, "train": {"rows": 578, "tasks": 198}}
+Positives per split [F,P,D,C]: {"train": [404, 242, 192, 275], "val": [76, 73, 29, 43], "test": [62, 44, 29, 57]}
+Predict-every-type baseline macro-F1: {"released_test": 0.6394, "task_split_test": 0.6338}
+Empty-prompt rows (all labelled 1,1,1,1) released / task-level: {"train": 13, "val": 2, "test": 4} / {"train": 19, "val": 0, "test": 0}
+Split fingerprint (SHA-256 of split_assignment.csv): 2b22a54cc5481ab2...
+Device: cuda
+Train 1108 (benchmark 578 + synthetic 530) | Val 119 | Test 101
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 8700.51it/s]
+  seed 42 epoch  1/18 | train loss 0.6784 | val macro-F1@0.5 0.3125 | 108s
+  seed 42 epoch  2/18 | train loss 0.6186 | val macro-F1@0.5 0.4321 | 108s
+  seed 42 epoch  3/18 | train loss 0.5574 | val macro-F1@0.5 0.4236 | 108s
+  seed 42 epoch  4/18 | train loss 0.4732 | val macro-F1@0.5 0.5368 | 108s
+  seed 42 epoch  5/18 | train loss 0.4172 | val macro-F1@0.5 0.5863 | 108s
+  seed 42 epoch  6/18 | train loss 0.3676 | val macro-F1@0.5 0.6053 | 108s
+  seed 42 epoch  7/18 | train loss 0.3323 | val macro-F1@0.5 0.5971 | 108s
+  seed 42 epoch  8/18 | train loss 0.3026 | val macro-F1@0.5 0.6128 | 108s
+  seed 42 epoch  9/18 | train loss 0.2813 | val macro-F1@0.5 0.5955 | 108s
+  seed 42 epoch 10/18 | train loss 0.2687 | val macro-F1@0.5 0.5997 | 108s
+  seed 42 epoch 11/18 | train loss 0.2520 | val macro-F1@0.5 0.5583 | 108s
+  seed 42 epoch 12/18 | train loss 0.2372 | val macro-F1@0.5 0.6518 | 108s
+  seed 42 epoch 13/18 | train loss 0.2224 | val macro-F1@0.5 0.6543 | 108s
+  seed 42 epoch 14/18 | train loss 0.2165 | val macro-F1@0.5 0.5605 | 108s
+  seed 42 epoch 15/18 | train loss 0.2070 | val macro-F1@0.5 0.5978 | 108s
+  seed 42 epoch 16/18 | train loss 0.1986 | val macro-F1@0.5 0.5870 | 108s
+  seed 42 epoch 17/18 | train loss 0.1940 | val macro-F1@0.5 0.5816 | 108s
+  seed 42 epoch 18/18 | train loss 0.1858 | val macro-F1@0.5 0.5840 | 108s
+seed 42: TEST macro-F1 0.6568 CI [0.5902, 0.7142] | F1 {'Functional': 0.7662, 'Parametric': 0.5098, 'Dependency': 0.5574, 'Contextual': 0.7937} | AUC {'Functional': 0.4839, 'Parametric': 0.6667, 'Dependency': 0.7035, 'Contextual': 0.7466}
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 9294.00it/s]
+  seed 44 epoch  1/18 | train loss 0.6732 | val macro-F1@0.5 0.2879 | 106s
+  seed 44 epoch  2/18 | train loss 0.6223 | val macro-F1@0.5 0.4615 | 108s
+  seed 44 epoch  3/18 | train loss 0.5515 | val macro-F1@0.5 0.3922 | 108s
+  seed 44 epoch  4/18 | train loss 0.4963 | val macro-F1@0.5 0.4538 | 108s
+  seed 44 epoch  5/18 | train loss 0.4427 | val macro-F1@0.5 0.4589 | 108s
+  seed 44 epoch  6/18 | train loss 0.3957 | val macro-F1@0.5 0.4784 | 108s
+  seed 44 epoch  7/18 | train loss 0.3633 | val macro-F1@0.5 0.5594 | 108s
+  seed 44 epoch  8/18 | train loss 0.3346 | val macro-F1@0.5 0.4874 | 108s
+  seed 44 epoch  9/18 | train loss 0.3095 | val macro-F1@0.5 0.5470 | 108s
+  seed 44 epoch 10/18 | train loss 0.2868 | val macro-F1@0.5 0.5440 | 108s
+  seed 44 epoch 11/18 | train loss 0.2692 | val macro-F1@0.5 0.5987 | 108s
+  seed 44 epoch 12/18 | train loss 0.2528 | val macro-F1@0.5 0.5912 | 108s
+  seed 44 epoch 13/18 | train loss 0.2423 | val macro-F1@0.5 0.5870 | 108s
+  seed 44 epoch 14/18 | train loss 0.2310 | val macro-F1@0.5 0.5845 | 108s
+  seed 44 epoch 15/18 | train loss 0.2241 | val macro-F1@0.5 0.6002 | 108s
+  seed 44 epoch 16/18 | train loss 0.2157 | val macro-F1@0.5 0.5885 | 108s
+  seed 44 epoch 17/18 | train loss 0.2097 | val macro-F1@0.5 0.6006 | 108s
+  seed 44 epoch 18/18 | train loss 0.2062 | val macro-F1@0.5 0.5909 | 108s
+seed 44: TEST macro-F1 0.6415 CI [0.5781, 0.6969] | F1 {'Functional': 0.7607, 'Parametric': 0.5192, 'Dependency': 0.5517, 'Contextual': 0.7344} | AUC {'Functional': 0.5428, 'Parametric': 0.638, 'Dependency': 0.6911, 'Contextual': 0.7147}
+Wrote /kaggle/working/out_gpu0/report.md

@@ -1,0 +1,50 @@
+{"id":"P01","func":0,"param":0,"dep":1,"ctx":1,"why":"Unknown ValidationError interface, missing project key validation pattern"}
+{"id":"P02","func":1,"param":1,"dep":0,"ctx":1,"why":"Unclear extraction rules, unspecified issue input format, missing number and suppl conventions"}
+{"id":"P03","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"P04","func":0,"param":0,"dep":0,"ctx":1,"why":"Requires existing deletion and signal dispatch implementation"}
+{"id":"P05","func":0,"param":0,"dep":0,"ctx":1,"why":"Requires existing autoreloader argument reconstruction logic"}
+{"id":"P06","func":0,"param":0,"dep":1,"ctx":1,"why":"Unknown ValidationError construction interface, missing label validation patterns"}
+{"id":"P07","func":0,"param":0,"dep":1,"ctx":1,"why":"Missing histogram and graph interfaces, unknown project data structures"}
+{"id":"P08","func":0,"param":0,"dep":1,"ctx":1,"why":"Unknown IRValidatorException interface, missing mandatory specification fields"}
+{"id":"P09","func":1,"param":1,"dep":0,"ctx":1,"why":"Unclear enforcement when limits are exceeded, ambiguous scope of absolute_max, requires existing formset logic"}
+{"id":"P10","func":0,"param":1,"dep":0,"ctx":1,"why":"Unspecified coordinate representation, unknown histogram storage and binning conventions"}
+{"id":"P11","func":0,"param":0,"dep":0,"ctx":1,"why":"Missing project definition of in-style parameter syntax"}
+{"id":"P12","func":1,"param":1,"dep":0,"ctx":1,"why":"Unclear criteria for silencing arguments, unspecified args representation, missing project silencing conventions"}
+{"id":"P13","func":0,"param":0,"dep":0,"ctx":1,"why":"Requires existing ModelAdmin inline processing logic"}
+{"id":"P14","func":0,"param":0,"dep":0,"ctx":1,"why":"Requires existing json_script implementation and documentation structure"}
+{"id":"P15","func":1,"param":0,"dep":0,"ctx":1,"why":"Unspecified migration refinement behavior, requires existing migration generation logic"}
+{"id":"P16","func":0,"param":0,"dep":1,"ctx":1,"why":"Unknown XRD construction interface, missing project XRD representation"}
+{"id":"P17","func":1,"param":0,"dep":0,"ctx":1,"why":"Unresolved inclusion of other descriptors, requires existing admindocs discovery logic"}
+{"id":"P18","func":0,"param":0,"dep":0,"ctx":1,"why":"Requires existing field choices validation and normalization logic"}
+{"id":"P19","func":0,"param":0,"dep":1,"ctx":1,"why":"Unspecified plugin manager access interface, unknown project manager registration"}
+{"id":"P20","func":1,"param":0,"dep":0,"ctx":1,"why":"Unspecified parser commands and arguments, missing project command definitions"}
+{"id":"P21","func":0,"param":0,"dep":1,"ctx":1,"why":"Unknown Response and queue interfaces, missing project DISCARD message encoding"}
+{"id":"P22","func":1,"param":0,"dep":0,"ctx":1,"why":"Unclear whether to return option names or specifications, missing project command definitions"}
+{"id":"P23","func":1,"param":0,"dep":0,"ctx":0,"why":"Unspecified equivalence and ordering criteria for reducing base classes"}
+{"id":"P24","func":1,"param":0,"dep":0,"ctx":1,"why":"Unclear whether to return parsed arguments or the parser, missing script argument definitions"}
+{"id":"P25","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"P26","func":0,"param":0,"dep":0,"ctx":1,"why":"Requires existing ASGI request dispatch and cancellation lifecycle"}
+{"id":"P27","func":0,"param":0,"dep":1,"ctx":1,"why":"Unknown ValidationError interface, missing project value validation pattern"}
+{"id":"P28","func":0,"param":1,"dep":0,"ctx":1,"why":"Unclear whether delimiters are individual bytes or byte sequences, unknown slice configuration storage"}
+{"id":"P29","func":0,"param":0,"dep":0,"ctx":1,"why":"Missing project option registry and specification format"}
+{"id":"P30","func":1,"param":0,"dep":1,"ctx":1,"why":"Unspecified complete set of graph properties to copy, unknown context update interface, missing graph metadata conventions"}
+{"id":"P31","func":1,"param":0,"dep":0,"ctx":1,"why":"Explicit skip flag versus automatic graceful failure, requires existing migration consistency logic"}
+{"id":"P32","func":0,"param":0,"dep":0,"ctx":1,"why":"Missing Krake resource naming rules"}
+{"id":"P33","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"P34","func":0,"param":0,"dep":1,"ctx":1,"why":"Unspecified batch prefetch helper interface, requires existing queryset iteration implementation"}
+{"id":"P35","func":0,"param":0,"dep":1,"ctx":1,"why":"Missing generate_default_observer_schema_list calling interface, unspecified identifying field conventions"}
+{"id":"P36","func":1,"param":0,"dep":0,"ctx":1,"why":"Unspecified reset target and resulting state, unknown project state structure"}
+{"id":"P37","func":0,"param":0,"dep":0,"ctx":1,"why":"Requires existing management command color handling"}
+{"id":"P38","func":0,"param":0,"dep":1,"ctx":1,"why":"Unknown Point subclassing interface, missing project Point definition"}
+{"id":"P39","func":1,"param":0,"dep":0,"ctx":1,"why":"Conflicting db_default and default behavior, requires existing database schema generation logic"}
+{"id":"P40","func":1,"param":0,"dep":0,"ctx":0,"why":"Unspecified dictionary values and handling of repeated child tags"}
+{"id":"P41","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"P42","func":0,"param":0,"dep":1,"ctx":1,"why":"Unspecified workspace manager access interface, unknown project manager registration"}
+{"id":"P43","func":0,"param":0,"dep":0,"ctx":1,"why":"Requires existing sensitive_variables decorator implementation"}
+{"id":"P44","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"P45","func":0,"param":0,"dep":1,"ctx":1,"why":"Unknown Bookmarks construction interface, missing project bookmark representation"}
+{"id":"P46","func":0,"param":0,"dep":0,"ctx":1,"why":"Requires existing json_script implementation"}
+{"id":"P47","func":0,"param":1,"dep":0,"ctx":1,"why":"Unspecified input and output placeholder formats, missing SQLParams style configuration conventions"}
+{"id":"P48","func":0,"param":0,"dep":0,"ctx":1,"why":"Requires existing symmetrical relationship and intermediary table handling"}
+{"id":"P49","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"P50","func":0,"param":0,"dep":0,"ctx":1,"why":"Requires existing PostgreSQL dbshell connection option handling"}

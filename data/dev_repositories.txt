@@ -1,0 +1,8 @@
+burgerbecky/makeprojects
+neo4j/neo4j-python-driver
+pexip/os-python-cachetools
+pexip/os-zope
+rak-n-rok/Krake
+scieloorg/packtools
+turicas/rows
+ynikitenko/lena

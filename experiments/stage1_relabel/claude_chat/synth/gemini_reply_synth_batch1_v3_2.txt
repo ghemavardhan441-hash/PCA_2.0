@@ -1,0 +1,89 @@
+{"id": "S001", "func": 1, "param": 1, "dep": 0, "ctx": 0, "why": "func: return data format and retry/request behavior unspecified; param: timeout unit and type unspecified"}
+{"id": "S002", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "S003", "func": 1, "param": 1, "dep": 1, "ctx": 0, "why": "func: data processing logic and cache key derivation unspecified; param: input_data structure and cache_store type unspecified; dep: external caching backend API unspecified"}
+{"id": "S004", "func": 0, "param": 1, "dep": 1, "ctx": 1, "why": "param: filter dictionary value format depends on unseen docs/filters.md; dep: DB pool, response formatter, and DataAccessError interfaces undescribed; ctx: relies on repo DB pool, table schema, filter schema, and response format"}
+{"id": "S005", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: project data loader, training loop, and metric aggregator unnamed; ctx: relies on project data pipeline, config schema, and evaluation report format"}
+{"id": "S006", "func": 1, "param": 1, "dep": 0, "ctx": 0, "why": "func: log output format and handler behavior unspecified; param: level representation and output type (path vs stream) unspecified"}
+{"id": "S007", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: QueueConnection, preprocessing pipeline, retry policy, and logging/messaging utils undescribed; ctx: relies on repo messaging utils conventions and components"}
+{"id": "S008", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "S009", "func": 1, "param": 1, "dep": 1, "ctx": 0, "why": "func: parsing rules, transformations, and return format unspecified; param: input_data kind and config structure unspecified; dep: unnamed external validation and cleaning utilities"}
+{"id": "S010", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: AuthResult, AuthenticationError, credential verifier, cache, and audit logger undescribed; ctx: relies on repo auth backend, session state, cache, and audit logging"}
+{"id": "S011", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "S012", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: verify_credentials, SessionStore, and AuthResult interfaces undescribed; ctx: relies on repo session store and auth result classes"}
+{"id": "S013", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: output JSON dictionary schema unspecified; dep: Structure, Node, Handler, Registry, Config, and SerializationError interfaces undescribed; ctx: relies on repo classes and serialization structure"}
+{"id": "S014", "func": 1, "param": 1, "dep": 1, "ctx": 1, "why": "func: how test case identifiers are resolved and executed is unspecified; param: config dict keys and test_cases identifier format unspecified; dep: test_validator and TestReport interfaces undescribed; ctx: relies on repo test framework and report conventions"}
+{"id": "S015", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: test fixture loader and database reset helper unnamed; ctx: relies on repo YAML config schema and test environment utilities"}
+{"id": "S016", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "S017", "func": 1, "param": 1, "dep": 1, "ctx": 0, "why": "func: log formatting and remote endpoint handling unspecified; param: output type (path, stream, or remote endpoint) unspecified; dep: unnamed external logging utility"}
+{"id": "S018", "func": 0, "param": 1, "dep": 1, "ctx": 1, "why": "param: config dict schema for transformations, connection, and error tolerance unspecified; dep: Dataset, LoadResult, validator, and pipeline orchestrator undescribed; ctx: relies on repo pipeline orchestrator and data classes"}
+{"id": "S019", "func": 1, "param": 1, "dep": 1, "ctx": 1, "why": "func: query matching semantics and returned record structure unspecified; param: filter_criteria keys/types and connection_obj type undocumented; dep: database connection library and API unspecified; ctx: database table and column schema not provided"}
+{"id": "S020", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "S021", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: ORM user model, pagination helper, and serializer unnamed; ctx: relies on repo ORM schema, serialization, and error response format"}
+{"id": "S022", "func": 1, "param": 1, "dep": 1, "ctx": 1, "why": "func: unclear whether to return a boolean, HTTP response, or raise exceptions; param: req framework structure and config format unspecified; dep: parse_token and check_permissions interfaces undescribed; ctx: relies on project web framework and auth helpers"}
+{"id": "S023", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "S024", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "S025", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: LogParser, error_utils, log index client, and config undescribed; ctx: relies on repo log format, utils.parsers, error_utils, and config"}
+{"id": "S026", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "S027", "func": 1, "param": 1, "dep": 1, "ctx": 1, "why": "func: field omission rules, encryption, and compression behavior unspecified; param: obj types and options schema unspecified; dep: sanitizer, serialization utilities, and SerializedPayload undescribed; ctx: relies on project validation rules and SerializedPayload class"}
+{"id": "S028", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "S029", "func": 1, "param": 0, "dep": 0, "ctx": 0, "why": "func: comment syntax, malformed line handling, and returned value types unspecified"}
+{"id": "S030", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: input hierarchical file format unspecified; dep: Config, Structure, and Registry interfaces undescribed; ctx: relies on repo classes and global Registry"}
+{"id": "S031", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: Session, cache client, session factory, and session validator unnamed or undescribed; ctx: relies on repo cache and session infrastructure"}
+{"id": "S032", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: _load_schema, SerializationError, compression pipeline, and global cache undescribed; ctx: relies on repo custom binary format, errors.py, and schema system"}
+{"id": "S033", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: Config, Registry, Handler, Structure, and Node interfaces undescribed; ctx: relies on repo ETL classes and conventions"}
+{"id": "S034", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: User ORM model, registered serializers, and standard validator undescribed; ctx: relies on repo User model, private field metadata, and serializers"}
+{"id": "S035", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: Config, Node, Structure, and Registry interfaces undescribed; ctx: relies on repo pipeline classes and Registry"}
+{"id": "S036", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: load_model, preprocess_data, and get_importance interfaces undescribed; ctx: relies on repo model registry and helper functions"}
+{"id": "S037", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: apply_transformations, bulk_insert_batches, and common logger undescribed; ctx: relies on repo pipeline_utils, storage helper, and logger"}
+{"id": "S038", "func": 1, "param": 0, "dep": 0, "ctx": 0, "why": "func: output test case dictionary structure and combination depths (exact vs up to max_depth) unspecified"}
+{"id": "S039", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: AuthClient, auth_logger, and middleware session store undescribed; ctx: relies on repo auth service, logging format, and session store"}
+{"id": "S040", "func": 0, "param": 1, "dep": 1, "ctx": 1, "why": "param: expiry format and units unspecified; dep: cache backend client unnamed; ctx: assumes an existing project-level cache"}
+{"id": "S041", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "S042", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "S043", "func": 0, "param": 1, "dep": 1, "ctx": 1, "why": "param: request object framework/structure unspecified; dep: token validator and Unauthorized error unnamed or undescribed; ctx: relies on project web framework, user model, and auth utilities"}
+{"id": "S044", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "S045", "func": 0, "param": 1, "dep": 1, "ctx": 1, "why": "param: request object framework/structure unspecified; dep: webhook validator, event dispatcher, Response, and custom exceptions undescribed; ctx: relies on repo web framework and webhook infrastructure"}
+{"id": "S046", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "S047", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: LogEntry, StorageError, serializer, storage client, and global logging config undescribed; ctx: relies on repo logging infrastructure and global config"}
+{"id": "S048", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: shared config loader and centralized logging aggregator unnamed; ctx: relies on repo logging format, config schema, and wiki fallback strategy"}
+{"id": "S049", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "S050", "func": 0, "param": 1, "dep": 0, "ctx": 0, "why": "param: output destination type (file path vs stream) and level representation unspecified"}
+{"id": "S051", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: auth microservice client, cache invalidation utility, and AuthServiceError undescribed; ctx: relies on repo auth pipeline, return/error format, and async conventions"}
+{"id": "S052", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "S053", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "S054", "func": 0, "param": 1, "dep": 0, "ctx": 0, "why": "param: params type and timeout unit/type explicitly unspecified"}
+{"id": "S055", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "S056", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "S057", "func": 0, "param": 1, "dep": 1, "ctx": 1, "why": "param: request_payload dictionary structure unspecified; dep: request schema, inventory system, order repository, and OrderResponse undescribed; ctx: relies on repo order domain services and pricing rules"}
+{"id": "S058", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: ordering/selection of records when limiting to max_results unspecified; dep: database connection/ORM library unnamed; ctx: database connection and table/column schema not provided"}
+{"id": "S059", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "S060", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "S061", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: internal line-parsing logic and custom ParsingError undescribed; ctx: relies on repo record schema and ParsingError"}
+{"id": "S062", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: unnamed existing query helpers and repo db_conn interface; ctx: relies on repo database tables, columns, and query helpers"}
+{"id": "S063", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: distributed caching backend and hashing utility unnamed; ctx: relies on environment/repo caching and hashing utilities"}
+{"id": "S064", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: validation utils, PII compliance routines, config loader, and error_handlers undescribed; ctx: relies on repo schema rules, field mappings, and streaming pipeline conventions"}
+{"id": "S065", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "S066", "func": 0, "param": 1, "dep": 1, "ctx": 1, "why": "param: config dict keys and structure not fully specified; dep: DEFAULT_ENCODINGS, utils.parsers helpers, and StandardRecord undescribed; ctx: relies on repo parsing rules, StandardRecord format, and pipeline conventions"}
+{"id": "S067", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "S068", "func": 0, "param": 1, "dep": 1, "ctx": 1, "why": "param: config dict keys and structure unspecified; dep: AppContainer, TestSummary, TestExecutionError, test registry, callbacks, and reset handler undescribed; ctx: relies on repo test runner infrastructure"}
+{"id": "S069", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: cache client, merge helper, and serializer unnamed; ctx: relies on repo cache and serialization utilities"}
+{"id": "S070", "func": 1, "param": 1, "dep": 1, "ctx": 1, "why": "func: lockout tracking and verification behavior per method unspecified; param: credentials structure and method values unspecified; dep: authentication backend unnamed; ctx: relies on project auth backend and lockout state"}
+{"id": "S071", "func": 1, "param": 1, "dep": 1, "ctx": 0, "why": "func: transformations and loading behavior unspecified; param: data_source, target_env, and config formats unspecified; dep: unnamed external extraction and loading modules"}
+{"id": "S072", "func": 1, "param": 0, "dep": 0, "ctx": 0, "why": "func: API pagination query parameter names, page indexing, and response JSON structure unspecified"}
+{"id": "S073", "func": 1, "param": 1, "dep": 0, "ctx": 0, "why": "func: return summary structure and pass/fail determination unspecified; param: suite type/interface and delay unit unspecified"}
+{"id": "S074", "func": 1, "param": 1, "dep": 1, "ctx": 1, "why": "func: archive storage destination and notification report format unspecified; param: file_info structure expected by retention_policy unspecified; dep: archive storage client/utility unnamed; ctx: relies on project archive storage and file_info conventions"}
+{"id": "S075", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: config loader, deployment manager, standard logger, DeploymentResult, and custom exceptions undescribed; ctx: relies on repo deployment infrastructure and YAML config schema"}
+{"id": "S076", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "S077", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: parse_line and LogEntry interfaces undescribed; ctx: relies on repo parse_line helper and LogEntry class"}
+{"id": "S078", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: ordering/selection when limiting to max_records unspecified; dep: database connection/ORM library unnamed; ctx: database connection and table/column schema not provided"}
+{"id": "S079", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: session_store and token_utils interfaces undescribed; ctx: relies on repo authentication module"}
+{"id": "S080", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: utils export pipeline and config settings undescribed; ctx: relies on repo export pipeline, config, and session directory"}
+{"id": "S081", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "S082", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: parse_log_entry and format_entry interfaces undescribed; ctx: relies on repo helpers, log file naming convention, and timestamp format"}
+{"id": "S083", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: auth system, connection pool manager, and TransactionRecord undescribed; ctx: relies on repo auth system, DB pool, and transaction table schema"}
+{"id": "S084", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "S085", "func": 1, "param": 1, "dep": 1, "ctx": 1, "why": "func: query matching semantics and return record format unspecified; param: connection, identifier, and filters types/structures undefined; dep: external DB library and connection API unspecified; ctx: database schema and querying layer not provided"}
+{"id": "S086", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: TestConfig, TestReport, logger, and test runner interfaces undescribed; ctx: relies on repo test runner and config/report classes"}
+{"id": "S087", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: cache client, cache_config, cache_invalidator, and CacheError undescribed; ctx: relies on repo caching strategy and modules"}
+{"id": "S088", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: validate_refresh, generate_jwt, auth config, and custom exceptions undescribed; ctx: relies on repo auth module helpers and runtime auth config"}
+{"id": "S089", "func": 1, "param": 1, "dep": 0, "ctx": 0, "why": "func: model architecture, task, loss, and training procedure unspecified; param: data format, epochs type, learning_rate scale, and verbose type unspecified"}

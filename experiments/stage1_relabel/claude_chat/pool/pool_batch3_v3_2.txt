@@ -1,0 +1,854 @@
+You are annotating code-generation prompts for four types of ambiguity. You see ONLY the prompt text: no code, no function signature, no repository.
+
+Core test for every type: a type is present (1) only if a competent developer who receives just this prompt would have to ask a clarifying question of that type before writing correct code, AND different plausible answers to that question would lead to different code. If a reasonable developer would simply make the obvious choice, mark 0. Shortness alone is never ambiguity. Judge each type on its own; a prompt can have several types or none.
+
+1. Functional (func). Question: "What exactly should the code do?"
+   Mark 1 only when the MAIN behaviour is open: for ordinary, valid input, at least two plausible implementations would return different results or have different side effects (for example: which order, which items to keep, what exactly to return), and the prompt does not decide between them.
+   Do NOT count: unstated error handling, behaviour on invalid, missing or empty input, rare edge cases, or the exact names of things the developer creates, unless the prompt itself raises them or they are central to the task. Also mark 0 when the only open points are about inputs (param), code units to use (dep) or project conventions (ctx).
+   1 e.g. "Remove duplicates from the list" (keep the first or the last occurrence? modify the list in place?).
+   0 e.g. "Return the squares of the numbers in a list, in the same order"; "Return the user's age in whole years from their birth date" (what to do with a missing birth date is an edge case, not the main behaviour).
+
+2. Parametric (param). Question: "What exactly does this input mean?"
+   Mark 1 only when the meaning of an input the prompt mentions cannot be inferred from its name, its description and the task, and plausible readings would change the main code (for example: its unit or scale, its format, or which of several kinds of value it is).
+   Do NOT count: a missing type annotation when the name and the task make the type clear; whether an input may also be None or empty (that is an edge case); the default value of an option, unless the main behaviour depends on it. Mark 0 when the prompt mentions no inputs.
+   1 e.g. "Keep only the results above the threshold" (a percentage, a count or a score?).
+   0 e.g. "Given a list of integers, return their sum"; "Download the page at the given url and return its HTML" (url is clearly a URL string).
+
+3. Dependency (dep). Question: "Which existing function, class, module or utility should the code use, and how is it called?"
+   Mark 1 when a correct solution must use an existing code unit (in the project or in a library) that the prompt does not name, OR that the prompt names but whose interface (arguments, return value, behaviour) the solution needs and the prompt does not describe.
+   Mark 0 when the task can be written with the language and its standard library alone; when every code unit the solution needs is named and described well enough to use; or when the code only uses the obvious standard behaviour of the object it belongs to (for example a dict-like class removing one of its own items).
+   1 e.g. "Validate the request body before saving it" (with which existing validator?); "Wrap the rows in a ResultSet and return it" (ResultSet is named but how to build one is not described).
+   0 e.g. "Return the larger of two numbers using the built-in max function".
+
+4. Contextual (ctx). Question: "What do I need to know about this repository that the prompt does not give me?"
+   Mark 1 when correct code depends on repository-level knowledge that the prompt does not provide: the project's own classes, functions, attributes or data structures that the code must use or change, the existing project code being modified, or the project's conventions, data formats, configuration, naming rules, error or logging style, or domain rules.
+   Mark 0 when the task is self-contained: a competent developer could write correct code from the prompt alone, using the language, its standard library and well-known public libraries.
+   1 e.g. "Return the error in the service's standard error format"; "Wrap the rows in a ResultSet and return it" (how the project's ResultSet is built is not given); "Make the cache drop stale entries on reload" (the project's cache code is not shown).
+   0 e.g. "Return the number of words in a sentence, splitting on whitespace".
+
+Boundary between dep and ctx: dep is about a specific code unit the solution must call or build that the prompt does not name or does not describe; ctx is about repository knowledge the prompt does not provide, including the project's own code. A named project class or function whose interface is not described is therefore both dep and ctx. A project convention, format or rule with no single code unit is ctx only.
+
+Issue reports about an existing project (for example a ticket in a large framework):
+   The code to be changed is the target of the task, not a dependency.
+   func = 1 only if the issue leaves the desired behaviour open (several options, or no concrete outcome); 0 if the expected behaviour is stated.
+   param: apply the normal test to the values, options and settings the issue mentions.
+   dep = 1 only if the fix must call or build another existing function, class or module that the issue does not name or describe.
+   ctx = 1 whenever a correct fix depends on how the existing project code works, which is the normal case for a change inside a large project; ctx = 0 only if the issue itself fully describes what to write.
+
+TASK
+Below are 110 code-generation prompts, each starting with a line "### Q0221", ... Label every prompt independently, using only its own text and the rules above. Apply the core test to each type separately. Do not let earlier prompts influence later ones, and do not look for patterns across the list.
+
+OUTPUT
+Reply with exactly 110 lines and nothing else (no introduction, no markdown fences, no summary). One JSON object per line, in order Q0221 to Q0330:
+{"id": "Q0221", "func": 0 or 1, "param": 0 or 1, "dep": 0 or 1, "ctx": 0 or 1, "why": "one short phrase for each type marked 1"}
+
+PROMPTS
+
+### Q0221
+Initialize OCFL Storage Root.
+
+### Q0222
+Mangle a given application and inject complete hook resources and
+sub-resources into the :attr:`last_applied_manifest` object by :meth:`mangle`.
+Also mangle the observer_schema as new resources and sub-resources should
+be observed.
+
+:attr:`last_applied_manifest` is created as a deep copy of the desired
+application resources, as defined by user. It can be updated by custom hook
+resources or modified by custom hook sub-resources. It is used as a desired
+state for the Krake deployment process.
+
+Args:
+    name (str): Application name
+    namespace (str): Application namespace
+    token (str): Complete hook authentication token
+    last_applied_manifest (list): Application resources
+    intermediate_src (str): content of the certificate that is used to sign new
+        certificates for the complete hook.
+    generated_cert (CertificatePair): tuple that contains the content of the
+        new signed certificate for the Application, and the content of its
+        corresponding key.
+    mangled_observer_schema (list): Observed fields
+    hook_type (str, optional): Name of the hook the app should be mangled for
+
+### Q0223
+Automatically find the background. This is done by first subtracting
+the average value in each channel and then finding those times which
+have the lowest standard deviation.
+
+Parameters
+----------
+amount : float
+    The percent amount (out of 1) of lowest standard deviation to
+    consider.
+
+### Q0224
+Get the current date and time.
+
+:param tz: timezone. Set to None to create a local :class:`.DateTime`.
+:type tz: datetime.tzinfo` or None
+
+:rtype: DateTime
+
+:raises OverflowError: if the timestamp is out of the range of values
+    supported by the platform C localtime() function. It’s common for
+    this to be restricted to years from 1970 through 2038.
+
+### Q0225
+Each Krake resource name is checked against a specific pattern.
+Which characters are not allowed is defined in _get_resource_name_regex
+
+Args:
+    name(str): the different resource names to validate.
+
+Raises:
+    ValidationError: if any resource name does not match their respective
+        regular expression.
+
+### Q0226
+Get the ordinal of the :class:`.DateTime`'s date.
+
+See :meth:`.Date.to_ordinal`
+
+### Q0227
+Init defaults.
+
+Args:
+    args: name and setting_name for get_configuration_settings()
+    kargs: List of defaults.
+
+### Q0228
+Read and return the current local time from this clock, measured relative to the Unix Epoch.
+This may raise OverflowError if not supported, because of platform depending C libraries.
+
+:returns:
+:rtype:
+
+:raises OverflowError:
+
+### Q0229
+`<=` comparison with :class:`.Date` or :class:`datetime.date`.
+
+### Q0230
+Convert to a native Python :class:`datetime.date` value.
+
+:rtype: datetime.date
+
+### Q0231
+Generate client certificate signed by the CA managed by this repository.
+
+Args:
+    name (str): Common name of the certificate
+    is_intermediate (bool): if True, the certificate will be able to sign other
+        certificates, but cannot be used for client authentication.
+
+Returns:
+    Certificate: Named tuple of paths to the certificate and
+    corresponding private key.
+
+### Q0232
+Falsy if all primary instance attributes are.
+
+### Q0233
+Validate state block in a version in an inventory.
+
+The version is used only for error reporting.
+
+Returns a list of content digests referenced in the state block.
+
+### Q0234
+Vault related tests will want to override this.
+
+Vault cases should setup a AnsibleLoader that has the vault password.
+
+### Q0235
+Allows plugins and conftest files to perform initial configuration.
+
+Args:
+    config (pytest.config.Config): config object
+
+### Q0236
+Returns the name of the object.
+
+### Q0237
+Implement this function to get all the bugs from the query
+
+### Q0238
+Convert a string to a dictionary, with extra processing for
+colors, subdictionaries, and matplotlib keyword arguments which
+are expected to have integer or floating point values.
+
+This function is in ``utils.py``.
+
+### Q0239
+Validate OCFL storage root and optionally all objects.
+
+### Q0240
+Create a file with the provided parameters: each key-value pair is written as:
+"<key>=<value>", one line per key.
+
+Args:
+    properties (dict[str, Any]): dictionary that contains the parameters to write.
+    file_path (pathlib.Path): name of the file in which the properties will be
+        written.
+
+### Q0241
+The nanoseconds of the :class:`Duration`.
+
+:type: int
+
+### Q0242
+Store the image data and return the new image object.
+
+### Q0243
+Retrieve the remote user and return a Profile object.
+
+:arg handle: User handle in username@domain.tld format
+:returns: ``federation.entities.Profile`` instance or None
+
+### Q0244
+Given a configuration CommentedMap and a top-level field name in it, remove any "commented out"
+sentinel found at the end of its YAML comments. This prevents the given field name from getting
+commented out by downstream processing that consumes the sentinel.
+
+### Q0245
+Return a set of all associated objects with this expression symbols.
+Include recursively subexpressions objects.
+
+### Q0246
+Declare interfaces declared directly for an object
+
+The arguments after the object are one or more interfaces or interface
+specifications (`~zope.interface.interfaces.IDeclaration` objects).
+
+The interfaces given (including the interfaces in the specifications)
+replace interfaces previously declared for the object.
+
+### Q0247
+Check all the additional digests for filepath.
+
+This method is intended to be used both for manifest digests in prior versions and
+for fixity digests. The digests_seen dict is used to store any values calculated
+so that we don't recalculate digests that might appear multiple times. It is added to
+with any additional values calculated.
+
+Parameters:
+    filepath - path of file in object (`v1/content/something` etc.)
+    known_digests - dict of algorithm->digest that we have calculated
+    additional_digests - dict: filepath -> algorithm -> digest -> [versions appears in]
+    error_code - error code to log on mismatch (E092a for manifest, E093a for fixity)
+
+### Q0248
+Return the file size in bytes.
+
+### Q0249
+Checks if a plugin exists in a conf file
+
+:param plugins_conf: A path to the plugins conf file
+:param plugin_type: The plugin's type
+:param plugin_name: The Plugin's name
+:return: True if plugin is in the conf file, otherwise False
+
+### Q0250
+Declare interfaces implemented by instances of a class.
+
+.. deprecated:: 5.0
+    This only works for Python 2. The `implementer` decorator
+    is preferred for all versions.
+
+This function is called in a class definition.
+
+The arguments are one or more interfaces or interface
+specifications (`~zope.interface.interfaces.IDeclaration`
+objects).
+
+The interfaces given (including the interfaces in the
+specifications) are added to any interfaces previously declared.
+
+Previous declarations include declarations for base classes unless
+`implementsOnly` was used.
+
+This function is provided for convenience. It provides a more
+convenient way to call `classImplements`. For example::
+
+    implements(I1)
+
+is equivalent to calling::
+
+    classImplements(C, I1)
+
+after the class has been created.
+
+### Q0251
+Return the proposed suffix.
+@details
+Each configuration can generate a seperate binary and
+if they are stored in the same folder, a suffix
+is appended to make the filename unique.
+
+Args:
+    force_short: True to force the platform code to 3 characters
+Returns:
+    A suffix of the IDE, Platform and Configuration short codes.
+
+### Q0252
+Get the txt template filename
+
+### Q0253
+Set the IDE type with validation
+Args:
+    self: The 'this' reference.
+    value: None or new IDE type
+
+### Q0254
+Return a conjunctive normal form of the `expr` expression.
+
+### Q0255
+Set url,api key, auth usage, ssl usage, timeout etc.
+
+:param url: url to use, http(s)://can be omitted, an error will
+           will be used if it is supplied and dose not match use_ssl
+:param: use_ssl: connect over https, defaults to true
+:param use_auth: use authentication
+
+..Note:
+    if use_auth is True the default is to use http basic
+    authentication if self.auth is not set. (You will need to
+    to this by overriding __init__ and setting this before
+    calling super.
+
+    This requires username and password to be supplied as
+    keyword arguments. N.B. api keys using basic auth e.g. SEED
+    should be supplied as password.
+
+    To use Digest Authentication set auth_method='digest'
+
+    If use_ssl is False and the url you supply starts with https
+    an error will be thrown.
+
+### Q0256
+`!=` comparison with :class:`.Date` or :class:`datetime.date`.
+
+### Q0257
+Unifies all input into a single dict of Ansible extra-vars
+
+:param entry_point: All input will be nested under this key
+:param nested_args: dict. these values will be nested
+    example:
+        {
+            foo-bar: value1,
+            foo2: value2
+            foo-another-bar: value3
+        }
+:param delimiter: character to split keys by.
+:return: dict. nest input with keys splitted by delimiter
+
+>>> VarsDictManager.generate_settings(
+... 'entry_point', {'foo-bar': 'value1',
+...                 'foo2': 'value2',
+...                 'foo-another-bar': 'value3'})
+{'entry_point': {'foo': {'bar': 'value1', 'another': {'bar': 'value3'}}, 'foo2': 'value2'}}
+
+### Q0258
+Set the component name. Useful for rsyslog.
+:param compo_name: The component name or None. If None, method do nothing.
+:type compo_name: str,None
+
+### Q0259
+Print a list of installed & available plugins
+
+### Q0260
+Get the timezone name.
+
+See :meth:`.Time.tzname`.
+
+### Q0261
+Get link time code generation boolean
+
+### Q0262
+This returns the label for the tick of value x at a specified pos on
+the time axis.
+
+### Q0263
+Return status string.
+
+### Q0264
+Extract version information from the given file.
+
+### Q0265
+Prepare a KSQL database by adding a stream, a table constructed from the stream,
+and by sending some elements to the stream. The stream has two columns: the metric
+name, and the number of time it appeared in the stream.
+
+Args:
+    url (str): URL of the KSQL database.
+
+Returns:
+    KafkaTable: necessary information regarding all elements inserted in the
+        database.
+
+### Q0266
+Fetch the current status of the Application monitored by the Observer.
+
+Returns:
+    krake.data.core.Status: the status object created using information from the
+        real world Applications resource.
+
+### Q0267
+executes sh with the given arguments
+:param args:
+:return:
+
+### Q0268
+executes ls with the given arguments
+:param args:
+:return: list
+
+### Q0269
+Load the given configuration file and return its contents as a data structure of nested dicts
+and lists.
+
+Raise ruamel.yaml.error.YAMLError if something goes wrong parsing the YAML, or RecursionError
+if there are too many recursive includes.
+
+### Q0270
+Convert the date to :class:`time.struct_time`.
+
+:rtype: time.struct_time
+
+### Q0271
+Builds multiprocess-safe (hence loguru over stdlib logger) API logger
+
+### Q0272
+Verifies the file complex type
+
+### Q0273
+Return a text-based file object from a filename, even if compressed
+
+NOTE: if the file is compressed, options like `buffering` are valid to the
+compressed file-object (not the uncompressed file-object returned).
+
+### Q0274
+Constructor.
+
+:param workspaces_base_folder: folder where the
+       workspace will be stored
+:param plugins_conf_file: location of the plugins.ini file with the
+       list of all plugins and types.
+:param install_plugin_at_start: specifies whether all the plugins
+       should be installed on ir start. Skip installation may be
+       required for unit tests, for example.
+
+### Q0275
+Associates 'value' with 'key'.
+
+### Q0276
+Default constructor.
+
+Args:
+    relative_pathname: Filename of the input file (relative to the root)
+    working_directory: Pathname of the root directory
+    filetype: Compiler to apply
+See Also:
+    enums.FileTypes
+
+### Q0277
+Return a `rows.Source` with information for a given URI
+
+If URI starts with "http" or "https" the file will be downloaded.
+
+This function should only be used if the URI already exists because it's
+going to download/open the file to detect its encoding and MIME type.
+
+### Q0278
+Add a project to build a command line tool.
+
+See Also:
+    add_project
+
+### Q0279
+Add a RESET message to the outgoing queue, send
+it and consume all remaining messages.
+
+### Q0280
+executes vagrant with the given arguments
+:param args:
+:return:
+
+### Q0281
+ro(C) -> list
+
+Compute the precedence list (mro) according to C3.
+
+:return: A fresh `list` object.
+
+.. versionchanged:: 5.0.0
+   Add the *strict*, *log_changed_ro* and *use_legacy_ro*
+   keyword arguments. These are provisional and likely to be
+   removed in the future. They are most useful for testing.
+
+### Q0282
+Retorna todos os node.text, incluindo a subtags
+Para <title>Text <bold>text</bold> Text</title>, retorna
+Text <bold>text</bold> Text
+
+### Q0283
+Converts two-digit years to year within [-50, 49]
+range of self._year (current local time)
+
+### Q0284
+Dehydrator for `duration` values.
+
+:param value:
+:type value: Duration
+:return:
+
+### Q0285
+Return a new expression where nested terms of this expression are
+flattened as far as possible.
+
+E.g.::
+
+    A & (B & C) becomes A & B & C.
+
+### Q0286
+The year of the :class:`.DateTime`.
+
+See :attr:`.Date.year`.
+
+### Q0287
+On windows, rmtree fails for readonly dirs.
+
+### Q0288
+Get the correct outbound entity for this protocol.
+
+We might have to look at entity values to decide the correct outbound entity.
+If we cannot find one, we should raise as conversion cannot be guaranteed to the given protocol.
+
+Private key of author is needed to be passed for signing the outbound entity.
+
+:arg entity: An entity instance which can be of a base or protocol entity class.
+:arg private_key: Private key of sender as an RSA object
+:returns: Protocol specific entity class instance.
+:raises ValueError: If conversion cannot be done.
+
+### Q0289
+Return a :class:`.Time` with one or more components replaced.
+
+:Keyword Arguments:
+   * **hour** (`int`): overwrite the hour -
+     default: `self.hour`
+   * **minute** (`int`): overwrite the minute -
+     default: `self.minute`
+   * **second** (`int`): overwrite the second -
+     default: `int(self.second)`
+   * **nanosecond** (`int`): overwrite the nanosecond -
+     default: `self.nanosecond`
+   * **tzinfo** (`datetime.tzinfo` or `None`): overwrite the timezone -
+     default: `self.tzinfo`
+
+:rtype: Time
+
+### Q0290
+Check/update from planb-swiftsync.utime.
+
+### Q0291
+Export a CSV file to SQLite, based on field type detection from samples
+
+### Q0292
+True azimuth of a building surface
+
+### Q0293
+Return true if the provided my_bool is a boolean.
+:param cls: Our class.
+:param my_bool: A boolean..
+:return: Return true if the provided my_bool is a boolean. False otherwise.
+
+### Q0294
+:class:`.Date` from a time stamp (seconds since unix epoch).
+
+Returns the `Date` as local date `Date` in UTC.
+
+:rtype: Date
+
+### Q0295
+executes VboxManage with the given arguments
+:param args:
+:return:
+
+### Q0296
+Convert from a native Python :class:`datetime.time` value.
+
+:param t: time to convert from
+:type t: datetime.time
+
+:rtype: Time
+
+### Q0297
+Get information from child elements of this elementas a list since order is important.
+
+Don't include signature tags.
+
+:param doc: XML element
+:param attr: Attribute to get from the elements, for example "tag" or "text".
+
+### Q0298
+Given an URI, detects plugin and encoding and imports into a `rows.Table`
+
+### Q0299
+Verifies the return value of 'resolve' method in 'Flag' Complex type
+
+### Q0300
+Get remote endpoint for delivering private payloads.
+
+### Q0301
+Convert the file record into a human readable file description.
+
+Returns:
+    Human readable string.
+
+### Q0302
+Handler to run after the creation or update of a Kubernetes resource to update
+the last_observed_manifest from the response of the Kubernetes API.
+
+Args:
+    app (krake.data.kubernetes.Application): Application the service belongs to
+    response (kubernetes_asyncio.client.V1Service): Response of the
+        Kubernetes API
+
+The target last_observed_manifest holds the value of all observed fields plus the
+special control dictionaries for the list length
+
+### Q0303
+unit normal vector of plane defined by points pt_a, pt_b, and pt_c
+
+### Q0304
+Return the string length of the shortened UUID.
+
+### Q0305
+Obtain the list of source files.
+@details
+Set up the variables ``codefiles`` with the list of source files found
+and ``_source_include_list`` with a list of relative to the
+working directory folders where the source code was found.
+
+- ``exclude_list`` for wildcard matching for files to exclude
+- ``source_folders_list`` for list of folders to search for source code
+- ``source_files_list`` list of files to add
+Args:
+    acceptable_list: List of acceptable FileTypes
+
+### Q0306
+Parse a date format as specified by HTTP RFC7231 section 7.1.1.1.
+
+The three formats allowed by the RFC are accepted, even if only the first
+one is still in widespread use.
+
+Return an integer expressed in seconds since the epoch, in UTC.
+
+Implementation copied from Django.
+https://github.com/django/django/blob/master/django/utils/http.py#L157
+License: BSD 3-clause
+
+### Q0307
+Generate a NodeInfo2 document.
+
+Pass in a dictionary as per NodeInfo2 1.0 schema:
+https://github.com/jaywink/nodeinfo2/blob/master/schemas/1.0/schema.json
+
+Minimum required schema:
+    {server:
+      baseUrl
+      name
+      software
+      version
+    }
+    openRegistrations
+
+Protocols default will match what this library supports, ie "diaspora" currently.
+
+:return: dict
+:raises: KeyError on missing required items
+
+### Q0308
+Return the preferred IDE
+
+### Q0309
+executes fgrep with the given arguments
+:param args:
+:return:
+
+### Q0310
+Generate a hCard document.
+
+Template specific key-value pairs need to be passed as ``kwargs``, see classes.
+
+:arg template: Ready template to fill with args, for example "diaspora" (optional)
+:returns: HTML document (str)
+
+### Q0311
+Create a new NestedDict complex type
+
+### Q0312
+Return the location of the backup log.
+
+### Q0313
+Send a KSQL command to the provided URL.
+
+Args:
+    client (aiohttp.ClientSession): client to use for sending the command.
+    url (str): URL to which the command should be sent.
+    command (dict): command to send to the KSQL database.
+
+### Q0314
+Subtract a datetime or a timedelta.
+
+ Supported :class:`.DateTime` (returns :class:`.Duration`),
+ :class:`datetime.datetime` (returns :class:`datetime.timedelta`), and
+ :class:`datetime.timedelta` (returns :class:`.DateTime`).
+
+:rtype: Duration or datetime.timedelta or DateTime
+
+### Q0315
+Verify a value is a boolean.
+
+Check if the value can be converted to a bool, if so, return the value as
+bool. None is converted to False.
+
+Args:
+    value: Value to check.
+
+Returns:
+    Value converted to data_type or None.
+
+Raises:
+    ValueError
+
+### Q0316
+The year of the date.
+
+:type: int
+
+### Q0317
+Return new spectrogram that contains frequencies from all the
+spectrograms in spec. Only returns time intersection of all of them.
+
+Parameters
+----------
+spec : list
+    List of spectrograms of which to combine the frequencies into one.
+
+### Q0318
+Return a slice from the current table3d object stored
+in the acol_manager object 'amp'
+
+### Q0319
+Compare state blocks for version between self and prior.
+
+Assumes the same digest algorithm in both, do not call otherwise!
+
+Looks only for digests that appear in one but not in the other, the code
+in validate_as_prior_version(..) does a check for whether the same sets
+of logical files appear and we don't want to duplicate an error message
+about that.
+
+While the mapping checks in validate_as_prior_version(..) do all that is
+necessary to detect an error, the additional errors that may be generated
+here provide more detailed diagnostics in the case that the digest
+algorithm is the same across versions being compared.
+
+### Q0320
+Create a function that formats a given string using a context.
+
+It is recommended to use jinja2.Template.
+Use this function only if you don't have jinja2.
+
+*format_str* is a Python format string with double braces
+instead of single ones.
+It must contain all non-empty replacement fields,
+and only simplest formatting without attribute lookup.
+Example:
+
+>>> f = format_context("{{x}}")
+>>> f({"x": 10})
+'10'
+
+When calling *format_context*, arguments are bound and
+a new function is returned. When called with a context,
+its keys are extracted and formatted in *format_str*.
+
+Keys can be nested using a dot, for example:
+
+>>> f = format_context("{{x.y}}_{{z}}")
+>>> f({"x": {"y": 10}, "z": 1})
+'10_1'
+
+This function does not work with unbalanced braces.
+If a simple check fails, :exc:`.LenaValueError` is raised.
+If *format_str* is not a string, :exc:`.LenaTypeError` is raised.
+All other errors are raised only during formatting.
+If context doesn't contain the needed key,
+:exc:`.LenaKeyError` is raised.
+Note that string formatting can also raise a :exc:`ValueError`,
+so it is recommended to test your formatters before using them.
+
+### Q0321
+Merge `second` dict into `first`.
+
+:param first: Modified dict
+:param second: Modifier dict
+:param conflict_resolver: Function that resolves a merge between 2 values
+    when one of them isn't a dict
+
+### Q0322
+Test that spec file has a valid entry point
+ :param plugin_manager_fixture: Fixture object which yields
+InfraredPluginManger object
+
+### Q0323
+Get the daylight saving time adjustment (DST).
+
+:return: None if this is a local time (:attr:`.tzinfo` is None), else
+    returns `self.tzinfo.dst(self)`.
+:rtype: datetime.timedelta
+
+:raises ValueError: if `self.tzinfo.dst(self)` is not None and a
+    :class:`timedelta` with a magnitude greater equal 1 day or that is
+    not a whole number of minutes.
+:raises TypeError: if `self.tzinfo.dst(self)` does return anything but
+    None or a :class:`datetime.timedelta`.
+
+### Q0324
+runs the command and uses the StopWatch to time it
+:param label: name of the StopWatch
+:param command: the command to be executed
+:param encoding: the encoding
+:param service: a prefix to the stopwatch label
+:return:
+
+### Q0325
+Expressions are immutable and hashable. The hash of Functions is
+computed by respecting the structure of the whole expression by mixing
+the class name hash and the recursive hash of a frozenset of arguments.
+Hash of elements is based on their boolean equivalent. Hash of symbols
+is based on their object.
+
+### Q0326
+Create a configuration for the Magnum Controller.
+
+Returns:
+    MagnumConfiguration: the created configuration.
+
+### Q0327
+Create a `Source` from a filename or fobj
+
+### Q0328
+Iterate on all arch pages and yield ListedOrigin instances.
+
+### Q0329
+Return a new instance of DirEntry to represent the given path.
+
+### Q0330
+Public key infrastructure fixture
+
+### END (110 prompts). Now reply with the 110 JSON lines, one per line.

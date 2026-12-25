@@ -1,0 +1,50 @@
+{"id": "V01", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}\
+{"id": "V02", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}\
+{"id": "V03", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}\
+{"id": "V04", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: the expected MANAGERS setting format is not specified"}\
+{"id": "V05", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}\
+{"id": "V06", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}\
+{"id": "V07", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: the required fixity block structure is not defined"}\
+{"id": "V08", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}\
+{"id": "V09", "func": 0, "param": 0, "dep": 1, "ctx": 0, "why": "dep: the migration optimizer interface is not described"}\
+{"id": "V10", "func": 1, "param": 0, "dep": 0, "ctx": 0, "why": "func: the intended operation on the Gaussian distribution is unspecified"}\
+{"id": "V11", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}\
+{"id": "V12", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}\
+{"id": "V13", "func": 0, "param": 0, "dep": 1, "ctx": 0, "why": "dep: the interface for retrieving directly provided interfaces is not specified"}\
+{"id": "V14", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}\
+{"id": "V15", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: the settings_to_cmd_args_env interface is not fully described; ctx: database connection setting conventions are unspecified"}\
+{"id": "V16", "func": 0, "param": 0, "dep": 1, "ctx": 0, "why": "dep: the Time construction interface is not described"}\
+{"id": "V17", "func": 0, "param": 1, "dep": 0, "ctx": 0, "why": "param: accepted frequency units and string formats are unspecified"}\
+{"id": "V18", "func": 1, "param": 0, "dep": 0, "ctx": 0, "why": "func: the eviction choice when multiple results have equal frequency is unspecified"}\
+{"id": "V19", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}\
+{"id": "V20", "func": 1, "param": 0, "dep": 0, "ctx": 0, "why": "func: the dictionary's keys and values are not specified"}\
+{"id": "V21", "func": 0, "param": 0, "dep": 1, "ctx": 0, "why": "dep: the declaration and interface expansion APIs are not described"}\
+{"id": "V22", "func": 0, "param": 0, "dep": 1, "ctx": 0, "why": "dep: the interfaces for identifying FillRequest and Source sequences are not described"}\
+{"id": "V23", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: the database schema editing machinery is not described; ctx: backend-specific comment support and conventions are unspecified"}\
+{"id": "V24", "func": 0, "param": 0, "dep": 1, "ctx": 0, "why": "dep: the expression representation and construction interface are not described"}\
+{"id": "V25", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: per-command argument type definitions are project-specific and absent"}\
+{"id": "V26", "func": 1, "param": 0, "dep": 0, "ctx": 0, "why": "func: the custom collation API and intended behavior are left open"}\
+{"id": "V27", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: the project's rules for identifying ignored files are unspecified"}\
+{"id": "V28", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: which root the path should be relative to is unspecified"}\
+{"id": "V29", "func": 1, "param": 0, "dep": 0, "ctx": 0, "why": "func: the Bugzilla parameter changes to make are unspecified"}\
+{"id": "V30", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}\
+{"id": "V31", "func": 1, "param": 0, "dep": 0, "ctx": 0, "why": "func: the concrete script-facing output mechanism is left open"}\
+{"id": "V32", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: which arguments are deprecated depends on project-specific rules"}\
+{"id": "V33", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}\
+{"id": "V34", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: the inventory format and content digest conventions are unspecified"}\
+{"id": "V35", "func": 1, "param": 0, "dep": 0, "ctx": 0, "why": "func: the logger's interface and expected outputs are unspecified"}\
+{"id": "V36", "func": 1, "param": 0, "dep": 0, "ctx": 0, "why": "func: the removal choice when multiple pairs have equal frequency is unspecified"}\
+{"id": "V37", "func": 0, "param": 0, "dep": 1, "ctx": 0, "why": "dep: the interfaces for identifying FillRequest and Source sequences are not described"}\
+{"id": "V38", "func": 1, "param": 0, "dep": 0, "ctx": 0, "why": "func: the two proposed solutions are alternatives with no decision between them"}\
+{"id": "V39", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}\
+{"id": "V40", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: the collection and ordering that define the item's index are unspecified"}\
+{"id": "V41", "func": 0, "param": 0, "dep": 1, "ctx": 0, "why": "dep: the Infrared Workspace and plugin interfaces are not described"}\
+{"id": "V42", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}\
+{"id": "V43", "func": 1, "param": 0, "dep": 0, "ctx": 0, "why": "func: the default-value API and scope beyond Sum are left open"}\
+{"id": "V44", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}\
+{"id": "V45", "func": 0, "param": 1, "dep": 1, "ctx": 0, "why": "param: supported date/time string formats are unspecified; dep: the \_parse interface is not described"}\
+{"id": "V46", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: the project's required-argument rules are not specified"}\
+{"id": "V47", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: the project's issue-reporting convention is unspecified"}\
+{"id": "V48", "func": 0, "param": 1, "dep": 0, "ctx": 0, "why": "param: the format of entries in extra_vars is unspecified"}\
+{"id": "V49", "func": 1, "param": 0, "dep": 0, "ctx": 0, "why": "func: the deterministic shuffle algorithm or seed is unspecified"}\
+{"id": "V50", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}

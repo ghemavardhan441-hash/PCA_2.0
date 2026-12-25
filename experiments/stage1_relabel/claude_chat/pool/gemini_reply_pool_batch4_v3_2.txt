@@ -1,0 +1,110 @@
+{"id": "Q0331", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: internal attribute storing the date on self is unknown"}
+{"id": "Q0332", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: project-specific definition of a class advisor function is unknown"}
+{"id": "Q0333", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: describes only escape_char without stating what the code does; ctx: project-specific in-style parameter matching is unknown"}
+{"id": "Q0334", "func": 0, "param": 1, "dep": 0, "ctx": 0, "why": "param: representation of poly (coordinate tuples, array, or object) is unspecified"}
+{"id": "Q0335", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: Time class constructor is not described; ctx: project Time class and self attributes are unknown"}
+{"id": "Q0336", "func": 1, "param": 1, "dep": 0, "ctx": 0, "why": "func: matching mode (regex, glob, substring) and return container are open; param: formats of lines and pattern are unclear"}
+{"id": "Q0337", "func": 1, "param": 0, "dep": 0, "ctx": 0, "why": "func: precedence between **name** and **module** during comparison is unspecified"}
+{"id": "Q0338", "func": 1, "param": 1, "dep": 0, "ctx": 0, "why": "func: return value (stdout, exit code, or process object) and error handling are open; param: format of args (string or sequence) is unclear"}
+{"id": "Q0339", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: meaning and source of the CLR boolean are unspecified; ctx: project object or configuration storing the flag is unknown"}
+{"id": "Q0340", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: action (encrypt, decrypt, or return) and cipher are unspecified; dep: encryption utility is not named; ctx: project encryption format and key handling are unknown"}
+{"id": "Q0341", "func": 0, "param": 1, "dep": 0, "ctx": 1, "why": "param: types and formats of context and scale are unclear; ctx: internal structure and attributes of Graph are unknown"}
+{"id": "Q0342", "func": 0, "param": 1, "dep": 1, "ctx": 1, "why": "param: accepted component arguments are deferred to other methods; dep: DateTime, Date.replace, and Time.replace interfaces are not described; ctx: project DateTime, Date, and Time classes are unknown"}
+{"id": "Q0343", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: DateTime class interface is not described; ctx: internal representation and comparison rules of DateTime are unknown"}
+{"id": "Q0344", "func": 1, "param": 1, "dep": 0, "ctx": 0, "why": "func: return value (stdout, exit code, or parsed output) is open; param: format of args (string or sequence) is unclear"}
+{"id": "Q0345", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: which cluster details to fetch and how to populate Status are unspecified; dep: krake.data.core.Status and cluster client APIs are not described; ctx: Observer attributes and Krake cluster setup are unknown"}
+{"id": "Q0346", "func": 0, "param": 1, "dep": 0, "ctx": 1, "why": "param: type and entry format of deleted_fp are unclear; ctx: location and file format of planb-swiftsync.cur are unknown"}
+{"id": "Q0347", "func": 0, "param": 1, "dep": 1, "ctx": 1, "why": "param: how the image and user are passed or identified is unspecified; dep: ImageNotFound, NotAuthorized, and storage deletion APIs are not described; ctx: project image store and ownership rules are unknown"}
+{"id": "Q0348", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: exact Kubernetes Secret dict schema, labels, and Krake hook URL format are unknown"}
+{"id": "Q0349", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: criteria for good paths and return or error behavior are unspecified; ctx: project E095b validation rules and error handling are unknown"}
+{"id": "Q0350", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: splitting and parsing rules depend on undescribed str_to_dict; dep: str_to_dict behavior is not described; ctx: project str_to_dict implementation is unknown"}
+{"id": "Q0351", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: what help description text to return or build is unspecified; ctx: where help descriptions are stored in the project is unknown"}
+{"id": "Q0352", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: total seconds versus seconds component modulo 60 is open; ctx: internal attributes of Duration are unknown"}
+{"id": "Q0353", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: text_type compatibility type is not described; ctx: whether this returns OS cwd or an object-tracked directory is unknown"}
+{"id": "Q0354", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: Time class constructor and timezone representation are not described; ctx: project Time class and timezone conventions are unknown"}
+{"id": "Q0355", "func": 1, "param": 1, "dep": 0, "ctx": 0, "why": "func: distance metric (Euclidean, Manhattan, Haversine) is unspecified; param: format and dimensionality of the points are unclear"}
+{"id": "Q0356", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: Time class interface is not described; ctx: internal representation and comparison rules of Time are unknown"}
+{"id": "Q0357", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: whether size means item count or memory bytes is open; ctx: internal cache structure on self is unknown"}
+{"id": "Q0358", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: Time class interface is not described; ctx: internal representation and ordering rules of Time are unknown"}
+{"id": "Q0359", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: dict keys and structure for each option specification are unspecified; ctx: project options storage and schema are unknown"}
+{"id": "Q0360", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: Date.iso_calendar method interface is not described; ctx: how self accesses or delegates to Date is unknown"}
+{"id": "Q0361", "func": 1, "param": 0, "dep": 0, "ctx": 0, "why": "func: return representation of versions (strings, tuples, or raw output) is open"}
+{"id": "Q0362", "func": 1, "param": 1, "dep": 0, "ctx": 1, "why": "func: what actions to take on parsed arguments are unspecified; param: available attributes on args are unknown; ctx: project CLI options and state are unknown"}
+{"id": "Q0363", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "Q0364", "func": 0, "param": 1, "dep": 0, "ctx": 1, "why": "param: inputs supplying tag, distance, hex, and dirty state are unspecified; ctx: how version data is structured or retrieved in the project is unknown"}
+{"id": "Q0365", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: what state, options, and sub-validators to initialize are unspecified; ctx: project OCFL Inventory Validator class design is unknown"}
+{"id": "Q0366", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: rows.Table and plugin detection/export functions are not described; ctx: project plugin registry and export conventions are unknown"}
+{"id": "Q0367", "func": 0, "param": 1, "dep": 0, "ctx": 1, "why": "param: inputs needed to build the endpoint (entity type, guid, domain) are unspecified; ctx: project attributes and Diaspora endpoint construction rules are unknown"}
+{"id": "Q0368", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: Date class interface is not described; ctx: internal representation and ordering rules of Date are unknown"}
+{"id": "Q0369", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: Sequence, Source, FillComputeSeq, FillRequestSeq, FillCompute, and Lena exception classes are not described; ctx: project Lena sequence hierarchy and conventions are unknown"}
+{"id": "Q0370", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: connection attribute and cleanup protocol on self are unknown"}
+{"id": "Q0371", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: Date.iso_weekday method interface is not described; ctx: how self accesses or delegates to Date is unknown"}
+{"id": "Q0372", "func": 1, "param": 0, "dep": 0, "ctx": 0, "why": "func: which OS identifier to return (os.name, platform.system, or distro name) is open"}
+{"id": "Q0373", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: boolean expression node classes are not named or described; ctx: project AST representation for expressions is unknown"}
+{"id": "Q0374", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: DateTime constructor is not described; ctx: project DateTime class and timezone handling are unknown"}
+{"id": "Q0375", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: adaptation lookup rules and fallback behavior are unspecified; dep: adapter registry or hook interface is not named; ctx: project interface/adapter system is unknown"}
+{"id": "Q0376", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: ClockTime, DateTime, and Time interfaces are not described; ctx: project time and epoch classes are unknown"}
+{"id": "Q0377", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: what data to fetch from Glance and where/how to write it are unspecified; dep: Glance client API is not named; ctx: project Glance integration and output target are unknown"}
+{"id": "Q0378", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: where the current UUID alphabet is stored in the project is unknown"}
+{"id": "Q0379", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: internal attribute storing bookmark values on self is unknown"}
+{"id": "Q0380", "func": 1, "param": 1, "dep": 0, "ctx": 0, "why": "func: return type (string or list) and whether to indent blank lines are open; param: format of lines (string or sequence) is unclear"}
+{"id": "Q0381", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: diode, scan, monochromator, and select_center_of_mass interfaces are not described; ctx: project test fixtures and assertion conventions are unknown"}
+{"id": "Q0382", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: Source and LenaAttributeError interfaces are not described; ctx: internal sequence storage on self and Lena Source protocol are unknown"}
+{"id": "Q0383", "func": 1, "param": 0, "dep": 0, "ctx": 0, "why": "func: which string literals map to True versus False is unspecified"}
+{"id": "Q0384", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: meaning and source of the code analysis boolean are unspecified; ctx: project config or attribute storing the flag is unknown"}
+{"id": "Q0385", "func": 1, "param": 1, "dep": 0, "ctx": 1, "why": "func: how to split or group input data into parts is unspecified; param: format of data (string, bytes, or lines) is unclear; ctx: structure of parts on self is unknown"}
+{"id": "Q0386", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: internal date attributes on self are unknown"}
+{"id": "Q0387", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: DateTime class interface is not described; ctx: internal representation and comparison rules of DateTime are unknown"}
+{"id": "Q0388", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: how the restore log path is configured or constructed in the project is unknown"}
+{"id": "Q0389", "func": 1, "param": 0, "dep": 1, "ctx": 0, "why": "func: list merging strategy and whether to mutate destination in place are open; dep: CommentedMap library interface for comment-preserving merge is not described"}
+{"id": "Q0390", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: definition of word characters is unspecified; ctx: lexer buffer and cursor attributes on self are unknown"}
+{"id": "Q0391", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: protection mechanism (lock, context manager, copy, or read-only wrapper) is unspecified; ctx: location and concurrency model of _SERVICES are unknown"}
+{"id": "Q0392", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: internal date representation on self is unknown"}
+{"id": "Q0393", "func": 1, "param": 1, "dep": 0, "ctx": 1, "why": "func: whether to mutate in place or return a value is open; param: types and structure of first and second are unclear; ctx: calling context and data model in the project are unknown"}
+{"id": "Q0394", "func": 1, "param": 1, "dep": 0, "ctx": 1, "why": "func: return type for the extracted date (datetime, timestamp, or string) is open; param: whether input is a single filename or collection is unclear; ctx: rdiff-backup filename date conventions in this project are unknown"}
+{"id": "Q0395", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: attribute storing the path on the directory entry is unknown"}
+{"id": "Q0396", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: grammar rule alone does not state what parsed structure to return; dep: parser/token utilities are not named; ctx: project parser state and AST conventions are unknown"}
+{"id": "Q0397", "func": 1, "param": 1, "dep": 0, "ctx": 0, "why": "func: return value (stdout, exit code, or process object) and error handling are open; param: format of args (string or sequence) is unclear"}
+{"id": "Q0398", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: provides no description of what the code does; ctx: behavior depends entirely on surrounding project code"}
+{"id": "Q0399", "func": 1, "param": 0, "dep": 0, "ctx": 0, "why": "func: whether to return current time or convert an object, and int versus float, are open"}
+{"id": "Q0400", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: type of date elements in the returned list is unspecified; dep: helper to locate or parse mirror_metadata files is not named; ctx: repo path attributes and rdiff-backup-data conventions are unknown"}
+{"id": "Q0401", "func": 0, "param": 1, "dep": 1, "ctx": 1, "why": "param: plugin_manager_fixture description is truncated; dep: plugin manager and fixture interfaces are not described; ctx: project registry file format and plugin loading mechanism are unknown"}
+{"id": "Q0402", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: Spectrogram and LinearTimeSpectrogram interfaces are not described; ctx: internal structure of Spectrogram data and time axes is unknown"}
+{"id": "Q0403", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: DateTime and Date.from_ordinal interfaces are not described; ctx: project DateTime and Date classes are unknown"}
+{"id": "Q0404", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: where attribute descriptions are stored and their return type are unknown"}
+{"id": "Q0405", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: Time.minute attribute interface is referenced; ctx: how DateTime accesses its Time component is unknown"}
+{"id": "Q0406", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: Date constructor is not described; ctx: project Date class is unknown"}
+{"id": "Q0407", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: matching criteria and return value for a found or missing entry are unspecified; ctx: file_statistics format and file path source in the project are unknown"}
+{"id": "Q0408", "func": 1, "param": 1, "dep": 0, "ctx": 0, "why": "func: inclusive versus exclusive bounds, multiple marker pairs, and return type are open; param: formats of lines and what are unclear"}
+{"id": "Q0409", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: default classes for TRUE, FALSE, NOT, AND, OR, and Symbol are not named; ctx: project algebra class defaults and attribute names are unknown"}
+{"id": "Q0410", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "Q0411", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: exact state mutation or unregistration action is unspecified; dep: krake.data.kubernetes.Application interface is not described; ctx: Krake service endpoint tracking schema is unknown"}
+{"id": "Q0412", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: how to process incoming events and what response to return are unspecified; dep: web framework and event handler APIs are not named; ctx: project Matrix appservice routing and auth conventions are unknown"}
+{"id": "Q0413", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: algorithm and output for determining background are unspecified; ctx: data representation and attributes on self are unknown"}
+{"id": "Q0414", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: payload encoding, headers, and return format are unspecified; dep: HTTP client library or session is not named; ctx: project API client base URL, auth, and error conventions are unknown"}
+{"id": "Q0415", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: shallow versus deep duplication is open; ctx: class attributes and initialization requirements of self are unknown"}
+{"id": "Q0416", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: how the partial subject is constructed or extracted is unspecified; ctx: project email subject storage and formatting rules are unknown"}
+{"id": "Q0417", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: which testcase-specific arguments to add are unspecified; ctx: project CLI argument definitions and conventions are unknown"}
+{"id": "Q0418", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: infrared core package or path utility is not named; ctx: infrared core directory structure is unknown"}
+{"id": "Q0419", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "Q0420", "func": 1, "param": 0, "dep": 0, "ctx": 0, "why": "func: character set or encoding for the random string is unspecified"}
+{"id": "Q0421", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: error file path location and project exception type are unknown"}
+{"id": "Q0422", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: diode, scan, monochromator, and select_maximum interfaces are not described; ctx: project test fixtures and assertion conventions are unknown"}
+{"id": "Q0423", "func": 1, "param": 0, "dep": 0, "ctx": 0, "why": "func: classification criteria for each frame kind and how module is extracted are unspecified"}
+{"id": "Q0424", "func": 1, "param": 1, "dep": 0, "ctx": 0, "why": "func: return value (stdout, exit code, or process object) and command behavior are open; param: format of args (string or sequence) is unclear"}
+{"id": "Q0425", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: sunpy.time.parse_time and Spectrogram interfaces are not described; ctx: internal structure of Spectrogram time axis and slicing is unknown"}
+{"id": "Q0426", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: how response headers are stored on self is unknown"}
+{"id": "Q0427", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: configuration values for the Garbage Collector are unspecified; dep: ControllerConfiguration constructor is not described; ctx: project GC configuration schema and defaults are unknown"}
+{"id": "Q0428", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: how behavior differs from requests.should_bypass_proxies is unspecified; ctx: project-specific proxy bypass rules are unknown"}
+{"id": "Q0429", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: what additional parameters or transformations to apply are unspecified; ctx: project API parameter and auth conventions on self are unknown"}
+{"id": "Q0430", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: what initialization steps or attributes to set up are unspecified; ctx: class attributes and ansible_config handling in the project are unknown"}
+{"id": "Q0431", "func": 1, "param": 1, "dep": 0, "ctx": 0, "why": "func: output color format (RGB tuple, hex, or object) and conversion rule are unspecified; param: whether input is a color name/code or arbitrary string is unclear"}
+{"id": "Q0432", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: digest algorithm, digest file format, and exception type are unspecified; ctx: project inventory digest validation conventions are unknown"}
+{"id": "Q0433", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: specific filtering or reordering logic to perform is unspecified; ctx: project test selection and ordering rules are unknown"}
+{"id": "Q0434", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "Q0435", "func": 1, "param": 1, "dep": 0, "ctx": 1, "why": "func: scheduling rule determining whether the tool must run is unspecified; param: type/format of the date input is unclear; ctx: project schedule configuration on self is unknown"}
+{"id": "Q0436", "func": 0, "param": 0, "dep": 1, "ctx": 0, "why": "dep: specific ruamel.yaml loader API to invoke is not named"}
+{"id": "Q0437", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: how the project detects an in-progress backup and accesses the current repo is unknown"}
+{"id": "Q0438", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: how fields are stored and ordered on the record object is unknown"}
+{"id": "Q0439", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: rule for deriving the prefix from xml_filename is unspecified; ctx: project naming convention or prefix mapping for XML files is unknown"}
+{"id": "Q0440", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: URIRef, Literal, NamespaceManager, and rdflib identifier constructors are not described; ctx: project rdflib identifier hierarchy and namespace handling are unknown"}

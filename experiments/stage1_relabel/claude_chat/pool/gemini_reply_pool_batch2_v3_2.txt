@@ -1,0 +1,110 @@
+{"id": "Q0111", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "Q0112", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: Time class constructor unspecified; ctx: relies on project Time class"}
+{"id": "Q0113", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "Q0114", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: data structure format unspecified; ctx: depends on bughandler expectations in repo"}
+{"id": "Q0115", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: compression formats and detection rules unspecified; ctx: relies on repo increment file conventions"}
+{"id": "Q0116", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: ClockTime, DateTime, and Date interfaces unspecified; ctx: relies on project date/time classes"}
+{"id": "Q0117", "func": 1, "param": 0, "dep": 0, "ctx": 0, "why": "func: sign convention for difference (local-UTC vs UTC-local) unspecified"}
+{"id": "Q0118", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: Source class/type not defined; ctx: relies on project Sequence and Source types"}
+{"id": "Q0119", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: how application is mangled and which variables are injected is unspecified; dep: Complete, Application, and HooksConfiguration interfaces unspecified; ctx: relies on krake hook protocol and data models"}
+{"id": "Q0120", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: location/path of planb-swiftsync.new in repo is unspecified"}
+{"id": "Q0121", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: criteria for enough data and return vs exception unspecified; ctx: depends on tool state and domain rules"}
+{"id": "Q0122", "func": 1, "param": 0, "dep": 0, "ctx": 0, "why": "func: merge semantics (concat, interleave, sorted, deduplicated, in-place) unspecified"}
+{"id": "Q0123", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: where suppress-log flag and target logger live in repo is unspecified"}
+{"id": "Q0124", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: validation rules and failure behaviour unspecified; dep: depends on add_shared_args definitions; ctx: relies on project CLI argument conventions"}
+{"id": "Q0125", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: KSQL client and service startup utilities unnamed; ctx: relies on repo test fixture and KSQL setup"}
+{"id": "Q0126", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: configuration values to populate unspecified; dep: SchedulerConfiguration interface unspecified; ctx: relies on project Scheduler configuration defaults"}
+{"id": "Q0127", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: version sequence validity rules and error handling unspecified; ctx: relies on repo inventory data structure"}
+{"id": "Q0128", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "Q0129", "func": 1, "param": 1, "dep": 0, "ctx": 0, "why": "func: which ISO basic date variants to support unspecified; param: exact accepted format of datestr unspecified"}
+{"id": "Q0130", "func": 1, "param": 1, "dep": 0, "ctx": 1, "why": "func: main behaviour is completely unstated; param: inputs and quota_name usage unspecified; ctx: relies on repo quota system"}
+{"id": "Q0131", "func": 1, "param": 0, "dep": 0, "ctx": 0, "why": "func: order preservation, first/last retention, and in-place vs new sequence unspecified"}
+{"id": "Q0132", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: relies on where and how the error code is stored in the repo"}
+{"id": "Q0133", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: image service/client API unnamed; ctx: relies on repo image backend and metadata schema"}
+{"id": "Q0134", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: depends on repo deployment folder path conventions and config"}
+{"id": "Q0135", "func": 1, "param": 1, "dep": 0, "ctx": 1, "why": "func: default values and initialization logic unspecified; param: expected keys in kargs unspecified; ctx: relies on Solution class attributes in repo"}
+{"id": "Q0136", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: return format and what entries to include unspecified; ctx: relies on OCFL storage root class structure"}
+{"id": "Q0137", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: which files to populate and context manager return value unspecified; ctx: relies on repo certificates, keys, and config state"}
+{"id": "Q0138", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: how endpoint is extracted and registered unspecified; dep: Application, Cluster, and V1Service interfaces unspecified; ctx: relies on krake service registration conventions"}
+{"id": "Q0139", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: merge ordering and deduplication rules unspecified; ctx: relies on .cur list path and file format in repo"}
+{"id": "Q0140", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: traversal order and yielded coordinate format unspecified; ctx: relies on repo graph internal structure"}
+{"id": "Q0141", "func": 1, "param": 1, "dep": 0, "ctx": 0, "why": "func: return value (stdout, exit code, process) unspecified; param: format of args (list vs string) unspecified"}
+{"id": "Q0142", "func": 1, "param": 0, "dep": 0, "ctx": 0, "why": "func: unclear whether both distances are returned together or selected by a parameter"}
+{"id": "Q0143", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: return type, unit, and sign convention unspecified; ctx: relies on repo clock class interface"}
+{"id": "Q0144", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: whether to copy, move, or register object and what to return unspecified; ctx: relies on repo storage layout and object model"}
+{"id": "Q0145", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: how to choose basic vs digest and return format unspecified; dep: auth library/class unnamed; ctx: relies on repo HTTP client conventions"}
+{"id": "Q0146", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: return type and time unit unspecified; ctx: relies on repo clock class representation"}
+{"id": "Q0147", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: return container type and read-only enforcement unspecified; ctx: relies on repo graph points storage"}
+{"id": "Q0148", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: list merge/update rules unspecified; dep: update_last_applied_manifest_dict_from_spec interface unspecified; ctx: relies on repo manifest and observer schema"}
+{"id": "Q0149", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: Duration class and **floordiv**/**mod** interfaces unspecified; ctx: relies on repo Duration class"}
+{"id": "Q0150", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "Q0151", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: relies on repo class internal representation and return type"}
+{"id": "Q0152", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: list resolution syntax and bool vs exception behaviour unspecified; ctx: relies on repo string-to-list conventions"}
+{"id": "Q0153", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "Q0154", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: relies on where server agent string is stored on repo object"}
+{"id": "Q0155", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: relies on repo cache data structure and key/value conventions"}
+{"id": "Q0156", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "Q0157", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: RdiffDirEntry constructor/interface unspecified; ctx: relies on repo RdiffDirEntry class and path handling"}
+{"id": "Q0158", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: relies on repo interface hierarchy and extension representation"}
+{"id": "Q0159", "func": 1, "param": 1, "dep": 0, "ctx": 0, "why": "func: return value (stdout, exit code, process) unspecified; param: format of args (list vs string) unspecified"}
+{"id": "Q0160", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: DateTime class interface unspecified; ctx: relies on repo DateTime class internals"}
+{"id": "Q0161", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "Q0162", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: scope of cleanup (delete all vs temp files vs restore) unspecified; ctx: relies on repo directory attributes and cleanup rules"}
+{"id": "Q0163", "func": 1, "param": 1, "dep": 0, "ctx": 0, "why": "func: return type, accepted answers, and exhaustion behaviour unspecified; param: type/format of default (bool vs string) unspecified"}
+{"id": "Q0164", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: relies on exact attribute names for points and context in repo"}
+{"id": "Q0165", "func": 1, "param": 1, "dep": 1, "ctx": 1, "why": "func: return format (sliced list vs time range) unspecified; param: spectrogram object structure in specs unspecified; dep: spectrogram library/class interface unnamed; ctx: relies on repo spectrogram representation"}
+{"id": "Q0166", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "Q0167", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: return format and number of dates unspecified; ctx: relies on where backup dates are stored in repo"}
+{"id": "Q0168", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: collection type and tag representation unspecified; ctx: relies on where tags are stored in repo"}
+{"id": "Q0169", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: relies on repo current mirror marker format and location"}
+{"id": "Q0170", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: DateTime constructor/interface unspecified; ctx: relies on repo DateTime class internals"}
+{"id": "Q0171", "func": 1, "param": 1, "dep": 1, "ctx": 1, "why": "func: payload schema, encryption/signing, and dict vs string rules unspecified; param: entity and to_user_key formats unspecified; dep: crypto/serialization helpers unnamed; ctx: relies on repo federation protocol"}
+{"id": "Q0172", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: str_to_dict and LenaValueError interfaces unspecified; ctx: relies on repo helper and exception classes"}
+{"id": "Q0173", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: how key/value is passed and attached at definition time unspecified; ctx: relies on repo interface definition internals"}
+{"id": "Q0174", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: relies on repo encoding and character-quoting conventions"}
+{"id": "Q0175", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: relies on repo specification and interface class structure"}
+{"id": "Q0176", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: output format and included fields unspecified; ctx: relies on repo configuration record schema"}
+{"id": "Q0177", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "Q0178", "func": 1, "param": 1, "dep": 0, "ctx": 0, "why": "func: initial delay, backoff factor, and stop condition unspecified; param: sleeptime_s_max unit (name says seconds, doc says ms) and meaning ambiguous"}
+{"id": "Q0179", "func": 1, "param": 0, "dep": 0, "ctx": 0, "why": "func: suffix pattern and placement relative to file extension unspecified"}
+{"id": "Q0180", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: relies on repo timezone class's internal transition representation"}
+{"id": "Q0181", "func": 1, "param": 1, "dep": 1, "ctx": 1, "why": "func: network protocol, endpoint, and profile parsing unspecified; param: handle format unspecified; dep: HTTP/profile parser utilities unnamed; ctx: relies on repo federation protocol"}
+{"id": "Q0182", "func": 0, "param": 1, "dep": 1, "ctx": 1, "why": "param: location_config schema, check item format, and frequency units unspecified; dep: check time file lookup/parsing helpers unnamed; ctx: relies on repo Borg check time file layout"}
+{"id": "Q0183", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: aggregation statistic and in-place vs new object unspecified; ctx: relies on repo data structure"}
+{"id": "Q0184", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: relies on repo expression/AST representation"}
+{"id": "Q0185", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: Verb, RecordsContext, and RBAC client interfaces unspecified; ctx: relies on repo test defaults and RBAC helpers"}
+{"id": "Q0186", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: how values and context are inserted or merged into graph unspecified; ctx: relies on repo graph internal structure"}
+{"id": "Q0187", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: return type/format and reference point unspecified; ctx: relies on repo backup date storage"}
+{"id": "Q0188", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: relies on repo repository type, location, and deletion mechanism"}
+{"id": "Q0189", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: formatting rules for human representation unspecified; ctx: relies on repo repository attributes and naming conventions"}
+{"id": "Q0190", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: return structure and keyword parsing rules unspecified; ctx: relies on where git keywords are defined in repo"}
+{"id": "Q0191", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: which fields to extract and conversion rules unspecified; dep: glance image object interface unspecified; ctx: relies on cinder metadata schema conventions"}
+{"id": "Q0192", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: Time class interface unspecified; ctx: relies on repo Time class internals"}
+{"id": "Q0193", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: attribute mapping table and mechanism unspecified; ctx: relies on repo class's local attribute names"}
+{"id": "Q0194", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: resolution rules and how resolved identities are stored/returned unspecified; ctx: relies on repo parser class attributes"}
+{"id": "Q0195", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: relies on how specification stores interfaces in repo"}
+{"id": "Q0196", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: ClockTime and DateTime interfaces unspecified; ctx: relies on repo ClockTime and DateTime classes"}
+{"id": "Q0197", "func": 0, "param": 1, "dep": 1, "ctx": 1, "why": "param: address, auth, and pool_config formats unspecified; dep: AsyncBolt, BoltHandshakeError, and ServiceUnavailable interfaces unspecified; ctx: relies on repo Bolt protocol implementation"}
+{"id": "Q0198", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "Q0199", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: which options are invalid and in-place vs copy unspecified; ctx: relies on repo non-admin API/context rules"}
+{"id": "Q0200", "func": 1, "param": 1, "dep": 0, "ctx": 0, "why": "func: mount options and return value unspecified; param: format and structure of args unspecified"}
+{"id": "Q0201", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "Q0202", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: which hook settings and values to generate unspecified; dep: PublicKeyRepository and HooksConfiguration interfaces unspecified; ctx: relies on repo KubernetesController hook conventions"}
+{"id": "Q0203", "func": 1, "param": 1, "dep": 0, "ctx": 1, "why": "func: modification behaviour and return value unspecified; param: image type and new data format unspecified; ctx: relies on repo image model/service"}
+{"id": "Q0204", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "Q0205", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: Date and Duration interfaces unspecified; ctx: relies on repo Date and Duration classes"}
+{"id": "Q0206", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: _DatetimeWithFold constructor/interface unspecified; ctx: relies on repo _DatetimeWithFold class"}
+{"id": "Q0207", "func": 0, "param": 1, "dep": 0, "ctx": 0, "why": "param: input representations for target and IPv4 network (strings vs ipaddress objects vs tuples) unspecified"}
+{"id": "Q0208", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: Interface class not defined; ctx: relies on repo Interface hierarchy"}
+{"id": "Q0209", "func": 1, "param": 1, "dep": 0, "ctx": 0, "why": "func: return value (stdout, exit code, process) unspecified; param: format of args (list vs string) unspecified"}
+{"id": "Q0210", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: Date class interface unspecified; ctx: relies on repo Date class internals"}
+{"id": "Q0211", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "Q0212", "func": 1, "param": 0, "dep": 0, "ctx": 0, "why": "func: value type parsing (string vs typed), nested vs flat keys, and in-place vs copy unspecified"}
+{"id": "Q0213", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: custom YAML loader unnamed and undescribed; ctx: relies on repo YAML loader and including-file directory context"}
+{"id": "Q0214", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: source data and date/suffix types unspecified; ctx: relies on repo object attributes or filename format"}
+{"id": "Q0215", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "Q0216", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: download destination, cleanup steps, and return value unspecified; dep: ProcessRecordFailure and download helper interfaces unspecified; ctx: relies on repo record and download workflow"}
+{"id": "Q0217", "func": 1, "param": 1, "dep": 0, "ctx": 0, "why": "func: return value (stdout, exit code, process) unspecified; param: format of args (list vs string) unspecified"}
+{"id": "Q0218", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "Q0219", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: Duration constructor/interface unspecified; ctx: relies on repo Duration class internals"}
+{"id": "Q0220", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: Time constructor/interface unspecified; ctx: relies on repo Time class"}

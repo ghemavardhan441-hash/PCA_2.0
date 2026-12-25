@@ -1,0 +1,51 @@
+{"id": "R001", "func": 1, "param": 0, "dep": 0, "ctx": 0, "why": "func: tie-breaking order between unrelated elements is unspecified"}
+{"id": "R002", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: exact form-field to autocomplete-value mapping is unspecified; ctx: depends on Django contrib.auth builtin forms"}
+{"id": "R003", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: output formatting and prefix placement are unspecified; ctx: depends on project validation log structure"}
+{"id": "R004", "func": 1, "param": 1, "dep": 0, "ctx": 1, "why": "func: return value or error behaviour on violation is unspecified; param: structure of args is unclear; ctx: depends on where max lengths are specified"}
+{"id": "R005", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "R006", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: depends on existing ModelAdmin.get_inline_instances implementation"}
+{"id": "R007", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: resolution precedence and output are unspecified; ctx: depends on project spec format and other sources"}
+{"id": "R008", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: API and behaviour for selecting items per language are open; ctx: depends on existing Django Sitemap i18n implementation"}
+{"id": "R009", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: task behaviour is completely unstated; ctx: repository context and purpose of the mapping are missing"}
+{"id": "R010", "func": 1, "param": 1, "dep": 1, "ctx": 1, "why": "func: how to construct complex types is unspecified; param: spec_option format and valid type_name values are unclear; dep: complex type classes are unnamed and undescribed; ctx: depends on project complex type system"}
+{"id": "R011", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "R012", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: exact randomness parameters, defaults, and configuration are open; ctx: depends on Django gzip middleware and compression code"}
+{"id": "R013", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: default observer schema rules and return vs mutation are unspecified; dep: krake.data.kubernetes.Application interface is undescribed; ctx: depends on Krake Application model and observer schema conventions"}
+{"id": "R014", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: exact SQLite sequence reset SQL and behaviour are open; ctx: depends on Django SQLite backend sequence reset implementation"}
+{"id": "R015", "func": 1, "param": 1, "dep": 0, "ctx": 1, "why": "func: how error indices are computed or retrieved is unspecified; param: coordinate format is unclear; ctx: depends on repository data structure"}
+{"id": "R016", "func": 1, "param": 0, "dep": 0, "ctx": 0, "why": "func: supported xargs features, partitioning, and output handling are unspecified"}
+{"id": "R017", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "R018", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: depends on Lena Graph class internal representation of points"}
+{"id": "R019", "func": 1, "param": 1, "dep": 0, "ctx": 0, "why": "func: unclear whether to mutate in place and return dict or None; param: key/keys signature conflicts with list argument in example"}
+{"id": "R020", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: LenaValueError and scale computation helper interfaces are undescribed; ctx: depends on Lena histogram internal attributes and rescaling logic"}
+{"id": "R021", "func": 1, "param": 1, "dep": 1, "ctx": 1, "why": "func: unclear whether existing fields are overwritten or kept; param: observer_schema representation of observed fields is unclear; dep: update_last_applied_manifest_list_from_resp interface is undescribed; ctx: depends on project observer schema conventions"}
+{"id": "R022", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: depends on Django QuerySet.bulk_create and SQL compiler code"}
+{"id": "R023", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: criteria for a valid tag are unspecified; ctx: depends on repository domain rules for tags"}
+{"id": "R024", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: exact output indicator format for soft-applied migrations is open; ctx: depends on Django showmigrations and migration loader code"}
+{"id": "R025", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: depends on Django template backend default loader configuration"}
+{"id": "R026", "func": 1, "param": 1, "dep": 0, "ctx": 1, "why": "func: rules for classifying args and handling custom args are unspecified; param: format of items in args is unclear; ctx: depends on repository argument and spec yml conventions"}
+{"id": "R027", "func": 1, "param": 0, "dep": 0, "ctx": 0, "why": "func: cache key construction, storage location, and cache policy are unspecified"}
+{"id": "R028", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: depends on existing Django LoginView and LogoutView implementations"}
+{"id": "R029", "func": 1, "param": 1, "dep": 1, "ctx": 1, "why": "func: Time vs LocalTime selection and conversion logic are unspecified; param: nanoseconds epoch and tz format are unclear; dep: Time and LocalTime constructors are undescribed; ctx: depends on project temporal types and hydration conventions"}
+{"id": "R030", "func": 1, "param": 0, "dep": 0, "ctx": 0, "why": "func: unclear whether output keys should be compiled regex objects or regex strings"}
+{"id": "R031", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: which fields are identifying fields to copy is unspecified; dep: generate_default_observer_schema_list interface is undescribed; ctx: depends on project observer schema rules"}
+{"id": "R032", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: exact is_dst parameter API and default behaviour are open; ctx: depends on Django Trunc and datetime function code"}
+{"id": "R033", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: how to distinguish existing patterns from path fragments is unspecified; ctx: depends on repository pattern prefix conventions"}
+{"id": "R034", "func": 1, "param": 0, "dep": 0, "ctx": 0, "why": "func: which flags to include (short, long, help, subparsers) and their order are unspecified"}
+{"id": "R035", "func": 1, "param": 1, "dep": 0, "ctx": 1, "why": "func: how required_when conditions are evaluated is unspecified; param: structure of options_spec and args is unclear; ctx: depends on repository spec schema"}
+{"id": "R036", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: depends on Django migration operations, autodetector, and database schema editors"}
+{"id": "R037", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "R038", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: depends on existing Django BaseFormSet implementation"}
+{"id": "R039", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: depends on how the repository record class stores keys"}
+{"id": "R040", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: parameter signature, setting interaction, and deprecation decision are open; ctx: depends on Django debug view and ExceptionReporter code"}
+{"id": "R041", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: depends on how the repository cache class stores entries and recency"}
+{"id": "R042", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: exact equality semantics for codes, params, and message_dict vs error_list are open; ctx: depends on Django ValidationError internals"}
+{"id": "R043", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: interface and return format of the extracted calculation function are unspecified; ctx: depends on existing Django timesince implementation"}
+{"id": "R044", "func": 1, "param": 1, "dep": 0, "ctx": 1, "why": "func: URL placeholder syntax and replacement behaviour are unspecified; param: format of args is unclear; ctx: depends on repository URL template conventions"}
+{"id": "R045", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: subparsers, options, and CLI arguments to parse are unspecified; ctx: depends on the script's CLI definition in the repository"}
+{"id": "R046", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: depends on existing Django MigrationLoader.load_disk implementation"}
+{"id": "R047", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: target dehydrated output format is unspecified; dep: Time class interface is undescribed; ctx: depends on project Time class and serialization protocol"}
+{"id": "R048", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: depends on Django HttpResponseBase set_cookie and set_signed_cookie implementation"}
+{"id": "R049", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: what data is dumped and in what serialization format are unspecified; ctx: depends on repository data format and Py2/Py3 conventions"}
+{"id": "R050", "func": 0, "param": 1, "dep": 0, "ctx": 1, "why": "param: format of bins and edges is not given; ctx: depends on Lena histogram class format specification"}
+{"id": "R051", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}

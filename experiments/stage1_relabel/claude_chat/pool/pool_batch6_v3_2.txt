@@ -1,0 +1,844 @@
+You are annotating code-generation prompts for four types of ambiguity. You see ONLY the prompt text: no code, no function signature, no repository.
+
+Core test for every type: a type is present (1) only if a competent developer who receives just this prompt would have to ask a clarifying question of that type before writing correct code, AND different plausible answers to that question would lead to different code. If a reasonable developer would simply make the obvious choice, mark 0. Shortness alone is never ambiguity. Judge each type on its own; a prompt can have several types or none.
+
+1. Functional (func). Question: "What exactly should the code do?"
+   Mark 1 only when the MAIN behaviour is open: for ordinary, valid input, at least two plausible implementations would return different results or have different side effects (for example: which order, which items to keep, what exactly to return), and the prompt does not decide between them.
+   Do NOT count: unstated error handling, behaviour on invalid, missing or empty input, rare edge cases, or the exact names of things the developer creates, unless the prompt itself raises them or they are central to the task. Also mark 0 when the only open points are about inputs (param), code units to use (dep) or project conventions (ctx).
+   1 e.g. "Remove duplicates from the list" (keep the first or the last occurrence? modify the list in place?).
+   0 e.g. "Return the squares of the numbers in a list, in the same order"; "Return the user's age in whole years from their birth date" (what to do with a missing birth date is an edge case, not the main behaviour).
+
+2. Parametric (param). Question: "What exactly does this input mean?"
+   Mark 1 only when the meaning of an input the prompt mentions cannot be inferred from its name, its description and the task, and plausible readings would change the main code (for example: its unit or scale, its format, or which of several kinds of value it is).
+   Do NOT count: a missing type annotation when the name and the task make the type clear; whether an input may also be None or empty (that is an edge case); the default value of an option, unless the main behaviour depends on it. Mark 0 when the prompt mentions no inputs.
+   1 e.g. "Keep only the results above the threshold" (a percentage, a count or a score?).
+   0 e.g. "Given a list of integers, return their sum"; "Download the page at the given url and return its HTML" (url is clearly a URL string).
+
+3. Dependency (dep). Question: "Which existing function, class, module or utility should the code use, and how is it called?"
+   Mark 1 when a correct solution must use an existing code unit (in the project or in a library) that the prompt does not name, OR that the prompt names but whose interface (arguments, return value, behaviour) the solution needs and the prompt does not describe.
+   Mark 0 when the task can be written with the language and its standard library alone; when every code unit the solution needs is named and described well enough to use; or when the code only uses the obvious standard behaviour of the object it belongs to (for example a dict-like class removing one of its own items).
+   1 e.g. "Validate the request body before saving it" (with which existing validator?); "Wrap the rows in a ResultSet and return it" (ResultSet is named but how to build one is not described).
+   0 e.g. "Return the larger of two numbers using the built-in max function".
+
+4. Contextual (ctx). Question: "What do I need to know about this repository that the prompt does not give me?"
+   Mark 1 when correct code depends on repository-level knowledge that the prompt does not provide: the project's own classes, functions, attributes or data structures that the code must use or change, the existing project code being modified, or the project's conventions, data formats, configuration, naming rules, error or logging style, or domain rules.
+   Mark 0 when the task is self-contained: a competent developer could write correct code from the prompt alone, using the language, its standard library and well-known public libraries.
+   1 e.g. "Return the error in the service's standard error format"; "Wrap the rows in a ResultSet and return it" (how the project's ResultSet is built is not given); "Make the cache drop stale entries on reload" (the project's cache code is not shown).
+   0 e.g. "Return the number of words in a sentence, splitting on whitespace".
+
+Boundary between dep and ctx: dep is about a specific code unit the solution must call or build that the prompt does not name or does not describe; ctx is about repository knowledge the prompt does not provide, including the project's own code. A named project class or function whose interface is not described is therefore both dep and ctx. A project convention, format or rule with no single code unit is ctx only.
+
+Issue reports about an existing project (for example a ticket in a large framework):
+   The code to be changed is the target of the task, not a dependency.
+   func = 1 only if the issue leaves the desired behaviour open (several options, or no concrete outcome); 0 if the expected behaviour is stated.
+   param: apply the normal test to the values, options and settings the issue mentions.
+   dep = 1 only if the fix must call or build another existing function, class or module that the issue does not name or describe.
+   ctx = 1 whenever a correct fix depends on how the existing project code works, which is the normal case for a change inside a large project; ctx = 0 only if the issue itself fully describes what to write.
+
+TASK
+Below are 110 code-generation prompts, each starting with a line "### Q0551", ... Label every prompt independently, using only its own text and the rules above. Apply the core test to each type separately. Do not let earlier prompts influence later ones, and do not look for patterns across the list.
+
+OUTPUT
+Reply with exactly 110 lines and nothing else (no introduction, no markdown fences, no summary). One JSON object per line, in order Q0551 to Q0660:
+{"id": "Q0551", "func": 0 or 1, "param": 0 or 1, "dep": 0 or 1, "ctx": 0 or 1, "why": "one short phrase for each type marked 1"}
+
+PROMPTS
+
+### Q0551
+Split pep440 version string at the post-release segment.
+
+Returns the release segments before the post-release and the
+post-release version number (or -1 if no post-release segment is present).
+
+### Q0552
+Merge duplicated arguments to all the parsers
+
+This is need to handle control args, shared among several parsers.
+for example, verbose, inventory
+
+### Q0553
+Convert to a native Python `datetime.time` value.
+
+This conversion is lossy as the native time implementation only supports
+a resolution of microseconds instead of nanoseconds.
+
+:rtype: datetime.time
+
+### Q0554
+Return the :class:`.DateTime` as ISO formatted string.
+
+This method joins `self.date().iso_format()` (see
+:meth:`.Date.iso_format`) and `self.timetz().iso_format()` (see
+:meth:`.Time.iso_format`) with `sep` in between.
+
+:param sep: the separator between the formatted date and time.
+:type sep: str
+
+:rtype: str
+
+### Q0555
+Get the argumends from the command line
+
+### Q0556
+Appends a message to the outgoing queue.
+
+:param signature: the signature of the message
+:param fields: the fields of the message as a tuple
+:param response: a response object to handle callbacks
+:param dehydration_hooks:
+    Hooks to dehydrate types (dict from type (class) to dehydration
+    function). Dehydration functions receive the value and returns an
+    object of type understood by packstream.
+
+### Q0557
+Return the evaluation of this expression by calling each of its arg as
+arg(**kwargs) and applying its corresponding Python operator (and or or)
+to the results.
+
+Reduce is used as in e.g. AND(a, b, c, d) == AND(a, AND(b, AND(c, d)))
+ore.g. OR(a, b, c, d) == OR(a, OR(b, OR(c, d)))
+
+### Q0558
+fetch inventory file for workspace.
+
+if no active workspace found - create a new workspace
+
+### Q0559
+Return the :class:`Duration` as ISO formatted string.
+
+:param sep: the separator before the time components.
+:type sep: str
+
+:rtype: str
+
+### Q0560
+returns all lines that come after a particular line
+:param lines:
+:param what:
+:return:
+
+### Q0561
+Queries for the value associated with *tag*, returning it from the nearest
+interface in the ``__iro__``.
+
+If not found, returns *default*.
+
+### Q0562
+Add from planb-swiftsync.add.
+
+### Q0563
+Set the foreground color to red
+
+### Q0564
+Allowed entries:
+# Rscript -e expr
+# Rscript path/to/file
+
+### Q0565
+Check the OCFL storage root structure.
+
+Assumed that self.root_fs filesystem is available. Raises
+StoreException if there is an error.
+
+### Q0566
+Prints a message to stdout with #### surrounding it. This is useful for
+pytests to better distinguish them.
+
+:param c: uses the given char to wrap the header
+:param txt: a text message to be printed
+:type txt: string
+
+### Q0567
+Prune the file list for a specific type.
+
+Note: file_type_list can either be a single enums.FileTypes enum or an
+    iterable list of enums.FileTypes
+
+Args:
+    file_list: list of core.SourceFile entries.
+    file_type_list: enums.FileTypes to match.
+Returns:
+    list of matching core.SourceFile entries.
+
+### Q0568
+Return the evaluated value for this symbol from kwargs
+
+### Q0569
+Return a simplified expr in canonical form.
+
+This means double negations are canceled out and all contained boolean
+objects are in their canonical form.
+
+### Q0570
+execute ping
+:param host: the host to ping
+:param count: the number of pings
+:return:
+
+### Q0571
+Check if the current entry is a snapshot increment.
+
+### Q0572
+Verifies the list of files
+
+### Q0573
+Store f in HANDLERS[vcs][method].
+
+### Q0574
+Declare that instances of *cls* additionally provide *iface*.
+
+The second argument is an interface or interface specification.
+It is added as the highest priority (first in the IRO) interface;
+no attempt is made to keep a consistent resolution order.
+
+.. versionadded:: 5.0.0
+
+### Q0575
+Process at most one message from the server, if available.
+
+:return: 2-tuple of number of detail messages and number of summary
+         messages fetched
+
+### Q0576
+Set the boolean with validation
+Args:
+    self: The 'this' reference.
+    value: None, True or False
+
+### Q0577
+executes lsb_release command
+:param args:
+:return:
+
+TODO: needs testing
+
+### Q0578
+*edges*, *bins* and *initial_value* have the same meaning
+as during creation of a :class:`histogram`.
+
+*make_bins* is a function without arguments
+that creates new bins
+(it will be called during :meth:`__init__` and :meth:`reset`).
+*initial_value* in this case is ignored, but bin check is made.
+If both *bins* and *make_bins* are provided,
+:exc:`.LenaTypeError` is raised.
+
+### Q0579
+Parse `argv` based on command-line interface described in `doc`.
+
+`docopt` creates your command-line interface based on its
+description that you pass as `docstring`. Such description can contain
+--options, <positional-argument>, commands, which could be
+[optional], (required), (mutually | exclusive) or repeated...
+
+Parameters
+----------
+docstring : str (default: first __doc__ in parent scope)
+    Description of your command-line interface.
+argv : list of str, optional
+    Argument vector to be parsed. sys.argv[1:] is used if not
+    provided.
+default_help : bool (default: True)
+    Set to False to disable automatic help on -h or --help
+    options.
+version : any object
+    If passed, the object will be printed if --version is in
+    `argv`.
+options_first : bool (default: False)
+    Set to True to require options precede positional arguments,
+    i.e. to forbid options and positional arguments intermix.
+more_magic : bool (default: False)
+    Try to be extra-helpful; pull results into globals() of caller as 'arguments',
+    offer advanced pattern-matching and spellcheck.
+    Also activates if `docopt` aliased to a name containing 'magic'.
+
+Returns
+-------
+arguments: dict-like
+    A dictionary, where keys are names of command-line elements
+    such as e.g. "--verbose" and "<path>", and values are the
+    parsed values of those elements. Also supports dot acccess.
+
+Example
+-------
+>>> from docopt import docopt
+>>> doc = '''
+... Usage:
+...     my_program tcp <host> <port> [--timeout=<seconds>]
+...     my_program serial <port> [--baud=<n>] [--timeout=<seconds>]
+...     my_program (-h | --help | --version)
+...
+... Options:
+...     -h, --help  Show this screen and exit.
+...     --baud=<n>  Baudrate [default: 9600]
+... '''
+>>> argv = ['tcp', '127.0.0.1', '80', '--timeout', '30']
+>>> docopt(doc, argv)
+{'--baud': '9600',
+ '--help': False,
+ '--timeout': '30',
+ '--version': False,
+ '<host>': '127.0.0.1',
+ '<port>': '80',
+ 'serial': False,
+ 'tcp': True}
+
+### Q0580
+Set the foreground color to cyan
+
+### Q0581
+TAG-DISTANCE-gHEX[-dirty].
+
+Like 'git describe --tags --dirty --always -long'.
+The distance/hash is unconditional.
+
+Exceptions:
+1: no tags. HEX[-dirty]  (note: no 'g' prefix)
+
+### Q0582
+Override to configure default plotting.
+
+### Q0583
+Given a local or remote repository path, a storage config dict, the arguments to the list
+action, and local and remote Borg paths, display the output of listing Borg archives in the
+repository or return JSON output. Or, if an archive name is given, list the files in that
+archive. Or, if list_arguments.find_paths are given, list the files by searching across multiple
+archives.
+
+### Q0584
+Cancel itself and following NOTs as far as possible.
+Returns the simplified expression.
+
+### Q0585
+Default constructor for an increment entry. User must provide the
+repository directory and an entry name. The entry name correspond
+to an error_log.* filename.
+
+### Q0586
+DUID is consisted of 10 hex numbers.
+
+0x00 + mac with last 3 hex + mac with 6 hex
+
+### Q0587
+Convert the error into a string.
+
+Returns:
+    A full error string.
+
+### Q0588
+Walk class hierarchy, yielding most derived classes first.
+
+### Q0589
+The total number of nanoseconds since midnight.
+
+:type: int
+
+### Q0590
+Add a list of the git repository's ignored but present files.
+
+### Q0591
+Executes an application shutdown hook defined by :class:`Shutdown`.
+The hook mangles the given application and injects shutdown hooks variables.
+
+Application shutdown hook is disabled by default.
+User enables this hook by the --hook-shutdown argument in rok cli.
+
+Args:
+    app (krake.data.kubernetes.Application): Application object processed
+        when the hook is called
+    api_endpoint (str): the given API endpoint
+    ssl_context (ssl.SSLContext): SSL context to communicate with the API endpoint
+    config (krake.data.config.HooksConfiguration): Shutdown hook
+        configuration.
+
+### Q0592
+Execute the list of handlers associated to the provided :class:`Hook`
+attribute.
+
+Args:
+    hook (HookType): The hook attribute for which to execute handlers.
+
+### Q0593
+Check if the curent entry is a missing increment.
+
+### Q0594
+Get the keywords needed to look up the version information.
+
+### Q0595
+Get the group location for this source file.
+@details
+To determine if the file should be in a sub group in the project, scan
+the filename to find if it's a base filename or part of a directory.
+If it's a basename, return an empty string.
+If it's in a folder, remove any ``..\`` prefixes and ``.\`` prefixes
+and return the filename with the basename removed.
+
+Returns:
+    The group name string with ``\`` delimiters.
+
+### Q0596
+Get the current date as UTC local date.
+
+:rtype: Date
+
+### Q0597
+Decode a string according to the current alphabet into a UUID.
+
+Raises ValueError when encountering illegal characters or a too-long string.
+
+If string too short, fills leftmost (MSB) bits with 0.
+
+Pass `legacy=True` if your UUID was encoded with a ShortUUID version prior to
+1.0.0.
+
+### Q0598
+Reads the content of the file as sudo and returns the result
+
+    :param filename: the filename
+    :type filename: str
+    :param split: uf true returns a list of lines
+    :type split: bool
+    :param trim: trim trailing whitespace. This is useful to
+                 prevent empty string entries when splitting by '
+'
+    :type trim: bool
+    :return: the content
+    :rtype: str or list
+
+### Q0599
+Get full XML representation of an entity.
+
+This contains the <XML><post>..</post></XML> wrapper.
+
+Accepts either a Base entity or a Diaspora entity.
+
+Author `private_key` must be given so that certain entities can be signed.
+
+### Q0600
+Parse a string to produce a :class:`.Date`.
+
+Accepted formats:
+    'Y-M-D'
+
+:param s: the string to be parsed.
+:type s: str
+
+:rtype: Date
+
+:raises ValueError: if the string could not be parsed.
+
+### Q0601
+Resolves variables like or ${FOO} from given configuration with values from process environment
+Supported formats:
+ - ${FOO} will return FOO env variable
+ - ${FOO-bar} or ${FOO:-bar} will return FOO env variable if it exists, else "bar"
+
+If any variable is missing in environment and no default value is provided, an Error is raised.
+
+### Q0602
+Search git organizations and print a list of available plugins
+
+### Q0603
+Set the filename suffix
+Args:
+    self: The 'this' reference.
+    value: New short code
+
+### Q0604
+Called when everything is done
+
+### Q0605
+The second of the :class:`.DateTime`'s time.
+
+See :attr:`.Time.second`.
+
+### Q0606
+Path to OCFL object with given identifier relative to the OCFL storage root.
+
+### Q0607
+Create planb-swiftsync.add, planb-swiftsync.del and
+planb-swiftsync.utime based on planb-swiftsync.new and
+planb-swiftsync.cur.
+
+planb-swiftsync.del:   Files that can be removed immediately.
+planb-swiftsync.add:   Files that can be added immediately.
+planb-swiftsync.utime: Files that have the same name and filesize, but
+                       different timestamp.
+
+### Q0608
+*out_style* (:class:`str`) is the parameter style that the SQL query
+will be converted to.
+
+### Q0609
+Open a new Bolt connection to a given server address.
+
+:param address:
+:param auth:
+:param timeout: the connection timeout in seconds
+:param routing_context: dict containing routing context
+:param pool_config:
+
+:return: connected Bolt instance
+
+:raise BoltHandshakeError:
+    raised if the Bolt Protocol can not negotiate a protocol version.
+:raise ServiceUnavailable: raised if there was a connection issue.
+
+### Q0610
+Add error or warning to self.codes.
+
+### Q0611
+Get value from a dictionary *d* recursively.
+
+*keys* can be a list of simple keys (strings),
+a dot-separated string
+or a dictionary with at most one key at each level.
+A string is split by dots and used as a list.
+A list of keys is searched in the dictionary recursively
+(it represents nested dictionaries).
+If any of them is not found, *default* is returned
+if "default" is given,
+otherwise :exc:`.LenaKeyError` is raised.
+
+If *keys* is empty, *d* is returned.
+
+Examples:
+
+>>> context = {"output": {"latex": {"name": "x"}}}
+>>> get_recursively(context, ["output", "latex", "name"], default="y")
+'x'
+>>> get_recursively(context, "output.latex.name")
+'x'
+
+.. note::
+    Python's dict.get in case of a missing value
+    returns ``None`` and never raises an error.
+    We implement it differently,
+    because it allows more flexibility.
+
+If *d* is not a dictionary or if *keys* is not a string, a dict
+or a list, :exc:`.LenaTypeError` is raised.
+If *keys* is a dictionary with more than one key at some level,
+:exc:`.LenaValueError` is raised.
+
+### Q0612
+Creates and returns an instance of a generic keystone client.
+
+:param context: The request context
+:param version: version of Keystone to request
+:return: keystoneclient.client.Client object
+
+### Q0613
+checks if the python version is supported
+:return: True if it is supported
+
+### Q0614
+executes mongod with the given arguments
+:param args:
+:return:
+
+### Q0615
+Build POST data for sending out to the homeserver.
+
+:param entity: The outbound ready entity for this protocol.
+:returns: list of payloads
+
+### Q0616
+Parse the time portion of an ISO string.
+
+:param timestr:
+    The time portion of an ISO string, without a separator
+
+:return:
+    Returns a :class:`datetime.time` object
+
+### Q0617
+Add a project to the list of projects found in this solution.
+@details
+Given a new Project class instance, append it to the list of
+projects that this solution is managing.
+
+Args:
+    self: The 'this' reference.
+    project: Reference to an instance of a Project.
+    project_type: Type of project to create.
+
+### Q0618
+From a string 'line', create a list of strings which adds return
+characters in order to attempt to ensure each line is less than
+or equal to ncols characters long. This function also respects
+explicit carriage returns, ensuring they force a new line 
+independent of the line length. This function uses the
+'length_without_colors()' function above, to ensure VT100 formatting
+sequences aren't included in the count.
+
+### Q0619
+The :class:`.Date` that corresponds to the proleptic Gregorian ordinal.
+
+`0001-01-01` has ordinal 1 and `9999-12-31` has ordinal 3,652,059.
+Values outside of this range trigger a :exc:`ValueError`.
+The corresponding instance method for the reverse date-to-ordinal
+transformation is :meth:`.to_ordinal`.
+The ordinal 0 has a special semantic and will return :attr:`ZeroDate`.
+
+:rtype: Date
+
+:raises ValueError: if the ordinal is outside the range [0, 3652059]
+    (both values included).
+
+### Q0620
+Declare additional interfaces implemented for instances of a class
+
+The arguments after the class are one or more interfaces or
+interface specifications (`~zope.interface.interfaces.IDeclaration` objects).
+
+The interfaces given (including the interfaces in the specifications)
+are added to any interfaces previously declared. An effort is made to
+keep a consistent C3 resolution order, but this cannot be guaranteed.
+
+.. versionchanged:: 5.0.0
+   Each individual interface in *interfaces* may be added to either the
+   beginning or end of the list of interfaces declared for *cls*,
+   based on inheritance, in order to try to maintain a consistent
+   resolution order. Previously, all interfaces were added to the end.
+.. versionchanged:: 5.1.0
+   If *cls* is already declared to implement an interface (or derived interface)
+   in *interfaces* through inheritance, the interface is ignored. Previously, it
+   would redundantly be made direct base of *cls*, which often produced inconsistent
+   interface resolution orders. Now, the order will be consistent, but may change.
+   Also, if the ``__bases__`` of the *cls* are later changed, the *cls* will no
+   longer be considered to implement such an interface (changing the ``__bases__`` of *cls*
+   has never been supported).
+
+### Q0621
+Creates configuration from file or from defaults.
+
+:param core_settings: the instance of the CoreSettings class with the
+desired settings. If None is provided then the default settings
+will be used.
+
+### Q0622
+returns all lines that do not contain what
+:param lines:
+:param what:
+:return:
+
+### Q0623
+Generate a legacy webfinger XRD document.
+
+Template specific key-value pairs need to be passed as ``kwargs``, see classes.
+
+:arg template: Ready template to fill with args, for example "diaspora" (optional)
+:returns: Rendered XRD document (str)
+
+### Q0624
+Instantiate a new glanceclient.Client object.
+
+### Q0625
+Get the bugs comments
+
+### Q0626
+The tzinfo of the :class:`.DateTime`'s time.
+
+See :attr:`.Time.tzinfo`.
+
+### Q0627
+Given a local or remote repository path, an archive name, a storage config dict, a local Borg
+path, and a remote Borg path, simply return the archive name. But if the archive name is
+"latest", then instead introspect the repository for the latest archive and return its name.
+
+Raise ValueError if "latest" is given but there are no archives in the repository.
+
+### Q0628
+Parse a I[.F] seconds value into (seconds, microseconds).
+
+### Q0629
+Import data described in a `rows.Source` into a `rows.Table`
+
+### Q0630
+Tests that it not possible to add a plugin with a name that already
+exists
+
+:param plugin_manager_fixture: Fixture object which yields
+InfraredPluginManger object
+
+### Q0631
+Return Iterable over shuffled api servers.
+
+Shuffle a list of glance_api_servers and return an iterator
+that will cycle through the list, looping around to the beginning
+if necessary. If CONF.glance_api_servers is None then they will
+be retrieved from the catalog.
+
+### Q0632
+Yield histogram with context.
+
+### Q0633
+Return the current pids as string.
+:param cls: Our class.
+:return: A String
+
+### Q0634
+`==` comparison with :class:`.DateTime` or :class:`datetime.datetime`.
+
+### Q0635
+seq ::= ( atom [ '...' ] )* ;
+
+### Q0636
+Get the change to do to autofix the bugs
+
+### Q0637
+Returns a new SpectroFigure, a figure extended with features useful for
+analysis of spectrograms.
+
+Compare pyplot.figure.
+
+### Q0638
+Returns a list of dicts with image member data.
+
+### Q0639
+Load schema from file in any of the supported formats
+
+The table must have at least the fields `field_name` and `field_type`.
+`context` is a `dict` with field_type as key pointing to field class, like:
+    {"text": rows.fields.TextField, "value": MyCustomField}
+
+### Q0640
+Yield graph with context.
+
+If *sort* was initialized ``True``, graph points will be sorted.
+
+### Q0641
+Check logical path and accumulate paths/directories for E101 check.
+
+Returns True if valid, else False. Only adds good paths to the
+accumulated paths/directories. We don't yet know the set of valid
+version directories so the check here is just for 'v' + digits.
+
+### Q0642
+Add a project to build an application.
+
+See Also:
+    add_project
+
+### Q0643
+The year_week_day of the :class:`.DateTime`'s date.
+
+See :attr:`.Date.year_week_day`.
+
+### Q0644
+The fields to get for the columns in email report
+
+### Q0645
+Boolean flag to indicate if the connection version supports multiple
+databases.
+
+### Q0646
+Return the file extension used by this plugin
+
+### Q0647
+Check if the increment entry is empty.
+
+### Q0648
+Rescale intensities to [vmin, vmax]. Note that vmin ≠ vmax and
+spectrogram.min() ≠ spectrogram.max().
+
+Parameters
+----------
+vmin : float or int
+    New minimum value in the resulting spectrogram.
+vmax : float or int
+    New maximum value in the resulting spectrogram.
+dtype : `numpy.dtype`
+    Data-type of the resulting spectrogram.
+
+### Q0649
+Return the next base that fits the constraints, or ``None`` if there isn't one.
+
+### Q0650
+Return a tuple of symbols building a new Symbol from each argument.
+
+### Q0651
+Write the testcase to the filesystem.
+
+Args:
+    path: Output path (default: self.filename)
+
+### Q0652
+Set up 'callback' to be passed the containing class upon creation
+
+This function is designed to be called by an "advising" function executed
+in a class suite.  The "advising" function supplies a callback that it
+wishes to have executed when the containing class is created.  The
+callback will be given one argument: the newly created containing class.
+The return value of the callback will be used in place of the class, so
+the callback should return the input if it does not wish to replace the
+class.
+
+The optional 'depth' argument to this function determines the number of
+frames between this function and the targeted class suite.  'depth'
+defaults to 2, since this skips this function's frame and one calling
+function frame.  If you use this function from a function called directly
+in the class suite, the default will be correct, otherwise you will need
+to determine the correct depth yourself.
+
+This function works by installing a special class factory function in
+place of the '__metaclass__' of the containing class.  Therefore, only
+callbacks *after* the last '__metaclass__' assignment in the containing
+class will be executed.  Be sure that classes using "advising" functions
+declare any '__metaclass__' *first*, to ensure all callbacks are run.
+
+### Q0653
+Generate a host-meta XRD document.
+
+Template specific key-value pairs need to be passed as ``kwargs``, see classes.
+
+:arg template: Ready template to fill with args, for example "diaspora" (optional)
+:returns: Rendered XRD document (str)
+
+### Q0654
+Gets the execution logger manager.
+
+### Q0655
+Read inventory digest from sidecar file.
+
+Raise exception if there is an error, else return digest.
+
+### Q0656
+Integer division by an :class:`int`.
+
+The operation is performed element-wise on
+``(months, days, nanaoseconds)`` where
+
+* years go into months,
+* weeks go into days,
+* seconds and all sub-second units go into nanoseconds.
+
+Each element will be rounded towards -inf.
+
+:rtype: Duration
+
+### Q0657
+Restore the current directory entry into a fileobj containing the
+file content of the directory compressed into an archive.
+
+`kind` must be one of the supported archive type or none to use `zip` for folder and `raw` for file.
+
+Return a filename and a fileobj.
+
+### Q0658
+Return an iterator of all included and extended interfaces
+
+### Q0659
+Declare interfaces declared directly for an object
+
+The arguments after the object are one or more interfaces or interface
+specifications (`~zope.interface.interfaces.IDeclaration` objects).
+
+The interfaces given (including the interfaces in the specifications) are
+added to the interfaces previously declared for the object.
+
+### Q0660
+For each ;000 return the corresponding byte.
+
+### END (110 prompts). Now reply with the 110 JSON lines, one per line.

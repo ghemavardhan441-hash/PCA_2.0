@@ -1,0 +1,85 @@
+{"id": "S446", "func": 1, "param": 1, "dep": 1, "ctx": 1, "why": "func: transformation and enrichment join logic unspecified; param: raw_records and config schemas undefined; dep: validation schema, date parser, external service, and DB session manager undescribed; ctx: relies on pre-initialized project utilities and DB schema"}
+{"id": "S447", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "S448", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: config loader, standard formatter, and pipeline handler undescribed; ctx: relies on service logging standards, config file, and microservice pipeline"}
+{"id": "S449", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: normalization/sanitization rules and cache-read behavior unspecified; dep: api_client and cache_manager interfaces undescribed; ctx: relies on repo utilities, profile schema, and error-handling conventions"}
+{"id": "S450", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "S451", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "S452", "func": 1, "param": 1, "dep": 1, "ctx": 0, "why": "func: supported auth flows and token handling unspecified; param: credentials structure and token_storage interface undefined; dep: required external auth libraries and token_storage API unspecified"}
+{"id": "S453", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: ORM models, serializer, and DB query interface undescribed; ctx: relies on project ORM schema, serializer, and validation conventions"}
+{"id": "S454", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: log parser, standard formatter, validate_log_entry, and ProcessedLogEntry undescribed; ctx: relies on project log format and internal log-processing classes"}
+{"id": "S455", "func": 1, "param": 1, "dep": 1, "ctx": 0, "why": "func: transformations and output format undefined; param: input_source type and config schema unspecified; dep: external ingestion and transformation libraries unnamed"}
+{"id": "S456", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: web framework Request, token validator, and UnauthorizedError undescribed; ctx: relies on project auth header, request context attribute, and error class"}
+{"id": "S457", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: preprocessing pipeline, model factory, callbacks pipeline, and config loader undescribed; ctx: relies on config.yaml, training conventions, logging format, and checkpoint path"}
+{"id": "S458", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "S459", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: app_config structure and framework abort utility undescribed; ctx: relies on project session loader, app_config, and web framework conventions"}
+{"id": "S460", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: cache client/backend to store entries in is unnamed; ctx: relies on an unspecified existing cache in the codebase"}
+{"id": "S461", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: file_utils.compress_files, LOG_FILE_PATTERN, and core.logger undescribed; ctx: relies on repo utilities, naming convention in shared config, and logging setup"}
+{"id": "S462", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: cache client in cache.settings and error classes in errors.py undescribed; ctx: relies on project caching layer, settings, and error-handling conventions"}
+{"id": "S463", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: parser_utils and ConfigError interfaces undescribed; ctx: relies on legacy .conf format, config directory, mandatory fields, and error standards"}
+{"id": "S464", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "S465", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: handler compatibility criteria and pipeline optimization rules unspecified; dep: Structure, Registry, Config, and Handler interfaces undescribed; ctx: relies on project-specific pipeline classes and logic"}
+{"id": "S466", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "S467", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "S468", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "S469", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "S470", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: centralized logging config loader, global override flags, and LoggerInitializationError undescribed; ctx: relies on config/logging.yaml AppLoggerConfig schema and project logging setup"}
+{"id": "S471", "func": 1, "param": 1, "dep": 1, "ctx": 1, "why": "func: model type, training setup, and evaluation metrics unspecified; param: config keys and hyperparameter schema undefined; dep: preprocessing pipeline, training utilities, and ModelResult undescribed; ctx: relies on project ML pipeline and result classes"}
+{"id": "S472", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: Structure, Registry, and Handler interfaces undescribed; ctx: relies on project pipeline classes and component registration conventions"}
+{"id": "S473", "func": 1, "param": 1, "dep": 0, "ctx": 0, "why": "func: unclear whether max_entries stops file scanning or only caps returned messages; param: max_entries is described inconsistently as entries to process vs messages to return"}
+{"id": "S474", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "S475", "func": 1, "param": 0, "dep": 0, "ctx": 0, "why": "func: POST endpoint path, confirmation message format, status code, and persistence behavior unspecified"}
+{"id": "S476", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: DB client, cache layer, key generator, and CacheEntry class undescribed; ctx: relies on project DB, cache system, and CacheEntry structure"}
+{"id": "S477", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "S478", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "S479", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: standard config validator, ConfigError, and Logger/combined rotating handler undescribed; ctx: relies on project config file format, validator, and logger conventions"}
+{"id": "S480", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "S481", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: utils.parsers tokenizer, config.get_log_filters, and project logger undescribed; ctx: relies on internal parsing rules, log schema, and docs/error_handling.md"}
+{"id": "S482", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: async DB client, transaction context manager, db_errors, and config_loader undescribed; ctx: relies on project DB client, row-mapping config, and error patterns"}
+{"id": "S483", "func": 1, "param": 1, "dep": 1, "ctx": 0, "why": "func: processing/aggregation logic and output dict schema undefined; param: supported file formats and options dict schema unspecified; dep: external decoding and data-cleaning utilities unnamed"}
+{"id": "S484", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: Aggregator and Report class interfaces and logger undescribed; ctx: relies on project Aggregator, Report, and parsed log structures"}
+{"id": "S485", "func": 1, "param": 0, "dep": 0, "ctx": 0, "why": "func: averaging strategy (binary, macro, micro, or weighted) for precision, recall, and F1 unspecified"}
+{"id": "S486", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "S487", "func": 1, "param": 1, "dep": 1, "ctx": 1, "why": "func: how to resolve identifier types and structure returned user details unspecified; param: session type and user_identifier format ambiguous; dep: HTTP client library and session interface unnamed; ctx: endpoint URL and external config not provided"}
+{"id": "S488", "func": 1, "param": 1, "dep": 0, "ctx": 0, "why": "func: test execution logic, summary format, and retry counting unspecified; param: test_suite format and meaning of retries unclear"}
+{"id": "S489", "func": 1, "param": 1, "dep": 1, "ctx": 1, "why": "func: anomaly detection criteria and Report summary contents unspecified; param: filters dictionary keys and value formats undefined; dep: Report class, parser, and filtering utilities undescribed; ctx: relies on project utilities, Report schema, and anomaly rules"}
+{"id": "S490", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "S491", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "S492", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: utils.parsers and storage_manager interfaces undescribed; ctx: relies on project conventions, error format, and docs/STORAGE_SCHEMA.md"}
+{"id": "S493", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: validation mechanism, transform/aggregation registries, Summary, and DataValidationError undescribed; ctx: relies on project pipeline step identifiers and internal classes"}
+{"id": "S494", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: get_db_session and DB models/query layer undescribed; ctx: relies on project reporting schema, DB schema, error format, and analytics pipeline"}
+{"id": "S495", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: load_logging_config and global config accessor undescribed; ctx: relies on project_prefix, centralized logging config, and env var override rules"}
+{"id": "S496", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "S497", "func": 1, "param": 1, "dep": 0, "ctx": 0, "why": "func: test execution behavior and summary dict structure unspecified; param: format of test cases in tests list undefined"}
+{"id": "S498", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: invalid-entry filter criteria and metadata enrichment join logic unspecified; dep: cache_manager and utils/normalization_helpers.py interfaces undescribed; ctx: relies on project utilities, data schema, and normalization standards"}
+{"id": "S499", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: auth_utils and session management helpers undescribed; ctx: relies on codebase auth helpers, config values, and response/error format"}
+{"id": "S500", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: get_api_client, StandardResponse, retry_backoff, and logger undescribed; ctx: relies on repo utilities, StandardResponse schema, and internal activity feed format"}
+{"id": "S501", "func": 1, "param": 0, "dep": 1, "ctx": 0, "why": "func: neural network architecture, train/val split, training hyperparameters, and model save format unspecified; dep: ML framework (e.g., PyTorch vs TensorFlow) not specified"}
+{"id": "S502", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "S503", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: config system, data ingestion module, training loop, logger, and models/custom_model.py undescribed; ctx: relies on proprietary pipeline, dataset format, and model architecture"}
+{"id": "S504", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: DB session manager, log_error, auth_utils, and async query pipeline undescribed; ctx: relies on activity_log_schema, global session filters, permissions model, and error format"}
+{"id": "S505", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "S506", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "S507", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "S508", "func": 1, "param": 1, "dep": 1, "ctx": 0, "why": "func: sort direction, filter combination, and return record format unspecified; param: table, filters, and sort_by input formats undefined; dep: database client or ORM library not specified"}
+{"id": "S509", "func": 1, "param": 1, "dep": 0, "ctx": 0, "why": "func: supported serialization formats and object conversion rules unspecified; param: valid values for format and meaning of indent undefined"}
+{"id": "S510", "func": 1, "param": 1, "dep": 0, "ctx": 0, "why": "func: transformation logic per mode and output format unspecified; param: records format, valid mode values, and config schema undefined"}
+{"id": "S511", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "S512", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: required permission level, submission handling action, and JSON response format unspecified; dep: validate_form, log_action, and USER_ROLES undescribed; ctx: relies on project-wide utilities, roles, and response conventions"}
+{"id": "S513", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: http_client, auth config loader, and AuthError undescribed; ctx: relies on introspection endpoint config, token payload schema, and errors.py format"}
+{"id": "S514", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: query builder, DB connection, paginator utility, ActivityRecord, and logger undescribed; ctx: relies on project DB schema, query builder, paginator, and ActivityRecord class"}
+{"id": "S515", "func": 1, "param": 1, "dep": 1, "ctx": 0, "why": "func: credential validation logic and retry/attempt tracking unspecified; param: credentials format and max_attempts type undefined; dep: authentication backend or user store unspecified"}
+{"id": "S516", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: token service client, user ID validator, config loader, and TokenRefreshError undescribed; ctx: relies on team auth flow, endpoint config, and auth cluster rate limiting"}
+{"id": "S517", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: internal serializer mappings/helpers and UserProfile interface undescribed; ctx: relies on repo serializer mappings and domain model implementations"}
+{"id": "S518", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: database driver, ORM, or connection object not specified; ctx: relies on project database connection setup and activity_logs table schema"}
+{"id": "S519", "func": 1, "param": 1, "dep": 1, "ctx": 0, "why": "func: authentication logic and attempt-limit enforcement unspecified; param: credentials structure undefined; dep: user store or auth backend unspecified"}
+{"id": "S520", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "S521", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: load_dataset, CustomModel, compute_metrics, and pre-defined optimizer/loss undescribed; ctx: relies on project training utilities, model class, and config schema"}
+{"id": "S522", "func": 0, "param": 1, "dep": 0, "ctx": 0, "why": "param: types and acceptable values for level and output unspecified"}
+{"id": "S523", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "S524", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "S525", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: profile schema validator, external API client, token manager, system logger, and SyncResult undescribed; ctx: relies on project utilities, retry policy, and SyncResult class"}
+{"id": "S526", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "S527", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: database table name and exact column schema not provided"}
+{"id": "S528", "func": 1, "param": 1, "dep": 1, "ctx": 1, "why": "func: which mock services to prepare and returned context object structure unspecified; param: config_data schema undefined; dep: external reset utility, initializer, and mock helpers undescribed; ctx: relies on project test environment, mocks, and helpers"}
+{"id": "S529", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "S530", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: predefined serialization schema and metadata extractor undescribed; ctx: relies on project serialization schema, metadata extractor, and API response conventions"}

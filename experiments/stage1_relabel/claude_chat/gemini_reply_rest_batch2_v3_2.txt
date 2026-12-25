@@ -1,0 +1,50 @@
+{"id": "R052", "func": 1, "param": 1, "dep": 0, "ctx": 1, "why": "func: graph properties to copy and error-name mapping rules are incomplete; param: structure and API of context are unspecified; ctx: relies on project graph and context structures"}
+{"id": "R053", "func": 1, "param": 1, "dep": 0, "ctx": 0, "why": "func: output format and truncation rules are unspecified; param: meaning of max_path_level and which frames max_level keeps are unclear"}
+{"id": "R054", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: return structure and ordering are unspecified; dep: interface inspection API is not named or described; ctx: depends on the project's interface definitions"}
+{"id": "R055", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: NodeInfo schema version(s) and default document_path are unspecified; ctx: depends on the project's NodeInfo routes and supported versions"}
+{"id": "R056", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: exception type and exact active-transaction check are unspecified; ctx: requires knowing Django's transaction.atomic() implementation"}
+{"id": "R057", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: dict key/value direction and which options deprecate others are unspecified; ctx: depends on the repository's options system"}
+{"id": "R058", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: transaction utility and DB routing call are not named; ctx: requires knowing Django admin's changelist_view implementation"}
+{"id": "R059", "func": 1, "param": 0, "dep": 0, "ctx": 0, "why": "func: recursion, full vs base names, hidden files, and return container/order are unspecified"}
+{"id": "R060", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: requires knowing how Django's BaseCommand defines CLI options and handles skip_checks"}
+{"id": "R061", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "R062", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "R063", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: requires knowing where auth.E002 is defined and how Django system check hints are constructed"}
+{"id": "R064", "func": 1, "param": 1, "dep": 0, "ctx": 0, "why": "func: behavior when overwrite is False and error return codes are unspecified; param: text_buffer conflicts between binary buffer and str with encoding"}
+{"id": "R065", "func": 1, "param": 0, "dep": 0, "ctx": 0, "why": "func: cache storage scope, key strategy, and size/eviction policy are unspecified"}
+{"id": "R066", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: exact SQL comment wording is left open; ctx: requires knowing Django's migration SQL generation code"}
+{"id": "R067", "func": 1, "param": 1, "dep": 0, "ctx": 1, "why": "func: validation rules and return/error behavior are unspecified; param: inventory input format/type is unspecified; ctx: depends on project inventory schema and self.spec_version"}
+{"id": "R068", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: requires modifying Django's existing get_child_arguments implementation"}
+{"id": "R069", "func": 1, "param": 0, "dep": 0, "ctx": 0, "why": "func: exact git subcommand/flags, sorting order, and comma formatting are unspecified"}
+{"id": "R070", "func": 1, "param": 0, "dep": 0, "ctx": 0, "why": "func: exact Windows/POSIX quoting and escaping rules and reserved platform handling are unspecified"}
+{"id": "R071", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: UniqueConstraint attributes/interface are not described; ctx: requires knowing Django ChangeList's _get_deterministic_ordering implementation"}
+{"id": "R072", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: how the target timezone is supplied and how fold state is applied are unspecified; ctx: relies on the enclosing timezone class's attributes and conventions"}
+{"id": "R073", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: requires knowing how Django's BaseConstraint, Index, and abstract model inheritance resolve names"}
+{"id": "R074", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: log message format, level, and whether savepoints are included are unspecified; ctx: requires knowing Django's DB backend transaction and logging code"}
+{"id": "R075", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: target dehydrated representation of timedelta is unspecified; ctx: depends on the project's dehydration format"}
+{"id": "R076", "func": 1, "param": 1, "dep": 1, "ctx": 1, "why": "func: list-element matching and initialization logic are unspecified; param: structure of observer_schema list is unspecified; dep: update_last_applied_manifest_dict_from_resp interface is not described; ctx: depends on project schema and helper function"}
+{"id": "R077", "func": 1, "param": 0, "dep": 0, "ctx": 0, "why": "func: prompt contradicts itself on keeping only ignored files vs filtering them out"}
+{"id": "R078", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: exact log format and whether alias is in message text or extra dict are unspecified; ctx: requires knowing Django's django.db.backends logging code"}
+{"id": "R079", "func": 1, "param": 0, "dep": 0, "ctx": 0, "why": "func: cache storage, key handling, and eviction/size policy are unspecified"}
+{"id": "R080", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "R081", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: requires knowing Django's _init_worker, ParallelTestSuite, and test DB naming"}
+{"id": "R082", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: title asks to deprecate while description shows immediate keyword-only break; dep: Django deprecation warning class is not named; ctx: requires knowing Django's Signer hierarchy and deprecation conventions"}
+{"id": "R083", "func": 1, "param": 1, "dep": 1, "ctx": 1, "why": "func: dehydrated output format is unspecified; param: custom Time type structure is unclear; dep: Time class interface is not described; ctx: depends on the project's Time class and dehydration format"}
+{"id": "R084", "func": 1, "param": 1, "dep": 0, "ctx": 1, "why": "func: return structure and extracted fields are unspecified; param: input format (raw document string vs response vs URL) is unspecified; ctx: depends on the project's webfinger data model"}
+{"id": "R085", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: requires knowing Django's TemplateView and ContextMixin implementation"}
+{"id": "R086", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: _use_c_impl is referenced without describing its behavior or interface; ctx: depends on the project's _use_c_impl definition and PURE_PYTHON rules"}
+{"id": "R087", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: make_bins() interface is not described; ctx: depends on the histogram class's attributes and initialization state"}
+{"id": "R088", "func": 1, "param": 0, "dep": 0, "ctx": 0, "why": "func: which quote characters to remove and whether to strip outer quotes or all quotes is unspecified"}
+{"id": "R089", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: classification rule for asset vs rendition and packages dict structure are unspecified; ctx: depends on the project's package layout and domain rules"}
+{"id": "R090", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: requires knowing all built-in Django validators and how they raise ValidationError"}
+{"id": "R091", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: requires knowing Django's existing django.utils.text.slugify implementation"}
+{"id": "R092", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "R093", "func": 1, "param": 1, "dep": 0, "ctx": 0, "why": "func: which time units are supported and how months/years convert to timedelta are unspecified; param: exact accepted frequency string grammar is unspecified"}
+{"id": "R094", "func": 1, "param": 1, "dep": 1, "ctx": 1, "why": "func: list-element matching and initialization logic are unspecified; param: structure of observer_schema list is unspecified; dep: update_last_applied_manifest_dict_from_resp interface is not described; ctx: depends on project schema and helper function"}
+{"id": "R095", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: requires knowing Django's dbshell command and backend DatabaseClient implementations"}
+{"id": "R096", "func": 1, "param": 1, "dep": 0, "ctx": 0, "why": "func: unclear whether to replace substrings in input text or convert a default literal; param: input parameter and what defaults to 'w:st=\"' are unclear"}
+{"id": "R097", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: returned configuration dict keys/structure and default values are unspecified; ctx: depends on the repository's configuration schema"}
+{"id": "R098", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: issue leaves open whether to use OPTIONS['service'] without NAME or a new SERVICE setting; ctx: requires knowing Django's postgresql backend connection settings"}
+{"id": "R099", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: mixin name, API, and message formatting behavior are unspecified; dep: Django messages/SuccessMessageMixin utilities are not named; ctx: requires knowing Django's DeleteView and SuccessMessageMixin conventions"}
+{"id": "R100", "func": 0, "param": 1, "dep": 1, "ctx": 1, "why": "param: exact structure of handlers and bookmark values is unspecified; dep: Response class and output queue interfaces are not described; ctx: depends on the project's Bolt protocol and connection implementation"}
+{"id": "R101", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: borgmatic's argument parser modules/functions are not named or described; ctx: requires knowing borgmatic's CLI parser structure"}

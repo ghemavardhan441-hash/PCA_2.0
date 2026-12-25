@@ -1,0 +1,89 @@
+{"id": "S179", "func": 0, "param": 1, "dep": 1, "ctx": 1, "why": "param: structure of pipeline_config not given; dep: get_extractor/get_transformer interfaces not described; ctx: pipeline naming, logging and error conventions"}
+{"id": "S180", "func": 1, "param": 1, "dep": 0, "ctx": 0, "why": "func: which model to train is open; param: dataset format and learning_rate range unspecified"}
+{"id": "S181", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: Registry/Handler interfaces not described; ctx: project Config, Structure and handler semantics"}
+{"id": "S182", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "S183", "func": 0, "param": 1, "dep": 1, "ctx": 1, "why": "param: format of fields/expand/filter values unclear; dep: internal validation and fetch methods unnamed; ctx: session state, permissions and response format"}
+{"id": "S184", "func": 0, "param": 1, "dep": 1, "ctx": 1, "why": "param: formats of date_range and filter_criteria unknown; dep: transform_and_filter and analytics_utils not described; ctx: aggregation conventions and config schema"}
+{"id": "S185", "func": 0, "param": 1, "dep": 1, "ctx": 1, "why": "param: destination kind and level format undefined; dep: logging utility not named; ctx: expected project logging backend"}
+{"id": "S186", "func": 0, "param": 1, "dep": 1, "ctx": 1, "why": "param: pipeline_config structure undefined; dep: schema validator and data sink unnamed; ctx: project StorageResult and pipeline code"}
+{"id": "S187", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: binary encoding of fields not defined; dep: compression utility and header builder not described; ctx: project wire format and error class"}
+{"id": "S188", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: validation utilities and DB connector unnamed; ctx: field_mapping config and warehouse schema"}
+{"id": "S189", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "S190", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "S191", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: Registry/Handler/Node interfaces not described; ctx: project deployment classes and logging"}
+{"id": "S192", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: standard logger and best-loss tracking not named; ctx: where the previous best loss is stored, project logging"}
+{"id": "S193", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: Registry/Node/Handler interfaces not described; ctx: project fixture structures"}
+{"id": "S194", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: central test runner and logger unnamed; ctx: settings, report schema and CI conventions"}
+{"id": "S195", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "S196", "func": 0, "param": 1, "dep": 1, "ctx": 1, "why": "param: format of expiration undefined; dep: cache backend not named; ctx: project cache store"}
+{"id": "S197", "func": 1, "param": 0, "dep": 0, "ctx": 0, "why": "func: averaging method for precision/recall/F1 not specified"}
+{"id": "S198", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "S199", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "S200", "func": 1, "param": 1, "dep": 1, "ctx": 1, "why": "func: what each mode does and returns is open; param: mode values and config structure undefined; dep: external compression/encryption/parsing libraries unnamed; ctx: external setup and config"}
+{"id": "S201", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "S202", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: internal filter and compression utilities unnamed; ctx: existing archive structure in the repo"}
+{"id": "S203", "func": 1, "param": 0, "dep": 0, "ctx": 0, "why": "func: returns None yet must return the cached response"}
+{"id": "S204", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: validator, plugin factory and registry methods not described; ctx: project plugin system and error classes"}
+{"id": "S205", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: utils.enrichment and errors.py interfaces not described; ctx: canonical pipeline, output schema, error format"}
+{"id": "S206", "func": 1, "param": 1, "dep": 0, "ctx": 0, "why": "func: exact level match or minimum severity, how to parse entries; param: types of log_file, error_level and date_limit undefined"}
+{"id": "S207", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: centralized caching layer not described; ctx: TTL settings and standard error format"}
+{"id": "S208", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "S209", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: serializer/encoder and validator unnamed; ctx: ConfigData, SerializedOutput, preprocessing defined elsewhere"}
+{"id": "S210", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "S211", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: get_serialization_config interface not described; ctx: serialization protocol, metadata headers, custom_bin format, SerializationError"}
+{"id": "S212", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "S213", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: serializer, date formatter and profile validator unnamed; ctx: project serialization utilities"}
+{"id": "S214", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: token validator and error handler unnamed; ctx: request pipeline and session management"}
+{"id": "S215", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: Handler/Registry interfaces not described; ctx: project state structure and exceptions"}
+{"id": "S216", "func": 0, "param": 1, "dep": 1, "ctx": 1, "why": "param: format of file_content unknown; dep: schema validator and serializer unnamed; ctx: predefined schema"}
+{"id": "S217", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "S218", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: session cache and APIException construction not described; ctx: service endpoint and project cache"}
+{"id": "S219", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: database access unit not named; ctx: database connection and schema"}
+{"id": "S220", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: custom JSON encoder not named; ctx: USER_PROFILE_SCHEMA, indentation config, logging conventions"}
+{"id": "S221", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: set_optimizer/set_loss_fn and architecture not described; ctx: training_utils logging and checkpoint conventions"}
+{"id": "S222", "func": 0, "param": 1, "dep": 1, "ctx": 1, "why": "param: env_config structure undefined; dep: executor component and TestReport not described; ctx: project TestCase interface"}
+{"id": "S223", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "S224", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: validator, factory, logger and rollback handler unnamed; ctx: deployment config format"}
+{"id": "S225", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: data loader, experiment tracker and callbacks not named; ctx: model.yaml schema, metrics schema, logging conventions"}
+{"id": "S226", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: how the global flag combines with include_sensitive is unclear; dep: flatten_address/mask_sensitive_fields/format_date interfaces not described; ctx: User model and serializer schema"}
+{"id": "S227", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: message serializer and queue client unnamed; ctx: project messaging setup"}
+{"id": "S228", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "S229", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: standard logger and settings module not described; ctx: log location, rotation config, centralized error format"}
+{"id": "S230", "func": 1, "param": 1, "dep": 0, "ctx": 0, "why": "func: normalization method unspecified; param: formats of records and fields undefined"}
+{"id": "S231", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "S232", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "S233", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "S234", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: validate_keys and cache_client interfaces not described; ctx: staleness rules, data source, serialization schema"}
+{"id": "S235", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "S236", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "S237", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: _apply_default_scopes and paginate_results interfaces not described; ctx: project query handler and User model"}
+{"id": "S238", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: get_cache_key/serialize_data interfaces not described; ctx: caching layer and data source"}
+{"id": "S239", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "S240", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: validate_structure, XmlSerializer, JsonSerializer interfaces not described; ctx: project serialization library and error class"}
+{"id": "S241", "func": 1, "param": 1, "dep": 1, "ctx": 1, "why": "func: transformations and destination are open; param: data_source and config forms undefined; dep: parsing/validation utilities unnamed; ctx: external pipeline setup"}
+{"id": "S242", "func": 1, "param": 1, "dep": 1, "ctx": 1, "why": "func: what initialization involves is open; param: config and resources types undefined; dep: testing framework unnamed; ctx: context-dependent external setup"}
+{"id": "S243", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "S244", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: Structure/Registry/Node interfaces not described; ctx: project ORM mapping classes and config"}
+{"id": "S245", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: test loader and runner unnamed; ctx: TestReport and runner config keys"}
+{"id": "S246", "func": 1, "param": 1, "dep": 1, "ctx": 1, "why": "func: which formats to support is open; param: options undefined; dep: serialization library unnamed; ctx: which library the project uses"}
+{"id": "S247", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: Registry/Config/Structure interfaces not described; ctx: proprietary file format and ParseError"}
+{"id": "S248", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "S249", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: compression utility and CLI logger unnamed; ctx: configured backup tooling and BackupError"}
+{"id": "S250", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "S251", "func": 1, "param": 1, "dep": 1, "ctx": 1, "why": "func: which metrics and summary contents are open; param: model_config keys and dataset format undefined; dep: loading/preprocessing utilities and logger unnamed; ctx: standard preprocessing pipeline"}
+{"id": "S252", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: _serialize helper interface not described; ctx: User class custom properties and serializers module"}
+{"id": "S253", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: Registry interface not described; ctx: project webhook registry"}
+{"id": "S254", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "S255", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "S256", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "S257", "func": 1, "param": 1, "dep": 1, "ctx": 1, "why": "func: what the summary report contains is open; param: input_data and config formats undefined; dep: parse_args/format_report interfaces not described; ctx: project CLI utilities"}
+{"id": "S258", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "S259", "func": 0, "param": 1, "dep": 1, "ctx": 1, "why": "param: batch and config formats undefined; dep: cleaning/normalizing utilities unnamed; ctx: assumed project helpers"}
+{"id": "S260", "func": 1, "param": 1, "dep": 0, "ctx": 0, "why": "func: which model to train is open; param: dataset format, lr scale and epochs meaning unspecified"}
+{"id": "S261", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: Registry/Node/Handler/Structure interfaces not described; ctx: project request context, User and config rules"}
+{"id": "S262", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "S263", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "S264", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: schema validator, auth middleware and Response not described; ctx: endpoint mapping and service handlers"}
+{"id": "S265", "func": 1, "param": 1, "dep": 0, "ctx": 0, "why": "func: which output formats to support is open; param: fmt values and options undefined"}
+{"id": "S266", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: validator, signature verifier, task queue factory and logging service unnamed; ctx: project configuration and services"}
+{"id": "S267", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}

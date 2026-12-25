@@ -1,0 +1,50 @@
+{"id": "V01", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "V02", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: exact warning trigger conditions and behavior not specified; ctx: makemigrations warning output mechanism and style not stated"}
+{"id": "V03", "func": 1, "param": 0, "dep": 0, "ctx": 0, "why": "func: return type, deduplication, and whether to include the root class are unspecified"}
+{"id": "V04", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: exception type and validation strictness not specified; ctx: expected format of ADMINS/MANAGERS settings not stated"}
+{"id": "V05", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "V06", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "V07", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: validation outcome (return value, exception, or error recording) unspecified; ctx: schema of inventory, fixity block, and manifest not given"}
+{"id": "V08", "func": 1, "param": 0, "dep": 0, "ctx": 0, "why": "func: whether caught exceptions in robust handlers are logged or silently ignored is unspecified"}
+{"id": "V09", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: command options, output messages, and no-op behavior unspecified; dep: existing migration loader, optimizer, and writer APIs not named or described; ctx: Django management command conventions not stated"}
+{"id": "V10", "func": 1, "param": 0, "dep": 0, "ctx": 0, "why": "func: unclear whether to compute PDF, unnormalized Gaussian, or draw random samples, and what input/output shape"}
+{"id": "V11", "func": 1, "param": 1, "dep": 0, "ctx": 0, "why": "func: desired behavior for omitting vs explicitly setting SameSite=None is undecided; param: meaning of samesite=None vs string 'None' is unspecified"}
+{"id": "V12", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "V13", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: IDeclaration and zope.interface declaration classes/APIs are not described; ctx: how objects store directly provided interfaces in zope.interface is not stated"}
+{"id": "V14", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "V15", "func": 1, "param": 0, "dep": 0, "ctx": 0, "why": "func: mechanism is open for discussion (existing passfile option vs temporary .pgpass file and API signature)"}
+{"id": "V16", "func": 0, "param": 0, "dep": 1, "ctx": 0, "why": "dep: Time class constructor and precision interface are not described"}
+{"id": "V17", "func": 0, "param": 1, "dep": 0, "ctx": 0, "why": "param: supported time units, abbreviations, and numeric/string formats for frequency are unspecified"}
+{"id": "V18", "func": 1, "param": 0, "dep": 0, "ctx": 0, "why": "func: LFU eviction tie-breaking policy and decorator usage/cache interface are unspecified"}
+{"id": "V19", "func": 1, "param": 0, "dep": 0, "ctx": 0, "why": "func: behavior when obj is not a string is unspecified"}
+{"id": "V20", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: exact dict keys, values, and grouping/parsing logic are unspecified; ctx: package zip layout and expected dict schema not given"}
+{"id": "V21", "func": 1, "param": 0, "dep": 1, "ctx": 0, "why": "func: return container type and deduplication/nesting behavior unspecified; dep: Declaration, interface, and implements spec classes and interfaces not described"}
+{"id": "V22", "func": 0, "param": 0, "dep": 1, "ctx": 0, "why": "dep: FillRequest and Source sequence types/checks are not described"}
+{"id": "V23", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: scope across migrations, inspectdb, and unsupported database backends is unspecified; ctx: Django backend DDL and migration conventions not stated"}
+{"id": "V24", "func": 1, "param": 1, "dep": 1, "ctx": 0, "why": "func: unclear whether args are implicitly ANDed, ORed, or simplified independently; param: expression representation in args is unspecified; dep: expression classes and operators to inspect/construct are not named"}
+{"id": "V25", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: parser or schema lookup utility to get target types is not named; ctx: project's argument type definitions and casting rules are not given"}
+{"id": "V26", "func": 1, "param": 0, "dep": 0, "ctx": 0, "why": "func: API design and scope for custom collations are explicitly undecided"}
+{"id": "V27", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: target directory, sort order, and filtering logic are unclear; dep: tool or helper to identify ignored files is not named; ctx: project definition of ignored files is not stated"}
+{"id": "V28", "func": 1, "param": 1, "dep": 0, "ctx": 0, "why": "func: failure conditions, exception type, and leading separator handling are unspecified; param: format/type of root and path (filesystem vs URL, str vs Path) is unclear"}
+{"id": "V29", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: what changes to make to the params is completely unspecified; ctx: project's Bugzilla params schema and amendment rules are not given"}
+{"id": "V30", "func": 1, "param": 1, "dep": 0, "ctx": 1, "why": "func: unclear whether to replace key or value, recursively or top-level, and whether in-place; param: format of flow_params and register_number is unclear; ctx: project schema for defined flows is not given"}
+{"id": "V31", "func": 1, "param": 0, "dep": 0, "ctx": 0, "why": "func: CLI flag design, stdout path format, and when progress moves to stderr are left open"}
+{"id": "V32", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: whether validation raises, returns, or only prints is unspecified; dep: registry or spec of deprecated arguments is not named; ctx: project's deprecated arguments list and warning format are not given"}
+{"id": "V33", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "V34", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: exact validation checks, return value, and where differing digests are recorded are unspecified; dep: inventory loader and validator utilities are not named; ctx: inventory schema and version validation rules are not given"}
+{"id": "V35", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: unclear whether to log a message or return a logger, and what level/handlers to configure; ctx: application logging format and configuration conventions are not given"}
+{"id": "V36", "func": 1, "param": 0, "dep": 0, "ctx": 0, "why": "func: tie-breaking policy when multiple keys share the lowest frequency is unspecified"}
+{"id": "V37", "func": 0, "param": 0, "dep": 1, "ctx": 0, "why": "dep: FillRequest and Source sequence types/checks are not described"}
+{"id": "V38", "func": 1, "param": 0, "dep": 0, "ctx": 0, "why": "func: issue leaves open whether to catch ValueError in _reverse_with_prefix or only update documentation"}
+{"id": "V39", "func": 1, "param": 0, "dep": 1, "ctx": 0, "why": "func: exact scope across settings, tags, storages, and absolute URL handling is unspecified; dep: Django utility to retrieve SCRIPT_NAME outside a request is not named"}
+{"id": "V40", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "V41", "func": 1, "param": 1, "dep": 1, "ctx": 1, "why": "func: return value, error handling, and how workspace/plugin are applied are unspecified; param: format of verbose and ansible_args entries is unclear; dep: Workspace and InfraredPlugin interfaces are not described; ctx: Infrared's ansible-playbook configuration and invocation conventions are not given"}
+{"id": "V42", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "V43", "func": 1, "param": 0, "dep": 0, "ctx": 0, "why": "func: which aggregates are supported, parameter name, and default behavior are unspecified"}
+{"id": "V44", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "V45", "func": 0, "param": 1, "dep": 1, "ctx": 0, "why": "param: supported timestr formats and kwargs options are unspecified; dep: _parse() and ParserError interfaces are not described"}
+{"id": "V46", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: unclear whether to return a boolean, list missing args, or raise an exception; dep: parser or spec object defining required arguments is not named; ctx: project's argument definition and validation rules are not given"}
+{"id": "V47", "func": 1, "param": 0, "dep": 0, "ctx": 0, "why": "func: how to report the issue (and how verbose affects it) and symlink resolution (abspath vs realpath) are unspecified"}
+{"id": "V48", "func": 1, "param": 1, "dep": 0, "ctx": 1, "why": "func: in-place vs new dict and shallow vs deep merge behavior unspecified; param: format of items in extra_vars list is unspecified; ctx: project convention for extra-vars syntax and merging is not given"}
+{"id": "V49", "func": 1, "param": 0, "dep": 0, "ctx": 0, "why": "func: target data structure, in-place vs copy, and deterministic seeding/shuffling method are unspecified"}
+{"id": "V50", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}

@@ -1,0 +1,89 @@
+{"id":"S090","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"S091","func":0,"param":0,"dep":1,"ctx":1,"why":"dep — build_filter_expression signature unknown | ctx — User schema and pagination settings missing"}
+{"id":"S092","func":0,"param":0,"dep":1,"ctx":1,"why":"dep — check_field_format interface unspecified | ctx — version-specific schema and global configuration missing"}
+{"id":"S093","func":0,"param":1,"dep":1,"ctx":1,"why":"param — data source representation and configuration schema unclear | dep — extractor, validator and loader interfaces missing | ctx — pipeline mappings and datastore conventions unknown"}
+{"id":"S094","func":1,"param":0,"dep":1,"ctx":1,"why":"func — activity aggregation metrics unspecified | dep — session manager and ActivityReport interfaces missing | ctx — activity database schema unknown"}
+{"id":"S095","func":0,"param":0,"dep":1,"ctx":1,"why":"dep — model, optimizer and evaluator interfaces unspecified | ctx — existing model and validation setup missing"}
+{"id":"S096","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"S097","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"S098","func":0,"param":0,"dep":0,"ctx":1,"why":"ctx — activity API endpoint and request conventions missing"}
+{"id":"S099","func":0,"param":1,"dep":1,"ctx":1,"why":"param — event structure and configuration keys unclear | dep — verification and dispatch helper interfaces missing | ctx — source-specific workflow mappings and status conventions unknown"}
+{"id":"S100","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"S101","func":0,"param":1,"dep":1,"ctx":1,"why":"param — dataset format and configuration schema unspecified | dep — preprocessing, initialization and training interfaces unknown | ctx — project model and training conventions missing"}
+{"id":"S102","func":0,"param":1,"dep":1,"ctx":1,"why":"param — supported data types and format identifiers unclear | dep — serialization and compression modules unspecified | ctx — configured serialization and compression settings missing"}
+{"id":"S103","func":0,"param":1,"dep":1,"ctx":1,"why":"param — dataset structures and model configuration unclear | dep — required framework and training interfaces unspecified | ctx — downstream evaluation compatibility requirements missing"}
+{"id":"S104","func":0,"param":1,"dep":1,"ctx":1,"why":"param — environment configuration schema unspecified | dep — test runner, reporting utility and TestReport interfaces missing | ctx — test definition format and environment setup unknown"}
+{"id":"S105","func":0,"param":0,"dep":1,"ctx":1,"why":"dep — authorization service and AuthResult interfaces missing | ctx — environment settings and identity claim conventions unknown"}
+{"id":"S106","func":0,"param":0,"dep":1,"ctx":1,"why":"dep — serialization and sensitive-data cleanup interfaces unspecified | ctx — User structure and pretty-print settings missing"}
+{"id":"S107","func":0,"param":0,"dep":1,"ctx":1,"why":"dep — cache client and update hook interfaces missing | ctx — cache key mappings, TTL rules and logging conventions unknown"}
+{"id":"S108","func":0,"param":1,"dep":1,"ctx":1,"why":"param — accepted filter keys and value formats unclear | dep — client and authentication interfaces unspecified | ctx — remote service configuration and request conventions missing"}
+{"id":"S109","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"S110","func":1,"param":1,"dep":1,"ctx":1,"why":"func — success or failure result representation unspecified | param — queue identifier, payload and options formats unclear | dep — queue connection and enqueue interfaces missing | ctx — queue-specific messaging conventions unknown"}
+{"id":"S111","func":0,"param":0,"dep":1,"ctx":1,"why":"dep — decompression and error-handling interfaces unspecified | ctx — internal log structure, session boundaries and timestamp settings missing"}
+{"id":"S112","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"S113","func":0,"param":0,"dep":1,"ctx":1,"why":"dep — validation routines and ProfileSerializer interface missing | ctx — custom binary encoding and profile schema unknown"}
+{"id":"S114","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"S115","func":0,"param":0,"dep":1,"ctx":1,"why":"dep — database connection mechanism unspecified | ctx — activity log table and database schema missing"}
+{"id":"S116","func":0,"param":0,"dep":1,"ctx":1,"why":"dep — validator, factory and plugin manager interfaces missing | ctx — plugin manifest schema and registration conventions unknown"}
+{"id":"S117","func":0,"param":0,"dep":1,"ctx":1,"why":"dep — User role relationship and login attributes unspecified | ctx — project ORM model mapping missing"}
+{"id":"S118","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"S119","func":1,"param":1,"dep":0,"ctx":0,"why":"func — summary report contents and structure unspecified | param — test suite representation and timeout units unclear"}
+{"id":"S120","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"S121","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"S122","func":0,"param":0,"dep":1,"ctx":1,"why":"dep — deploy_package and deployment utility interfaces missing | ctx — environment mappings and deployment conventions unknown"}
+{"id":"S123","func":1,"param":1,"dep":1,"ctx":1,"why":"func — peak usage intervals and aggregation rules unspecified | param — parser configuration structure unclear | dep — ReportSummary construction unspecified | ctx — server log format and analytics schema missing"}
+{"id":"S124","func":1,"param":0,"dep":1,"ctx":1,"why":"func — post selection order under the result limit unspecified | dep — API authentication and retrieval interfaces unknown | ctx — service endpoints and response mappings missing"}
+{"id":"S125","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"S126","func":0,"param":1,"dep":1,"ctx":1,"why":"param — input container and configuration schema unclear | dep — transformation and validation helper interfaces missing | ctx — externally defined processing rules unknown"}
+{"id":"S127","func":0,"param":0,"dep":1,"ctx":1,"why":"dep — directory checker, compression utility and ArchiveSummary interfaces missing | ctx — retention policy attributes and archival index conventions unknown"}
+{"id":"S128","func":0,"param":1,"dep":1,"ctx":1,"why":"param — transformation configuration schema unspecified | dep — validator, storage handler and ProcessingReport interfaces missing | ctx — file schemas and custom transformation rules unknown"}
+{"id":"S129","func":1,"param":1,"dep":1,"ctx":1,"why":"func — aggregation operation and window alignment unspecified | param — event fields and timestamp representation unclear | dep — validation, windowing and result interfaces missing | ctx — normalization rules and result schema unknown"}
+{"id":"S130","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"S131","func":0,"param":1,"dep":1,"ctx":1,"why":"param — batch layout and optimizer configuration unclear | dep — model, loss, logger and checkpoint interfaces missing | ctx — existing architecture and validation setup unknown"}
+{"id":"S132","func":0,"param":0,"dep":1,"ctx":1,"why":"dep — credential verifier and Token construction interfaces missing | ctx — authentication backend and session conventions unknown"}
+{"id":"S133","func":0,"param":1,"dep":1,"ctx":1,"why":"param — configuration and environment descriptor formats unspecified | dep — validation and deployment utilities unidentified | ctx — deployment environment requirements missing"}
+{"id":"S134","func":1,"param":1,"dep":1,"ctx":1,"why":"func — requested processing and response contents unspecified | param — request structure varies without a defined format | dep — parsing, response and cache interfaces missing | ctx — API framework and caching conventions unknown"}
+{"id":"S135","func":0,"param":1,"dep":1,"ctx":1,"why":"param — credential keys and value types unspecified | dep — token retrieval and validation interfaces missing | ctx — authentication service requirements unknown"}
+{"id":"S136","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"S137","func":0,"param":0,"dep":1,"ctx":1,"why":"dep — tokenizer and schema validator interfaces missing | ctx — custom configuration grammar and logging conventions unknown"}
+{"id":"S138","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"S139","func":1,"param":0,"dep":1,"ctx":1,"why":"func — retry configuration for failed messages unspecified | dep — Structure, Handler, Registry and Config interfaces missing | ctx — message representation and acknowledgment conventions unknown"}
+{"id":"S140","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"S141","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"S142","func":1,"param":0,"dep":1,"ctx":1,"why":"func — traversal and returned node order unspecified | dep — node traversal, filtering and registry interfaces missing | ctx — project tree structure and type mappings unknown"}
+{"id":"S143","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"S144","func":1,"param":0,"dep":1,"ctx":1,"why":"func — detailed report contents unspecified | dep — validator, serializer and logger interfaces missing | ctx — configuration schema and report conventions unknown"}
+{"id":"S145","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"S146","func":1,"param":0,"dep":1,"ctx":1,"why":"func — merging versus replacing cached node data unresolved | dep — Registry, Node and Config interfaces unspecified | ctx — cache structure and update policies missing"}
+{"id":"S147","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"S148","func":1,"param":1,"dep":1,"ctx":1,"why":"func — retry scope and attempt tracking unspecified | param — credential representation unclear | dep — credential verification and token issuance mechanisms missing | ctx — account storage and authentication policies unknown"}
+{"id":"S149","func":0,"param":1,"dep":1,"ctx":1,"why":"param — filter collection and options formats unclear | dep — parse_filters and format_query interfaces missing | ctx — ORM query conventions and supported filters unknown"}
+{"id":"S150","func":0,"param":0,"dep":1,"ctx":1,"why":"dep — validator, Schema and TransformationResult interfaces missing | ctx — normalization rules and validation metadata conventions unknown"}
+{"id":"S151","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"S152","func":0,"param":0,"dep":1,"ctx":1,"why":"dep — registry and handler registration interfaces unspecified | ctx — configuration structure and plugin lifecycle conventions missing"}
+{"id":"S153","func":0,"param":0,"dep":1,"ctx":1,"why":"dep — preprocessing, model factory and callback interfaces missing | ctx — validation dataset, training settings and weight storage conventions unknown"}
+{"id":"S154","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"S155","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"S156","func":1,"param":1,"dep":0,"ctx":0,"why":"func — model architecture and training objective unspecified | param — dataset structure and optimizer representation unclear"}
+{"id":"S157","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"S158","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"S159","func":0,"param":0,"dep":1,"ctx":1,"why":"dep — messaging client, serializer and validation interfaces missing | ctx — internal message schema and queue conventions unknown"}
+{"id":"S160","func":0,"param":0,"dep":1,"ctx":1,"why":"dep — database session, error handler and pagination interfaces missing | ctx — timezone settings, activity schema and sharding rules unknown"}
+{"id":"S161","func":1,"param":1,"dep":0,"ctx":0,"why":"func — raw response versus decoded payload unspecified | param — authentication token format unclear"}
+{"id":"S162","func":0,"param":0,"dep":1,"ctx":1,"why":"dep — cache TTL argument and fetch_data_from_source interface unspecified | ctx — cache manager conventions and source integration missing"}
+{"id":"S163","func":0,"param":1,"dep":1,"ctx":1,"why":"param — training batch layout and configuration structure unclear | dep — factory, scheduler, validation and logger interfaces missing | ctx — model setup and experiment conventions unknown"}
+{"id":"S164","func":0,"param":0,"dep":1,"ctx":1,"why":"dep — loader, preparer, mock registry and test runner interfaces missing | ctx — environment settings and mock service requirements unknown"}
+{"id":"S165","func":0,"param":0,"dep":1,"ctx":1,"why":"dep — User model and common error utility interfaces missing | ctx — sensitive fields, encryption scheme, serialization format and timezone settings unknown"}
+{"id":"S166","func":0,"param":0,"dep":1,"ctx":1,"why":"dep — HTTP client, retry strategy and UserProfile interfaces missing | ctx — endpoint, authorization conventions and profile schema unknown"}
+{"id":"S167","func":0,"param":0,"dep":1,"ctx":1,"why":"dep — Config, Handler and Registry interfaces unspecified | ctx — route definitions and handler mappings missing"}
+{"id":"S168","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"S169","func":1,"param":1,"dep":0,"ctx":0,"why":"func — model type and learning objective unspecified | param — dataset structure and target representation unclear"}
+{"id":"S170","func":1,"param":1,"dep":1,"ctx":1,"why":"func — attempt tracking and retry behavior unspecified | param — credential representation unclear | dep — credential verification mechanism unidentified | ctx — account storage and login attempt policies missing"}
+{"id":"S171","func":0,"param":1,"dep":1,"ctx":0,"why":"param — file encoding and text versus binary input unclear | dep — handler calling interface unspecified"}
+{"id":"S172","func":1,"param":0,"dep":1,"ctx":1,"why":"func — record ordering for pagination unspecified | dep — schema validator and ORM query interfaces missing | ctx — user model, indexes and pagination conventions unknown"}
+{"id":"S173","func":0,"param":0,"dep":1,"ctx":1,"why":"dep — transformation, ingestion and logging interfaces missing | ctx — pipeline schema, retry strategy and error conventions unknown"}
+{"id":"S174","func":0,"param":1,"dep":0,"ctx":0,"why":"param — expiration units and relative versus absolute time unclear"}
+{"id":"S175","func":0,"param":0,"dep":1,"ctx":1,"why":"dep — project loader, preprocessing and monitoring interfaces missing | ctx — architecture specifications, training pipeline and results format unknown"}
+{"id":"S176","func":1,"param":1,"dep":0,"ctx":0,"why":"func — parsing operation and output structure unspecified | param — input file format and buffer representation unclear"}
+{"id":"S177","func":0,"param":0,"dep":1,"ctx":1,"why":"dep — logging adapter, formatter and storage interfaces missing | ctx — archive destination and serialization configuration unknown"}
+{"id":"S178","func":0,"param":0,"dep":1,"ctx":1,"why":"dep — AuthService initialization and validation interfaces missing | ctx — environment configuration, authentication rules and logging conventions unknown"}

@@ -1,0 +1,50 @@
+{"id": "V01", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: change must go into Django's existing never_cache header code"}
+{"id": "V02", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: form, content and trigger of the warning not specified; dep: must use the autodetector/questioner machinery, which is not named; ctx: depends on Django's makemigrations internals"}
+{"id": "V03", "func": 1, "param": 0, "dep": 0, "ctx": 0, "why": "func: return a list or a set, include the class itself, handle duplicates from diamond inheritance?"}
+{"id": "V04", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: fix depends on Django's mail_admins/mail_managers code and the setting formats"}
+{"id": "V05", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "V06", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "V07", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: the project's error-reporting and digest helpers are not named; ctx: OCFL inventory format and the validator's error conventions not given"}
+{"id": "V08", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: must change Django's existing on_commit and commit-hook code and follow its logging style"}
+{"id": "V09", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: MigrationOptimizer/MigrationWriter/loader interfaces not described; ctx: depends on Django's management command and migration internals"}
+{"id": "V10", "func": 1, "param": 0, "dep": 0, "ctx": 0, "why": "func: sample random values, evaluate a pdf or return a function? Normalized or not?"}
+{"id": "V11", "func": 1, "param": 1, "dep": 0, "ctx": 1, "why": "func: always emit SameSite=None for the default, or only support it explicitly?; param: Python None vs the string 'None' for samesite; ctx: depends on Django's set_cookie code"}
+{"id": "V12", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "V13", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: Declaration, Implements and __provides__ interfaces not described; ctx: depends on zope.interface declaration internals"}
+{"id": "V14", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: must find where Django sets the language cookie and its global settings"}
+{"id": "V15", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: mechanism left open (temporary pgpass file vs a passfile option); ctx: depends on Django's PostgreSQL dbshell client code"}
+{"id": "V16", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: how to build the Time class is not described; ctx: depends on the project's Time type"}
+{"id": "V17", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "V18", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: existing LFU cache class and caching-wrapper helper not named; ctx: depends on the project's cache implementations"}
+{"id": "V19", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "V20", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: structure and content of the returned dict not specified; dep: project's package/grouping helpers not named; ctx: what a project 'package' is and how its data looks"}
+{"id": "V21", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: interface and declaration classes needed for type checks not described; ctx: depends on zope.interface declaration types"}
+{"id": "V22", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: FillRequest element test and Source class not described; ctx: depends on the project's sequence and element types"}
+{"id": "V23", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: requires changes across Django's fields, Meta options, schema editors and migrations"}
+{"id": "V24", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: the project's expression classes and NOT/dual operations not described; ctx: depends on the boolean algebra library's expression model"}
+{"id": "V25", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: spec helper that gives option types not named; ctx: project's option spec format determines the target types"}
+{"id": "V26", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: the issue itself says the API is undecided; ctx: depends on Django's ORM field and schema code"}
+{"id": "V27", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: what 'ignored' means and where the file names come from are unclear; dep: which command or tool lists the files is not named; ctx: project's notion of ignored files and working directory"}
+{"id": "V28", "func": 1, "param": 0, "dep": 0, "ctx": 0, "why": "func: keep or strip the leading separator, and which exception to raise, are not specified"}
+{"id": "V29", "func": 1, "param": 1, "dep": 0, "ctx": 1, "why": "func: no indication of what amendment to make; param: which params and in what format is unknown; ctx: depends on the project's Bugzilla query setup"}
+{"id": "V30", "func": 1, "param": 1, "dep": 0, "ctx": 1, "why": "func: what the replacement key or value looks like is not stated; param: register_value described as a key but named as a value; ctx: OVS register naming convention (regN) not given"}
+{"id": "V31", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: options listed only as examples (stderr redirect, new flag, printing paths); ctx: depends on Django's makemigrations command code"}
+{"id": "V32", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: what counts as invalid and what happens (raise or warn) is not stated; dep: deprecated-args lookup and exception class not named; ctx: project's spec and argument-dict conventions"}
+{"id": "V33", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: must change Django's existing OrderedSet class and its internal storage"}
+{"id": "V34", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: what to check, what to return and how to handle a missing inventory are unclear; dep: inventory validation and digest helpers not named; ctx: OCFL layout and the validator's conventions not given"}
+{"id": "V35", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: what the logger does, how it is configured and what it returns are unspecified; ctx: project's logging conventions not given"}
+{"id": "V36", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: needs the cache's internal frequency-tracking structure"}
+{"id": "V37", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: FillRequest element test and Source class not described; ctx: depends on the project's sequence and element types"}
+{"id": "V38", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: issue leaves open a code change vs a documentation change; ctx: depends on Django's URL resolver code (_reverse_with_prefix)"}
+{"id": "V39", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: where to apply SCRIPT_NAME (tags, storages, settings) is left open; dep: script-prefix utilities not named; ctx: depends on Django's static/media URL handling"}
+{"id": "V40", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: needs the container's internal index structure"}
+{"id": "V41", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: Ansible PlaybookCLI API and workspace/plugin object interfaces not described; ctx: depends on Infrared's workspace and plugin model"}
+{"id": "V42", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: depends on Django's host validation code for DEBUG mode"}
+{"id": "V43", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: API shape and which aggregates to cover are left open; dep: Coalesce expression not named; ctx: depends on Django's Aggregate implementation"}
+{"id": "V44", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: must change Django's existing through_defaults handling in related managers"}
+{"id": "V45", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: _parse and the result-building helpers are named or implied but not described; ctx: depends on dateutil parser internals"}
+{"id": "V46", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: raise vs return a result when arguments are missing is not stated; dep: spec helper giving required args not named; ctx: project's argument spec format not given"}
+{"id": "V47", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "V48", "func": 1, "param": 1, "dep": 1, "ctx": 1, "why": "func: merge semantics not specified; param: format of extra-vars entries (key=value, @file, dotted keys) unknown; dep: project's dict merge/insert utilities not named; ctx: Infrared's extra-vars conventions"}
+{"id": "V49", "func": 1, "param": 0, "dep": 0, "ctx": 0, "why": "func: input, seed source, and whether to shuffle in place or return a copy are unspecified"}
+{"id": "V50", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: depends on Django's test database creation and migration loader code"}

@@ -1,0 +1,790 @@
+You are annotating code-generation prompts for four types of ambiguity. You see ONLY the prompt text: no code, no function signature, no repository.
+
+Core test for every type: a type is present (1) only if a competent developer who receives just this prompt would have to ask a clarifying question of that type before writing correct code, AND different plausible answers to that question would lead to different code. If a reasonable developer would simply make the obvious choice, mark 0. Shortness alone is never ambiguity. Judge each type on its own; a prompt can have several types or none.
+
+1. Functional (func). Question: "What exactly should the code do?"
+   Mark 1 only when the MAIN behaviour is open: for ordinary, valid input, at least two plausible implementations would return different results or have different side effects (for example: which order, which items to keep, what exactly to return), and the prompt does not decide between them.
+   Do NOT count: unstated error handling, behaviour on invalid, missing or empty input, rare edge cases, or the exact names of things the developer creates, unless the prompt itself raises them or they are central to the task. Also mark 0 when the only open points are about inputs (param), code units to use (dep) or project conventions (ctx).
+   1 e.g. "Remove duplicates from the list" (keep the first or the last occurrence? modify the list in place?).
+   0 e.g. "Return the squares of the numbers in a list, in the same order"; "Return the user's age in whole years from their birth date" (what to do with a missing birth date is an edge case, not the main behaviour).
+
+2. Parametric (param). Question: "What exactly does this input mean?"
+   Mark 1 only when the meaning of an input the prompt mentions cannot be inferred from its name, its description and the task, and plausible readings would change the main code (for example: its unit or scale, its format, or which of several kinds of value it is).
+   Do NOT count: a missing type annotation when the name and the task make the type clear; whether an input may also be None or empty (that is an edge case); the default value of an option, unless the main behaviour depends on it. Mark 0 when the prompt mentions no inputs.
+   1 e.g. "Keep only the results above the threshold" (a percentage, a count or a score?).
+   0 e.g. "Given a list of integers, return their sum"; "Download the page at the given url and return its HTML" (url is clearly a URL string).
+
+3. Dependency (dep). Question: "Which existing function, class, module or utility should the code use, and how is it called?"
+   Mark 1 when a correct solution must use an existing code unit (in the project or in a library) that the prompt does not name, OR that the prompt names but whose interface (arguments, return value, behaviour) the solution needs and the prompt does not describe.
+   Mark 0 when the task can be written with the language and its standard library alone; when every code unit the solution needs is named and described well enough to use; or when the code only uses the obvious standard behaviour of the object it belongs to (for example a dict-like class removing one of its own items).
+   1 e.g. "Validate the request body before saving it" (with which existing validator?); "Wrap the rows in a ResultSet and return it" (ResultSet is named but how to build one is not described).
+   0 e.g. "Return the larger of two numbers using the built-in max function".
+
+4. Contextual (ctx). Question: "What do I need to know about this repository that the prompt does not give me?"
+   Mark 1 when correct code depends on repository-level knowledge that the prompt does not provide: the project's own classes, functions, attributes or data structures that the code must use or change, the existing project code being modified, or the project's conventions, data formats, configuration, naming rules, error or logging style, or domain rules.
+   Mark 0 when the task is self-contained: a competent developer could write correct code from the prompt alone, using the language, its standard library and well-known public libraries.
+   1 e.g. "Return the error in the service's standard error format"; "Wrap the rows in a ResultSet and return it" (how the project's ResultSet is built is not given); "Make the cache drop stale entries on reload" (the project's cache code is not shown).
+   0 e.g. "Return the number of words in a sentence, splitting on whitespace".
+
+Boundary between dep and ctx: dep is about a specific code unit the solution must call or build that the prompt does not name or does not describe; ctx is about repository knowledge the prompt does not provide, including the project's own code. A named project class or function whose interface is not described is therefore both dep and ctx. A project convention, format or rule with no single code unit is ctx only.
+
+Issue reports about an existing project (for example a ticket in a large framework):
+   The code to be changed is the target of the task, not a dependency.
+   func = 1 only if the issue leaves the desired behaviour open (several options, or no concrete outcome); 0 if the expected behaviour is stated.
+   param: apply the normal test to the values, options and settings the issue mentions.
+   dep = 1 only if the fix must call or build another existing function, class or module that the issue does not name or describe.
+   ctx = 1 whenever a correct fix depends on how the existing project code works, which is the normal case for a change inside a large project; ctx = 0 only if the issue itself fully describes what to write.
+
+TASK
+Below are 110 code-generation prompts, each starting with a line "### Q0881", ... Label every prompt independently, using only its own text and the rules above. Apply the core test to each type separately. Do not let earlier prompts influence later ones, and do not look for patterns across the list.
+
+OUTPUT
+Reply with exactly 110 lines and nothing else (no introduction, no markdown fences, no summary). One JSON object per line, in order Q0881 to Q0990:
+{"id": "Q0881", "func": 0 or 1, "param": 0 or 1, "dep": 0 or 1, "ctx": 0 or 1, "why": "one short phrase for each type marked 1"}
+
+PROMPTS
+
+### Q0881
+Network address of the remote server.
+
+### Q0882
+Create a client that we'll use for every call.
+
+### Q0883
+Dump the passed in object to yaml, load it back up, dump again, compare.
+
+### Q0884
+Return a boolean expression parsed from `expr` either a unicode string
+or tokens iterable.
+
+Optionally simplify the expression if `simplify` is True.
+
+Raise ParseError on errors.
+
+If `expr` is a string, the standard `tokenizer` is used for tokenization
+and the algebra configured Symbol type is used to create Symbol
+instances from Symbol tokens.
+
+If `expr` is an iterable, it should contain 3-tuples of: (token_type,
+token_string, token_position). In this case, the `token_type` can be
+a Symbol instance or one of the TOKEN_* constant types.
+See the `tokenize()` method for detailed specification.
+
+### Q0885
+executes cm with the given arguments
+:param args:
+:return:
+
+### Q0886
+Support the special case of deep merging included configuration into an existing mapping
+using the YAML '<<' merge key. Example syntax:
+
+```
+retention:
+    keep_daily: 1
+
+<<: !include common.yaml
+```
+
+These includes are deep merged into the current configuration file. For instance, in this
+example, any "retention" options in common.yaml will get merged into the "retention" section
+in the example configuration file.
+
+### Q0887
+Test whether an interface is in the specification
+
+### Q0888
+Set the string with validation
+Args:
+    self: The 'this' reference.
+    value: None, string
+
+### Q0889
+Get extra information required for db insertion
+
+### Q0890
+Returns a union of sets.
+
+### Q0891
+Resolve arguments' values from answers INI file.
+
+### Q0892
+Yields an IRPluginManager obj configured with git plugin
+
+Just like plugin_manager_fixture but also create two temporary directories
+that will be used to mimic local and remote git repos of an InfraRed's
+plugin. The IRPluginManager that will be returned, will be configured with
+this InfraRed git plugin.
+:param tmpdir: builtin pytest fixtures to create temporary files & dirs
+:param plugin_manager_fixture: Fixture object which yields
+InfraredPluginManger object
+
+### Q0893
+The hour of the :class:`.DateTime`'s time.
+
+See :attr:`.Time.hour`.
+
+### Q0894
+Returns a list of all tags.
+
+### Q0895
+Hydrator for `Duration` values.
+
+:param months:
+:param days:
+:param seconds:
+:param nanoseconds:
+:return: `duration` namedtuple
+
+### Q0896
+Get the current date and time in UTC
+
+:rtype: DateTime
+
+### Q0897
+writes the content into the file and control permissions
+:param filename: the full or relative path to the filename
+:param content: the content being written
+:param mode: the write mode ('w') or write bytes mode ('wb')
+:param flags: the os flags that determine the permissions for the file
+:param mask: the mask that the permissions will be applied to
+
+### Q0898
+Transform cell edges into a string.
+
+*cell_edges* is a tuple of pairs *(lower bound, upper bound)*
+for each coordinate.
+
+*coord_names* is a list of coordinates names.
+
+*coord_fmt* is a string,
+which defines how to format individual coordinates.
+
+*coord_join* is a string, which joins coordinate pairs.
+
+If *reverse* is True, coordinates are joined in reverse order.
+
+### Q0899
+Transforms the arguments with custom types
+
+:param args: the list of received arguments.
+
+### Q0900
+Given a package 'name' and 'repo', make an http call to origin url and parse its content
+to get package versions artifacts data.
+That method is suitable only for 'official' Arch Linux, not 'arm'.
+
+Args:
+    name: Package name
+    repo: The repository the package belongs to (one of self.repos)
+
+Returns:
+    A list of dict of version
+
+    Example::
+
+        [
+            {"url": "https://archive.archlinux.org/packages/d/dialog/dialog-1:1.3_20190211-1-x86_64.pkg.tar.xz",  # noqa: B950
+            "arch": "x86_64",
+            "repo": "core",
+            "name": "dialog",
+            "version": "1:1.3_20190211-1",
+            "length": 180000,
+            "filename": "dialog-1:1.3_20190211-1-x86_64.pkg.tar.xz",
+            "last_modified": "2019-02-13T08:36:00"},
+        ]
+
+### Q0901
+Given a location configuration dict, a Borg repository ID, and the name of a check type
+("repository", "archives", etc.), return a path for recording that check's time (the time of
+that check last occurring).
+
+### Q0902
+Remove interfaces from a specification
+
+### Q0903
+Is the interface implemented by an object
+
+### Q0904
+Create a configuration for the Kubernetes Controller.
+
+Returns:
+    KubernetesConfiguration: the created configuration.
+
+### Q0905
+Create the path to the observed field in the observer schema.
+
+When a sub-resource is mangled, it should be observed. This function creates
+the path to the subresource to observe.
+
+Args:
+    mangled_observer_schema (dict): Partial observer schema of a resource
+    keys (list): list of keys forming the path to the sub-resource to
+        observe
+
+FIXME: This assumes we are only adding keys to dict. We don't consider lists
+
+### Q0906
+Get the date times utc offset.
+
+See :meth:`.Time.utc_offset`.
+
+### Q0907
+Query for an attribute description
+
+### Q0908
+Unique identifier for the remote server connection.
+
+### Q0909
+Given a loaded configuration schema, generate and return sample config for it. Include comments
+for each section based on the schema "description".
+
+### Q0910
+Return the necessary length to fit the entire UUID given the current alphabet.
+
+### Q0911
+executes grep with the given arguments
+:param args:
+:return:
+
+### Q0912
+Validate content of extensions directory inside object root.
+
+Validate the extensions directory by checking that there aren't any
+entries in the extensions directory that aren't directories themselves.
+Where there are extension directories they SHOULD be registered and
+this code relies up the registered_extensions property to list known
+extensions.
+
+### Q0913
+Make sure the datetime <dt> has a timezone set, using timezone <tz> if it
+doesn't. <tz> defaults to the local timezone.
+
+### Q0914
+Checks if the os is Raspberry OS
+
+:return: True is Raspberry OS
+:rtype: bool
+
+### Q0915
+Useful for comparing two datetimes that may a negilible difference
+to be considered equal.
+
+### Q0916
+Together with :func:``update_last_applied_manifest_list_from_spec``, this
+function is called recursively to update a partial ``last_applied_manifest``
+
+Args:
+    resource_status_new (dict): partial ``last_applied_manifest`` being updated
+    resource_status_old (dict): partial of the current ``last_applied_manifest``
+    resource_observed (dict): partial observer_schema for the manifest file
+        being updated
+
+### Q0917
+Convert a datetime (UTC required) to a unix time since epoch, as seconds, as integer.
+Note that millis precision is lost.
+:param dt: datetime
+:type dt: datetime
+:return int
+:rtype int
+
+### Q0918
+Tests the behavior of removing unexisting plugin
+
+Checks that no exception is being raised and no changes in
+InfraredPluginManager dict and configuration file
+:param plugin_manager_fixture: Fixture object which yields
+InfraredPluginManger object
+
+### Q0919
+Return a new simplified expression in canonical form built from this
+expression. The simplified expression may be exactly the same as this
+expression.
+
+Subclasses override this method to compute actual simplification.
+
+### Q0920
+copies the files to the destination
+
+:param files_glob: `*.yaml`
+:param source_dir: source directory
+:param dest_dir: destination directory
+
+### Q0921
+Intercept attribute getter to load the file.
+
+### Q0922
+Error with added context.
+
+### Q0923
+Return string representation of validation log.
+
+### Q0924
+Convert an epoch float or int to datetime (UTC)
+:param epoch: float,int
+:type epoch: float,int
+:return datetime
+:rtype datetime
+
+### Q0925
+Tests that the user get a proper error
+
+:param plugin_manager_fixture: Fixture object which yields
+InfraredPluginManger object
+
+### Q0926
+Creates a workspace
+
+:param name: Name of the workspace to create
+
+### Q0927
+Two histograms are equal, if and only if they have
+equal bins and equal edges.
+
+If *other* is not a :class:`.histogram`, return ``False``.
+
+Note that floating numbers should be compared
+approximately (using :func:`math.isclose`).
+
+### Q0928
+Wait until an URL endpoint is reachable.
+
+The ``condition`` callable takes the HTTP response as argument and checks if it
+suits a certain format.
+
+The signature of ``condition`` is:
+
+.. function:: my_condition(response)
+
+    :param requests.Response response: the Response object of the HTTP request
+    :return: true if the condition is met
+    :rtype: bool
+
+Args:
+    url (str): URL endpoint
+    timeout (int, optional): Timeout. Defaults to 5s
+    condition (callable, optional): Condition that has to be met.
+
+Raises:
+    TimeoutError: When timeout is reached
+
+### Q0929
+Transform some attribute keys.
+
+:param attrs: Properties from the XML
+:type attrs: dict
+:param cls: Class of the entity
+:type cls: class
+
+### Q0930
+Multiply by an :class:`int` or :class:`float`.
+
+The operation is performed element-wise on
+``(months, days, nanaoseconds)`` where
+
+* years go into months,
+* weeks go into days,
+* seconds and all sub-second units go into nanoseconds.
+
+Each element will be rounded to the nearest integer (.5 towards even).
+
+:rtype: Duration
+
+### Q0931
+try each vertex of the poly for a unit_normal. Return the unit_normal on sucess
+
+### Q0932
+Return True if we are the master process, False otherwise.
+:return bool
+:rtype bool
+
+### Q0933
+Return the full pathname of the file entry.
+
+Directory slashes will be set to the type that matches the host
+platform.
+
+Returns:
+    Absolute pathname for the file.
+
+### Q0934
+Validate presence of plugins in the configuration file
+
+:param plugin_manager: InfraredPluginManager object
+:param plugins_dict:  Dict of plugins
+{plugin_name: plugin_dir_path, ...}
+:param present: Whether all plugins in the dict should be present in the
+plugins configuration file or not.
+
+### Q0935
+Validates and prints the arguments' source.
+
+:param cli_args: the dict of arguments from cli
+:param answer_file_args:  the dict of arguments from files
+:param spec_defaults:  the default values from spec files
+
+### Q0936
+Constructor.
+
+:param subparser: argparse.subparser to extend
+:param spec_dict: dict with CLI description
+:param vars_dir: Path to plugin's vars dir
+:param defaults_dir: Path to plugin's defaults dir
+
+### Q0937
+Try to determine the version from the parent directory name.
+
+Source tarballs conventionally unpack into a directory that includes both
+the project name and a version string. We will also support searching up
+two directory levels for an appropriately named parent directory
+
+### Q0938
+Test that an existing plugin can be loaded and it's properties
+
+:param plugin_manager_fixture: Fixture object which yields
+InfraredPluginManger object
+
+### Q0939
+Generate an SSL context, with the CA, the certificate and key. The
+certificate's CN has the provided user.
+
+Args:
+    user (str): the CN for which the certificate should be generated.
+
+Returns:
+    ssl.SSLContext: the created SSL context.
+
+### Q0940
+Return the evaluated (negated) value for this function.
+
+### Q0941
+Support minus (-) timedelta
+
+### Q0942
+Update all configurations to a new platform.
+@details
+If there are no configurations, Debug and Release will be
+created.
+
+Args:
+    platform: Platform to change the configurations to.
+
+### Q0943
+Obtain a single value from the record by index or key. If no
+index or key is specified, the first value is returned. If the
+specified item does not exist, the default value is returned.
+
+:param key: an index or key
+:param default: default value
+:return: a single value
+
+### Q0944
+`<` comparison with :class:`.Time` or :class:`datetime.time`.
+
+### Q0945
+Return a new expression where the `expr` expression has been removed
+from this expression if it exists.
+
+### Q0946
+Process the source list, calling process_record() for each file.
+
+### Q0947
+Return an expression where all subterms are substituted by the new
+expression using a `substitutions` mapping of: {expr: replacement}
+
+### Q0948
+>>> tokens = ["foo", " ", "bar", " ", "19June2000", "baz"]
+>>> skipped_idxs = [0, 1, 2, 5]
+>>> _recombine_skipped(tokens, skipped_idxs)
+["foo bar", "baz"]
+
+### Q0949
+Check image availability.
+
+This check is needed in case Nova and Glance are deployed
+without authentication turned on.
+
+### Q0950
+Generate the actual dictionary for logging.
+
+Args:
+    file_path (str): path to the file to which the logs will be written. If not
+        specified, a temporary file is used by default.
+
+Returns:
+    (dict[str, Any], str): a tuple that contains first the generated dictionary,
+        and second the path to the file where the logs will be written.
+
+### Q0951
+Convert relative path to identifier.
+
+### Q0952
+Validate that we take the folder name from the spec plugin name
+instead of the git repo name
+:param plugin_manager_fixture: Fixture object which yields
+InfraredPluginManger object
+:param mocker: mocker fixture
+
+### Q0953
+Return a normalized expression transformed to its normal form in the
+given AND or OR operation.
+
+The new expression arguments will satisfy these conditions:
+
+- ``operation(*args) == expr`` (here mathematical equality is meant)
+- the operation does not occur in any of its arg.
+- NOT is only appearing in literals (aka. Negation normal form).
+
+The operation must be an AND or OR operation or a subclass.
+
+### Q0954
+Return last change date or False.
+
+### Q0955
+Tests the git plugin update functionality
+
+Tests the following:
+  1. Plugin update without new changes
+  2. Plugin update to an older commit
+  3. No update when there are local changes
+  4. Switch back to master after checking out old revision
+  5. Switch to revision that does not exists
+:param git_plugin_manager_fixture: Fixture object which yields
+InfraredPluginManger object with git plugin installed
+
+### Q0956
+Verifies the return value of 'resolve' method in 'NestedList'
+Complex type
+
+### Q0957
+Appends a COMMIT message to the output queue.
+
+:param dehydration_hooks:
+    Hooks to dehydrate types (dict from type (class) to dehydration
+    function). Dehydration functions receive the value and returns an
+    object of type understood by packstream.
+:param hydration_hooks:
+    Hooks to hydrate types (mapping from type (class) to
+    dehydration function). Dehydration functions receive the value of
+    type understood by packstream and are free to return anything.
+
+### Q0958
+Add a :class:`.Duration`.
+
+:rtype: Date
+
+:raises ValueError: if the added duration has a time component.
+
+### Q0959
+`<` comparison with :class:`.Date` or :class:`datetime.date`.
+
+### Q0960
+Return a string which represents a horizontal line. If possible,
+vt100-like terminal sequences are used to create a line.
+Otherwise, dashes are used.
+
+### Q0961
+Appends a HELLO message to the outgoing queue, sends it and consumes
+all remaining messages.
+
+### Q0962
+Add a dependent project.
+
+Args:
+    project: Project to depend on.
+Raises:
+    TypeError
+
+### Q0963
+Internal method to make api calls using GET.
+
+### Q0964
+Build or return the regular expressions that are used to validate the key and
+value of the labels of the Krake resources.
+
+The first call builds the expressions, while a second returns the already built
+ones.
+
+Returns:
+    (re.Pattern, re.Pattern): a tuple that contains the compiled regular,
+        expressions, the first element to validate the key and the second to
+        validate the value.
+
+### Q0965
+Plot spectrogram onto figure.
+
+Parameters
+----------
+figure : `~matplotlib.Figure`
+    Figure to plot the spectrogram on. If None, new Figure is created.
+overlays : list
+    List of overlays (functions that receive figure and axes and return
+    new ones) to be applied after drawing.
+colorbar : bool
+    Flag that determines whether or not to draw a colorbar. If existing
+    figure is passed, it is attempted to overdraw old colorbar.
+vmin : float
+    Clip intensities lower than vmin before drawing.
+vmax : float
+    Clip intensities higher than vmax before drawing.
+linear : bool
+    If set to True, "stretch" image to make frequency axis linear.
+showz : bool
+    If set to True, the value of the pixel that is hovered with the
+    mouse is shown in the bottom right corner.
+yres : int or None
+    To be used in combination with linear=True. If None, sample the
+    image with half the minimum frequency delta. Else, sample the
+    image to be at most yres pixels in vertical dimension. Defaults
+    to 1080 because that's a common screen size.
+max_dist : float or None
+    If not None, mask elements that are further than max_dist away
+    from actual data points (ie, frequencies that actually have data
+    from the receiver and are not just nearest-neighbour interpolated).
+
+### Q0966
+Convert identifier to path relative to some root.
+
+### Q0967
+Initialize OCFL validator.
+
+### Q0968
+Create a client that will be used for one call.
+
+### Q0969
+Together with :func:``update_last_observed_manifest_list``, recursively
+crafts the ``last_observed_manifest`` from the Kubernetes :attr:``response``.
+
+Args:
+    observed_resource (dict): The schema to observe for the partial given resource
+    response (dict): The partial Kubernetes response for this resource.
+
+Raises:
+    KeyError: If an observed key is not present in the Kubernetes response
+
+Returns:
+    dict: The dictionary of observed keys and their value
+
+Get the value of all observed fields from the Kubernetes response
+
+### Q0970
+validate object to defined invariants.
+
+### Q0971
+executes pip with the given arguments
+:param args:
+:return:
+
+### Q0972
+Validate the appropriate inventory digest file in path.
+
+### Q0973
+Delete this entry from the repository history using rdiff-backup-delete.
+
+### Q0974
+If the given config sequence's items are object, then mine the schema for the description of the
+object's first item, and slap that atop the sequence. Indent the comment the given number of
+characters.
+
+Doing this for sequences of maps results in nice comments that look like:
+
+```
+things:
+    # First key description. Added by this function.
+    - key: foo
+      # Second key description. Added by add_comments_to_configuration_object().
+      other: bar
+```
+
+### Q0975
+executes the command and returns the output as string. This command also
+allows execution of 32 bit commands.
+
+:param command: the program or command to be executed
+:param encoding: encoding of the output
+:return:
+
+### Q0976
+`>=` comparison with :class:`.Time` or :class:`datetime.time`.
+
+### Q0977
+Return a new list without duplicates.
+Preserves the order, unlike set(seq)
+
+### Q0978
+Prepares the testing dirs for file tests
+
+### Q0979
+{'server': 'nginx', 'date': 'Fri, 02 Jul 2021 13:04:35 GMT',
+ 'content-type': 'image/jpg', 'content-length': '241190',
+ 'etag': '7bc4ca634783b4c83cf506188cd7176b',
+ 'x-object-meta-mtime': '1581604242',
+ 'last-modified': 'Tue, 08 Jun 2021 07:03:34 GMT',
+ 'x-timestamp': '1623135813.04310', 'accept-ranges': 'bytes',
+ 'x-trans-id': 'txcxxx-xxx', 'x-openstack-request-id': 'txcxxx-xxx'}
+
+### Q0980
+Global initialization, to call asap.
+Apply gevent stuff & default logging configuration.
+:param aggressive: bool
+:type aggressive: bool
+:param init_logging: If True, logging_init is called.
+:type init_logging: bool
+:return Nothing.
+
+### Q0981
+Add error code to self.codes.
+
+### Q0982
+Return the :class:`.Time` as ISO formatted string.
+
+:rtype: str
+
+### Q0983
+Very basic handle validation as per
+https://diaspora.github.io/diaspora_federation/federation/types.html#diaspora-id
+
+### Q0984
+longer ::= '--' chars [ ( ' ' | '=' ) chars ] ;
+
+### Q0985
+Handles the ssh command
+
+:param parser: the infrared parser object.
+:param args: the list of arguments received from cli.
+
+### Q0986
+Extract a string array from O\ :sub:`2`\ scl HDF5 dataset ``dset``
+as a python list
+
+This function is in ``utils.py``.
+
+### Q0987
+Using some ruamel.yaml black magic, insert a blank line in the config right before the given
+field and its comments.
+
+### Q0988
+Getter function to retrieve the default value from spec.
+
+:param option: argument name
+
+### Q0989
+Attempt to establish a Bolt connection, returning the
+agreed Bolt protocol version if successful.
+
+### Q0990
+Create an observer for the given Application or Cluster, and start it as a
+background task if wanted.
+
+If an observer already existed for this Application or Cluster, it is stopped
+and deleted.
+
+Args:
+    controller (KubernetesController): the controller for which the observer will be
+        added in the list of working observers.
+    resource (krake.data.kubernetes.Application): the Application to observe or
+    resource (krake.data.kubernetes.Cluster): the Cluster to observe.
+    start (bool, optional): if False, does not start the observer as background
+        task.
+
+### END (110 prompts). Now reply with the 110 JSON lines, one per line.

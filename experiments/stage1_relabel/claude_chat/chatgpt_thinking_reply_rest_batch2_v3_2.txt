@@ -1,0 +1,50 @@
+{"id":"R052","func":1,"param":0,"dep":0,"ctx":1,"why":"Unspecified graph properties beyond errors, missing graph and context structure"}
+{"id":"R053","func":1,"param":0,"dep":0,"ctx":0,"why":"Exception output format and traceback contents unspecified"}
+{"id":"R054","func":1,"param":1,"dep":1,"ctx":1,"why":"Return structure unspecified, interface representation unclear, attribute introspection API unknown, project metadata conventions missing"}
+{"id":"R055","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"R056","func":0,"param":0,"dep":0,"ctx":1,"why":"Existing Django transaction implementation required"}
+{"id":"R057","func":1,"param":0,"dep":0,"ctx":1,"why":"Dictionary mapping direction unspecified, project option deprecation rules missing"}
+{"id":"R058","func":0,"param":0,"dep":1,"ctx":1,"why":"Transaction wrapper unspecified, existing changelist processing required"}
+{"id":"R059","func":1,"param":0,"dep":0,"ctx":0,"why":"Recursive scope and returned filename format unspecified"}
+{"id":"R060","func":0,"param":0,"dep":0,"ctx":1,"why":"Existing management command argument handling required"}
+{"id":"R061","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"R062","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"R063","func":0,"param":0,"dep":0,"ctx":1,"why":"Existing Django system check implementation required"}
+{"id":"R064","func":1,"param":1,"dep":0,"ctx":0,"why":"Append versus refusal when overwrite is false, conflicting binary and text buffer descriptions"}
+{"id":"R065","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"R066","func":0,"param":0,"dep":0,"ctx":1,"why":"Existing migration SQL generation logic required"}
+{"id":"R067","func":1,"param":1,"dep":1,"ctx":1,"why":"Validation criteria unspecified, inventory format unclear, version-specific validators unidentified, project specification rules missing"}
+{"id":"R068","func":0,"param":0,"dep":0,"ctx":1,"why":"Existing autoreloader argument construction required"}
+{"id":"R069","func":0,"param":0,"dep":1,"ctx":0,"why":"Git command arguments for enumerating ignored files unspecified"}
+{"id":"R070","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"R071","func":0,"param":0,"dep":1,"ctx":1,"why":"Constraint inspection interface unspecified, existing ordering algorithm required"}
+{"id":"R072","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"R073","func":0,"param":0,"dep":0,"ctx":1,"why":"Existing model inheritance and constraint naming implementation required"}
+{"id":"R074","func":0,"param":0,"dep":0,"ctx":1,"why":"Existing database transaction and logging implementation required"}
+{"id":"R075","func":1,"param":0,"dep":0,"ctx":1,"why":"Serialized duration representation unspecified, project dehydration format missing"}
+{"id":"R076","func":0,"param":1,"dep":1,"ctx":1,"why":"Observer schema and list matching format unclear, recursive dictionary helper interface unspecified, project manifest structure missing"}
+{"id":"R077","func":1,"param":0,"dep":1,"ctx":0,"why":"Conflicting instructions about retaining ignored files, Git command arguments unspecified"}
+{"id":"R078","func":0,"param":0,"dep":0,"ctx":1,"why":"Existing database logging implementation required"}
+{"id":"R079","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"R080","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"R081","func":0,"param":0,"dep":0,"ctx":1,"why":"Existing worker initialization and cloned database configuration required"}
+{"id":"R082","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"R083","func":1,"param":0,"dep":0,"ctx":1,"why":"Serialized time representation unspecified, project dehydration format missing"}
+{"id":"R084","func":1,"param":0,"dep":0,"ctx":0,"why":"Parsed fields and return structure unspecified"}
+{"id":"R085","func":0,"param":0,"dep":0,"ctx":1,"why":"Existing TemplateView context construction required"}
+{"id":"R086","func":0,"param":1,"dep":1,"ctx":1,"why":"PURE_PYTHON value semantics unclear, _use_c_impl interface unspecified, project optimization selection rules missing"}
+{"id":"R087","func":0,"param":0,"dep":0,"ctx":1,"why":"Histogram initialization state and internal attributes required"}
+{"id":"R088","func":1,"param":0,"dep":0,"ctx":0,"why":"Removing surrounding quotes versus all quote characters unspecified"}
+{"id":"R089","func":1,"param":0,"dep":0,"ctx":1,"why":"Asset versus rendition classification criteria unspecified, packages dictionary structure missing"}
+{"id":"R090","func":0,"param":0,"dep":1,"ctx":1,"why":"ValidationError parameter interface unspecified, existing validator implementations required"}
+{"id":"R091","func":0,"param":0,"dep":0,"ctx":1,"why":"Existing slugify implementation required to preserve other behavior"}
+{"id":"R092","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"R093","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"R094","func":0,"param":1,"dep":1,"ctx":1,"why":"Observer schema and list matching format unclear, recursive dictionary helper interface unspecified, project manifest structure missing"}
+{"id":"R095","func":0,"param":0,"dep":1,"ctx":1,"why":"Database client execution interface unspecified, existing dbshell command implementation required"}
+{"id":"R096","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"R097","func":1,"param":0,"dep":0,"ctx":1,"why":"Configuration contents and nesting unspecified, project configuration schema missing"}
+{"id":"R098","func":1,"param":0,"dep":0,"ctx":1,"why":"Competing service configuration options proposed, existing PostgreSQL backend configuration required"}
+{"id":"R099","func":0,"param":0,"dep":1,"ctx":1,"why":"Success messaging API unspecified, existing deletion lifecycle and mixin conventions required"}
+{"id":"R100","func":0,"param":0,"dep":1,"ctx":1,"why":"Response construction and queue interfaces unspecified, project Bolt message encoding conventions missing"}
+{"id":"R101","func":0,"param":0,"dep":1,"ctx":1,"why":"Parser discovery interface unspecified, borgmatic command parser organization required"}

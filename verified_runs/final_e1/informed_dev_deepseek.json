@@ -1,0 +1,908 @@
+{
+ "62e60f43d76274f8a4026e28": {
+  "pca_block": "",
+  "cg_block": "",
+  "n_pca": 0,
+  "n_cg": 0
+ },
+ "62e60f3bd76274f8a4026e10": {
+  "pca_block": "\n# CLARIFICATIONS:\n# [Contextual] Q: What serialization format or pattern does the project use for dehydrating `timedelta` values?\n#   A: The project uses the Structure class to represent dehydrated values in a consistent, structured format. For `timedelta`, we typically convert it into a dictionary of its components (days, seconds, microseconds) within a Structure instance. Since the request doesn't specify otherwise, this is the simplest and most compatible approach.\n# [Functional] Q: In what format or unit should the `timedelta` value be dehydrated (e.g., total seconds, ISO 8601 string, dictionary of components)?\n#   A: The `timedelta` should be dehydrated into a dictionary of its components (days, seconds, microseconds) within the Structure class to preserve full detail and allow precise reconstruction. My original request doesn't specify the format, so this is the simplest and most explicit choice.\n# [Dependency] Q: Which module or class should be used for the dehydrator of `timedelta` values \u2014 is there a specific function or serializer to import?\n#   A: The request doesn't specify a particular module or serializer to use for dehydrating `timedelta` values, so the simplest reasonable choice is to directly create and return a `Structure` instance representing the `timedelta`. No additional imports or serializers are required.\n",
+  "cg_block": "",
+  "n_pca": 3,
+  "n_cg": 0
+ },
+ "62e60f37d76274f8a4026dfd": {
+  "pca_block": "",
+  "cg_block": "",
+  "n_pca": 0,
+  "n_cg": 0
+ },
+ "62e60f33d76274f8a4026de9": {
+  "pca_block": "\n# CLARIFICATIONS:\n# [Contextual] Q: What serialization or data transformation pattern does the project use for dehydrating Point objects?\n#   A: The project uses a pattern where the Point object is converted into a Structure whose class is selected based on the length of the Point's value. This means the dehydration process involves inspecting the length and then creating an appropriate Structure instance. My request does not fully specify the exact serialization format, so the simplest reasonable choice is to represent the Point as a Structure reflecting its length.\n# [Dependency] Q: Which 'Point' class or module should be imported or referenced for the 'value' parameter?\n#   A: The request does not specify which Point class to use, so the simplest reasonable choice is to assume the Point type is defined within the current project or module context. If there are multiple Point classes, we should clarify further, but otherwise, we can proceed with the locally defined Point.\n# [Functional] Q: Should the dehydrator convert the Point object into a dictionary, a string, or another specific format?\n#   A: The dehydrator should convert the Point object into a Structure instance whose format depends on the length of the Point value. Since the request doesn't specify a dictionary or string, the simplest reasonable choice is to represent it as a Structure rather than a plain dict or string.\n",
+  "cg_block": "",
+  "n_pca": 3,
+  "n_cg": 0
+ },
+ "62e60ecfd76274f8a4026d6a": {
+  "pca_block": "",
+  "cg_block": "",
+  "n_pca": 0,
+  "n_cg": 0
+ },
+ "62e60e05d76274f8a4026cfd": {
+  "pca_block": "\n# CLARIFICATIONS:\n# [Contextual] Q: In this codebase, which data structure or collection type is the 'given item' expected to be searched within for its index?\n#   A: The request does not specify the data structure to search within, so it is not settled by the docstring. The simplest reasonable choice is to assume the 'given item' is a key in a sequence or list-like collection where an integer index can be returned. If the key is not found or invalid, raising KeyError or TypeError would be appropriate.\n",
+  "cg_block": "",
+  "n_pca": 1,
+  "n_cg": 0
+ },
+ "62e60da4d76274f8a4026cf1": {
+  "pca_block": "\n# CLARIFICATIONS:\n# [Contextual] Q: In this codebase, are record values accessed via a specific data structure or interface that distinguishes between keys and indexes?\n#   A: In this codebase, record values can be accessed both by keys and by indexes, as the record supports an interface that allows using either. Since my request mentions filtering by index or key, the implementation should handle both cases accordingly. If there's ambiguity, the simplest reasonable choice is to treat keys as either integer indexes or dictionary keys when filtering the list of values.\n",
+  "cg_block": "",
+  "n_pca": 1,
+  "n_cg": 0
+ },
+ "62e60b10d76274f8a4026ccd": {
+  "pca_block": "",
+  "cg_block": "",
+  "n_pca": 0,
+  "n_cg": 0
+ },
+ "62e6087bd76274f8a4026bfa": {
+  "pca_block": "\n# CLARIFICATIONS:\n# [Contextual] Q: What is the standard data structure or type used in this repository to represent the 'data' from which bytes are removed?\n#   A: The request does not specify the exact data structure for 'data', but typically in this project, 'data' is represented as a mutable sequence like a bytearray. Using a bytearray is the simplest reasonable choice since it allows efficient removal of bytes from the end.\n",
+  "cg_block": "",
+  "n_pca": 1,
+  "n_cg": 0
+ },
+ "62e6087ad76274f8a4026bf2": {
+  "pca_block": "",
+  "cg_block": "",
+  "n_pca": 0,
+  "n_cg": 0
+ },
+ "62b438b566fea644fe22cc70": {
+  "pca_block": "",
+  "cg_block": "",
+  "n_pca": 0,
+  "n_cg": 0
+ },
+ "62b438a266fea644fe22cc2e": {
+  "pca_block": "",
+  "cg_block": "",
+  "n_pca": 0,
+  "n_cg": 0
+ },
+ "62b438a266fea644fe22cc2d": {
+  "pca_block": "",
+  "cg_block": "",
+  "n_pca": 0,
+  "n_cg": 0
+ },
+ "62ece4982e6aefcf4aabbd60": {
+  "pca_block": "\n# CLARIFICATIONS:\n# [Functional] Q: Should the function interpret size suffixes like 'K', 'M', 'G' as powers of 1000 (decimal) or 1024 (binary)?\n#   A: The request examples use '1K' as 1000 bytes, so the function should interpret suffixes like 'K', 'M', 'G' as powers of 1000 (decimal). Since the docstring does not explicitly mention binary units, the simplest reasonable choice is to use decimal interpretation.\n",
+  "cg_block": "",
+  "n_pca": 1,
+  "n_cg": 0
+ },
+ "62ece4982e6aefcf4aabbd62": {
+  "pca_block": "\n# CLARIFICATIONS:\n# [Parametric] Q: What is the expected type and format of the 'args' parameter \u2014 is it a dictionary mapping strings to strings, a list of key-value pairs, or another structure?\n#   A: The args parameter is expected to be a dictionary mapping strings to strings, so we can iterate over its items and use the keys and values directly with the replace method. My original request doesn\u2019t explicitly specify this, but using a dictionary is the simplest and most straightforward choice here.\n# [Functional] Q: Should the replacement occur only for exact string matches of URLs, or also for URLs embedded within larger strings?\n#   A: The replacement should occur only for exact string matches of the keys in url_args, not for URLs embedded within larger strings. Since the docstring and my description focus on replacing specific string URL items, using replace on exact matches is the intended behavior. If this is unclear, the simplest reasonable choice is to limit replacements to exact matches only.\n# [Contextual] Q: How are custom string URL items defined or identified in this codebase\u2014are they marked by a specific naming convention, configuration file, or code pattern?\n#   A: Custom string URL items are identified as placeholders in the URL string that exactly match the keys in url_args. There isn\u2019t a separate naming convention or config file for them; the replace method will be used to substitute these keys with their corresponding values from url_args. My request doesn\u2019t specify otherwise, so this straightforward matching is the simplest reasonable choice.\n",
+  "cg_block": "",
+  "n_pca": 3,
+  "n_cg": 0
+ },
+ "62ece4982e6aefcf4aabbd64": {
+  "pca_block": "\n# CLARIFICATIONS:\n# [Functional] Q: Should the function remove only the root prefix if it exists, or remove all occurrences of the root within the path?\n#   A: The function should remove only the root prefix if it exists at the start of the path. If the root is not a prefix, it should throw an Exception. This aligns with using os.relpath and commonprefix to verify and strip the root correctly.\n# [Contextual] Q: How does this project define or represent the \"root\" in file paths\u2014through a specific constant, configuration setting, or naming convention?\n#   A: The project defines the \"root\" as the common prefix of the given path and a predefined base directory, which can be determined using os.path.commonprefix. Since the request doesn't specify a constant or configuration, the simplest reasonable choice is to treat the root as the longest common prefix between the input path and the base directory.\n",
+  "cg_block": "",
+  "n_pca": 2,
+  "n_cg": 0
+ },
+ "62ece4982e6aefcf4aabbd66": {
+  "pca_block": "",
+  "cg_block": "",
+  "n_pca": 0,
+  "n_cg": 0
+ },
+ "62ece4982e6aefcf4aabbd67": {
+  "pca_block": "",
+  "cg_block": "",
+  "n_pca": 0,
+  "n_cg": 0
+ },
+ "62ece4982e6aefcf4aabbd69": {
+  "pca_block": "\n# CLARIFICATIONS:\n# [Contextual] Q: What is the naming convention or structure for the 'flows' dictionaries in this repository, and how is the 'register_value' key typically used or formatted within them?\n#   A: The flows dictionaries typically use string keys representing register names or identifiers, and the 'register_value' key usually holds a string or integer that corresponds to a register number or a reference within the flow. Since my request doesn't specify further, the simplest reasonable choice is to treat 'register_value' as a key whose associated value should be replaced by the given register number as a string.\n",
+  "cg_block": "",
+  "n_pca": 1,
+  "n_cg": 0
+ },
+ "62ece4982e6aefcf4aabbd6b": {
+  "pca_block": "\n# CLARIFICATIONS:\n# [Functional] Q: Should the function return subclasses defined only in the current runtime environment or also include subclasses from external modules or libraries?\n#   A: The function should return all subclasses accessible in the current runtime environment, including those from external modules or libraries, since __subclasses__ reflects all loaded subclasses. My request does not explicitly limit the scope, so this is the simplest and most consistent choice.\n# [Contextual] Q: How are classes and their subclasses organized or registered in the project\u2014do we rely on a specific naming convention, directory structure, or metadata to identify them?\n#   A: We rely on Python's built-in __subclasses__ method to find subclasses dynamically at runtime, so no naming convention, directory structure, or metadata is needed. The function will recursively gather all subclasses using __subclasses__ and set operations. This approach ensures we get all subclasses regardless of where or how they are defined.\n",
+  "cg_block": "",
+  "n_pca": 2,
+  "n_cg": 0
+ },
+ "62ece4982e6aefcf4aabbd6f": {
+  "pca_block": "",
+  "cg_block": "",
+  "n_pca": 0,
+  "n_cg": 0
+ },
+ "62ece4982e6aefcf4aabbd71": {
+  "pca_block": "",
+  "cg_block": "",
+  "n_pca": 0,
+  "n_cg": 0
+ },
+ "62ece4982e6aefcf4aabbd72": {
+  "pca_block": "\n# CLARIFICATIONS:\n# [Functional] Q: Should the function remove only surrounding quotes or all quote characters within the name?\n#   A: The function should remove only the surrounding quotes from the given name, not all quote characters within it. This aligns with the typical use case of unquoting identifiers or strings. The original request does not explicitly clarify this, but removing only surrounding quotes is the simplest and most reasonable choice.\n",
+  "cg_block": "",
+  "n_pca": 1,
+  "n_cg": 0
+ },
+ "62ece4982e6aefcf4aabbd74": {
+  "pca_block": "",
+  "cg_block": "",
+  "n_pca": 0,
+  "n_cg": 0
+ },
+ "62ece4982e6aefcf4aabbd75": {
+  "pca_block": "\n# CLARIFICATIONS:\n# [Functional] Q: Should the list include only files that are explicitly ignored by a specific mechanism, or all files except those ignored?\n#   A: The list should include only files that are explicitly ignored by git's ignore mechanism, not all files except those ignored. This aligns with using the git command to obtain ignored files specifically. If unclear, the simplest reasonable choice is to return only the explicitly ignored files.\n# [Contextual] Q: \"What specific pattern or configuration defines 'ignored files' in this repository\u2014are they listed in a .gitignore, a custom ignore file, or determined by another method?\"\n#   A: Ignored files are determined by git itself using the standard .gitignore and any other ignore rules configured in the repository. The git command we use will return only those files that git considers ignored based on these rules. If not specified otherwise, the simplest approach is to rely on `git ls-files --others --ignored --exclude-standard` to get the ignored files.\n",
+  "cg_block": "",
+  "n_pca": 2,
+  "n_cg": 0
+ },
+ "62ece4982e6aefcf4aabbd77": {
+  "pca_block": "\n# CLARIFICATIONS:\n# [Contextual] Q: What are the accepted time unit strings and their formats in the project\u2019s frequency parsing conventions?\n#   A: The accepted time unit strings are the names of the keyword arguments accepted by datetime.timedelta, such as \"days\", \"seconds\", \"microseconds\", \"milliseconds\", \"minutes\", \"hours\", and \"weeks\", typically in their plural lowercase form. The project\u2019s frequency parsing conventions expect the unit to match these exactly, without abbreviations. Since the request doesn\u2019t specify otherwise, the simplest reasonable choice is to accept only these full lowercase plural forms.\n",
+  "cg_block": "",
+  "n_pca": 1,
+  "n_cg": 0
+ },
+ "62ece4992e6aefcf4aabbd79": {
+  "pca_block": "",
+  "cg_block": "",
+  "n_pca": 0,
+  "n_cg": 0
+ },
+ "62ece4992e6aefcf4aabbd7b": {
+  "pca_block": "\n# CLARIFICATIONS:\n# [Contextual] Q: What is the project's preferred method or utility for file I/O operations and directory creation to ensure consistency with existing code?\n#   A: We prefer using the built-in open function for file I/O to keep it straightforward and consistent. For directory creation, we use os.makedirs with exist_ok=False to avoid overwriting existing directories unintentionally. Since the docstring doesn't specify otherwise, this is the simplest reasonable approach.\n",
+  "cg_block": "",
+  "n_pca": 1,
+  "n_cg": 0
+ },
+ "62ece4992e6aefcf4aabbd83": {
+  "pca_block": "\n# CLARIFICATIONS:\n# [Parametric] Q: What type and format should the 'command(s)' parameter be \u2014 a single string, a list of strings, or another structure?\n#   A: The 'command(s)' parameter should be a list of strings, where the first element is the command and the following elements are its arguments. This format works well with subprocess and matches the intention to run commands with given arguments. If needed, we can handle a single string by splitting it, but the simplest and clearest choice is to require a list of strings.\n# [Functional] Q: Should the command(s) be executed sequentially or concurrently?\n#   A: The request does not specify whether to run the commands sequentially or concurrently. The simplest reasonable choice is to execute the commands sequentially, one after another, and collect their results accordingly in the run_command function.\n# [Contextual] Q: What is the standard method or utility in this repository for executing shell commands?\n#   A: The project does not have a dedicated standard utility for executing shell commands, so the simplest reasonable choice is to use Python\u2019s built-in subprocess module directly within the run_command function. If needed later, we can wrap subprocess calls in a helper method, but for now, run_command should handle it straightforwardly.\n",
+  "cg_block": "",
+  "n_pca": 3,
+  "n_cg": 0
+ },
+ "62ece4992e6aefcf4aabbd87": {
+  "pca_block": "\n# CLARIFICATIONS:\n# [Functional] Q: Should the logger output messages to the console, to a file, or both?\n#   A: The request does not explicitly specify the output destination, so the simplest reasonable choice is to have the logger output messages to both the console and the specified logfile using RotatingFileHandler. This approach supports general debugging needs effectively.\n# [Contextual] Q: What logging framework or configuration standard does this project follow for application-wide loggers?\n#   A: This project uses Python's built-in logging framework with RotatingFileHandler for file logging. The configuration follows a standard pattern of setting a Formatter, adding handlers to the logger via addHandler, and setting the log level with setLevel. If not specified otherwise in settings, the simplest reasonable choice is to use DEBUG level for debugging purposes.\n",
+  "cg_block": "",
+  "n_pca": 2,
+  "n_cg": 0
+ },
+ "62ece4992e6aefcf4aabbd89": {
+  "pca_block": "\n# CLARIFICATIONS:\n# [Functional] Q: Should the Gaussian be used to generate random values, compute probabilities, or something else?\n#   A: The Gaussian should be used to compute probability values, not to generate random samples. Since the request focuses on the Gaussian function centered at 0.2 with sigma 0.1, it implies calculating the probability density at given points using np and exp. If unclear, the simplest reasonable choice is to implement the probability density function.\n# [Contextual] Q: In this project, how are Gaussian distributions typically represented or configured \u2014 as objects, dictionaries, or through a specific utility function?\n#   A: In this project, Gaussian distributions are typically represented through specific utility functions rather than objects or dictionaries. Since my request only specifies using the exp function and np module, the simplest reasonable choice is to implement it as a standalone function that calculates the Gaussian value directly.\n",
+  "cg_block": "",
+  "n_pca": 2,
+  "n_cg": 0
+ },
+ "62e60873d76274f8a4026bd8": {
+  "pca_block": "",
+  "cg_block": "",
+  "n_pca": 0,
+  "n_cg": 0
+ },
+ "62e60e3bd76274f8a4026d1a": {
+  "pca_block": "",
+  "cg_block": "",
+  "n_pca": 0,
+  "n_cg": 0
+ },
+ "62b87b199a0c4fa8b80b354c": {
+  "pca_block": "",
+  "cg_block": "",
+  "n_pca": 0,
+  "n_cg": 0
+ },
+ "62b87b4f9a0c4fa8b80b3581": {
+  "pca_block": "",
+  "cg_block": "",
+  "n_pca": 0,
+  "n_cg": 0
+ },
+ "62b87b519a0c4fa8b80b3583": {
+  "pca_block": "",
+  "cg_block": "",
+  "n_pca": 0,
+  "n_cg": 0
+ },
+ "62b87b869a0c4fa8b80b35e1": {
+  "pca_block": "",
+  "cg_block": "",
+  "n_pca": 0,
+  "n_cg": 0
+ },
+ "62b8b4baeb7e40a82d2d1137": {
+  "pca_block": "\n# CLARIFICATIONS:\n# [Dependency] Q: Which module or class provides the `iface` object and the `providedBy` function used for interface verification?\n#   A: The `iface` object represents an interface from the `zope.interface` package, which defines interfaces and their behavior. The `providedBy` function is also from `zope.interface` and is used to check if an object claims to provide a given interface. Since the request doesn't specify otherwise, the simplest reasonable choice is to assume both come from `zope.interface`.\n# [Contextual] Q: What is the project\u2019s convention for declaring interface implementation and provision\u2014should classes use zope.interface decorators directly, or is there a custom wrapper or metaclass involved?\n#   A: We use the standard zope.interface decorators directly for declaring interface implementation and provision\u2014there is no custom wrapper or metaclass involved. The _verify function should rely on iface.providedBy to check this as described. If this changes later, we can adapt, but for now the simplest approach is to use zope.interface\u2019s built-in mechanisms.\n",
+  "cg_block": "",
+  "n_pca": 2,
+  "n_cg": 0
+ },
+ "62b8d22a48ba5a41d1c3f47d": {
+  "pca_block": "",
+  "cg_block": "",
+  "n_pca": 0,
+  "n_cg": 0
+ },
+ "62b8d23748ba5a41d1c3f497": {
+  "pca_block": "\n# CLARIFICATIONS:\n# [Contextual] Q: In this codebase, how is the frequency of key usage tracked and stored\u2014does the project use a specific data structure or pattern for this?\n#   A: In this codebase, frequency of key usage is tracked using a Counter-like data structure that supports the most_common method to retrieve items by frequency. The pattern is to keep frequencies updated on each access, so popitem can use most_common to find the least frequent key. If not explicitly defined, the simplest reasonable choice is to maintain a Counter mapping keys to usage counts.\n",
+  "cg_block": "",
+  "n_pca": 1,
+  "n_cg": 0
+ },
+ "62b8d23a48ba5a41d1c3f499": {
+  "pca_block": "\n# CLARIFICATIONS:\n# [Contextual] Q: In this codebase, how is the least recently used item tracked or stored\u2014do we use a specific data structure or utility class for LRU management?\n#   A: In this codebase, the least recently used item is tracked by the order of keys in the underlying dictionary, where the iteration order reflects usage recency. We rely on the built-in dict's insertion order to identify the least recently used key via iter and next. If that\u2019s not settled, the simplest reasonable choice is to treat the first key returned by iter as the least recently used.\n",
+  "cg_block": "",
+  "n_pca": 1,
+  "n_cg": 0
+ },
+ "62b8d23c48ba5a41d1c3f49b": {
+  "pca_block": "\n# CLARIFICATIONS:\n# [Contextual] Q: In this codebase, what data structure or pattern is used to track and identify the \"most recently used\" `(key, value)` pair?\n#   A: In this codebase, the \"most recently used\" pair is typically tracked using an ordered data structure like a doubly linked list or an ordered dictionary that maintains insertion order. Since my request does not specify the exact structure, the simplest reasonable choice is to assume an ordered collection where the last item corresponds to the most recently used, allowing use of `pop` to remove it.\n",
+  "cg_block": "",
+  "n_pca": 1,
+  "n_cg": 0
+ },
+ "62b8d23e48ba5a41d1c3f49e": {
+  "pca_block": "",
+  "cg_block": "",
+  "n_pca": 0,
+  "n_cg": 0
+ },
+ "62b43425903eeb48555d3ea1": {
+  "pca_block": "\n# CLARIFICATIONS:\n# [Contextual] Q: What is the exact syntax or pattern definition for an \"in-style parameter\" as used in this codebase?\n#   A: The \"in-style parameter\" syntax matches a parameter name followed by a parenthesized, comma-separated list of values, like `param(in(value1,value2))`. Since the request doesn\u2019t specify exact delimiters or allowed characters, the simplest reasonable choice is to use `escape` for literals, `join` to combine values, and `format` to build the pattern, then `compile` it into a `Pattern` object.\n# [Dependency] Q: Which specific 're' module or regex pattern class should be imported or referenced for the return type annotation (:class:`re.Pattern`)?\n#   A: The project uses the standard `re` module, so the return type annotation should reference `re.Pattern` from that module. Since we want to be explicit and consistent, importing `Pattern` directly from `re` and using it in the annotation is the simplest reasonable choice. My request does not specify otherwise.\n# [Functional] Q: What exact pattern or format should the in-style parameter regular expression match?\n#   A: The in-style parameter regular expression should match a sequence of comma-separated values enclosed in parentheses, allowing for optional whitespace around the commas and values. It should correctly handle escaped characters using the escape function and be formatted using the format and join functions. Since the request does not specify exact delimiters or allowed characters, the simplest reasonable choice is to match any non-parenthesis, non-comma characters as values within the parentheses.\n",
+  "cg_block": "",
+  "n_pca": 3,
+  "n_cg": 0
+ },
+ "62b43426903eeb48555d3ea2": {
+  "pca_block": "",
+  "cg_block": "",
+  "n_pca": 0,
+  "n_cg": 0
+ },
+ "62b8966c755ee91dce50a154": {
+  "pca_block": "",
+  "cg_block": "",
+  "n_pca": 0,
+  "n_cg": 0
+ },
+ "62b896de755ee91dce50a183": {
+  "pca_block": "",
+  "cg_block": "",
+  "n_pca": 0,
+  "n_cg": 0
+ },
+ "6306292052e177c0ba469f09": {
+  "pca_block": "\n# CLARIFICATIONS:\n# [Contextual] Q: What naming conventions or identifiers does the codebase use to distinguish Diaspora public, private, and legacy message payloads?\n#   A: The codebase uses the presence of an \"events\" key in the JSON payload to identify Diaspora public messages, while private messages are distinguished by specific tags in the XML payload, typically checked against the constant Magic_ENV_TAG for legacy payloads. Since the docstring and my description focus on these checks without naming distinct identifiers for public or private beyond these conditions, the simplest reasonable choice is to rely on the presence of \"events\" in JSON for public, and Magic_ENV_TAG in XML for legacy, treating anything else as non-Diaspora.\n# [Functional] Q: In what order and under what conditions should the checks for public message, private message, and legacy payload be performed to determine if this is a Diaspora request?\n#   A: The checks should be performed in the order described: first try to identify a public message by checking for events in the JSON-loaded request body, then check for a private message similarly, and only if both fail, parse the request body as XML and check if the root tag matches Magic_ENV_TAG for the legacy payload. If none of these conditions are met, return False. This sequence ensures that the most current formats are prioritized before falling back to legacy detection.\n",
+  "cg_block": "",
+  "n_pca": 2,
+  "n_cg": 0
+ },
+ "6306292152e177c0ba469f0d": {
+  "pca_block": "\n# CLARIFICATIONS:\n# [Functional] Q: What criteria or characteristics define a \"Matrix request\" in this context?\n#   A: A \"Matrix request\" is defined by the presence of an \"events\" key in the JSON-decoded request body, indicating it contains Matrix protocol events. Using decode_if_bytes and loads, we parse the body and check for this key to determine if it\u2019s a Matrix request. If this criterion is unclear, the simplest reasonable choice is to return True only when \"events\" is present and False otherwise.\n# [Contextual] Q: What specific criteria or pattern does the codebase use to identify a request as a Matrix request?\n#   A: The codebase considers a request to be a Matrix request if, after decoding the body using decode_if_bytes and loading it with loads, the resulting JSON object contains an \"events\" key. If that key is present, identify_request should return True; otherwise, False. This is the simplest and most consistent criterion we use.\n",
+  "cg_block": "",
+  "n_pca": 2,
+  "n_cg": 0
+ },
+ "6306292352e177c0ba469f1d": {
+  "pca_block": "",
+  "cg_block": "",
+  "n_pca": 0,
+  "n_cg": 0
+ },
+ "6306292352e177c0ba469f1e": {
+  "pca_block": "\n# CLARIFICATIONS:\n# [Contextual] Q: What is the project's preferred method or utility for parsing and modifying links within text\u2014should we use a specific library or follow a custom pattern defined in the codebase?\n#   A: We typically use the linkify function from the project to parse and convert textual links into actual links. For adding attributes or further processing, we rely on callbacks defined in the callbacks module. If there\u2019s no existing pattern for a specific attribute, following this approach is the simplest and most consistent choice.\n# [Functional] Q: Should the function add attributes only to existing HTML links, or also to newly created links from plain text URLs?\n#   A: The function should add attributes both to existing HTML links and to newly created links generated by linkify from plain text URLs. This ensures consistent processing and attribute application across all links in the text. Since the docstring doesn't specify otherwise, this is the simplest and most comprehensive approach.\n# [Parametric] Q: What is the expected format and type of the input containing the text with links \u2014 a plain string, a list of strings, or another structure?\n#   A: The input should be a plain string containing the text with links. Since the process involves linkifying textual links and adding attributes, working with a single string is the simplest and most straightforward approach. If needed, the callbacks module can be used to handle link transformations within that string.\n",
+  "cg_block": "",
+  "n_pca": 3,
+  "n_cg": 0
+ },
+ "6306292a52e177c0ba469f41": {
+  "pca_block": "\n# CLARIFICATIONS:\n# [Functional] Q: What criteria or rules determine whether a word is accepted as a tag?\n#   A: A word is accepted as a tag if it does not contain any characters from the ILLEGAL_TAG_CHARS set. If any character in the word is found in ILLEGAL_TAG_CHARS, the word is rejected as a tag. This is the main criterion for acceptance.\n# [Contextual] Q: What are the naming conventions or validation rules defined in the project for acceptable tags?\n#   A: The project defines acceptable tags as those that do not contain any characters from the ILLEGAL_TAG_CHARS set. If a word contains any character from ILLEGAL_TAG_CHARS, it should be rejected as a tag. Since the request only mentions ILLEGAL_TAG_CHARS, the simplest reasonable choice is to validate tags by ensuring none of these illegal characters are present.\n",
+  "cg_block": "",
+  "n_pca": 2,
+  "n_cg": 0
+ },
+ "6306298b52e177c0ba469fdc": {
+  "pca_block": "\n# CLARIFICATIONS:\n# [Functional] Q: If multiple children share the same tag name, should their values be combined into a list or should only one be kept in the dictionary?\n#   A: The request does not explicitly settle this point, so the simplest reasonable choice is to keep only one child per tag name in the dict, overwriting any duplicates. If handling multiple children with the same tag becomes necessary later, we can adjust the dict to store lists.\n",
+  "cg_block": "",
+  "n_pca": 1,
+  "n_cg": 0
+ },
+ "630629b952e177c0ba46a043": {
+  "pca_block": "",
+  "cg_block": "",
+  "n_pca": 0,
+  "n_cg": 0
+ },
+ "630629d052e177c0ba46a0a1": {
+  "pca_block": "\n# CLARIFICATIONS:\n# [Contextual] Q: What XML signature verification library or in-house utility does the project use to validate signed XML elements?\n#   A: The request does not specify a particular XML signature verification library or in-house utility. The simplest reasonable choice is to use the PKCS1_v1_5 module along with functions like b64decode, importKey, new, and verify to handle the signature verification process manually.\n# [Functional] Q: Should the verification confirm the signature of the entire XML document or only specific signed elements within it?\n#   A: The verification should confirm the signature of only the specific signed XML elements rather than the entire document, to ensure we validate exactly what was claimed to be signed. Since the request focuses on verifying signed elements, using functions like _create_signature_hash and verify on those elements is appropriate. If not explicitly specified, the simplest reasonable choice is to verify just the signed elements.\n",
+  "cg_block": "",
+  "n_pca": 2,
+  "n_cg": 0
+ },
+ "630629e052e177c0ba46a0c4": {
+  "pca_block": "",
+  "cg_block": "",
+  "n_pca": 0,
+  "n_cg": 0
+ },
+ "630629e152e177c0ba46a0d2": {
+  "pca_block": "",
+  "cg_block": "",
+  "n_pca": 0,
+  "n_cg": 0
+ },
+ "630629e252e177c0ba46a0d6": {
+  "pca_block": "\n# CLARIFICATIONS:\n# [Contextual] Q: Is there a predefined method or utility in the project for fetching and parsing remote host-meta documents into XRD instances that this function should utilize?\n#   A: There isn't a single predefined method that combines fetching and parsing host-meta documents, but the project provides fetch_document for retrieving remote content and parse_xrd for parsing it into XRD instances. This function should use fetch_document to get the document and then parse_xrd to parse it.\n",
+  "cg_block": "",
+  "n_pca": 1,
+  "n_cg": 0
+ },
+ "630629e752e177c0ba46a0fb": {
+  "pca_block": "",
+  "cg_block": "",
+  "n_pca": 0,
+  "n_cg": 0
+ },
+ "6306091073426c38ae68acac": {
+  "pca_block": "",
+  "cg_block": "",
+  "n_pca": 0,
+  "n_cg": 0
+ },
+ "6306091a73426c38ae68acc8": {
+  "pca_block": "\n# CLARIFICATIONS:\n# [Contextual] Q: What naming conventions and file structure should be followed when adding a new complex type like IniType in this repository?\n#   A: We should follow the existing naming conventions by using PascalCase for complex types like IniType and camelCase for functions like ListOfFileNames within the cli module. The new complex type should be added in the same directory or package where other complex types are defined, keeping the file structure consistent and modular. If the repository does not have explicit guidelines, placing IniType in a file named ini_type.py or within cli/complex_types.py would be the simplest reasonable choice.\n# [Dependency] Q: Which module or class defines the 'IniType' complex type that should be used or extended here?\n#   A: The request does not specify which module or class defines the IniType complex type. The simplest reasonable choice is to assume IniType is defined within the cli module or closely related to it, since the implementation uses cli.ListOfFileNames().\n# [Functional] Q: What specific properties and behaviors should the IniType complex type include?\n#   A: The IniType complex type should represent a list of file names as managed by cli.ListOfFileNames(), including validation that each entry is a valid file path string. It should support typical list behaviors like iteration and length retrieval, but no additional properties beyond what cli.ListOfFileNames() provides are strictly required. If cli.ListOfFileNames() defines more specifics, those should be followed; otherwise, a simple list-like structure is sufficient.\n",
+  "cg_block": "",
+  "n_pca": 3,
+  "n_cg": 0
+ },
+ "6306091c73426c38ae68acdc": {
+  "pca_block": "",
+  "cg_block": "",
+  "n_pca": 0,
+  "n_cg": 0
+ },
+ "6306091c73426c38ae68acdd": {
+  "pca_block": "",
+  "cg_block": "",
+  "n_pca": 0,
+  "n_cg": 0
+ },
+ "6306091d73426c38ae68ace5": {
+  "pca_block": "\n# CLARIFICATIONS:\n# [Functional] Q: Should the include dict directive merge the included dictionary into the current spec or replace it entirely?\n#   A: The include dict directive should merge the included dictionary into the current spec rather than replace it entirely, to preserve existing keys and allow overrides or additions. This approach aligns with typical usage patterns in spec files and avoids losing context. If the docstring or spec does not explicitly clarify this, merging is the simplest reasonable choice.\n# [Contextual] Q: What is the project's convention or configuration for locating and formatting the included dict files referenced by the include dict directive in spec files?\n#   A: The project convention is to locate included dict files relative to the current spec file's directory and format their paths using the Str format method to support variable substitution. If the request does not specify otherwise, the simplest reasonable choice is to treat included paths as relative and apply format with the current context before loading.\n",
+  "cg_block": "",
+  "n_pca": 2,
+  "n_cg": 0
+ },
+ "6306092373426c38ae68acfa": {
+  "pca_block": "\n# CLARIFICATIONS:\n# [Contextual] Q: What is the project's convention or configuration for sourcing and prioritizing argument values from specs and other inputs?\n#   A: The convention is to first attempt resolving argument values from the spec using SpecParser and get, then fall back to environment options via get_env_option, and finally use defaults provided by self._get_defaults. The priority is spec > environment > defaults, and LOG and format are used for informative messages during this process. If not explicitly specified, this fallback order is the simplest reasonable choice.\n# [Parametric] Q: What type and format should the 'spec' parameter have, and what are the valid sources or structures for the arguments to be resolved from?\n#   A: The 'spec' parameter should be a dictionary-like object where keys are argument names (Str) and values are their specifications or default values. Arguments can be resolved from this spec, environment options via get_env_option, or fallback defaults provided by self._get_defaults(). If not explicitly defined, the simplest choice is to treat 'spec' as a plain dict mapping argument names to their default or configured values.\n# [Functional] Q: When resolving argument values, should the spec take precedence over other sources or should values be merged from all sources?\n#   A: The spec should take precedence over other sources when resolving argument values to ensure the most specific configuration is applied. Values from other sources like environment options can be used as fallbacks or defaults via self._get_defaults(). If this isn't explicitly defined, prioritizing the spec is the simplest reasonable choice.\n",
+  "cg_block": "",
+  "n_pca": 3,
+  "n_cg": 0
+ },
+ "6306092973426c38ae68ad01": {
+  "pca_block": "\n# CLARIFICATIONS:\n# [Contextual] Q: What is the project's convention or format for representing options that deprecate others in returned dictionaries?\n#   A: The convention is to return a dictionary where keys are the new option names that deprecate others, and the values are lists or sets of the deprecated option names they replace. Since the request doesn't specify the exact container type for the values, using a list is the simplest reasonable choice. This structure aligns well with how `iterate_option_specs` provides options and allows easy lookups via `get`.\n# [Functional] Q: Should the returned dictionary include all options with their deprecated counterparts listed, or only the options that are currently valid and deprecate others?\n#   A: The returned dictionary should include only the options that are currently valid and deprecate others, as identified from self.spec_helper.iterate_option_specs(). My request doesn't explicitly clarify this, but this choice keeps the mapping relevant for current usage.\n",
+  "cg_block": "",
+  "n_pca": 2,
+  "n_cg": 0
+ },
+ "6306092c73426c38ae68ad02": {
+  "pca_block": "",
+  "cg_block": "",
+  "n_pca": 0,
+  "n_cg": 0
+ },
+ "6306092d73426c38ae68ad04": {
+  "pca_block": "\n# CLARIFICATIONS:\n# [Functional] Q: Should the function return all possible options including subcommands and flags, or only the top-level options directly under the specified command?\n#   A: The function should return all possible options, including those from subcommands and flags, to provide a complete view of the specified command's options. Using _get_all_options_spec and iterate_parsers will help gather options recursively across all levels. If this is unclear, the simplest reasonable choice is to include only top-level options, but I prefer the comprehensive approach.\n# [Contextual] Q: How are command options defined or stored in the project \u2014 is there a specific configuration file, class, or module that this function should reference?\n#   A: Command options are defined within the parser structures that the project manages, and they can be accessed by iterating over these parsers using the `iterate_parsers` method. The `_get_all_options_spec` function is responsible for extracting the option specifications from these parsers. My request doesn't specify a separate configuration file or module, so the simplest approach is to rely on these existing parser objects and their associated methods.\n",
+  "cg_block": "",
+  "n_pca": 2,
+  "n_cg": 0
+ },
+ "6306092d73426c38ae68ad05": {
+  "pca_block": "\n# CLARIFICATIONS:\n# [Contextual] Q: How are option specifications defined and stored in this project\u2014are they retrieved from a configuration file, a database, or hardcoded structures?\n#   A: Option specifications are defined as hardcoded structures within the codebase and accessed via methods like get_parser_option_specs. They are not retrieved from external sources like configuration files or databases. My request does not explicitly settle this, but hardcoded structures are the simplest reasonable choice here.\n# [Functional] Q: Should the function return the full specification details or only a summary for the specified option name?\n#   A: The request does not explicitly specify whether to return the full specification or just a summary. To keep it straightforward and useful, the function should return the full specification details for the specified option name as obtained from get_parser_option_specs.\n",
+  "cg_block": "",
+  "n_pca": 2,
+  "n_cg": 0
+ },
+ "6306092d73426c38ae68ad06": {
+  "pca_block": "\n# CLARIFICATIONS:\n# [Parametric] Q: What type and format should the 'args' parameter have \u2014 a list, tuple, dictionary, or another structure representing argument names and values?\n#   A: The 'args' parameter should be a dictionary representing argument names as keys and their values, since _iterate_received_arguments works well with that structure. This allows get_option_state to check each argument's state efficiently. If that's unclear, a simple dictionary of argument names to values is the safest choice.\n# [Functional] Q: Does \"silenced argument\" refer to arguments that are ignored, suppressed from output, or something else?\n#   A: By \"silenced argument,\" I mean arguments that are effectively suppressed from processing or output\u2014those that should be ignored or not acted upon. The term isn't explicitly defined in the request, but for the purpose of using helper functions like get_option_state and _iterate_received_arguments, treating silenced arguments as ignored ones is the simplest and most consistent choice.\n",
+  "cg_block": "",
+  "n_pca": 2,
+  "n_cg": 0
+ },
+ "6306092d73426c38ae68ad07": {
+  "pca_block": "\n# CLARIFICATIONS:\n# [Functional] Q: Should the check verify that all required arguments are present and non-empty, or just that they are defined?\n#   A: The check should verify that all required arguments are present and non-empty to ensure meaningful input. Since the project uses get_parser_option_specs and related utilities, it makes sense to treat empty values as missing. If this is unclear from the original request, the simplest reasonable choice is to require arguments to be defined and non-empty.\n# [Contextual] Q: What is the project's standard method or utility for validating the presence of required arguments?\n#   A: The project typically uses the exception IRRequiredArgsMissingException to signal missing required arguments. The standard approach involves leveraging _get_conditionally_required_args to determine which arguments are required under current conditions, then checking their presence accordingly. If this is unclear, the simplest choice is to manually verify required keys in the argument dict and raise IRRequiredArgsMissingException if any are missing.\n",
+  "cg_block": "",
+  "n_pca": 2,
+  "n_cg": 0
+ },
+ "6306092e73426c38ae68ad09": {
+  "pca_block": "\n# CLARIFICATIONS:\n# [Functional] Q: Should the length check apply to each individual argument separately or to the combined length of all arguments?\n#   A: The length check should apply to each individual argument separately to ensure each value does not exceed the specified length. My original request does not explicitly clarify this, but this approach aligns best with using IRInvalidLengthException for specific argument validation.\n",
+  "cg_block": "",
+  "n_pca": 1,
+  "n_cg": 0
+ },
+ "6306092e73426c38ae68ad0a": {
+  "pca_block": "\n# CLARIFICATIONS:\n# [Parametric] Q: What is the expected type and structure of the 'args' parameter \u2014 is it a list, dictionary, or another format, and what values should it contain?\n#   A: The 'args' parameter is expected to be a dictionary where keys are argument names and values are the provided argument values. Each value should be checked against the available choices obtained from get_parser_option_specs. If this is unclear from the request, the simplest reasonable choice is to treat 'args' as a dict mapping argument names to their values.\n# [Functional] Q: Should the function raise an error, return a boolean, or handle invalid choice arguments in another way?\n#   A: The function should raise an IRInvalidChoiceException from the exceptions module when an invalid choice is detected, to clearly signal the error. This aligns with how get_parser_option_specs handles invalid options elsewhere in the project. If that behavior is not yet established, raising the exception is the simplest and most consistent approach.\n# [Contextual] Q: How are the available choices for the 'choice' arguments defined or configured within the project\u2014are they stored in a specific file, class, or configuration setting?\n#   A: The available choices for the 'choice' arguments are defined within the parser option specifications, which can be accessed via the get_parser_option_specs method. These specs include the valid choices for each argument. If not explicitly defined there, the simplest approach is to treat the choices as part of the option specs configuration.\n",
+  "cg_block": "",
+  "n_pca": 3,
+  "n_cg": 0
+ },
+ "6306092e73426c38ae68ad0b": {
+  "pca_block": "",
+  "cg_block": "",
+  "n_pca": 0,
+  "n_cg": 0
+ },
+ "6306092e73426c38ae68ad0d": {
+  "pca_block": "",
+  "cg_block": "",
+  "n_pca": 0,
+  "n_cg": 0
+ },
+ "6306092e73426c38ae68ad0f": {
+  "pca_block": "",
+  "cg_block": "",
+  "n_pca": 0,
+  "n_cg": 0
+ },
+ "6306092e73426c38ae68ad11": {
+  "pca_block": "",
+  "cg_block": "",
+  "n_pca": 0,
+  "n_cg": 0
+ },
+ "6306092f73426c38ae68ad13": {
+  "pca_block": "",
+  "cg_block": "",
+  "n_pca": 0,
+  "n_cg": 0
+ },
+ "6306093273426c38ae68ad15": {
+  "pca_block": "",
+  "cg_block": "",
+  "n_pca": 0,
+  "n_cg": 0
+ },
+ "63060ada73426c38ae68ad31": {
+  "pca_block": "",
+  "cg_block": "",
+  "n_pca": 0,
+  "n_cg": 0
+ },
+ "63060b1a73426c38ae68ad3e": {
+  "pca_block": "\n# CLARIFICATIONS:\n# [Functional] Q: Should nested properties in the plugin spec be flattened using dot notation keys or another format?\n#   A: The request does not specify how to flatten nested properties, so the simplest reasonable choice is to use dot notation keys to represent nested dictionaries in the flat dict. This approach aligns well with typical YAML structures and makes accessing nested values straightforward.\n",
+  "cg_block": "",
+  "n_pca": 1,
+  "n_cg": 0
+ },
+ "63060b1b73426c38ae68ad43": {
+  "pca_block": "\n# CLARIFICATIONS:\n# [Contextual] Q: What is the naming convention and structure for CLI option definitions in the main entry point of this project?\n#   A: The CLI options in the main entry point are typically defined using add_parser to create subcommands, and add_argument to specify options with clear, descriptive names using dashes (e.g., --option-name). Completers are used where applicable to enhance argument input. Since the request doesn't specify otherwise, following this standard pattern is the simplest reasonable choice.\n",
+  "cg_block": "",
+  "n_pca": 1,
+  "n_cg": 0
+ },
+ "62e60879d76274f8a4026bec": {
+  "pca_block": "",
+  "cg_block": "",
+  "n_pca": 0,
+  "n_cg": 0
+ },
+ "62e60707d76274f8a4026b69": {
+  "pca_block": "\n# CLARIFICATIONS:\n# [Functional] Q: What specific additional properties or methods should the Point subclass include beyond those of the base class?\n#   A: The Point subclass should include properties that correspond to the coordinate dimensions defined in srid_table, allowing access by name and index. It should also handle attribute access dynamically, raising AttributeError when appropriate. Beyond that, no additional methods are strictly required unless srid_table_lock dictates thread-safe behavior, in which case minimal locking around property access would be included.\n",
+  "cg_block": "",
+  "n_pca": 1,
+  "n_cg": 0
+ },
+ "62e4fc3c85ea98643089041e": {
+  "pca_block": "\n# CLARIFICATIONS:\n# [Contextual] Q: What is the project's standard pattern or location for setting R options after startup within this repository?\n#   A: The project does not have a strict standard pattern or dedicated location for setting R options after startup. The simplest reasonable choice is to set them directly within the `_inline_r_setup` function, as it is specifically intended for configuring R options that cannot be set via environment variables.\n# [Functional] Q: Which specific R options need to be set after startup, and under what conditions should they be applied?\n#   A: The specific R options to set depend on features that cannot be controlled via environment variables, such as graphical device defaults or locale settings that must be applied after startup. Since the request does not specify exact options, the simplest reasonable choice is to set any options known to affect runtime behavior that cannot be preconfigured, applying them unconditionally after R starts.\n",
+  "cg_block": "",
+  "n_pca": 2,
+  "n_cg": 0
+ },
+ "62e4fbda85ea986430890405": {
+  "pca_block": "\n# CLARIFICATIONS:\n# [Parametric] Q: What type and valid range should the 'target_concurrency' parameter have \u2014 an integer count of concurrent partitions, a float representing a ratio, or something else?\n#   A: The target_concurrency parameter should be an integer representing the count of concurrent partitions to run, with valid values being positive integers starting from 1. My original request does not explicitly specify the range, but the simplest reasonable choice is to enforce it as a positive integer since thread_map and _thread_mapper will likely use it to control concurrency levels.\n# [Functional] Q: Should the simplified xargs implementation execute commands by partitioning input arguments into groups based on target_concurrency, running those groups concurrently?\n#   A: Yes, the simplified xargs should partition input arguments into groups according to target_concurrency and run those groups concurrently, likely using thread_map or _thread_mapper to manage parallel execution. This aligns with the goal of controlling concurrency while processing argument partitions efficiently. If not explicitly specified, this approach is the simplest reasonable choice.\n# [Contextual] Q: What naming conventions or file organization patterns should the implementation of this simplified xargs follow within the repository?\n#   A: The implementation should follow the existing project\u2019s snake_case naming convention for functions like to_output and normalize_cmd, and use descriptive variable names such as e for exceptions. It should be organized within a module related to command utilities or process management, keeping thread_map and _thread_mapper close by for concurrency handling. Since the request doesn\u2019t specify file structure, placing it in a file named xargs.py or within a commands/ directory is the simplest reasonable choice.\n",
+  "cg_block": "",
+  "n_pca": 3,
+  "n_cg": 0
+ },
+ "62e4fb4d85ea9864308902e7": {
+  "pca_block": "\n# CLARIFICATIONS:\n# [Functional] Q: Should the function modify existing shebang parsing behavior on Windows or add new support for deep-path shebangs without altering current parsing?\n#   A: The function should add new support for deep-path shebangs without altering the existing shebang parsing behavior on Windows. Using parse_filename and normexe, it should complement the full path to the executable while preserving the original form, ensuring compatibility without breaking current functionality. If this isn't fully clear, the simplest reasonable choice is to avoid modifying existing parsing and only enhance it.\n# [Contextual] Q: In which module or file within the project should the shebang parsing fix and deep-path handling function be implemented to align with the repository's structure and conventions?\n#   A: The shebang parsing fix and deep-path handling should be implemented in the same module where `parse_filename` and `normexe` are defined, as these functions relate closely to filename and executable normalization. If the project has a dedicated utility or path-handling module, that would be the most appropriate place; otherwise, placing it alongside those functions is the simplest reasonable choice.\n",
+  "cg_block": "",
+  "n_pca": 2,
+  "n_cg": 0
+ },
+ "62b8d27a48ba5a41d1c3f4c6": {
+  "pca_block": "\n# CLARIFICATIONS:\n# [Functional] Q: Should the cache key be based solely on the function\u2019s positional and keyword arguments, or should it include other factors like the instance or external state?\n#   A: The cache key should be based solely on the function\u2019s positional and keyword arguments, using hashkey to generate it. This keeps the memoization straightforward and consistent without involving instance or external state. If needed, more complex keys can be handled later, but for now, arguments alone are sufficient.\n",
+  "cg_block": "",
+  "n_pca": 1,
+  "n_cg": 0
+ },
+ "62b8d24048ba5a41d1c3f49f": {
+  "pca_block": "",
+  "cg_block": "",
+  "n_pca": 0,
+  "n_cg": 0
+ },
+ "62b8d23b48ba5a41d1c3f49a": {
+  "pca_block": "",
+  "cg_block": "",
+  "n_pca": 0,
+  "n_cg": 0
+ },
+ "62b8d23948ba5a41d1c3f498": {
+  "pca_block": "",
+  "cg_block": "",
+  "n_pca": 0,
+  "n_cg": 0
+ },
+ "62b8d23748ba5a41d1c3f496": {
+  "pca_block": "",
+  "cg_block": "",
+  "n_pca": 0,
+  "n_cg": 0
+ },
+ "62b8d22f48ba5a41d1c3f488": {
+  "pca_block": "\n# CLARIFICATIONS:\n# [Contextual] Q: \"In this codebase, which data structure or class convention is used to store and manage key-value pairs that determines insertion order?\"\n#   A: In this codebase, key-value pairs are stored in a standard dictionary that preserves insertion order by default. The popitem function should rely on iter to access the first inserted key before using pop to remove it. If the request does not specify otherwise, the simplest reasonable choice is to treat the underlying data as a dict maintaining insertion order.\n",
+  "cg_block": "",
+  "n_pca": 1,
+  "n_cg": 0
+ },
+ "62b8d22a48ba5a41d1c3f47e": {
+  "pca_block": "",
+  "cg_block": "",
+  "n_pca": 0,
+  "n_cg": 0
+ },
+ "62b8d22548ba5a41d1c3f472": {
+  "pca_block": "\n# CLARIFICATIONS:\n# [Contextual] Q: What caching mechanism or pattern does the project use for memoization\u2014should this decorator integrate with an existing cache interface or implement a new one?\n#   A: The decorator should integrate with the existing cache interface using the setdefault method on the cache to store and retrieve results. It should use the hashkey function to generate cache keys and the lock to ensure thread safety. My request doesn\u2019t specify otherwise, so this approach aligns with the project\u2019s established memoization pattern.\n",
+  "cg_block": "",
+  "n_pca": 1,
+  "n_cg": 0
+ },
+ "62b8c517e0d34b282c18122e": {
+  "pca_block": "\n# CLARIFICATIONS:\n# [Functional] Q: Should the formatted exception string include the full stack trace up to max_level, or only the exception message and type?\n#   A: The formatted exception string should include the full stack trace up to max_level, not just the exception message and type, to provide complete context for debugging. This aligns with using extract_tb and max_level in the implementation. If that\u2019s unclear, the simplest reasonable choice is to include the full stack trace truncated at max_level.\n# [Contextual] Q: What is the project's standard format or template for rendering exceptions into readable strings?\n#   A: The project\u2019s standard format for exceptions includes showing the exception type and message, followed by a reversed traceback limited by max_level, with file paths truncated to max_path_level segments. We use logger.warning for logging and format the output as a joined string of these parts. If not explicitly defined, the simplest choice is to mimic Python\u2019s default traceback formatting but reversed and truncated as described.\n",
+  "cg_block": "",
+  "n_pca": 2,
+  "n_cg": 0
+ },
+ "62b8bbbfe0d34b282c181210": {
+  "pca_block": "",
+  "cg_block": "",
+  "n_pca": 0,
+  "n_cg": 0
+ },
+ "62b8bbbfe0d34b282c18120f": {
+  "pca_block": "",
+  "cg_block": "",
+  "n_pca": 0,
+  "n_cg": 0
+ },
+ "62b8bbbce0d34b282c18120d": {
+  "pca_block": "",
+  "cg_block": "",
+  "n_pca": 0,
+  "n_cg": 0
+ },
+ "62b8b99de0d34b282c1811f8": {
+  "pca_block": "\n# CLARIFICATIONS:\n# [Functional] Q: Does \"Reset\" mean clearing all data to initial defaults or restarting the current process without data loss?\n#   A: By \"Reset,\" I mean restoring the logging system to its initial default state, such as clearing handlers and resetting levels using logging's methods like getLogger and setLevel. It does not imply restarting the current process or preserving any existing logging data. If that\u2019s unclear, the simplest approach is to clear and reconfigure logging without process restart.\n# [Contextual] Q: What naming conventions and directory structure should be followed for new modules in this repository?\n#   A: We follow lowercase with underscores for module names and use descriptive names related to their functionality. New modules should be placed in the main package directory unless they belong to a specific subpackage, in which case they go into the corresponding subdirectory. Since the request doesn\u2019t specify otherwise, the simplest choice is to keep the module with the logging-related functions inside the existing logging utilities package.\n",
+  "cg_block": "",
+  "n_pca": 2,
+  "n_cg": 0
+ },
+ "62b8b59feb7e40a82d2d1291": {
+  "pca_block": "\n# CLARIFICATIONS:\n# [Contextual] Q: What naming convention or configuration pattern does the project use to distinguish implementations with 'Py' or 'Fallback' suffixes?\n#   A: The project appends 'Py' to indicate a pure Python implementation and 'Fallback' for a secondary or backup implementation when the primary is unavailable. This naming convention is consistent across classes and modules, including those referenced by getObjectSpecification. If not explicitly stated, the simplest reasonable choice is to strip these suffixes to get the base implementation name.\n# [Functional] Q: If the implementation name does not include 'Py' or 'Fallback', should it be returned unchanged or handled differently?\n#   A: If the implementation name does not include 'Py' or 'Fallback', it should be returned unchanged. The goal of _getTargetClass is simply to strip those specific suffixes if present, otherwise leave the name as is. This aligns with how getObjectSpecification identifies the implementation in use.\n",
+  "cg_block": "",
+  "n_pca": 2,
+  "n_cg": 0
+ },
+ "62b8b590eb7e40a82d2d1275": {
+  "pca_block": "\n# CLARIFICATIONS:\n# [Contextual] Q: What is the project's standard data structure or type convention for representing orderings and objects within these lists?\n#   A: The project represents orderings as standard Python lists containing hashable objects, typically strings or integers, without any special wrapper classes. Objects within these lists are treated as unique elements, and the merging logic relies on standard list operations like add, insert, and set to maintain order and uniqueness. My request does not explicitly settle this, so the simplest reasonable choice is to use plain lists of hashable items.\n",
+  "cg_block": "",
+  "n_pca": 1,
+  "n_cg": 0
+ },
+ "62b8b559eb7e40a82d2d11f8": {
+  "pca_block": "\n# CLARIFICATIONS:\n# [Functional] Q: Should the reduction remove base classes that are subclasses of others while preserving the original order?\n#   A: Yes, the reduction should remove any base classes that are subclasses of others to ensure minimality, while preserving the original order of the remaining classes. This aligns with using issubclass to identify subclass relationships and remove to eliminate redundant bases. My request implies keeping only classes without subclasses in the list, so order preservation is important.\n# [Contextual] Q: In this codebase, what specific criteria or configuration define when a base class is considered redundant and can be removed from the list?\n#   A: A base class is considered redundant if it is a superclass of another class already in the list, meaning it can be removed without losing any subclass coverage. The minimalBases function uses issubclass to identify and remove such redundant bases, ensuring only the most derived classes remain. If this is not explicitly configured elsewhere, the simplest approach is to remove any class that is a superclass of another in the input list.\n",
+  "cg_block": "",
+  "n_pca": 2,
+  "n_cg": 0
+ },
+ "62b8b4b9eb7e40a82d2d1134": {
+  "pca_block": "\n# CLARIFICATIONS:\n# [Contextual] Q: How are interfaces and their attribute descriptions defined and documented in this codebase\u2014are they specified via docstrings, type annotations, or a separate configuration file?\n#   A: In this codebase, interfaces and their attribute descriptions are specified via docstrings within the class definitions. The names and descriptions can be extracted by parsing these docstrings, which aligns with using methods like update and dict to organize the data. If that\u2019s unclear, the simplest reasonable choice is to rely on docstrings for this purpose.\n# [Functional] Q: Should the function return only the attribute names and descriptions declared directly in the interface, or also those inherited from parent interfaces?\n#   A: The function should return only the attribute names and descriptions declared directly in the interface, excluding those inherited from parent interfaces. This keeps the output focused and avoids confusion when using update or dict methods that rely on the current interface's own definitions. If needed later, we can extend it to include inherited attributes.\n",
+  "cg_block": "",
+  "n_pca": 2,
+  "n_cg": 0
+ },
+ "62b8b416eb7e40a82d2d1129": {
+  "pca_block": "\n# CLARIFICATIONS:\n# [Contextual] Q: How are interfaces defined in this codebase, and is there a specific pattern or decorator used to declare their attributes?\n#   A: Interfaces are defined as classes where attributes are typically declared directly on the class, without special decorators. Since my request focuses on returning attribute names of the current class, I want to retrieve those keys directly from the class dict. If there\u2019s no explicit interface pattern, the simplest choice is to treat the current class\u2019s dict keys as the attribute names.\n# [Functional] Q: Should the function return only the attribute names explicitly declared in the interface, or also those inherited from parent interfaces?\n#   A: The function should return only the attribute names explicitly declared in the current interface, excluding those inherited from parent interfaces. This keeps the result focused on what is newly defined here, which aligns with using methods like keys or fromkeys on the dict representing this interface's own attributes. If the request doesn't specify otherwise, this is the simplest and clearest approach.\n",
+  "cg_block": "",
+  "n_pca": 2,
+  "n_cg": 0
+ },
+ "62b8b3d5eb7e40a82d2d1110": {
+  "pca_block": "\n# CLARIFICATIONS:\n# [Contextual] Q: What is the project's convention or configuration for identifying and loading the C optimization module within the repository?\n#   A: The project convention is to attempt importing the module named c_opt directly from the repository\u2019s namespace, treating its presence as the indicator that C optimizations are available. If the import fails, it means the C optimization module is not present. Since my request doesn\u2019t specify further configuration, the simplest reasonable choice is to rely on a standard import attempt of c_opt.\n# [Dependency] Q: What is the exact name or import path of the C optimization module referenced for conditional import?\n#   A: The exact import path for the C optimization module is `c_opt`. This is the module name I intend to check for availability and return if present. If this is unclear, the simplest reasonable choice is to assume `c_opt` is a top-level module within our project.\n",
+  "cg_block": "",
+  "n_pca": 2,
+  "n_cg": 0
+ },
+ "62b87b989a0c4fa8b80b35ee": {
+  "pca_block": "",
+  "cg_block": "",
+  "n_pca": 0,
+  "n_cg": 0
+ },
+ "62b87b839a0c4fa8b80b35cb": {
+  "pca_block": "\n# CLARIFICATIONS:\n# [Functional] Q: Should the function return all error indices and indicators for each coordinate, or only those corresponding to a single specified coordinate?\n#   A: The function should return only the error indices corresponding to the single specified coordinate, coord_name. Since the request and description focus on a coordinate, it makes sense to filter and append error indices just for that one. If the request were broader, we might consider all coordinates, but here the simplest reasonable choice is to handle only the specified one.\n# [Contextual] Q: What naming conventions or data structures does the project use to represent error indices and error indicators for coordinates?\n#   A: In this project, error indices are typically represented as lists of integers, where each integer corresponds to a position of an error related to a coordinate. Error indicators for coordinates are usually stored in iterable collections that can be traversed with enumerate to retrieve both index and value. Since the request doesn\u2019t specify otherwise, using a list to collect and append error indices is the simplest and most consistent choice.\n",
+  "cg_block": "",
+  "n_pca": 2,
+  "n_cg": 0
+ },
+ "62b87b7e9a0c4fa8b80b35bc": {
+  "pca_block": "",
+  "cg_block": "",
+  "n_pca": 0,
+  "n_cg": 0
+ },
+ "62b87b4f9a0c4fa8b80b3580": {
+  "pca_block": "",
+  "cg_block": "",
+  "n_pca": 0,
+  "n_cg": 0
+ },
+ "62b87b199a0c4fa8b80b354e": {
+  "pca_block": "",
+  "cg_block": "",
+  "n_pca": 0,
+  "n_cg": 0
+ },
+ "62b87af19a0c4fa8b80b34f7": {
+  "pca_block": "",
+  "cg_block": "",
+  "n_pca": 0,
+  "n_cg": 0
+ },
+ "62b87af09a0c4fa8b80b34f1": {
+  "pca_block": "\n# CLARIFICATIONS:\n# [Contextual] Q: What is the standard histogram data structure or class used in this repository that the fill operation should target?\n#   A: The standard histogram data structure used in this repository is the `hf.Histogram` class. The fill operation should target instances of this class. If this is unclear, using `hf.Histogram` as the default is the simplest reasonable choice.\n",
+  "cg_block": "",
+  "n_pca": 1,
+  "n_cg": 0
+ },
+ "62b86aa3b4d922cb0e688d36": {
+  "pca_block": "",
+  "cg_block": "",
+  "n_pca": 0,
+  "n_cg": 0
+ },
+ "62b86a9eb4d922cb0e688d25": {
+  "pca_block": "",
+  "cg_block": "",
+  "n_pca": 0,
+  "n_cg": 0
+ },
+ "62b86a4fb4d922cb0e688cf8": {
+  "pca_block": "",
+  "cg_block": "",
+  "n_pca": 0,
+  "n_cg": 0
+ },
+ "62b86a4fb4d922cb0e688cf7": {
+  "pca_block": "",
+  "cg_block": "",
+  "n_pca": 0,
+  "n_cg": 0
+ },
+ "62b86a01b4d922cb0e688ccc": {
+  "pca_block": "",
+  "cg_block": "",
+  "n_pca": 0,
+  "n_cg": 0
+ },
+ "62b869eab4d922cb0e688cc5": {
+  "pca_block": "",
+  "cg_block": "",
+  "n_pca": 0,
+  "n_cg": 0
+ },
+ "62b43427903eeb48555d3ea5": {
+  "pca_block": "",
+  "cg_block": "",
+  "n_pca": 0,
+  "n_cg": 0
+ },
+ "62b43428903eeb48555d3eaa": {
+  "pca_block": "",
+  "cg_block": "",
+  "n_pca": 0,
+  "n_cg": 0
+ },
+ "62b45df05108cfac7f2109ce": {
+  "pca_block": "\n# CLARIFICATIONS:\n# [Functional] Q: Should the function consider the OCFL object valid if only warnings are present but no errors, or should any warnings cause it to return False?\n#   A: The function should consider the OCFL object valid if only warnings are present but no errors, returning True in that case. This aligns with the docstring stating \"Returns True if valid (warnings permitted), False otherwise.\" If the request does not explicitly clarify this, the simplest reasonable choice is to allow warnings without failing validation.\n",
+  "cg_block": "",
+  "n_pca": 1,
+  "n_cg": 0
+ },
+ "62b45df15108cfac7f2109dd": {
+  "pca_block": "\n# CLARIFICATIONS:\n# [Functional] Q: Should the prefix be added to each line of the validation log or only once at the beginning?\n#   A: The request doesn't specify, so the simplest reasonable choice is to add the prefix only once at the beginning of the validation log string returned by self.log.status_str. This keeps the output concise and easy to read.\n# [Parametric] Q: What type and format should the optional 'prefix' parameter have \u2014 a string, a specific set of characters, or something else?\n#   A: The optional prefix parameter should be a simple string that will be prepended directly to the output of self.log.status_str. There are no restrictions on its content or format beyond being a string. If not provided, it should default to an empty string.\n# [Contextual] Q: What is the standard format or structure used in this repository for representing validation or verification logs as strings?\n#   A: The standard format for validation logs as strings in this repository is to use the `status_str` attribute or method of the log object, which provides a concise, human-readable summary of the validation status. Since my request specifically mentions using `self.log.status_str`, I intend to follow this convention. If there were no existing format, the simplest reasonable choice would be to return the log's string representation with an optional prefix for clarity.\n",
+  "cg_block": "",
+  "n_pca": 3,
+  "n_cg": 0
+ },
+ "62b45e145108cfac7f210a07": {
+  "pca_block": "",
+  "cg_block": "",
+  "n_pca": 0,
+  "n_cg": 0
+ },
+ "62b45e145108cfac7f210a09": {
+  "pca_block": "\n# CLARIFICATIONS:\n# [Contextual] Q: In this project, how are digests defined and tracked within manifests, and is there a specific naming or structuring convention for required digests?\n#   A: Digests in manifests are defined as unique string identifiers (Str) representing content hashes, and they are tracked as keys in a dictionary-like structure. Required digests are typically those referenced by certain manifest entries, and the convention is to treat all keys present in the manifest as needed unless otherwise specified. Since my request does not settle this point explicitly, the simplest reasonable choice is to consider all digests listed in the manifest as required.\n# [Dependency] Q: Which module or class provides the functions or methods to access and verify the digests in the manifest?\n#   A: The manifest object itself provides methods to access and verify the digests it contains, typically through its values or keys. Since my request doesn't specify a separate module or class for this, the simplest reasonable choice is to use the manifest's built-in methods to retrieve and check the digests.\n# [Functional] Q: Should the check ensure that all digests listed in the manifest are both present in the system and actually referenced by other components, or only that all required digests are present regardless of usage?\n#   A: The check should ensure that all digests listed in the manifest are both present and actually referenced (used) by other components. This means no extraneous digests should remain unused, and all required digests must be accounted for. My original request does not explicitly clarify this, but enforcing both presence and usage is the simplest reasonable choice.\n",
+  "cg_block": "",
+  "n_pca": 3,
+  "n_cg": 0
+ },
+ "62b45e165108cfac7f210a16": {
+  "pca_block": "",
+  "cg_block": "",
+  "n_pca": 0,
+  "n_cg": 0
+ },
+ "62b45e165108cfac7f210a17": {
+  "pca_block": "",
+  "cg_block": "",
+  "n_pca": 0,
+  "n_cg": 0
+ },
+ "62b45e175108cfac7f210a19": {
+  "pca_block": "",
+  "cg_block": "",
+  "n_pca": 0,
+  "n_cg": 0
+ },
+ "62b463153879012d19481498": {
+  "pca_block": "\n# CLARIFICATIONS:\n# [Functional] Q: Should the function return only files directly inside the given path or include files in all nested subdirectories?\n#   A: The function should return only the files directly inside the given path, not including files in nested subdirectories. This keeps the behavior straightforward when using os.listdir. If recursive listing is needed later, we can implement that separately.\n",
+  "cg_block": "",
+  "n_pca": 1,
+  "n_cg": 0
+ },
+ "62b463153879012d1948149a": {
+  "pca_block": "",
+  "cg_block": "",
+  "n_pca": 0,
+  "n_cg": 0
+ },
+ "62b463153879012d1948149d": {
+  "pca_block": "",
+  "cg_block": "",
+  "n_pca": 0,
+  "n_cg": 0
+ },
+ "62b463153879012d1948149f": {
+  "pca_block": "",
+  "cg_block": "",
+  "n_pca": 0,
+  "n_cg": 0
+ },
+ "62b463153879012d194814a1": {
+  "pca_block": "",
+  "cg_block": "",
+  "n_pca": 0,
+  "n_cg": 0
+ },
+ "62b463163879012d194814a2": {
+  "pca_block": "",
+  "cg_block": "",
+  "n_pca": 0,
+  "n_cg": 0
+ },
+ "62b463163879012d194814a4": {
+  "pca_block": "",
+  "cg_block": "",
+  "n_pca": 0,
+  "n_cg": 0
+ },
+ "62b4631b3879012d194814dd": {
+  "pca_block": "\n# CLARIFICATIONS:\n# [Functional] Q: Should all occurrences of 'w:st=\"' be replaced with 'w-st=\"' throughout the entire text, or only the first occurrence?\n#   A: All occurrences of 'w:st=\"' should be replaced with 'w-st=\"' throughout the entire text. Since the docstring and my description imply a general conversion, using replace with a global effect is the simplest and most consistent approach.\n# [Contextual] Q: In this codebase, is there a specific configuration or pattern for handling XML attribute renaming or namespace prefixes that this text conversion should adhere to?\n#   A: There isn't a specific configuration or pattern for XML attribute renaming in this codebase beyond straightforward string replacement. For this function, simply using re to find and replace \"w:st=\" with \"w-st=\" in the text is sufficient. If needed, we can add debug logging via logger to trace replacements.\n",
+  "cg_block": "",
+  "n_pca": 2,
+  "n_cg": 0
+ },
+ "62b463303879012d19481579": {
+  "pca_block": "\n# CLARIFICATIONS:\n# [Contextual] Q: How are the values of number and suppl typically formatted or represented within the issue content according to the project's parsing conventions?\n#   A: The values of number and suppl are typically represented as digit strings or alphabetic strings within the issue content, often separated by spaces or punctuation. The parsing conventions expect number to be primarily numeric (checked with isdigit) and suppl to be alphabetic (checked with isalpha), possibly after applying lower, strip, and replace to normalize the text. If the conventions are unclear, the simplest choice is to treat contiguous digit sequences as number and contiguous alphabetic sequences as suppl.\n",
+  "cg_block": "",
+  "n_pca": 1,
+  "n_cg": 0
+ },
+ "62b46746d2f69a53b4661722": {
+  "pca_block": "\n# CLARIFICATIONS:\n# [Functional] Q: Should the absorption and negative absorption rules be applied repeatedly until no further reductions are possible, or only once per expression?\n#   A: The request does not explicitly specify whether to apply absorption repeatedly or just once per expression. The simplest reasonable choice is to apply the absorption and negative absorption rules once per expression in the given args sequence. If needed, further iterations can be added later.\n# [Contextual] Q: What is the project's standard representation or class structure for expressions that this function should operate on?\n#   A: Expressions are typically represented as nested lists where each list starts with an operator like NOT, &, or |, followed by its operands. The function should operate on these list-based expressions using isinstance to distinguish between operators and operands. If this is unclear, the simplest reasonable choice is to treat expressions as lists with the first element as the operator and the rest as arguments.\n",
+  "cg_block": "",
+  "n_pca": 2,
+  "n_cg": 0
+ },
+ "62b86729b4d922cb0e688c2f": {
+  "pca_block": "",
+  "cg_block": "",
+  "n_pca": 0,
+  "n_cg": 0
+ },
+ "62b8a4a4755ee91dce50a3d2": {
+  "pca_block": "",
+  "cg_block": "",
+  "n_pca": 0,
+  "n_cg": 0
+ },
+ "62b87d24d292efb640a55670": {
+  "pca_block": "\n# CLARIFICATIONS:\n# [Functional] Q: If unable to get version information, should the function return a fixed default value or generate a default dynamically?\n#   A: The request does not explicitly settle this point, so the simplest reasonable choice is to return a fixed default value when unable to get version information. This ensures consistent behavior and avoids unexpected side effects from dynamic generation.\n# [Contextual] Q: How is version information typically stored or accessed in this project\u2014through a specific file, environment variable, or a dedicated service?\n#   A: Version information is typically accessed by extracting keywords from the source files using get_keywords or by querying the git repository with git_versions_from_keywords and git_pieces_from_vcs. If those methods fail, we fall back to versions_from_parentdir based on the directory structure. My request does not explicitly settle this, but these are the standard approaches we use.\n",
+  "cg_block": "",
+  "n_pca": 2,
+  "n_cg": 0
+ },
+ "62b87d24d292efb640a5566f": {
+  "pca_block": "\n# CLARIFICATIONS:\n# [Contextual] Q: What are the defined version piece formats and the supported rendering styles according to the project's versioning conventions?\n#   A: The defined version piece formats correspond to PEP 440 segments like pre, post, branch, and old-style versions, as reflected in functions like render_pep440_pre and render_pep440_post_branch. Supported rendering styles include PEP 440 compliant formats and git describe styles, handled by render_pep440 and render_git_describe variants. If not explicitly specified, the simplest choice is to support these core PEP 440 and git describe styles.\n# [Parametric] Q: What is the expected type and format of the \"version pieces\" parameter, and what are the valid values or structure for the \"requested style\"?\n#   A: The \"version pieces\" parameter is expected to be a dictionary containing keys and values representing parts of the version, such as major, minor, patch, pre-release, post-release, and branch info, consistent with what functions like render_pep440_pre or render_git_describe expect. The \"requested style\" should be a string matching one of the known rendering styles, for example, 'pep440', 'pep440_post', 'git_describe', or 'git_describe_long', corresponding to the render functions named above. If not explicitly specified, the simplest reasonable choice is to accept a dict for version pieces and a string for style that maps directly to one of the render functions.\n# [Functional] Q: Should the version pieces be combined into a single version string, or rendered separately according to the requested style?\n#   A: The version pieces should be combined into a single version string rendered according to the requested style. Functions like render_pep440 and render_git_describe imply producing a complete version string rather than separate parts. If unclear, the simplest reasonable choice is to return one combined string per style.\n",
+  "cg_block": "",
+  "n_pca": 3,
+  "n_cg": 0
+ },
+ "62b45b396decaeff903e1001": {
+  "pca_block": "\n# CLARIFICATIONS:\n# [Functional] Q: What specific changes or updates should be made to the Bugzilla params?\n#   A: The function should update the Bugzilla params by checking and amending fields based on product components using has_product_component, adding or modifying needinfo and assignee fields with has_needinfo and has_assignee, and filtering out unwanted keywords via filter_no_nag_keyword. It should also consider user permissions with has_access_to_sec_bugs and apply defaults from has_default_products where applicable. If any ambiguity remains, the simplest approach is to update only fields directly related to product, component, needinfo, and assignee.\n# [Contextual] Q: What is the established format or structure for Bugzilla parameters in this repository that the amendment should adhere to?\n#   A: The established format for Bugzilla parameters in this repository is a dictionary where keys correspond to Bugzilla query fields and values are typically lists or strings representing filter criteria. The amendment should maintain this structure and use utility functions like has_product_component and get_products to ensure consistency. If not explicitly defined, the simplest reasonable choice is to treat params as a dict with string keys and list or string values.\n",
+  "cg_block": "",
+  "n_pca": 2,
+  "n_cg": 0
+ },
+ "62b4567ed7d32e5b55cc83d9": {
+  "pca_block": "",
+  "cg_block": "",
+  "n_pca": 0,
+  "n_cg": 0
+ },
+ "62b4567ad7d32e5b55cc83af": {
+  "pca_block": "\n# CLARIFICATIONS:\n# [Contextual] Q: What is the project's standard for defining and organizing command-line arguments\u2014do we use a centralized config, decorators, or inline definitions within each script?\n#   A: The project does not have a centralized config or decorators for command-line arguments, so we define them inline within each script using ArgumentParser and add_argument. This keeps each script self-contained and clear about its expected inputs.\n# [Functional] Q: Should the ArgumentParser be configured with predefined argument definitions, or should it dynamically infer arguments solely from the given command-line input?\n#   A: The ArgumentParser should be configured with predefined argument definitions using add_argument to ensure consistent parsing and validation. It should not dynamically infer arguments solely from the given command-line input, as that would be unreliable and error-prone. My request does not explicitly settle this, but predefined configuration is the simplest reasonable choice.\n# [Dependency] Q: Which module or library provides the 'ArgumentParser' class referenced for parsing the command-line arguments?\n#   A: The ArgumentParser class is provided by the standard Python library module called argparse. Since my request involves parsing command-line arguments and returning an ArgumentParser instance, argparse is the appropriate and simplest choice to use here.\n",
+  "cg_block": "",
+  "n_pca": 3,
+  "n_cg": 0
+ },
+ "62b45679d7d32e5b55cc83a9": {
+  "pca_block": "\n# CLARIFICATIONS:\n# [Functional] Q: For arguments with multiple flags (e.g., '-h' and '--help'), should all flags be included in the output or only the primary one?\n#   A: All flags for each argument should be included in the output to fully represent the parser's options. This way, the returned Str contains every flag, joined by spaces, reflecting the complete set of argument flags. My original request does not explicitly settle this, but including all flags is the simplest reasonable choice.\n# [Contextual] Q: In this codebase, how are argument flags typically formatted or combined when returned as a string\u2014should they include both short and long flags, and is there a preferred order or delimiter beyond spaces?\n#   A: Typically, both short and long flags should be included together in the returned string, separated by spaces. There\u2019s no enforced order beyond listing them as they appear in the parser, and spaces are the preferred delimiter, so using join with a space (Str) fits perfectly. My request doesn\u2019t specify ordering, so preserving the original order is the simplest reasonable choice.\n",
+  "cg_block": "",
+  "n_pca": 2,
+  "n_cg": 0
+ },
+ "62b45665d7d32e5b55cc8365": {
+  "pca_block": "",
+  "cg_block": "",
+  "n_pca": 0,
+  "n_cg": 0
+ },
+ "62b45665d7d32e5b55cc8364": {
+  "pca_block": "",
+  "cg_block": "",
+  "n_pca": 0,
+  "n_cg": 0
+ },
+ "62b45665d7d32e5b55cc8363": {
+  "pca_block": "\n# CLARIFICATIONS:\n# [Contextual] Q: What naming conventions and structural patterns does the project follow for defining top-level parsers and their subparsers?\n#   A: The project typically uses clear, descriptive names for the top-level parser and its subparsers, often reflecting their roles or commands directly. Structurally, subparsers are added via the `add_subparsers` method on the main `ArgumentParser` instance, and each subparser is registered using `add_parser` with consistent naming conventions. Since the request doesn\u2019t specify exact names, the simplest reasonable choice is to use generic but clear names like \"parser\" for the top-level and \"subparsers\" for the collection of subcommands.\n# [Dependency] Q: Which parser library or class should be used to build the top-level parser and its subparsers?\n#   A: The top-level parser and its subparsers should be built using the ArgumentParser class, as it is the primary parser class referenced in the project names. Since the request does not specify any alternative parser libraries, ArgumentParser is the simplest and most reasonable choice.\n# [Functional] Q: Should the top-level parser and its subparsers be returned as separate objects in the tuple or nested within each other?\n#   A: The request does not explicitly settle this point, so the simplest reasonable choice is to return the top-level ArgumentParser and its subparsers object as separate elements in the tuple. This keeps the interface clear and flexible for further use with methods like add_subparsers or add_argument_group.\n",
+  "cg_block": "",
+  "n_pca": 3,
+  "n_cg": 0
+ },
+ "62b438ba66fea644fe22cca2": {
+  "pca_block": "",
+  "cg_block": "",
+  "n_pca": 0,
+  "n_cg": 0
+ },
+ "62b438b666fea644fe22cc78": {
+  "pca_block": "\n# CLARIFICATIONS:\n# [Contextual] Q: What is the project's standard for defining and organizing command-line arguments \u2014 is there a shared configuration or pattern this script should follow?\n#   A: The project standard is to define command-line arguments using ArgumentParser with add_argument calls grouped logically by function, typically in a dedicated parse_arguments function. There is no shared configuration file for arguments, so this script should follow that pattern and use DEFAULT_DESTINATION_CONFIG_FILENAME as the default value for relevant arguments. If anything is unclear, the simplest choice is to keep all argument definitions self-contained within parse_arguments.\n# [Functional] Q: Should the ArgumentParser be configured with predefined argument definitions, or should it dynamically parse and include all given command-line arguments as-is?\n#   A: The ArgumentParser should be configured with predefined argument definitions using add_argument to ensure consistent parsing and validation. The request implies a structured approach rather than dynamically accepting arbitrary arguments. If not specified, the simplest reasonable choice is to define expected arguments explicitly.\n# [Dependency] Q: Which module or package provides the 'ArgumentParser' class that should be used for parsing the command-line arguments?\n#   A: The ArgumentParser class is provided by the argparse module in the Python standard library. Since my request involves using ArgumentParser along with methods like add_argument and parse_args, the simplest and most appropriate choice is to import it from argparse. My request does not specify a different source, so argparse is the default module to use.\n",
+  "cg_block": "",
+  "n_pca": 3,
+  "n_cg": 0
+ }
+}

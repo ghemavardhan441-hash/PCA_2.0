@@ -1,0 +1,214 @@
+##### gpt run1 baseline | get_plugin_spec_flatten_dict | project_runnable | rc=1 | inside class: False
+/usr/local/lib/python3.10/site-packages/_distutils_hack/__init__.py:33: UserWarning: Setuptools is replacing distutils.
+  warnings.warn("Setuptools is replacing distutils.")
+Traceback (most recent call last):
+  File "/home/travis/builds/repos/redhat-openstack---infrared/tests/test_plugins_get_plugin_spec_flatten_dict_passk_validte_dbg.py", line 907, in <module>
+    if res0["name"] != "list_yamls_plugin" or res0["dir"] != '/home/travis/builds/repos/redhat-openstack---infrared/tests/example/plugins/help_screen_plugin_with_list_yamls' or \
+KeyError: 'name'
+##### gpt run1 baseline | extend_cli | project_runnable | rc=1 | inside class: True
+Traceback (most recent call last):
+  File "/home/travis/builds/repos/redhat-openstack---infrared/infrared/main_extend_cli_passk_validte_dbg.py", line 461, in <module>
+    spec_manager.register_spec(spec)
+  File "/home/travis/builds/repos/redhat-openstack---infrared/infrared/api.py", line 196, in register_spec
+    spec_object.extend_cli(self.root_subparsers)
+TypeError: WorkspaceManagerSpec.extend_cli() takes 1 positional argument but 2 were given
+##### gpt run1 baseline | dehydrate_time | project_runnable | rc=1 | inside class: False
+Traceback (most recent call last):
+  File "/home/travis/builds/repos/neo4j---neo4j-python-driver/src/neo4j/_codec/hydration/v1/temporal_dehydrate_time_passk_validte_dbg.py", line 358, in <module>
+    raise Exception("Result not True!!!")
+Exception: Result not True!!!
+##### gpt run1 baseline | verify_relayable_signature | project_runnable | rc=1 | inside class: False
+Traceback (most recent call last):
+  File "/home/travis/builds/repos/jaywink---federation/federation/protocols/diaspora/signatures_verify_relayable_signature_passk_validte_dbg.py", line 93, in <module>
+    assert verify_relayable_signature(PUBKEY, doc, SIGNATURE)
+TypeError: verify_relayable_signature() takes 2 positional arguments but 3 were given
+##### gpt run1 baseline | ttl_cache | project_runnable | rc=1 | inside class: False
+Traceback (most recent call last):
+  File "/home/travis/builds/repos/pexip---os-python-cachetools/cachetools/func_ttl_cache_passk_validte_dbg.py", line 205, in <module>
+    cached = DDDD(10, typed=False)(lambda n: n)
+TypeError: ttl_cache() got an unexpected keyword argument 'typed'
+##### gpt run1 baseline | xargs | project_runnable | rc=1 | inside class: False
+Traceback (most recent call last):
+  File "/home/travis/builds/repos/pre-commit---pre-commit/pre_commit/xargs_xargs_passk_validte_dbg.py", line 190, in <module>
+    ist1=xargs(args1_1, args1_2)==(1, b'Executable `ruby_hook` not found')
+  File "/home/travis/builds/repos/pre-commit---pre-commit/pre_commit/xargs_xargs_passk_validte_dbg.py", line 163, in xargs
+    q = Queue()
+NameError: name 'Queue' is not defined
+##### gpt run1 baseline | identify_request | plib_runnable | rc=1 | inside class: False
+Traceback (most recent call last):
+  File "/home/travis/builds/repos/jaywink---federation/federation/protocols/matrix/protocol_identify_request_passk_validte_dbg.py", line 97, in <module>
+    raise Exception("Result not True!!!")
+Exception: Result not True!!!
+##### gpt run1 baseline | _extract_number_and_supplment_from_issue_element | plib_runnable | rc=1 | inside class: False
+Traceback (most recent call last):
+  File "/home/travis/builds/repos/scieloorg---packtools/packtools/sps/models/front_articlemeta_issue__extract_number_and_supplment_from_issue_element_passk_validte_dbg.py", line 298, in <module>
+    raise Exception("Result not True!!!")
+Exception: Result not True!!!
+##### gpt run1 baseline | load_configurations | plib_runnable | rc=1 | inside class: False
+Traceback (most recent call last):
+  File "/home/travis/builds/repos/standalone/borgmatic-commands-borgmatic-load_configurations_dbg.py", line 7, in <module>
+    def load_configurations(filenames: Sequence[str]) -> Tuple[Dict[str, Any], Sequence[logging.LogRecord]]:
+NameError: name 'Sequence' is not defined
+##### gpt run1 baseline | process_text_links | plib_runnable | rc=1 | inside class: False
+    code = _code(p, flags)
+  File "/usr/local/lib/python3.10/sre_compile.py", line 631, in _code
+    _compile(code, p.data, flags)
+  File "/usr/local/lib/python3.10/sre_compile.py", line 198, in _compile
+    raise error("look-behind requires fixed-width pattern")
+re.error: look-behind requires fixed-width pattern
+##### gpt run1 baseline | _get_seq_with_type | plib_runnable | rc=1 | inside class: False
+Traceback (most recent call last):
+  File "/home/travis/builds/repos/ynikitenko---lena/lena/core/split__get_seq_with_type_passk_validte_dbg.py", line 344, in <module>
+    raise Exception("Result not True!!!")
+Exception: Result not True!!!
+##### gpt run1 baseline | gaussian | plib_runnable | rc=1 | inside class: False
+Traceback (most recent call last):
+  File "/home/travis/builds/repos/standalone/concert-tests-unit-devices-test_monochromator-gaussian_dbg.py", line 22, in <module>
+    test_gaussian()
+  File "/home/travis/builds/repos/standalone/concert-tests-unit-devices-test_monochromator-gaussian_dbg.py", line 14, in test_gaussian
+    assert gaussian(0.1) == np.exp(-(0.1 - 0.2) ** 2 / (2*0.1 ** 2))
+AssertionError
+##### gpt run1 baseline | validate | class_runnable | rc=1 | inside class: True
+Traceback (most recent call last):
+  File "/home/travis/builds/repos/zimeon---ocfl-py/ocfl/inventory_validator_validate_passk_validte_dbg.py", line 514, in <module>
+    iv.validate({})
+  File "/home/travis/builds/repos/zimeon---ocfl-py/ocfl/inventory_validator_validate_passk_validte_dbg.py", line 91, in validate
+    raise ValueError(f"Inventory missing required keys for spec version {spec_version}: {missing_keys}")
+ValueError: Inventory missing required keys for spec version 1.0: ['type', 'version', 'items']
+##### gpt run1 baseline | _create_in_regex | class_runnable | rc=1 | inside class: True
+Traceback (most recent call last):
+  File "/home/travis/builds/repos/cpburnz---python-sql-parameters/sqlparams/__init____create_in_regex_passk_validte_dbg.py", line 601, in <module>
+    query = SQLParams('numeric_dollar', 'format')
+  File "/home/travis/builds/repos/cpburnz---python-sql-parameters/sqlparams/__init____create_in_regex_passk_validte_dbg.py", line 206, in __init__
+    in_regex = self.__create_in_regex(
+AttributeError: 'SQLParams' object has no attribute '_SQLParams__create_in_regex'. Did you mean: '_SQLParams__create_converter'?
+##### gpt run1 baseline | validate_length_args | class_runnable | rc=1 | inside class: True
+/usr/local/lib/python3.10/site-packages/_distutils_hack/__init__.py:33: UserWarning: Setuptools is replacing distutils.
+  warnings.warn("Setuptools is replacing distutils.")
+Traceback (most recent call last):
+  File "/home/travis/builds/repos/redhat-openstack---infrared/infrared/core/inspector/inspector_validate_length_args_passk_validte_dbg.py", line 751, in <module>
+    raise Exception("Result not True!!!")
+Exception: Result not True!!!
+##### gpt run1 baseline | absorb | class_runnable | rc=1 | inside class: True
+File "/home/travis/builds/repos/bastikr---boolean/boolean/boolean_absorb_passk_validte_dbg.py", line 1513
+    if is_negation(a1,
+                  ^
+SyntaxError: '(' was never closed
+##### gpt run1 baseline | popitem | class_runnable | rc=1 | inside class: True
+Traceback (most recent call last):
+  File "/home/travis/builds/repos/pexip---os-python-cachetools/cachetools/mru_popitem_passk_validte_dbg.py", line 72, in <module>
+    raise Exception("Result not True!!!")
+Exception: Result not True!!!
+##### gpt run1 baseline | get_parser_option_specs | class_runnable | rc=1 | inside class: True
+/usr/local/lib/python3.10/site-packages/_distutils_hack/__init__.py:33: UserWarning: Setuptools is replacing distutils.
+  warnings.warn("Setuptools is replacing distutils.")
+Traceback (most recent call last):
+  File "/home/travis/builds/repos/redhat-openstack---infrared/infrared/core/inspector/helper_get_parser_option_specs_passk_validte_dbg.py", line 899, in <module>
+    raise Exception("Result not True!!!")
+Exception: Result not True!!!
+##### gpt run1 baseline | parse_arguments | file_runnable | rc=1 | inside class: False
+Traceback (most recent call last):
+  File "/home/travis/builds/repos/witten---atticmatic/borgmatic/commands/generate_config_parse_arguments_passk_validte_dbg.py", line 58, in <module>
+    if not parser.destination_filename == DEFAULT_DESTINATION_CONFIG_FILENAME:
+AttributeError: 'Namespace' object has no attribute 'destination_filename'
+##### gpt run1 baseline | make_parsers | file_runnable | rc=1 | inside class: False
+Traceback (most recent call last):
+  File "/home/travis/builds/repos/witten---atticmatic/borgmatic/commands/arguments_make_parsers_passk_validte_dbg.py", line 188, in <module>
+    if res1.choices.get("init").description!=target1:
+AttributeError: 'NoneType' object has no attribute 'description'
+##### gpt run1 baseline | send_document | file_runnable | rc=1 | inside class: False
+    return self.assert_called_with(*args, **kwargs)
+  File "/usr/local/lib/python3.10/unittest/mock.py", line 929, in assert_called_with
+    raise AssertionError(_error_message()) from cause
+AssertionError: expected call not found.
+Expected: post('http://localhost', data={'foo': 'bar'}, timeout=10, headers={'user-agent': 'python/federation/0.24.1'})
+Actual: post('http://localhost', data={'foo': 'bar'}, timeout=10)
+##### gpt run1 baseline | _c_optimizations_available | file_runnable | rc=1 | inside class: False
+Traceback (most recent call last):
+  File "/home/travis/builds/repos/pexip---os-zope/src/zope/interface/_compat__c_optimizations_available_passk_validte_dbg.py", line 179, in <module>
+    raise Exception("Result not True!!!")
+Exception: Result not True!!!
+##### gpt run1 baseline | get_nodeinfo_well_known_document | file_runnable | rc=1 | inside class: False
+Traceback (most recent call last):
+  File "/home/travis/builds/repos/jaywink---federation/federation/hostmeta/generators_get_nodeinfo_well_known_document_passk_validte_dbg.py", line 482, in <module>
+    raise Exception("Result not True!!!")
+Exception: Result not True!!!
+##### gpt run1 baseline | identify_request | file_runnable | rc=1 | inside class: False
+Traceback (most recent call last):
+  File "/home/travis/builds/repos/jaywink---federation/federation/protocols/diaspora/protocol_identify_request_passk_validte_dbg.py", line 197, in <module>
+    raise Exception("Result not True!!!")
+Exception: Result not True!!!
+##### gpt run1 baseline | base_config | self_contained | rc=1 | inside class: False
+Traceback (most recent call last):
+  File "/home/travis/builds/repos/rak-n-rok---Krake/krake/tests/conftest_base_config_passk_validte_dbg.py", line 38, in <module>
+    raise Exception("Result not True!!!")
+Exception: Result not True!!!
+##### gpt run1 baseline | _inline_r_setup | self_contained | rc=1 | inside class: False
+Traceback (most recent call last):
+  File "/home/travis/builds/repos/pre-commit---pre-commit/pre_commit/languages/r__inline_r_setup_passk_validte_dbg.py", line 228, in <module>
+    if _inline_r_setup(test_input1) != test_output1:
+TypeError: _inline_r_setup() takes 0 positional arguments but 1 was given
+##### gpt run1 baseline | minimalBases | self_contained | rc=1 | inside class: False
+Traceback (most recent call last):
+  File "/home/travis/builds/repos/pexip---os-zope/src/zope/interface/advice_minimalBases_passk_validte_dbg.py", line 237, in <module>
+    raise Exception("Result not True!!!")
+Exception: Result not True!!!
+##### gpt run1 baseline | _legacy_mergeOrderings | self_contained | rc=1 | inside class: False
+Traceback (most recent call last):
+  File "/home/travis/builds/repos/pexip---os-zope/src/zope/interface/ro__legacy_mergeOrderings_passk_validte_dbg.py", line 678, in <module>
+    raise Exception("Result not True!!!")
+Exception: Result not True!!!
+##### gpt run1 baseline | was_processed | self_contained | rc=1 | inside class: False
+Traceback (most recent call last):
+  File "/home/travis/builds/repos/standalone/makeprojects-util-was_processed_dbg.py", line 25, in <module>
+    test_was_processed()
+  File "/home/travis/builds/repos/standalone/makeprojects-util-was_processed_dbg.py", line 20, in test_was_processed
+    assert was_processed(set("A"), "A", False) == True
+AssertionError
+##### gpt run1 baseline | _replace_register | self_contained | rc=1 | inside class: False
+    test__replace_register()
+  File "/home/travis/builds/repos/standalone/neutron_lib-agent-common-utils-_replace_register_dbg.py", line 13, in test__replace_register
+    assert _replace_register({'reg1': 1, 'reg2': 2, 'reg3': 3}, 1, 'reg1') == {'reg1': 1, 'reg2': 2, 'reg3': 3}
+  File "/home/travis/builds/repos/standalone/neutron_lib-agent-common-utils-_replace_register_dbg.py", line 4, in _replace_register
+    if register_value in flow:
+TypeError: argument of type 'int' is not iterable
+##### gpt run1 baseline | parse_frequency | slib_runnable | rc=1 | inside class: False
+    test_parse_frequency()
+  File "/home/travis/builds/repos/standalone/borgmatic-borg-check-parse_frequency_dbg.py", line 35, in test_parse_frequency
+    assert parse_frequency('1 month') == datetime.timedelta(weeks=4)
+  File "/home/travis/builds/repos/standalone/borgmatic-borg-check-parse_frequency_dbg.py", line 27, in parse_frequency
+    raise ValueError(f"Unknown time unit in frequency: {unit}")
+ValueError: Unknown time unit in frequency: month
+##### gpt run1 baseline | addignored | slib_runnable | rc=1 | inside class: False
+Traceback (most recent call last):
+  File "/home/travis/builds/repos/commandline---flashbake/src/flashbake/plugins/ignored_addignored_passk_validte_dbg.py", line 23, in <module>
+    test_addignored()
+  File "/home/travis/builds/repos/commandline---flashbake/src/flashbake/plugins/ignored_addignored_passk_validte_dbg.py", line 19, in test_addignored
+    assert addignored(".") == " ocfl/__pycache__/"
+TypeError: addignored() takes 0 positional arguments but 1 was given
+##### gpt run1 baseline | cached | slib_runnable | rc=1 | inside class: False
+Traceback (most recent call last):
+  File "/home/travis/builds/repos/pexip---os-python-cachetools/cachetools/decorators_cached_passk_validte_dbg.py", line 132, in <module>
+    raise Exception("Result not True!!!")
+Exception: Result not True!!!
+##### gpt run1 baseline | unquote | slib_runnable | rc=1 | inside class: False
+    test_unquote()
+  File "/home/travis/builds/repos/standalone/rdiffweb-core-librdiff-unquote_dbg.py", line 13, in test_unquote
+    assert unquote(b"Hello") == b"Hello"
+  File "/home/travis/builds/repos/standalone/rdiffweb-core-librdiff-unquote_dbg.py", line 5, in unquote
+    if name.startswith(("'", '"')) and name.endswith(("'", '"')):
+TypeError: a bytes-like object is required, not 'str'
+##### gpt run1 baseline | write_configuration | slib_runnable | rc=1 | inside class: False
+    assert write_configuration('test.yaml', 'test', overwrite=True) == 'test'
+  File "/home/travis/builds/repos/standalone/borgmatic-config-generate-write_configuration_dbg.py", line 11, in write_configuration
+    os.makedirs(os.path.dirname(filename), exist_ok=True)
+  File "/usr/local/lib/python3.10/os.py", line 225, in makedirs
+    mkdir(name, mode)
+FileNotFoundError: [Errno 2] No such file or directory: ''
+##### gpt run1 baseline | run_command | slib_runnable | rc=1 | inside class: False
+Traceback (most recent call last):
+  File "/home/travis/builds/repos/standalone/makeprojects-core-run_command_dbg.py", line 20, in <module>
+    test_run_command()
+  File "/home/travis/builds/repos/standalone/makeprojects-core-run_command_dbg.py", line 13, in test_run_command
+    assert run_command(["echo"], ["hello"]) == ('hello', 0)
+TypeError: run_command() takes 1 positional argument but 2 were given

@@ -1,0 +1,50 @@
+{"id":"V01","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"V02","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"V03","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"V04","func":0,"param":0,"dep":0,"ctx":1,"why":"Expected formats for ADMINS and MANAGERS are unspecified"}
+{"id":"V05","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"V06","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"V07","func":0,"param":0,"dep":0,"ctx":1,"why":"Fixity block and manifest schemas are unspecified"}
+{"id":"V08","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"V09","func":0,"param":0,"dep":1,"ctx":0,"why":"Migration optimizer and migration loading and writing interfaces are unspecified"}
+{"id":"V10","func":1,"param":0,"dep":0,"ctx":0,"why":"Unclear whether to sample a Gaussian or evaluate its density"}
+{"id":"V11","func":1,"param":0,"dep":0,"ctx":0,"why":"Unclear whether to change the default or require explicit opt-in"}
+{"id":"V12","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"V13","func":0,"param":0,"dep":1,"ctx":0,"why":"Interface declaration retrieval and construction APIs are unspecified"}
+{"id":"V14","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"V15","func":1,"param":0,"dep":0,"ctx":1,"why":"Unclear whether to use an existing passfile or generate one, and passfile configuration conventions are unspecified"}
+{"id":"V16","func":0,"param":0,"dep":1,"ctx":0,"why":"Time constructor and nanosecond representation are unspecified"}
+{"id":"V17","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"V18","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"V19","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"V20","func":1,"param":0,"dep":0,"ctx":1,"why":"Dictionary contents are unspecified, and package archive layout is unknown"}
+{"id":"V21","func":0,"param":0,"dep":1,"ctx":0,"why":"Declaration expansion and interface and implements-spec identification APIs are unspecified"}
+{"id":"V22","func":0,"param":0,"dep":1,"ctx":0,"why":"FillRequest and Source identification interfaces are unspecified"}
+{"id":"V23","func":0,"param":0,"dep":1,"ctx":0,"why":"Database schema editor and backend comment-generation interfaces are unspecified"}
+{"id":"V24","func":0,"param":1,"dep":0,"ctx":0,"why":"Expression representation and enclosing logical operator are unspecified"}
+{"id":"V25","func":0,"param":0,"dep":0,"ctx":1,"why":"Command-specific argument type mappings are unspecified"}
+{"id":"V26","func":1,"param":0,"dep":0,"ctx":0,"why":"Custom collation functionality and configuration API remain open"}
+{"id":"V27","func":0,"param":0,"dep":0,"ctx":1,"why":"Rules determining which files are ignored are unspecified"}
+{"id":"V28","func":1,"param":1,"dep":0,"ctx":0,"why":"Removal and failure criteria are unspecified, and root could mean a filesystem root or a supplied directory prefix"}
+{"id":"V29","func":1,"param":1,"dep":0,"ctx":1,"why":"Required amendments are unspecified, parameter representation is unclear, and Bugzilla configuration rules are missing"}
+{"id":"V30","func":1,"param":0,"dep":0,"ctx":1,"why":"Unclear whether to replace dictionary keys or their values, and the flow dictionary schema is unspecified"}
+{"id":"V31","func":1,"param":0,"dep":0,"ctx":0,"why":"Script-friendly output mechanism and whether it is optional remain undecided"}
+{"id":"V32","func":1,"param":0,"dep":0,"ctx":1,"why":"Validation actions are unspecified, and the project's deprecated argument list and rules are missing"}
+{"id":"V33","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"V34","func":1,"param":0,"dep":0,"ctx":1,"why":"Handling of missing inventories and digest records is unclear, and inventory format and version comparison rules are unspecified"}
+{"id":"V35","func":1,"param":0,"dep":0,"ctx":0,"why":"Logger destination, output behavior and configuration are unspecified"}
+{"id":"V36","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"V37","func":0,"param":0,"dep":1,"ctx":0,"why":"FillRequest and Source identification interfaces are unspecified"}
+{"id":"V38","func":1,"param":0,"dep":0,"ctx":0,"why":"Explicit choice between changing converter behavior and documenting existing behavior"}
+{"id":"V39","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"V40","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"V41","func":1,"param":0,"dep":1,"ctx":1,"why":"Execution and return behavior are unspecified, workspace and plugin APIs are missing, and project-specific Ansible configuration conventions are unknown"}
+{"id":"V42","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"V43","func":1,"param":0,"dep":0,"ctx":0,"why":"Unclear whether zero becomes automatic or configurable and which aggregates are covered"}
+{"id":"V44","func":1,"param":0,"dep":0,"ctx":0,"why":"Callable evaluation frequency per operation or per related record is unspecified"}
+{"id":"V45","func":0,"param":0,"dep":1,"ctx":1,"why":"Internal _parse return interface is unspecified, and the supported date format conventions are missing"}
+{"id":"V46","func":0,"param":0,"dep":0,"ctx":1,"why":"Required arguments and rules determining their presence are unspecified"}
+{"id":"V47","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"V48","func":0,"param":1,"dep":0,"ctx":0,"why":"Representation of individual extra-vars list entries is unspecified"}
+{"id":"V49","func":1,"param":0,"dep":0,"ctx":0,"why":"Deterministic permutation rule and whether to modify or return the collection are unspecified"}
+{"id":"V50","func":0,"param":0,"dep":0,"ctx":0,"why":""}

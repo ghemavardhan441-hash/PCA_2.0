@@ -1,0 +1,60 @@
+Colab run 1 of the Stage 1 task-level split experiment (2026-12-22, Tesla T4, Python 3.13, requirements.txt pins).
+Command: python experiments/stage1_task_split/run_task_split.py --seeds 42 43 44 --no-save
+The runtime was disconnected by Colab (inactivity / time limit) at about 00:05 during seed 44, epoch 8,
+so seed 44 never finished and the runtime's output files were lost. This is the cell output copied from the notebook.
+
+Rows 798 -> 278 task groups
+Released split  : {"val": {"rows": 120, "tasks": 104, "rows_whose_task_is_in_train": 109, "rows_whose_prompt_text_is_in_train": 103}, "test": {"rows": 120, "tasks": 104, "rows_whose_task_is_in_train": 108, "rows_whose_prompt_text_is_in_train": 103}, "train": {"rows": 558, "tasks": 265}}
+Task-level split: {"val": {"rows": 119, "tasks": 42, "rows_whose_task_is_in_train": 0, "rows_whose_prompt_text_is_in_train": 0}, "test": {"rows": 101, "tasks": 38, "rows_whose_task_is_in_train": 0, "rows_whose_prompt_text_is_in_train": 0}, "train": {"rows": 578, "tasks": 198}}
+Positives per split [F,P,D,C]: {"train": [404, 242, 192, 275], "val": [76, 73, 29, 43], "test": [62, 44, 29, 57]}
+Predict-every-type baseline macro-F1: {"released_test": 0.6394, "task_split_test": 0.6338}
+Empty-prompt rows (all labelled 1,1,1,1) released / task-level: {"train": 13, "val": 2, "test": 4} / {"train": 19, "val": 0, "test": 0}
+Device: cuda
+Train 1108 (benchmark 578 + synthetic 530) | Val 119 | Test 101
+  seed 42 epoch  1/18 | train loss 0.6784 | val macro-F1@0.5 0.3125 | 101s
+  seed 42 epoch  2/18 | train loss 0.6186 | val macro-F1@0.5 0.4177 | 109s
+  seed 42 epoch  3/18 | train loss 0.5589 | val macro-F1@0.5 0.3860 | 109s
+  seed 42 epoch  4/18 | train loss 0.4724 | val macro-F1@0.5 0.5824 | 109s
+  seed 42 epoch  5/18 | train loss 0.4173 | val macro-F1@0.5 0.6108 | 109s
+  seed 42 epoch  6/18 | train loss 0.3641 | val macro-F1@0.5 0.5971 | 109s
+  seed 42 epoch  7/18 | train loss 0.3304 | val macro-F1@0.5 0.5742 | 109s
+  seed 42 epoch  8/18 | train loss 0.3001 | val macro-F1@0.5 0.6079 | 109s
+  seed 42 epoch  9/18 | train loss 0.2799 | val macro-F1@0.5 0.5628 | 109s
+  seed 42 epoch 10/18 | train loss 0.2665 | val macro-F1@0.5 0.6104 | 109s
+  seed 42 epoch 11/18 | train loss 0.2491 | val macro-F1@0.5 0.5531 | 109s
+  seed 42 epoch 12/18 | train loss 0.2359 | val macro-F1@0.5 0.6302 | 109s
+  seed 42 epoch 13/18 | train loss 0.2208 | val macro-F1@0.5 0.6224 | 109s
+  seed 42 epoch 14/18 | train loss 0.2148 | val macro-F1@0.5 0.5799 | 109s
+  seed 42 epoch 15/18 | train loss 0.2052 | val macro-F1@0.5 0.5744 | 109s
+  seed 42 epoch 16/18 | train loss 0.1980 | val macro-F1@0.5 0.5902 | 109s
+  seed 42 epoch 17/18 | train loss 0.1929 | val macro-F1@0.5 0.5798 | 109s
+  seed 42 epoch 18/18 | train loss 0.1847 | val macro-F1@0.5 0.5996 | 109s
+seed 42: TEST macro-F1 0.6575 CI [0.5951, 0.711] | F1 {'Functional': 0.7771, 'Parametric': 0.5435, 'Dependency': 0.5846, 'Contextual': 0.7246} | AUC {'Functional': 0.5372, 'Parametric': 0.6922, 'Dependency': 0.704, 'Contextual': 0.7339}
+  seed 43 epoch  1/18 | train loss 0.6944 | val macro-F1@0.5 0.4153 | 110s
+  seed 43 epoch  2/18 | train loss 0.6310 | val macro-F1@0.5 0.3152 | 109s
+  seed 43 epoch  3/18 | train loss 0.5711 | val macro-F1@0.5 0.4407 | 109s
+  seed 43 epoch  4/18 | train loss 0.4845 | val macro-F1@0.5 0.4707 | 109s
+  seed 43 epoch  5/18 | train loss 0.4257 | val macro-F1@0.5 0.5896 | 109s
+  seed 43 epoch  6/18 | train loss 0.3741 | val macro-F1@0.5 0.5652 | 109s
+  seed 43 epoch  7/18 | train loss 0.3389 | val macro-F1@0.5 0.5186 | 109s
+  seed 43 epoch  8/18 | train loss 0.3116 | val macro-F1@0.5 0.4598 | 109s
+  seed 43 epoch  9/18 | train loss 0.2883 | val macro-F1@0.5 0.5329 | 109s
+  seed 43 epoch 10/18 | train loss 0.2706 | val macro-F1@0.5 0.5157 | 109s
+  seed 43 epoch 11/18 | train loss 0.2548 | val macro-F1@0.5 0.5748 | 109s
+  seed 43 epoch 12/18 | train loss 0.2373 | val macro-F1@0.5 0.5157 | 109s
+  seed 43 epoch 13/18 | train loss 0.2275 | val macro-F1@0.5 0.5304 | 109s
+  seed 43 epoch 14/18 | train loss 0.2169 | val macro-F1@0.5 0.5529 | 109s
+  seed 43 epoch 15/18 | train loss 0.2086 | val macro-F1@0.5 0.5537 | 109s
+  seed 43 epoch 16/18 | train loss 0.2008 | val macro-F1@0.5 0.5657 | 109s
+  seed 43 epoch 17/18 | train loss 0.1946 | val macro-F1@0.5 0.5508 | 109s
+  seed 43 epoch 18/18 | train loss 0.1872 | val macro-F1@0.5 0.5361 | 109s
+seed 43: TEST macro-F1 0.6545 CI [0.5915, 0.7097] | F1 {'Functional': 0.7448, 'Parametric': 0.6596, 'Dependency': 0.4889, 'Contextual': 0.7246} | AUC {'Functional': 0.555, 'Parametric': 0.7544, 'Dependency': 0.6638, 'Contextual': 0.7239}
+  seed 44 epoch  1/18 | train loss 0.6730 | val macro-F1@0.5 0.2645 | 109s
+  seed 44 epoch  2/18 | train loss 0.6212 | val macro-F1@0.5 0.4902 | 109s
+  seed 44 epoch  3/18 | train loss 0.5491 | val macro-F1@0.5 0.4547 | 109s
+  seed 44 epoch  4/18 | train loss 0.4899 | val macro-F1@0.5 0.3924 | 109s
+  seed 44 epoch  5/18 | train loss 0.4410 | val macro-F1@0.5 0.4967 | 109s
+  seed 44 epoch  6/18 | train loss 0.3999 | val macro-F1@0.5 0.5110 | 109s
+  seed 44 epoch  7/18 | train loss 0.3677 | val macro-F1@0.5 0.4718 | 109s
+  seed 44 epoch  8/18 | train loss 0.3395 | val macro-F1@0.5 0.4818 | 109s
+[runtime disconnected]

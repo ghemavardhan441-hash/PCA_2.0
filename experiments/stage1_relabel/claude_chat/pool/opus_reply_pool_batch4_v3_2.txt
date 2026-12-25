@@ -1,0 +1,110 @@
+{"id": "Q0331", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: how the project's Date class stores its day is not shown"}
+{"id": "Q0332", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: no rule given for what counts as a class advisor; ctx: the project's way of marking advisor functions is not given"}
+{"id": "Q0333", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: only one parameter is described, not what the code should do; ctx: the class or converter being initialised is not shown"}
+{"id": "Q0334", "func": 0, "param": 1, "dep": 0, "ctx": 0, "why": "param: format of poly is unclear (list of tuples, point objects or a geometry)"}
+{"id": "Q0335", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: Time is named but how to build one is not described; ctx: the project's DateTime/Time internals are not shown"}
+{"id": "Q0336", "func": 0, "param": 1, "dep": 0, "ctx": 0, "why": "param: pattern could be a regex or a plain substring"}
+{"id": "Q0337", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "Q0338", "func": 1, "param": 0, "dep": 0, "ctx": 0, "why": "func: unclear what to return (output, exit code or both)"}
+{"id": "Q0339", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: where the project keeps the CLR flag is not given"}
+{"id": "Q0340", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: what to encrypt and what to return is not stated; dep: the crypto library or helper is not named; ctx: the project's keys and payload format are not given"}
+{"id": "Q0341", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: the Graph class, lena context handling and scale conventions are not shown"}
+{"id": "Q0342", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: Date.replace and Time.replace are named but their interfaces are not described; ctx: how DateTime is built is not shown"}
+{"id": "Q0343", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "Q0344", "func": 1, "param": 0, "dep": 0, "ctx": 0, "why": "func: unclear what to return (output, exit code or both)"}
+{"id": "Q0345", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: how to derive the status from the cluster is not stated; dep: how to build krake Status and which client to use are not described; ctx: the Observer and Cluster internals are not shown"}
+{"id": "Q0346", "func": 0, "param": 1, "dep": 0, "ctx": 1, "why": "param: deleted_fp could be a file object or a path; ctx: the location and format of the .cur file are not given"}
+{"id": "Q0347", "func": 0, "param": 1, "dep": 1, "ctx": 1, "why": "param: the image could be an id or an object; dep: the exception classes and storage API are not described; ctx: the project's ownership and storage model is not given"}
+{"id": "Q0348", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: Krake's secret key names and hook URL format are not given"}
+{"id": "Q0349", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: what makes a path good is not stated; ctx: the E095b rule and the validator's error reporting are not given"}
+{"id": "Q0350", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: the splitting behaviour depends on str_to_dict, which is not described; ctx: the project function str_to_dict is not shown"}
+{"id": "Q0351", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: where the help description is stored is not given"}
+{"id": "Q0352", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: the internal storage of Duration is not shown"}
+{"id": "Q0353", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "Q0354", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: how to build Time with a timezone offset is not described; ctx: the project's Time class is not shown"}
+{"id": "Q0355", "func": 0, "param": 1, "dep": 0, "ctx": 0, "why": "param: point format is unclear (tuples, objects or lat/lon)"}
+{"id": "Q0356", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "Q0357", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: size could mean item count or total weight; ctx: the cache's internal size tracking is not shown"}
+{"id": "Q0358", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: Time's internal fields and timezone handling are not shown"}
+{"id": "Q0359", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: the project's option spec structure is not given"}
+{"id": "Q0360", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: Date.iso_calendar is named but not described; ctx: how DateTime reaches its Date is not shown"}
+{"id": "Q0361", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "Q0362", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: what handling to do is not stated; ctx: the project's argument hooks are not shown"}
+{"id": "Q0363", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "Q0364", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: the structure of the input pieces (tag, distance, hex, dirty) is not given"}
+{"id": "Q0365", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: which state to initialise is not stated; ctx: the validator class design is not shown"}
+{"id": "Q0366", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: the rows plugin-detection and export functions are not described; ctx: the library's plugin conventions are not given"}
+{"id": "Q0367", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: unclear whether to return a full URL or a path, and from which inputs; ctx: the federation library's conventions are not given"}
+{"id": "Q0368", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: Date's internal fields are not shown"}
+{"id": "Q0369", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: Sequence, Source, FillCompute and the Lena errors are named but not described; ctx: lena's sequence internals are not shown"}
+{"id": "Q0370", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: which connection attribute to close is not given"}
+{"id": "Q0371", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: Date.iso_weekday is named but not described; ctx: how DateTime reaches its Date is not shown"}
+{"id": "Q0372", "func": 1, "param": 0, "dep": 0, "ctx": 0, "why": "func: the name could be os.name, platform.system() or the distro name"}
+{"id": "Q0373", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: the project's NOT/AND/OR classes and their helper methods are not described; ctx: the expression class internals are not shown"}
+{"id": "Q0374", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: how to build DateTime, Date and Time is not described; ctx: the project's temporal classes are not shown"}
+{"id": "Q0375", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: the adaptation steps are not stated; dep: the adapter hooks and __conform__ protocol are not described; ctx: the interface internals are not shown"}
+{"id": "Q0376", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: how ClockTime and Time are built is not described; ctx: the project's temporal classes are not shown"}
+{"id": "Q0377", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: what data to fetch and where to write it is not stated; dep: the Glance client is not described; ctx: the project's data layout is not given"}
+{"id": "Q0378", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: how the alphabet is stored is not shown"}
+{"id": "Q0379", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: where the bookmarks are stored is not shown"}
+{"id": "Q0380", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "Q0381", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: the diode setup, scan and select_center_of_mass APIs are not described; ctx: the project's test fixtures and monochromator are not shown"}
+{"id": "Q0382", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: Source and LenaAttributeError are named but not described; ctx: how the sequences are stored is not shown"}
+{"id": "Q0383", "func": 1, "param": 0, "dep": 0, "ctx": 0, "why": "func: which strings count as True is not stated"}
+{"id": "Q0384", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: where the project keeps the code analysis flag is not given"}
+{"id": "Q0385", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: the structure of parts and the reducer's internals are not shown"}
+{"id": "Q0386", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: Date's internal representation is not shown"}
+{"id": "Q0387", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: DateTime's internal fields and conversion are not shown"}
+{"id": "Q0388", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: the project's restore log location is not given"}
+{"id": "Q0389", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "Q0390", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: which characters count as word characters is not stated; ctx: the tokenizer's position state is not shown"}
+{"id": "Q0391", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: protect how (lock, copy or read-only) is not stated; ctx: _SERVICES and its locking setup are not shown"}
+{"id": "Q0392", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: Date's internal fields and helpers are not shown"}
+{"id": "Q0393", "func": 1, "param": 1, "dep": 0, "ctx": 0, "why": "func: what is replaced and where is not stated; param: the meaning of first and second is unclear"}
+{"id": "Q0394", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: the return type (string, datetime or epoch) is not stated; ctx: the project's date type and filename conventions are not given"}
+{"id": "Q0395", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: the directory entry's path attribute is not shown"}
+{"id": "Q0396", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: only a grammar is given, not what to return; dep: the token stream and Option classes are not described; ctx: the parser internals are not shown"}
+{"id": "Q0397", "func": 1, "param": 0, "dep": 0, "ctx": 0, "why": "func: unclear what to return (output, exit code or both)"}
+{"id": "Q0398", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: no behaviour is described; ctx: depends entirely on the enclosing project code"}
+{"id": "Q0399", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: could be the current time or the object's own time, int or float; ctx: the object's time storage is not shown"}
+{"id": "Q0400", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: the date extraction and repository listing helpers are not described; ctx: the repository object and date type are not shown"}
+{"id": "Q0401", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: the plugin manager import API is not described; ctx: the registry file format and fixtures are not given"}
+{"id": "Q0402", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: the spectrogram constructor, JOIN_REPEAT and memmap are not described; ctx: the Spectrogram class internals are not shown"}
+{"id": "Q0403", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: Date.from_ordinal is named but not described, and how to build DateTime is not given; ctx: the project's temporal classes are not shown"}
+{"id": "Q0404", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: how the interface stores its attribute descriptions is not shown"}
+{"id": "Q0405", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: how DateTime stores its time is not shown"}
+{"id": "Q0406", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: how to build a Date (for example from_native) is not described; ctx: the project's Date class is not shown"}
+{"id": "Q0407", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: what to search by and what to return is not stated; ctx: the file_statistics format is not given"}
+{"id": "Q0408", "func": 1, "param": 1, "dep": 0, "ctx": 0, "why": "func: unclear whether marker lines are included; param: the meaning of what and the marker format are unclear"}
+{"id": "Q0409", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: the standard TRUE/FALSE/NOT/AND/OR/Symbol classes are not described; ctx: the algebra wiring is not shown"}
+{"id": "Q0410", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "Q0411", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: how Krake stores service endpoints in the application status is not given"}
+{"id": "Q0412", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: how to process the events and what to respond is not stated; dep: the web framework and event handlers are not described; ctx: the appservice internals are not shown"}
+{"id": "Q0413", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: the background estimation algorithm is not stated; ctx: the spectrogram data attributes are not shown"}
+{"id": "Q0414", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: the inputs and what to return are not stated; ctx: the base URL, authentication and session are not given"}
+{"id": "Q0415", "func": 1, "param": 0, "dep": 0, "ctx": 0, "why": "func: shallow or deep copy is not stated"}
+{"id": "Q0416", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: what a partial subject is, is not defined; ctx: where the subject template comes from is not given"}
+{"id": "Q0417", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: which arguments to add is not stated; ctx: the testcase-specific options are not given"}
+{"id": "Q0418", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: the infrared package layout is not given"}
+{"id": "Q0419", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "Q0420", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "Q0421", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: where the error file is located is not given"}
+{"id": "Q0422", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: the diode setup, scan and select_maximum APIs are not described; ctx: the project's test fixtures and monochromator are not shown"}
+{"id": "Q0423", "func": 1, "param": 0, "dep": 0, "ctx": 0, "why": "func: the rules for deciding each kind are not given"}
+{"id": "Q0424", "func": 1, "param": 0, "dep": 0, "ctx": 0, "why": "func: unclear what to return (output, exit code or both)"}
+{"id": "Q0425", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: parse_time, time-to-index conversion and the spectrogram constructor are not described; ctx: the Spectrogram internals are not shown"}
+{"id": "Q0426", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: where the response object is stored is not shown"}
+{"id": "Q0427", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: which settings to use is not stated; dep: the ControllerConfiguration constructor is not described; ctx: the Krake configuration conventions are not given"}
+{"id": "Q0428", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "Q0429", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: what to add to the params is not stated; ctx: the API's required keys (auth, format) are not given"}
+{"id": "Q0430", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: the class attributes and how it uses the config path are not shown"}
+{"id": "Q0431", "func": 1, "param": 1, "dep": 0, "ctx": 0, "why": "func: the output colour representation is not stated; param: the string could be hex, a colour name or rgb()"}
+{"id": "Q0432", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: the digest helper and error reporting are not described; ctx: the OCFL validator conventions are not given"}
+{"id": "Q0433", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: which filtering or reordering to apply is not stated; ctx: the project's test conventions are not given"}
+{"id": "Q0434", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "Q0435", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: the criteria for running are not stated; ctx: the tool's schedule configuration is not given"}
+{"id": "Q0436", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "Q0437", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: the repo layout and the in-progress marker rule are not given"}
+{"id": "Q0438", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: how the record stores its keys and values is not shown"}
+{"id": "Q0439", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: what the prefix is, is not defined; ctx: the project's file naming rule is not given"}
+{"id": "Q0440", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: URIRef, Literal, NamespaceManager and the other node classes are not described; ctx: rdflib's internals are not shown"}

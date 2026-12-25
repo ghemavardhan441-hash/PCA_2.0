@@ -1,0 +1,932 @@
+You are annotating code-generation prompts for four types of ambiguity. You see ONLY the prompt text: no code, no function signature, no repository.
+
+Core test for every type: a type is present (1) only if a competent developer who receives just this prompt would have to ask a clarifying question of that type before writing correct code, AND different plausible answers to that question would lead to different code. If a reasonable developer would simply make the obvious choice, mark 0. Shortness alone is never ambiguity. Judge each type on its own; a prompt can have several types or none.
+
+1. Functional (func). Question: "What exactly should the code do?"
+   Mark 1 only when the MAIN behaviour is open: for ordinary, valid input, at least two plausible implementations would return different results or have different side effects (for example: which order, which items to keep, what exactly to return), and the prompt does not decide between them.
+   Do NOT count: unstated error handling, behaviour on invalid, missing or empty input, rare edge cases, or the exact names of things the developer creates, unless the prompt itself raises them or they are central to the task. Also mark 0 when the only open points are about inputs (param), code units to use (dep) or project conventions (ctx).
+   1 e.g. "Remove duplicates from the list" (keep the first or the last occurrence? modify the list in place?).
+   0 e.g. "Return the squares of the numbers in a list, in the same order"; "Return the user's age in whole years from their birth date" (what to do with a missing birth date is an edge case, not the main behaviour).
+
+2. Parametric (param). Question: "What exactly does this input mean?"
+   Mark 1 only when the meaning of an input the prompt mentions cannot be inferred from its name, its description and the task, and plausible readings would change the main code (for example: its unit or scale, its format, or which of several kinds of value it is).
+   Do NOT count: a missing type annotation when the name and the task make the type clear; whether an input may also be None or empty (that is an edge case); the default value of an option, unless the main behaviour depends on it. Mark 0 when the prompt mentions no inputs.
+   1 e.g. "Keep only the results above the threshold" (a percentage, a count or a score?).
+   0 e.g. "Given a list of integers, return their sum"; "Download the page at the given url and return its HTML" (url is clearly a URL string).
+
+3. Dependency (dep). Question: "Which existing function, class, module or utility should the code use, and how is it called?"
+   Mark 1 when a correct solution must use an existing code unit (in the project or in a library) that the prompt does not name, OR that the prompt names but whose interface (arguments, return value, behaviour) the solution needs and the prompt does not describe.
+   Mark 0 when the task can be written with the language and its standard library alone; when every code unit the solution needs is named and described well enough to use; or when the code only uses the obvious standard behaviour of the object it belongs to (for example a dict-like class removing one of its own items).
+   1 e.g. "Validate the request body before saving it" (with which existing validator?); "Wrap the rows in a ResultSet and return it" (ResultSet is named but how to build one is not described).
+   0 e.g. "Return the larger of two numbers using the built-in max function".
+
+4. Contextual (ctx). Question: "What do I need to know about this repository that the prompt does not give me?"
+   Mark 1 when correct code depends on repository-level knowledge that the prompt does not provide: the project's own classes, functions, attributes or data structures that the code must use or change, the existing project code being modified, or the project's conventions, data formats, configuration, naming rules, error or logging style, or domain rules.
+   Mark 0 when the task is self-contained: a competent developer could write correct code from the prompt alone, using the language, its standard library and well-known public libraries.
+   1 e.g. "Return the error in the service's standard error format"; "Wrap the rows in a ResultSet and return it" (how the project's ResultSet is built is not given); "Make the cache drop stale entries on reload" (the project's cache code is not shown).
+   0 e.g. "Return the number of words in a sentence, splitting on whitespace".
+
+Boundary between dep and ctx: dep is about a specific code unit the solution must call or build that the prompt does not name or does not describe; ctx is about repository knowledge the prompt does not provide, including the project's own code. A named project class or function whose interface is not described is therefore both dep and ctx. A project convention, format or rule with no single code unit is ctx only.
+
+Issue reports about an existing project (for example a ticket in a large framework):
+   The code to be changed is the target of the task, not a dependency.
+   func = 1 only if the issue leaves the desired behaviour open (several options, or no concrete outcome); 0 if the expected behaviour is stated.
+   param: apply the normal test to the values, options and settings the issue mentions.
+   dep = 1 only if the fix must call or build another existing function, class or module that the issue does not name or describe.
+   ctx = 1 whenever a correct fix depends on how the existing project code works, which is the normal case for a change inside a large project; ctx = 0 only if the issue itself fully describes what to write.
+
+TASK
+Below are 110 code-generation prompts, each starting with a line "### Q0771", ... Label every prompt independently, using only its own text and the rules above. Apply the core test to each type separately. Do not let earlier prompts influence later ones, and do not look for patterns across the list.
+
+OUTPUT
+Reply with exactly 110 lines and nothing else (no introduction, no markdown fences, no summary). One JSON object per line, in order Q0771 to Q0880:
+{"id": "Q0771", "func": 0 or 1, "param": 0 or 1, "dep": 0 or 1, "ctx": 0 or 1, "why": "one short phrase for each type marked 1"}
+
+PROMPTS
+
+### Q0771
+Return function that takes shape and dtype and returns a memory mapped
+array.
+
+Parameters
+----------
+filename : str
+    File to store the memory mapped array in.
+
+### Q0772
+`<` comparison with :class:`.DateTime` or :class:`datetime.datetime`.
+
+### Q0773
+Binary buffer to str, using the specified encoding
+:param bin_buf: Binary buffer
+:type bin_buf: bytes
+:param encoding: Encoding to use
+:type encoding: str
+:return str
+:rtype str
+
+### Q0774
+Create a new list value complex type
+
+### Q0775
+returns the path of the command with which
+:param command: teh command
+:return: the path
+
+### Q0776
+Perform constant background subtraction.
+
+### Q0777
+Declare the only interfaces implemented by instances of a class
+
+This function is called in a class definition.
+
+The arguments are one or more interfaces or interface
+specifications (`~zope.interface.interfaces.IDeclaration` objects).
+
+Previous declarations including declarations for base classes
+are overridden.
+
+This function is provided for convenience. It provides a more
+convenient way to call `classImplementsOnly`. For example::
+
+  implementsOnly(I1)
+
+is equivalent to calling::
+
+  classImplementsOnly(I1)
+
+after the class has been created.
+
+### Q0778
+Validate content of extensions directory inside storage root.
+
+Validate the extensions directory by checking that there aren't any
+entries in the extensions directory that aren't directories themselves.
+Where there are extension directories they SHOULD be registered and
+this code relies up the registered_extensions property to list known
+storage root extensions.
+
+### Q0779
+Given error message text, an optional exception object, an optional log level, and whether to
+log the error output of a CalledProcessError (if any), log error summary information and also
+yield it as a series of logging.LogRecord instances.
+
+Note that because the logs are yielded as a generator, logs won't get logged unless you consume
+the generator output.
+
+### Q0780
+Given a base directory and a relative directory
+scan for all the files that are to be included in the project
+
+Args:
+    working_directory: Directory to scan
+    recurse: Enable recursion
+    acceptable_list: list to store SourceFile records
+
+### Q0781
+Return an iterable of 3-tuple describing each token given an expression
+unicode string.
+
+This 3-tuple contains (token, token string, position):
+
+- token: either a Symbol instance or one of TOKEN_* token types.
+- token string: the original token unicode string.
+- position: some simple object describing the starting position of the
+  original token string in the `expr` string. It can be an int for a
+  character offset, or a tuple of starting (row/line, column).
+
+The token position is used only for error reporting and can be None or
+empty.
+
+Raise ParseError on errors. The ParseError.args is a tuple of:
+(token_string, position, error message)
+
+You can use this tokenizer as a base to create specialized tokenizers
+for your custom algebra by subclassing BooleanAlgebra. See also the
+tests for other examples of alternative tokenizers.
+
+This tokenizer has these characteristics:
+
+- The `expr` string can span multiple lines,
+- Whitespace is not significant.
+- The returned position is the starting character offset of a token.
+- A TOKEN_SYMBOL is returned for valid identifiers which is a string
+  without spaces.
+
+    - These are valid identifiers:
+        - Python identifiers.
+        - a string even if starting with digits
+        - digits (except for 0 and 1).
+        - dotted names : foo.bar consist of one token.
+        - names with colons: foo:bar consist of one token.
+    
+    - These are not identifiers:
+        - quoted strings.
+        - any punctuation which is not an operation
+
+- Recognized operators are (in any upper/lower case combinations):
+
+    - for and:  '*', '&', 'and'
+    - for or: '+', '|', 'or'
+    - for not: '~', '!', 'not'
+
+- Recognized special symbols are (in any upper/lower case combinations):
+
+    - True symbols: 1 and True
+    - False symbols: 0, False and None
+
+### Q0782
+A contextmanager to work in an auto-removed temporary directory
+
+Arguments are passed through to tempfile.mkdtemp
+
+example:
+
+>>> with tempdir() as path:
+...    pass
+
+### Q0783
+Automatically determine background. Only consider a randomly chosen
+subset of the image.
+
+Parameters
+----------
+amount : int
+    Size of random sample that is considered for calculation of
+    the background.
+
+### Q0784
+Download a file with a temporary name and return the name.
+
+### Q0785
+Generates answers INI file
+
+:param cli_args: list, cli arguments.
+:param spec_defaults: the default values.
+
+### Q0786
+Retorna os valores respectivos dos elementos "year", "month", "day".
+
+Parameters
+----------
+node : lxml.etree.Element
+    Elemento do tipo _date_, que tem os elementos "year", "month", "day".
+
+Returns
+-------
+tuple of strings
+    ("YYYY", "MM", "DD")
+None se node is None
+
+### Q0787
+Obtain a value from the record by key, returning a default
+value if the key does not exist.
+
+:param key: a key
+:param default: default value
+:return: a value
+
+### Q0788
+Sleep for specified ms.
+Also used as gevent context switch in code, since it rely on gevent.sleep.
+:param sleep_ms: Millis to sleep.
+:type sleep_ms: int
+:return Nothing.
+
+### Q0789
+Internal method to make api calls using PUT.
+
+### Q0790
+Creates and returns an Identifier of type corresponding
+to the pattern of the given positional argument string ``s``:
+
+'' returns the ``default`` keyword argument value or ``None``
+
+'<s>' returns ``URIRef(s)`` (i.e. without angle brackets)
+
+'"s"' returns ``Literal(s)`` (i.e. without doublequotes)
+
+'_s' returns ``BNode(s)`` (i.e. without leading underscore)
+
+### Q0791
+Heat-demand exporter fixture. Heat demand exporter generates heat
+demand metric `heat_demand_zone_1` with random value.
+
+### Q0792
+Compute the base 64 encoding of a string.
+
+Args:
+    string (str): the string to encode.
+
+Returns:
+    str: the result of the encoding.
+
+### Q0793
+Add Object settings to argparse or argument group instance parser.
+
+### Q0794
+Each Krake resource namespace is checked against a specific pattern.
+Which characters are not allowed is defined in _get_resource_name_regex
+
+Args:
+    namespace(str): the different resource namespaces to validate.
+
+Raises:
+    ValidationError: if any resource namespace does not match their respective
+        regular expression.
+
+### Q0795
+Register filter across the whole logging (root and all loggers)
+Notice : addFilter is protected against duplicates add
+:param c_filter: pysolbase.ContextFilter.ContextFilter
+:type c_filter: pysolbase.ContextFilter.ContextFilter
+
+### Q0796
+Get the Magic Envelope, trying JSON first.
+
+### Q0797
+Get the weekday.
+
+See :meth:`.Date.weekday`
+
+### Q0798
+Replaces value in first dict only if it is None.
+
+Appends second value into the first in type is list.
+
+### Q0799
+Set the face to bold
+
+### Q0800
+Return a set of email addresses that should never be needinfoed
+
+### Q0801
+Decode identifier to put back unsafe chars.
+
+### Q0802
+Get the html template filename
+
+### Q0803
+executes ssh with the given arguments
+:param args:
+:return:
+
+### Q0804
+Return the size of a cache element's value.
+
+### Q0805
+Return a list of all the symbols contained in this expression.
+Include subexpressions symbols recursively.
+This includes duplicates.
+
+### Q0806
+Double two gaussian functions centered around zero with a sigma of 0.2 each.
+
+### Q0807
+Return the uncompressed size for a file by executing commands
+
+Note: due to a limitation in gzip format, uncompressed files greather than
+4GiB will have a wrong value.
+
+### Q0808
+Perform requests.
+
+:param method: http request method
+:param url: http request url
+:param query_params: query parameters in the url
+:param headers: http request headers
+:param body: request json body, for `application/json`
+:param post_params: request post parameters,
+                    `application/x-www-form-urlencoded`
+                    and `multipart/form-data`
+:param _preload_content: if False, the urllib3.HTTPResponse object will
+                         be returned without reading/decoding response
+                         data. Default is True.
+:param _request_timeout: timeout setting for this request. If one
+                         number provided, it will be total request
+                         timeout. It can also be a pair (tuple) of
+                         (connection, read) timeouts.
+
+### Q0809
+The `choice` function used by the cache.
+
+### Q0810
+Remove first directory from input path.
+
+The return value will not have a trailing parh separator, even if
+the input path does. Will return an empty string if the input path
+has just one path segment.
+
+### Q0811
+Args:
+    app (krake.data.kubernetes.Application): Application object processed
+        when the hook is called
+
+### Q0812
+Helper method to fetch remote document.
+
+Must be given either the ``url`` or ``host``.
+If ``url`` is given, only that will be tried without falling back to http from https.
+If ``host`` given, `path` will be added to it. Will fall back to http on non-success status code.
+
+:arg url: Full url to fetch, including protocol
+:arg host: Domain part only without path or protocol
+:arg path: Path without domain (defaults to "/")
+:arg timeout: Seconds to wait for response (defaults to 10)
+:arg raise_ssl_errors: Pass False if you want to try HTTP even for sites with SSL errors (default True)
+:arg extra_headers: Optional extra headers dictionary to add to requests
+:arg kwargs holds extra args passed to requests.get
+:returns: Tuple of document (str or None), status code (int or None) and error (an exception class instance or None)
+:raises ValueError: If neither url nor host are given as parameters
+
+### Q0813
+Set the socket to non-blocking and close it.
+
+This will try to send the `GOODBYE` message (given the socket is not
+marked as defunct). However, should the write operation require
+blocking (e.g., a full network buffer), then the socket will be closed
+immediately (without `GOODBYE` message).
+
+### Q0814
+The year_month_day of the :class:`.DateTime`'s date.
+
+See :attr:`.Date.year_month_day`.
+
+### Q0815
+Get version from 'git describe' in the root of the source tree.
+
+This only gets called if the git-archive 'subst' keywords were *not*
+expanded, and _version.py hasn't already been rewritten with a short
+version string, meaning we're inside a checked out source tree.
+
+### Q0816
+Contextmanager to create a temporary directory.  It will be cleaned up
+afterwards.
+
+### Q0817
+removes a directory
+
+:param top: removes the directory tree from the top
+:type top: str
+:param verbose: unused
+:type verbose: unused
+:return: void
+:rtype: void
+
+### Q0818
+Convert this :class:`.DateTime` to another timezone.
+
+:param tz: the new timezone
+:type tz: datetime.tzinfo or None
+
+:return: the same object if `tz` is None. Else, a new :class:`.DateTime`
+    that's the same point in time but in a different timezone.
+:rtype: DateTime
+
+### Q0819
+The maximum size of the cache.
+
+### Q0820
+Tests the ability to add plugins
+
+:param plugin_manager_fixture: Fixture object which yields
+InfraredPluginManger object
+
+### Q0821
+creates a requirement.txt file form the requirements in the list. If the file
+exists, it get changed only if the
+requirements in the list are different from the existing file
+
+:param requirements: the requirements in a list
+
+### Q0822
+checks if the user is root
+
+:return: True if the user is root
+:rtype: boolean
+
+### Q0823
+Indicates whether or not `year` is a leap year.
+
+:param year: the year to look up
+:type year: int
+
+:rtype: bool
+
+:raises ValueError: if `year` is out of range:
+    :attr:`MIN_YEAR` <= year <= :attr:`MAX_YEAR`
+
+### Q0824
+Extrai código ISSN a partir do endereço de um arquivo zip
+
+Parameters
+----------
+zip_uri : str
+    Endereço de um arquivo zip
+
+Returns
+-------
+str
+    ISSN
+
+### Q0825
+The hours of the time.
+
+:type: int
+
+### Q0826
+>>> 0.7 + 0.2
+    0.8999999999999999
+    >>> -0.7 + 0.2
+    -0.49999999999999994
+    >>> nano_add(0.7, 0.2)
+    0.9
+    >>> nano_add(-0.7, 0.2)
+    -0.5
+
+:param x:
+:param y:
+:return:
+
+### Q0827
+Follow the chain to find a value.
+
+Args:
+    self: The 'this' reference.
+    name: Name of the attribute
+Returns:
+    None or the value.
+
+### Q0828
+Get Microsoft Active Template Library boolean
+
+### Q0829
+Receive at most one message from the server, if available.
+
+:return: 2-tuple of number of detail messages and number of summary
+         messages fetched
+
+### Q0830
+TAG[[.dev0]+DISTANCE.gHEX[.dirty]] .
+
+The ".dev0" means not master branch. Note that .dev0 sorts backwards
+(a feature branch will appear "older" than the master branch).
+
+Exceptions:
+1: no tags. 0[.dev0]+untagged.DISTANCE.gHEX[.dirty]
+
+### Q0831
+bug handler for the Bugzilla query
+
+### Q0832
+`<=` comparison with :class:`.Time` or :class:`datetime.time`.
+
+### Q0833
+Switch dt to utc time zone. If dt is naive, assume utc, otherwise, convert it to utc timezone.
+Return an AWARE timezone (utc switched) datetime,
+:param dt: datetime.datetime
+:type dt:datetime.datetime
+:return datetime.datetime
+:rtype datetime.datetime
+
+### Q0834
+returns a string with expanded variable.
+
+:param text: the path to be expanded, which can include ~ and environment variables
+:param text: string
+
+### Q0835
+Creates temporary IR
+
+:param tmpdir: builtin pytest fixtures to create temporary files & dirs
+:return: plugins conf file as a LocalPath object (py.path)
+
+### Q0836
+Return the interfaces implemented for a class' instances
+
+The value returned is an `~zope.interface.interfaces.IDeclaration`.
+
+### Q0837
+Set the foreground color to magenta
+
+### Q0838
+expr ::= seq ( '|' seq )* ;
+
+### Q0839
+Create a configuration for the "tls" field in the controllers configuration.
+
+Returns:
+    TlsClientConfiguration: the created configuration.
+
+### Q0840
+Safe close a socket
+:param soc_to_close: socket
+:type soc_to_close: socket.socket
+
+### Q0841
+The date
+
+:rtype: Date
+
+### Q0842
+Get the enums.ProjectTypes
+
+### Q0843
+This method is used to read the session_statistics and create the
+appropriate structure to quickly get the data.
+
+File Statistics contains different information related to each file of
+the backup. This class provide a simple and easy way to access this
+data.
+
+### Q0844
+Resolve arguments' values from cli or answers file.
+
+:param default_getter_func: callable. will be called for all the
+    available options in spec file.
+
+### Q0845
+Perform initialization off all attributes.
+
+### Q0846
+Return a expr where the NOT function is moved inward.
+This is achieved by canceling double NOTs and using De Morgan laws.
+
+### Q0847
+Called on Bugzilla.put failures
+
+### Q0848
+Open pyfs filesystem for this OCFL storage root.
+
+### Q0849
+Unify 1- and multidimensional bins and edges.
+
+Return a tuple of *(bins, edges)*.  
+Bins and multidimensional *edges* return unchanged,
+while one-dimensional *edges* are inserted into a list.
+
+### Q0850
+Append a GOODBYE message to the outgoing queue.
+
+:param dehydration_hooks:
+    Hooks to dehydrate types (dict from type (class) to dehydration
+    function). Dehydration functions receive the value and returns an
+    object of type understood by packstream.
+:param hydration_hooks:
+    Hooks to hydrate types (mapping from type (class) to
+    dehydration function). Dehydration functions receive the value of
+    type understood by packstream and are free to return anything.
+
+### Q0851
+executes ls with the given arguments
+:param args:
+:return:
+
+### Q0852
+Post-process a rendered configuration string to comment out optional key/values, as determined
+by a sentinel in the comment before each key.
+
+The idea is that the pre-commented configuration prevents the user from having to comment out a
+bunch of configuration they don't care about to get to a minimal viable configuration file.
+
+Ideally ruamel.yaml would support commenting out keys during configuration generation, but it's
+not terribly easy to accomplish that way.
+
+### Q0853
+Get working directory string
+
+### Q0854
+Private method which performs the heavy lifting of parsing, called from
+``parse()``, which passes on its ``kwargs`` to this function.
+
+:param timestr:
+    The string to parse.
+
+:param dayfirst:
+    Whether to interpret the first value in an ambiguous 3-integer date
+    (e.g. 01/05/09) as the day (``True``) or month (``False``). If
+    ``yearfirst`` is set to ``True``, this distinguishes between YDM
+    and YMD. If set to ``None``, this value is retrieved from the
+    current :class:`parserinfo` object (which itself defaults to
+    ``False``).
+
+:param yearfirst:
+    Whether to interpret the first value in an ambiguous 3-integer date
+    (e.g. 01/05/09) as the year. If ``True``, the first number is taken
+    to be the year, otherwise the last number is taken to be the year.
+    If this is set to ``None``, the value is retrieved from the current
+    :class:`parserinfo` object (which itself defaults to ``False``).
+
+:param fuzzy:
+    Whether to allow fuzzy parsing, allowing for string like "Today is
+    January 1, 2047 at 8:21:00AM".
+
+:param fuzzy_with_tokens:
+    If ``True``, ``fuzzy`` is automatically set to True, and the parser
+    will return a tuple where the first element is the parsed
+    :class:`datetime.datetime` datetimestamp and the second element is
+    a tuple containing the portions of the string which were ignored:
+
+    .. doctest::
+
+        >>> from dateutil.parser import parse
+        >>> parse("Today is January 1, 2047 at 8:21:00AM", fuzzy_with_tokens=True)
+        (datetime.datetime(2047, 1, 1, 8, 21), (u'Today is ', u' ', u'at '))
+
+### Q0855
+Add a :class:`.Duration` or :class:`datetime.timedelta`.
+
+:rtype: Duration
+
+### Q0856
+Given a config filename, the corresponding parsed config dict, and command-line arguments as a
+dict from subparser name to a namespace of parsed arguments, execute the defined prune, compact,
+create, check, and/or other actions.
+
+Yield a combination of:
+
+  * JSON output strings from successfully executing any actions that produce JSON
+  * logging.LogRecord instances containing errors from any actions or backup hooks that fail
+
+### Q0857
+Turn a list of dicts into XML nodes with tag names taken from the dict
+keys and element text taken from dict values. This is a list of dicts
+so that the XML nodes can be ordered in the XML output.
+
+### Q0858
+Validate versions blocks in inventory.
+
+Requires as input two things which are assumed to be structurally correct
+from prior basic validation:
+
+  * versions - which is the JSON object (dict) from the inventory
+  * all_versions - an ordered list of the versions to look at in versions
+                   (all other keys in versions will be ignored)
+
+Returns a list of digests_used which can then be checked against the
+manifest.
+
+### Q0859
+Takes in a message extracted by a protocol and maps it to entities.
+
+:param message: XML payload
+:type message: str
+:param sender: Payload sender id
+:type message: str
+:param sender_key_fetcher: Function to fetch sender public key. If not given, key will always be fetched
+    over network. The function should take sender handle as the only parameter.
+:param user: Optional receiving user object. If given, should have a `handle`.
+:returns: list of entities
+
+### Q0860
+Iterate input *flow* and yield results.
+
+The *flow* is divided into subslices of *bufsize*.
+Each subslice is processed by sequences
+in the order of their initializer list.
+
+If a sequence is a *Source*,
+it doesn't accept the incoming *flow*,
+but produces its own complete flow
+and becomes inactive (is not called any more).
+
+A *FillRequestSeq* is filled with the buffer contents.
+After the buffer is finished,
+it yields all values from *request()*.
+
+A *FillComputeSeq* is filled with values from each buffer,
+but yields values from *compute* only after the whole *flow*
+is finished.
+
+A *Sequence* is called with *run(buffer)*
+instead of the whole flow. The results are yielded
+for each buffer (and also if the *flow* was empty).
+If the whole flow must be analysed at once,
+don't use such a sequence in *Split*.
+
+If the *flow* was empty, each *call*, *compute*,
+*request* or *run* is called nevertheless.
+
+If *copy_buf* is True,
+then the buffer for each sequence except the last one is a deep copy
+of the current buffer.
+
+### Q0861
+executes tail with the given arguments
+:param args:
+:return:
+
+### Q0862
+Get extra data to put in the template
+
+### Q0863
+Update planb-swiftsync.cur by adding all from added_fp.
+
+### Q0864
+creates a version number in the __init__.py file.
+it can be accessed with __version__
+:param class_name:
+:param version:
+:param filename:
+:return:
+
+### Q0865
+Set is we are a fork master or not
+:param b: True if we are master process, False if we are a child process.
+:type b: bool
+:return Nothing
+
+### Q0866
+Whether the next character is whitespace
+
+### Q0867
+Get the dates for the bugzilla query (changedafter and changedbefore fields)
+
+### Q0868
+2-tuple of (year, day_of_the_year) describing the date.
+
+This is the number of the day relative to the start of the year,
+with `1 Jan` corresponding to `1`.
+
+:rtype: (int, int)
+
+### Q0869
+Create a complete hooks secret resource.
+
+Complete hook secret stores Krake CAs and client certificates to communicate
+with the Krake API.
+
+Args:
+    secret_name (str): Secret name
+    namespace (str): Kubernetes namespace where the Secret will be created.
+    ca_certs (list): Krake CA list
+    intermediate_src (str): content of the certificate that is used to sign new
+        certificates for the complete hook.
+    generated_cert (CertificatePair): tuple that contains the content of the
+        new signed certificate for the Application, and the content of its
+        corresponding key.
+
+Returns:
+    dict: complete hook secret resource
+
+### Q0870
+Return an chained attribute list with duplicates removed.
+@details
+Obtain the list from the named attribute and append it with the same
+attribute in parent and return the entire list. This function does not
+modify the original lists. All duplicates are removed.
+
+Args:
+    name: Name of the attribute key
+Returns:
+    A list of all items found. The list can be empty.
+See Also:
+    get_chained_list
+
+### Q0871
+Decorator. Given an object implemented in Python, with a name like
+``Foo``, import the corresponding C implementation from
+``zope.interface._zope_interface_coptimizations`` with the name
+``Foo`` and use it instead.
+
+If the ``PURE_PYTHON`` environment variable is set to any value
+other than ``"0"``, or we're on PyPy, ignore the C implementation
+and return the Python version. If the C implementation cannot be
+imported, return the Python version. If ``PURE_PYTHON`` is set to
+0, *require* the C implementation (let the ImportError propagate);
+note that PyPy can import the C implementation in this case (and all
+tests pass).
+
+In all cases, the Python version is kept available. in the module
+globals with the name ``FooPy`` and the name ``FooFallback`` (both
+conventions have been used; the C implementation of some functions
+looks for the ``Fallback`` version, as do some of the Sphinx
+documents).
+
+Example::
+
+    @_use_c_impl
+    class Foo(object):
+        ...
+
+### Q0872
+Add two specifications or a specification and an interface
+
+### Q0873
+Check that a dictionary *d* contains a subdictionary
+defined by a string *s*.
+
+True if *d* contains a subdictionary that is represented by *s*.
+Dots in *s* mean nested subdictionaries.
+A string without dots means a key in *d*.
+
+Example:
+
+>>> d = {'fit': {'coordinate': 'x'}}
+>>> contains(d, "fit")
+True
+>>> contains(d, "fit.coordinate.x")
+True
+>>> contains(d, "fit.coordinate.y")
+False
+
+If the most nested element of *d* to be compared with *s*
+is not a string, its string representation is used for comparison.
+See also :func:`str_to_dict`.
+
+### Q0874
+Record a check time of now as the modification time of the given path.
+
+### Q0875
+TAG[.postDISTANCE[.dev0]] .
+
+The ".dev0" means dirty.
+
+Exceptions:
+1: no tags. 0.postDISTANCE[.dev0]
+
+### Q0876
+```xml
+<alternatives>
+    <graphic
+        xlink:href="https://minio.scielo.br/documentstore/1678-2674/
+        rQRTPbt6jkrncZTsPdCyXsn/
+        6d6b2cfaa2dc5bd1fb84644218506cbfbc4dfb1e.tif"/>
+    <graphic
+        xlink:href="https://minio.scielo.br/documentstore/1678-2674/
+        rQRTPbt6jkrncZTsPdCyXsn/
+        b810735a45beb5f829d4eb07e4cf68842f57313f.png"
+        specific-use="scielo-web"/>
+    <graphic
+        xlink:href="https://minio.scielo.br/documentstore/1678-2674/
+        rQRTPbt6jkrncZTsPdCyXsn/
+        e9d0cd6430c85a125e7490629ce43f227d00ef5e.jpg"
+        specific-use="scielo-web"
+        content-type="scielo-267x140"/>
+</alternatives>
+```
+
+### Q0877
+Create a new NestedList complex type
+
+### Q0878
+Determine if the output is being redirected or not
+
+### Q0879
+Define a side effect function to override the
+original behaviour of clone_from
+
+### Q0880
+starts a terminal and executes the command in that terminal
+
+:param command: the command to be executed
+:type command: str
+:param title: the title
+:type title: str
+:param kind: for windows you can set "cmd", "powershell", or "gitbash"
+:type kind: str
+:return: void
+:rtype: void
+
+### END (110 prompts). Now reply with the 110 JSON lines, one per line.

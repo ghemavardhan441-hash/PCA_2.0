@@ -1,0 +1,50 @@
+{"id": "R152", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: depends on Django's existing exception-reporter cleansing code"}
+{"id": "R153", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: what the completion script should complete is not stated; dep: borgmatic parser-building function not named; ctx: borgmatic's argument parser structure"}
+{"id": "R154", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: how to build IRValidatorException not described; ctx: which fields are required is defined by the project"}
+{"id": "R155", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: title (formset kwargs) and description (initial data) give different hooks; ctx: depends on Django admin formset code"}
+{"id": "R156", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: C module to import is not named; ctx: how the project marks optimizations as required"}
+{"id": "R157", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: Django deprecation warning class not named; ctx: depends on Sitemap code and deprecation policy"}
+{"id": "R158", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: pyfs and project validation helpers not described; ctx: project's validator class and logging"}
+{"id": "R159", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: which attributes to add is not stated; dep: linkify library not named; ctx: project's link attribute conventions"}
+{"id": "R160", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "R161", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: class's internal insertion-order structure not shown"}
+{"id": "R162", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: class's internal usage-order structure not shown"}
+{"id": "R163", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: depends on runserver command's existing check logic"}
+{"id": "R164", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: what counts as a tag or a code block is not defined; ctx: project's tag syntax rules"}
+{"id": "R165", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "R166", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: Django's escaping utility (conditional_escape) not named; ctx: depends on the template filter registry and safeseq code"}
+{"id": "R167", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: Bolt handler classes not named; ctx: project's supported protocol versions"}
+{"id": "R168", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: message detection and decoding helpers not named; ctx: project's request object and Diaspora payload formats"}
+{"id": "R169", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: depends on diffsettings command's existing output code"}
+{"id": "R170", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "R171", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: graph's internal fields, scale and error structure not shown"}
+{"id": "R172", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: what is created or returned is not stated; dep: IniType interface not described; ctx: project's complex-type system"}
+{"id": "R173", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: depends on ModelChoiceField validation code"}
+{"id": "R174", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: filesystem and Namaste helper functions not named; ctx: project's Namaste file conventions"}
+{"id": "R175", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "R176", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: depends on HttpResponse content-handling code"}
+{"id": "R177", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: what version information to return and in what form is not stated; dep: version-lookup helpers not named; ctx: project's versioning setup"}
+{"id": "R178", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: how autoreload is configured and triggered is left open; dep: autoreloader signals not named; ctx: depends on the cached loader and autoreload code"}
+{"id": "R179", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: depends on the technical_404 view-name code"}
+{"id": "R180", "func": 1, "param": 0, "dep": 0, "ctx": 0, "why": "func: which quote characters to remove, and only the surrounding ones or all of them"}
+{"id": "R181", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: config parse/validate function not named; ctx: project's config schema"}
+{"id": "R182", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: crypto/signature-verification helper not named; ctx: where the project keeps the sender key and how it signals failure"}
+{"id": "R183", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: setting or environment variable, and its name, are left open; ctx: depends on the async_unsafe check code"}
+{"id": "R184", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: refers to the project's intersection function for details not given"}
+{"id": "R185", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: depends on the formset delete-field code"}
+{"id": "R186", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: how to build ValidationError with a list of messages not described; ctx: the project's label regexes and message formats are not given"}
+{"id": "R187", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: depends on the migration loader's __file__ check code"}
+{"id": "R188", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: which properties to include and how to flatten them is not stated; ctx: plugin spec file name and format"}
+{"id": "R189", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: depends on the admin log display code"}
+{"id": "R190", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: refers to the project's intersection function for details not given"}
+{"id": "R191", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: depends on the _path URL-construction code"}
+{"id": "R192", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: what resolving the directive produces is not stated; dep: spec-loading helpers not named; ctx: project's include dict directive format"}
+{"id": "R193", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: matching method (substring or fuzzy) and suggestion output are not stated; ctx: depends on the management command dispatch code"}
+{"id": "R194", "func": 1, "param": 1, "dep": 1, "ctx": 1, "why": "func: whether to return a result or raise on an invalid choice; param: structure of args unknown; dep: exception class to raise not named; ctx: where the project defines the available choices"}
+{"id": "R195", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: validation log's internal structure not shown"}
+{"id": "R196", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: depends on the feed generator code"}
+{"id": "R197", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: spec/option builder helpers not named; ctx: what the project's spec CLI options are"}
+{"id": "R198", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: depends on Index, UniqueConstraint and schema editor code"}
+{"id": "R199", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "R200", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "R201", "func": 1, "param": 1, "dep": 1, "ctx": 1, "why": "func: how files are matched to an XML basename is not stated; param: xml_filename is typed str but described as plural; dep: how to build a Package not described; ctx: project's Package class"}

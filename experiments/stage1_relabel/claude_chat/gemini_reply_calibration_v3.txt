@@ -1,0 +1,50 @@
+{"id": P01", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: ValidationError and regex helper/constant interface not given; ctx: key regex pattern and error message convention not given"}
+{"id": "P02", "func": 1, "param": 1, "dep": 0, "ctx": 1, "why": "func: return format and missing-value behavior unspecified; param: type and structure of issue unspecified; ctx: issue content format for number and suppl not given"}
+{"id": "P03", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "P04", "func": 1, "param": 0, "dep": 0, "ctx": 0, "why": "func: signal argument name and exact origin value in edge cases unspecified"}
+{"id": "P05", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "P06", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: ValidationError interface and regex helpers not described; ctx: label key/value regex patterns and exact error message format not given"}
+{"id": "P07", "func": 0, "param": 1, "dep": 1, "ctx": 0, "why": "param: valid values/types for scale and defaults for field_names unspecified; dep: histogram and graph class interfaces not described"}
+{"id": "P08", "func": 0, "param": 1, "dep": 1, "ctx": 1, "why": "param: spec_content type (raw YAML string, stream, or path) unspecified; dep: IRValidatorException interface not described; ctx: required fields schema for spec file not given"}
+{"id": "P09", "func": 1, "param": 1, "dep": 0, "ctx": 0, "why": "func: interaction between absolute_max, max_num, initial, and POST not fully specified; param: default value and allowed values of absolute_max unspecified"}
+{"id": "P10", "func": 0, "param": 1, "dep": 0, "ctx": 0, "why": "param: dimensionality/type of coord and type/default of weight unspecified"}
+{"id": "P11", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: expected regex pattern and capture groups unspecified; ctx: project definition of in-style parameter syntax not given"}
+{"id": "P12", "func": 1, "param": 1, "dep": 0, "ctx": 1, "why": "func: criteria for determining silenced arguments unspecified; param: type and structure of args unspecified; ctx: project rule or configuration for silenced arguments not given"}
+{"id": "P13", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "P14", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: target documentation file and format convention not given"}
+{"id": "P15", "func": 1, "param": 0, "dep": 0, "ctx": 0, "why": "func: exact behavior of --update on edge cases (merges, applied migrations, naming) unspecified"}
+{"id": "P16", "func": 1, "param": 1, "dep": 1, "ctx": 1, "why": "func: protocol fallback and error handling unspecified; param: expected format of host (with or without scheme/port) unspecified; dep: XRD class and HTTP client interface not described; ctx: Diaspora host-meta retrieval conventions not given"}
+{"id": "P17", "func": 1, "param": 0, "dep": 0, "ctx": 0, "why": "func: scope of whether to include other descriptors/attributes is left open"}
+{"id": "P18", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "P19", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: singleton vs new instance or lazy initialization unspecified; dep: plugin manager class or factory not named or described; ctx: project plugin manager configuration and lifecycle not given"}
+{"id": "P20", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: parser options, subparsers, and exact tuple structure unspecified; ctx: project CLI commands and arguments not given"}
+{"id": "P21", "func": 0, "param": 1, "dep": 1, "ctx": 1, "why": "param: structure and signatures of handlers unspecified; dep: Response constructor and packstream/queue interfaces not described; ctx: DISCARD wire message format and output queue convention not given"}
+{"id": "P22", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: format of returned options and unknown-command behavior unspecified; dep: command/option registry or lookup utility not named; ctx: project command option definitions not given"}
+{"id": "P23", "func": 1, "param": 0, "dep": 0, "ctx": 0, "why": "func: exact definition of ordered minimum equivalent and duplicate/mutation behavior unspecified"}
+{"id": "P24", "func": 1, "param": 1, "dep": 0, "ctx": 1, "why": "func: CLI arguments to parse and returning ArgumentParser vs Namespace unclear; param: whether arguments include script name unspecified; ctx: project script CLI options not given"}
+{"id": "P25", "func": 1, "param": 1, "dep": 1, "ctx": 1, "why": "func: returned dict structure and error handling unspecified; param: expected format of handle unspecified; dep: HTTP/webfinger/parser utilities not named; ctx: Diaspora webfinger protocol and output schema not given"}
+{"id": "P26", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "P27", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: ValidationError and regex helper/constant interface not described; ctx: value regex pattern and error message convention not given"}
+{"id": "P28", "func": 1, "param": 1, "dep": 0, "ctx": 0, "why": "func: overwrite vs append behavior and return value unspecified; param: whether before/after are single bytes, sequences, or optional unspecified"}
+{"id": "P29", "func": 1, "param": 1, "dep": 1, "ctx": 1, "why": "func: return format and missing-option behavior unspecified; param: option name format and scoping unspecified; dep: option specification store/helper not named; ctx: project option specification schema not given"}
+{"id": "P30", "func": 1, "param": 1, "dep": 1, "ctx": 1, "why": "func: which graph properties besides error indices to update and error-field matching rules unspecified; param: type and structure of context unspecified; dep: context object interface not described; ctx: project graph field naming and context schema conventions not given"}
+{"id": "P31", "func": 1, "param": 0, "dep": 0, "ctx": 0, "why": "func: leaves open whether to add an unnamed CLI flag or fail gracefully on unavailable DB"}
+{"id": "P32", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: Krake resource name validation rules and regex pattern not given"}
+{"id": "P33", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "P34", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "P35", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: generate_default_observer_schema_list signature not described; ctx: which Kubernetes resource fields are identifying fields not given"}
+{"id": "P36", "func": 1, "param": 0, "dep": 0, "ctx": 0, "why": "func: what state to reset and to what values is completely unspecified"}
+{"id": "P37", "func": 1, "param": 0, "dep": 0, "ctx": 0, "why": "func: behavior when both --no-color and --force-color are passed is unspecified"}
+{"id": "P38", "func": 1, "param": 0, "dep": 1, "ctx": 0, "why": "func: attributes, methods, and customization of the dynamic subclass unspecified; dep: Point class interface not described"}
+{"id": "P39", "func": 1, "param": 1, "dep": 0, "ctx": 0, "why": "func: behavior with migrations, expressions, Field.default, and backends unspecified; param: accepted types and values for db_default unspecified"}
+{"id": "P40", "func": 1, "param": 1, "dep": 0, "ctx": 0, "why": "func: dict value representation and duplicate tag handling unspecified; param: XML node object type/library unspecified"}
+{"id": "P41", "func": 1, "param": 0, "dep": 0, "ctx": 0, "why": "func: how requested actions are identified, shared-argument consumption, and parse-error handling unspecified"}
+{"id": "P42", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: singleton vs new instance or lookup behavior unspecified; dep: workspace manager class or factory not named or described; ctx: project workspace manager configuration and lifecycle not given"}
+{"id": "P43", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "P44", "func": 1, "param": 0, "dep": 0, "ctx": 0, "why": "func: mixed MappingNode/non-MappingNode collisions, SequenceNode handling, key order, and in-place vs copy unspecified"}
+{"id": "P45", "func": 0, "param": 0, "dep": 1, "ctx": 0, "why": "dep: Bookmarks class constructor and interface not described"}
+{"id": "P46", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "P47", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: handling of literals/comments, repeated params, and bytes encoding unspecified; dep: SQLParams attributes and helper interfaces not described; ctx: supported SQL in-style and out-style parameter formats not given"}
+{"id": "P48", "func": 1, "param": 0, "dep": 0, "ctx": 0, "why": "func: default symmetrical value with through, remove/clear/set behavior, and multi-FK handling unspecified"}
+{"id": "P49", "func": 1, "param": 0, "dep": 0, "ctx": 0, "why": "func: whether directories count as existing and what constitutes an invalid file name unspecified"}
+{"id": "P50", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}

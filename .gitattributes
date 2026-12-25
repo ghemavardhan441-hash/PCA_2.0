@@ -3,3 +3,11 @@
 *.npy binary
 *.xlsx binary
 *.pt binary
+
+# Data and checksum files are stored byte-for-byte so published SHA-256 checksums match on every OS.
+*.csv     -text
+*.sha256  -text
+*.jsonl   -text
+*.json    -text
+*.parquet binary
+*.pdf     binary

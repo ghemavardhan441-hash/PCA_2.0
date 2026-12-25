@@ -1,0 +1,50 @@
+{"id": "R102", "func": 1, "param": 1, "dep": 0, "ctx": 1, "why": "func: execution behavior and return value unspecified; param: format of command(s) unclear; ctx: depends on how commands are represented and run in the repo"}
+{"id": "R103", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: modifying Django TestCase and transaction durability code requires repo context"}
+{"id": "R104", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: target dehydrated output format unspecified; dep: Point class interface not described; ctx: depends on project Point class and serialization format"}
+{"id": "R105", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "R106", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: exact operation-based naming rules when replacing date fallback are unspecified; ctx: modifying Django migration naming code"}
+{"id": "R107", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: return value format and how workspace/plugin are applied are unspecified; dep: Infrared Workspace, InfraredPlugin, and Ansible runner interfaces not described; ctx: depends on Infrared repo classes and CLI invocation conventions"}
+{"id": "R108", "func": 1, "param": 1, "dep": 0, "ctx": 1, "why": "func: formatting rules for each style unspecified; param: structure of version pieces and valid style values unclear; ctx: depends on repo version schema and style definitions"}
+{"id": "R109", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: leaves open whether to auto-change year format to %G or raise ValueError with strptime message; ctx: modifying Django WeekArchiveView"}
+{"id": "R110", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: modifying Django MigrationLoader.load_disk requires repo context"}
+{"id": "R111", "func": 0, "param": 1, "dep": 0, "ctx": 1, "why": "param: representation of version and inventory inputs unclear; ctx: depends on repo inventory structure and path conventions"}
+{"id": "R112", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: open whether to only raise CommandError or also inspect backend for a tailored message; ctx: modifying Django sqlsequencereset command"}
+{"id": "R113", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: which R options and values to set are unspecified; dep: R-interface library/API to set options is not named; ctx: depends on repo R integration and configuration"}
+{"id": "R114", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: output stream, gating option, and exact behavior left open; ctx: modifying Django makemigrations and migrate commands"}
+{"id": "R115", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: proposes multiple distinct solutions without choosing one; ctx: modifying Django ManifestStaticFilesStorage"}
+{"id": "R116", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: exact operation, inputs, and return behavior of the fix function are unspecified; ctx: depends on how this helper integrates with the repo"}
+{"id": "R117", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: Ansible config manager class/API not named or described; ctx: depends on how the config manager is instantiated or stored in the repo"}
+{"id": "R118", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: exact structure of returned dict values and subfolder recursion unspecified; ctx: depends on repo package layout and expected dict format"}
+{"id": "R119", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: escaping or encoding scheme for commas in lookup values is not specified; ctx: modifying Django admin prepare_lookup_value"}
+{"id": "R120", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: modifying Django BaseConstraint and its validation/deconstruction code"}
+{"id": "R121", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: SQLParams attributes and converter APIs not described; ctx: depends on repo SQLParams class and parameter style rules"}
+{"id": "R122", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: whether to include inherited attributes or methods and return collection type unspecified; ctx: depends on how interfaces store attributes in the repo"}
+{"id": "R123", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: validation rules for a valid prior version and how results/errors are reported are unspecified; dep: InventoryValidator interface not described; ctx: depends on repo InventoryValidator and domain rules"}
+{"id": "R124", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: depends on the enclosing class's internal data structure for keys and indices"}
+{"id": "R125", "func": 1, "param": 1, "dep": 0, "ctx": 1, "why": "func: how to derive a sequence from non-sequences and what type value to return are unspecified; param: allowed kinds of input for seq are unclear; ctx: depends on repo definition of sequence types"}
+{"id": "R126", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: whether to return a string, class, or module and how to obtain it is unspecified; ctx: depends on repo implementation naming and class hierarchy"}
+{"id": "R127", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: ValidationError class and regex source are not described; ctx: depends on which regex corresponds to the key and repo ValidationError conventions"}
+{"id": "R128", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: criteria for identifying a Matrix request and return value are unspecified; ctx: depends on repo request structure and Matrix protocol conventions"}
+{"id": "R129", "func": 1, "param": 0, "dep": 0, "ctx": 0, "why": "func: how to abort when the file exists and overwrite is False (raise vs return) is unspecified"}
+{"id": "R130", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: criteria for needed/used digests and how failures are reported are unspecified; ctx: depends on repo manifest data structures and validation conventions"}
+{"id": "R131", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: modifying Django FilePathField and migration/form handling requires repo context"}
+{"id": "R132", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: modifying Django URL path() construction requires repo context"}
+{"id": "R133", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: depends on how the record class stores field names and values"}
+{"id": "R134", "func": 1, "param": 0, "dep": 0, "ctx": 0, "why": "func: tie-breaking order among unconstrained elements across orderings is unspecified"}
+{"id": "R135", "func": 1, "param": 1, "dep": 0, "ctx": 1, "why": "func: mapping logic and return type for error indices unspecified; param: format/dimensionality of coordinate unclear; ctx: depends on repo coordinate and error data structures"}
+{"id": "R136", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: CLI interface, auto-detection vs flags, and supported compression formats unspecified; ctx: modifying Django dumpdata command"}
+{"id": "R137", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: modifying Django ORM filter window-expression check requires repo context"}
+{"id": "R138", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: specific failure modes and required changes are behind an external link; ctx: modifying Django contrib.auth codebase"}
+{"id": "R139", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: modifying Django ORM Round database function requires repo context"}
+{"id": "R140", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: modifying Django i18n URL and locale matching requires repo context"}
+{"id": "R141", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: disputed design attributes and full specification is on an external wiki; ctx: integrating AppAdmin into Django admin"}
+{"id": "R142", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: exact version increment pattern and zero-padding overflow rules unspecified; ctx: depends on repo version format and where current version is obtained"}
+{"id": "R143", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: unclear whether to support registering lookups on relation fields or auto-delegate target field lookups; ctx: modifying Django ORM relation field lookups"}
+{"id": "R144", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: depends on how the record class stores its keys and values"}
+{"id": "R145", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: HookType and handler registry APIs are not described; ctx: depends on repo registry structure and hook definitions"}
+{"id": "R146", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: extraction destination, supported archive formats, and URL format unspecified; ctx: depends on repo extraction and origin URL conventions"}
+{"id": "R147", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: _converting._Converter constructor interface is not described; ctx: depends on repo _Converter class and enclosing object state"}
+{"id": "R148", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: no task or behavior described beyond a raw dict example; ctx: depends entirely on missing repo context"}
+{"id": "R149", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: zope.interface inspection APIs and Invalid exception subclasses not described; ctx: depends on zope.interface repo internals and error collection conventions"}
+{"id": "R150", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "R151", "func": 1, "param": 1, "dep": 0, "ctx": 1, "why": "func: inclusive vs exclusive bounds and return/error behavior unspecified; param: type and structure of args unclear; ctx: depends on where min/max bounds are defined in the repo"}

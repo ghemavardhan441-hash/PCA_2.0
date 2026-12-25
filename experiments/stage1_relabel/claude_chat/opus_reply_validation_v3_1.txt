@@ -1,0 +1,50 @@
+{"id": "V01", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "V02", "func": 1, "param": 0, "dep": 1, "ctx": 0, "why": "func: warning content/trigger and interactive vs printed unspecified; dep: must hook into unnamed migration questioner/autodetector"}
+{"id": "V03", "func": 1, "param": 0, "dep": 0, "ctx": 0, "why": "func: return set vs list, order and dedup unspecified"}
+{"id": "V04", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: expected format of ADMINS/MANAGERS settings not stated"}
+{"id": "V05", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "V06", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "V07", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: how validation failures are reported/returned is open; dep: unnamed error-reporting/validator helpers; ctx: fixity block schema (OCFL) not given"}
+{"id": "V08", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "V09", "func": 0, "param": 0, "dep": 1, "ctx": 0, "why": "dep: must use unnamed migration loader, optimizer and writer classes"}
+{"id": "V10", "func": 1, "param": 0, "dep": 0, "ctx": 0, "why": "func: evaluate pdf at x vs draw a sample, normalized or not"}
+{"id": "V11", "func": 1, "param": 0, "dep": 0, "ctx": 0, "why": "func: whether Python None or the string 'None' should emit SameSite=None is undecided"}
+{"id": "V12", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "V13", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: IDeclaration/Declaration construction not described; ctx: zope's __provides__ storage convention needed"}
+{"id": "V14", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "V15", "func": 1, "param": 0, "dep": 1, "ctx": 0, "why": "func: mechanism is only a discussion proposal, outcome open; dep: settings_to_cmd_args_env interface not described"}
+{"id": "V16", "func": 0, "param": 0, "dep": 1, "ctx": 0, "why": "dep: Time class named but its constructor is not described"}
+{"id": "V17", "func": 0, "param": 1, "dep": 0, "ctx": 0, "why": "param: accepted unit names (singular/plural, months/years) of frequency string unspecified"}
+{"id": "V18", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "V19", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "V20", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: structure/content of returned dict unspecified; dep: unnamed zip/file-grouping helpers; ctx: package file naming/grouping convention"}
+{"id": "V21", "func": 1, "param": 0, "dep": 1, "ctx": 0, "why": "func: shape of normalized output (flat list?) unspecified; dep: interface/Implements/Declaration types needed for checks"}
+{"id": "V22", "func": 0, "param": 0, "dep": 1, "ctx": 0, "why": "dep: unnamed helpers to test FillRequest element and Source sequence"}
+{"id": "V23", "func": 0, "param": 0, "dep": 1, "ctx": 0, "why": "dep: must extend unnamed schema editor/migration operations per backend"}
+{"id": "V24", "func": 0, "param": 0, "dep": 1, "ctx": 0, "why": "dep: expression classes (AND/OR/NOT, negation, dual) interfaces not described"}
+{"id": "V25", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: unnamed spec helper giving option types; ctx: project's option spec format defines correct types"}
+{"id": "V26", "func": 1, "param": 0, "dep": 1, "ctx": 0, "why": "func: API and behaviour explicitly undecided; dep: must build on unnamed field/schema editor internals"}
+{"id": "V27", "func": 1, "param": 1, "dep": 1, "ctx": 0, "why": "func: how file names are obtained and what 'sort for ignored' means; param: what is cd'd into / input unclear; dep: unnamed tool (e.g. git) to determine ignored files"}
+{"id": "V28", "func": 1, "param": 1, "dep": 0, "ctx": 0, "why": "func: result form and failure condition/exception unspecified; param: 'root' could be filesystem root or a given directory"}
+{"id": "V29", "func": 1, "param": 1, "dep": 1, "ctx": 1, "why": "func: no concrete behaviour given; param: which params and their structure unknown; dep: unnamed helper methods; ctx: project's Bugzilla query conventions"}
+{"id": "V30", "func": 1, "param": 1, "dep": 0, "ctx": 1, "why": "func: replace key vs value semantics unclear; param: structure of flow_params unclear; ctx: register key naming convention"}
+{"id": "V31", "func": 1, "param": 0, "dep": 0, "ctx": 0, "why": "func: several possible changes suggested, none decided"}
+{"id": "V32", "func": 1, "param": 1, "dep": 1, "ctx": 1, "why": "func: what validation fails and what is printed; param: structure of argument dicts; dep: unnamed source of deprecated-arg spec; ctx: project deprecation/logging rules"}
+{"id": "V33", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "V34", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: what to return/record and how to report missing inventories; dep: unnamed inventory validation/reading helpers; ctx: OCFL layout and error codes"}
+{"id": "V35", "func": 1, "param": 0, "dep": 0, "ctx": 0, "why": "func: logger destination, level, format and return value unspecified"}
+{"id": "V36", "func": 0, "param": 0, "dep": 1, "ctx": 0, "why": "dep: internal frequency counter structure needed but not described"}
+{"id": "V37", "func": 0, "param": 0, "dep": 1, "ctx": 0, "why": "dep: unnamed helpers to test FillRequest element and Source sequence"}
+{"id": "V38", "func": 1, "param": 0, "dep": 0, "ctx": 0, "why": "func: code change vs documentation change left open"}
+{"id": "V39", "func": 1, "param": 0, "dep": 1, "ctx": 0, "why": "func: scope (tag vs storages vs settings) and absolute-URL handling open; dep: unnamed script-prefix utility"}
+{"id": "V40", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "V41", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: workspace/plugin objects and ansible CLI API interfaces not described; ctx: project conventions for passing vars/env to ansible"}
+{"id": "V42", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "V43", "func": 1, "param": 0, "dep": 0, "ctx": 0, "why": "func: API and which aggregates beyond Sum are left open"}
+{"id": "V44", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "V45", "func": 0, "param": 0, "dep": 1, "ctx": 0, "why": "dep: _parse named but its return value/interface not described"}
+{"id": "V46", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: return bool vs raise vs list missing; dep: unnamed spec source of required args; ctx: how required args are defined in project"}
+{"id": "V47", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "V48", "func": 0, "param": 1, "dep": 1, "ctx": 1, "why": "param: format of extra-vars entries (key=value, @file, nested keys); dep: unnamed dict merge/insert utilities; ctx: project's extra-vars convention"}
+{"id": "V49", "func": 1, "param": 0, "dep": 0, "ctx": 0, "why": "func: seed/source of determinism and in-place vs new list unspecified"}
+{"id": "V50", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}

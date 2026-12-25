@@ -1,0 +1,799 @@
+row,task_group,split,released_split,source_dataset,source_folder,sample_id,name
+0,0,test,train,coderEval,deepseek-coderEval-analyze-data,62e60f43d76274f8a4026e28,hydrate_time
+1,1,train,train,coderEval,deepseek-coderEval-analyze-data,62e60f3bd76274f8a4026e10,dehydrate_timedelta
+2,2,val,val,coderEval,deepseek-coderEval-analyze-data,62e60f37d76274f8a4026dfd,dehydrate_time
+3,3,test,train,coderEval,deepseek-coderEval-analyze-data,62e60f33d76274f8a4026de9,dehydrate_point
+4,4,val,train,coderEval,deepseek-coderEval-analyze-data,62e60ecfd76274f8a4026d6a,protocol_handlers
+5,5,val,train,coderEval,deepseek-coderEval-analyze-data,62e60e05d76274f8a4026cfd,index
+6,6,train,val,coderEval,deepseek-coderEval-analyze-data,62e60da4d76274f8a4026cf1,values
+7,7,val,test,coderEval,deepseek-coderEval-analyze-data,62e60b10d76274f8a4026ccd,data
+8,8,train,train,coderEval,deepseek-coderEval-analyze-data,62e6087bd76274f8a4026bfa,pop_u16
+9,9,train,train,coderEval,deepseek-coderEval-analyze-data,62e6087ad76274f8a4026bf2,discard
+10,10,train,train,coderEval,deepseek-coderEval-analyze-data,62b438b566fea644fe22cc70,bash_completion
+11,11,train,train,coderEval,deepseek-coderEval-analyze-data,62b438a266fea644fe22cc2e,parse_arguments
+12,12,train,test,coderEval,deepseek-coderEval-analyze-data,62b438a266fea644fe22cc2d,parse_subparser_arguments
+13,13,train,val,coderEval,deepseek-coderEval-analyze-data,62ece4982e6aefcf4aabbd60,size_to_bytes
+14,14,val,train,coderEval,deepseek-coderEval-analyze-data,62ece4982e6aefcf4aabbd62,_replace_url_args
+15,15,train,val,coderEval,deepseek-coderEval-analyze-data,62ece4982e6aefcf4aabbd64,strip_root
+16,16,train,val,coderEval,deepseek-coderEval-analyze-data,62ece4982e6aefcf4aabbd66,was_processed
+17,17,train,val,coderEval,deepseek-coderEval-analyze-data,62ece4982e6aefcf4aabbd67,vertex3tuple
+18,18,train,val,coderEval,deepseek-coderEval-analyze-data,62ece4982e6aefcf4aabbd69,_replace_register
+19,19,train,train,coderEval,deepseek-coderEval-analyze-data,62ece4982e6aefcf4aabbd6b,subclasses
+20,20,train,val,coderEval,deepseek-coderEval-analyze-data,62ece4982e6aefcf4aabbd6f,get_repo_archive
+21,21,val,train,coderEval,deepseek-coderEval-analyze-data,62ece4982e6aefcf4aabbd71,regex_dict
+22,22,train,train,coderEval,deepseek-coderEval-analyze-data,62ece4982e6aefcf4aabbd72,unquote
+23,23,val,train,coderEval,deepseek-coderEval-analyze-data,62ece4982e6aefcf4aabbd74,prepare_repository_from_archive
+24,24,val,train,coderEval,deepseek-coderEval-analyze-data,62ece4982e6aefcf4aabbd75,addignored
+25,25,train,train,coderEval,deepseek-coderEval-analyze-data,62ece4982e6aefcf4aabbd77,parse_frequency
+26,26,train,train,coderEval,deepseek-coderEval-analyze-data,62ece4992e6aefcf4aabbd79,make_find_paths
+27,27,train,train,coderEval,deepseek-coderEval-analyze-data,62ece4992e6aefcf4aabbd7b,write_configuration
+28,28,test,train,coderEval,deepseek-coderEval-analyze-data,62ece4992e6aefcf4aabbd83,run_command
+29,29,train,train,coderEval,deepseek-coderEval-analyze-data,62ece4992e6aefcf4aabbd87,build_app_logger
+30,30,train,test,coderEval,deepseek-coderEval-analyze-data,62ece4992e6aefcf4aabbd89,gaussian
+31,4,val,train,coderEval,deepseek-coderEval-analyze-data,62e60873d76274f8a4026bd8,protocol_handlers
+32,31,train,train,coderEval,deepseek-coderEval-analyze-data,62e60e3bd76274f8a4026d1a,from_raw_values
+33,32,train,train,coderEval,deepseek-coderEval-analyze-data,62b87b199a0c4fa8b80b354c,_get_seq_with_type
+34,33,train,train,coderEval,deepseek-coderEval-analyze-data,62b87b4f9a0c4fa8b80b3581,scale
+35,34,val,val,coderEval,deepseek-coderEval-analyze-data,62b87b519a0c4fa8b80b3583,scale
+36,35,train,train,coderEval,deepseek-coderEval-analyze-data,62b87b869a0c4fa8b80b35e1,hist_to_graph
+37,36,train,train,coderEval,deepseek-coderEval-analyze-data,62b8b4baeb7e40a82d2d1137,verifyObject
+38,37,train,train,coderEval,deepseek-coderEval-analyze-data,62b8d22a48ba5a41d1c3f47d,pop
+39,38,train,test,coderEval,deepseek-coderEval-analyze-data,62b8d23748ba5a41d1c3f497,popitem
+40,39,val,val,coderEval,deepseek-coderEval-analyze-data,62b8d23a48ba5a41d1c3f499,popitem
+41,40,train,train,coderEval,deepseek-coderEval-analyze-data,62b8d23c48ba5a41d1c3f49b,popitem
+42,41,test,test,coderEval,deepseek-coderEval-analyze-data,62b8d23e48ba5a41d1c3f49e,popitem
+43,42,train,test,coderEval,deepseek-coderEval-analyze-data,62b43425903eeb48555d3ea1,_create_in_regex
+44,43,test,val,coderEval,deepseek-coderEval-analyze-data,62b43426903eeb48555d3ea2,_create_converter
+45,44,train,train,coderEval,deepseek-coderEval-analyze-data,62b8966c755ee91dce50a154,isoparse
+46,45,train,train,coderEval,deepseek-coderEval-analyze-data,62b896de755ee91dce50a183,parse
+47,46,val,val,coderEval,deepseek-coderEval-analyze-data,6306292052e177c0ba469f09,identify_request
+48,47,test,train,coderEval,deepseek-coderEval-analyze-data,6306292152e177c0ba469f0d,identify_request
+49,48,train,train,coderEval,deepseek-coderEval-analyze-data,6306292352e177c0ba469f1d,find_tags
+50,49,train,train,coderEval,deepseek-coderEval-analyze-data,6306292352e177c0ba469f1e,process_text_links
+51,50,train,val,coderEval,deepseek-coderEval-analyze-data,6306292a52e177c0ba469f41,test_tag
+52,51,train,train,coderEval,deepseek-coderEval-analyze-data,6306298b52e177c0ba469fdc,xml_children_as_dict
+53,52,train,train,coderEval,deepseek-coderEval-analyze-data,630629b952e177c0ba46a043,get_nodeinfo_well_known_document
+54,53,train,val,coderEval,deepseek-coderEval-analyze-data,630629d052e177c0ba46a0a1,verify_relayable_signature
+55,54,train,val,coderEval,deepseek-coderEval-analyze-data,630629e052e177c0ba46a0c4,parse_diaspora_webfinger
+56,55,train,train,coderEval,deepseek-coderEval-analyze-data,630629e152e177c0ba46a0d2,retrieve_and_parse_diaspora_webfinger
+57,56,val,train,coderEval,deepseek-coderEval-analyze-data,630629e252e177c0ba46a0d6,retrieve_diaspora_host_meta
+58,57,train,train,coderEval,deepseek-coderEval-analyze-data,630629e752e177c0ba46a0fb,send_document
+59,58,val,train,coderEval,deepseek-coderEval-analyze-data,6306091073426c38ae68acac,dict_insert
+60,59,train,train,coderEval,deepseek-coderEval-analyze-data,6306091a73426c38ae68acc8,list_of_file_names
+61,60,val,train,coderEval,deepseek-coderEval-analyze-data,6306091c73426c38ae68acdc,validate_from_content
+62,61,train,train,coderEval,deepseek-coderEval-analyze-data,6306091c73426c38ae68acdd,validate_from_file
+63,62,train,train,coderEval,deepseek-coderEval-analyze-data,6306091d73426c38ae68ace5,_include_groups
+64,63,train,test,coderEval,deepseek-coderEval-analyze-data,6306092373426c38ae68acfa,get_spec_defaults
+65,64,train,train,coderEval,deepseek-coderEval-analyze-data,6306092973426c38ae68ad01,get_deprecated_args
+66,65,train,test,coderEval,deepseek-coderEval-analyze-data,6306092c73426c38ae68ad02,validate_arg_deprecation
+67,66,val,test,coderEval,deepseek-coderEval-analyze-data,6306092d73426c38ae68ad04,get_parser_option_specs
+68,67,train,train,coderEval,deepseek-coderEval-analyze-data,6306092d73426c38ae68ad05,get_option_spec
+69,68,train,train,coderEval,deepseek-coderEval-analyze-data,6306092d73426c38ae68ad06,get_silent_args
+70,69,train,train,coderEval,deepseek-coderEval-analyze-data,6306092d73426c38ae68ad07,validate_requires_args
+71,70,test,train,coderEval,deepseek-coderEval-analyze-data,6306092e73426c38ae68ad09,validate_length_args
+72,71,train,train,coderEval,deepseek-coderEval-analyze-data,6306092e73426c38ae68ad0a,validate_choices_args
+73,72,train,train,coderEval,deepseek-coderEval-analyze-data,6306092e73426c38ae68ad0b,validate_min_max_args
+74,73,train,train,coderEval,deepseek-coderEval-analyze-data,6306092e73426c38ae68ad0d,create_complex_argumet_type
+75,74,train,val,coderEval,deepseek-coderEval-analyze-data,6306092e73426c38ae68ad0f,get_nested_custom_and_control_args
+76,75,train,test,coderEval,deepseek-coderEval-analyze-data,6306092e73426c38ae68ad11,merge_extra_vars
+77,76,test,test,coderEval,deepseek-coderEval-analyze-data,6306092f73426c38ae68ad13,ansible_playbook
+78,77,train,test,coderEval,deepseek-coderEval-analyze-data,6306093273426c38ae68ad15,_run_playbook
+79,78,val,train,coderEval,deepseek-coderEval-analyze-data,63060ada73426c38ae68ad31,_convert_non_cli_args
+80,79,train,test,coderEval,deepseek-coderEval-analyze-data,63060b1a73426c38ae68ad3e,get_plugin_spec_flatten_dict
+81,80,train,train,coderEval,deepseek-coderEval-analyze-data,63060b1b73426c38ae68ad43,extend_cli
+82,81,train,train,coderEval,deepseek-coderEval-analyze-data,62e60879d76274f8a4026bec,begin
+83,82,train,train,coderEval,deepseek-coderEval-analyze-data,62e60707d76274f8a4026b69,point_type
+84,83,train,test,coderEval,deepseek-coderEval-analyze-data,62e4fc3c85ea98643089041e,_inline_r_setup
+85,84,val,train,coderEval,deepseek-coderEval-analyze-data,62e4fbda85ea986430890405,xargs
+86,85,train,train,coderEval,deepseek-coderEval-analyze-data,62e4fb4d85ea9864308902e7,normalize_cmd
+87,86,test,val,coderEval,deepseek-coderEval-analyze-data,62b8d27a48ba5a41d1c3f4c6,cached
+88,87,val,train,coderEval,deepseek-coderEval-analyze-data,62b8d24048ba5a41d1c3f49f,ttl_cache
+89,88,train,train,coderEval,deepseek-coderEval-analyze-data,62b8d23b48ba5a41d1c3f49a,mru_cache
+90,89,train,train,coderEval,deepseek-coderEval-analyze-data,62b8d23948ba5a41d1c3f498,lru_cache
+91,90,test,train,coderEval,deepseek-coderEval-analyze-data,62b8d23748ba5a41d1c3f496,lfu_cache
+92,91,train,test,coderEval,deepseek-coderEval-analyze-data,62b8d22f48ba5a41d1c3f488,popitem
+93,92,train,train,coderEval,deepseek-coderEval-analyze-data,62b8d22a48ba5a41d1c3f47e,setdefault
+94,93,train,train,coderEval,deepseek-coderEval-analyze-data,62b8d22548ba5a41d1c3f472,cachedmethod
+95,94,val,train,coderEval,deepseek-coderEval-analyze-data,62b8c517e0d34b282c18122e,extostr
+96,95,train,train,coderEval,deepseek-coderEval-analyze-data,62b8bbbfe0d34b282c181210,append_text_to_file
+97,96,train,train,coderEval,deepseek-coderEval-analyze-data,62b8bbbfe0d34b282c18120f,file_to_textbuffer
+98,97,train,train,coderEval,deepseek-coderEval-analyze-data,62b8bbbce0d34b282c18120d,is_file_exist
+99,98,train,val,coderEval,deepseek-coderEval-analyze-data,62b8b99de0d34b282c1811f8,_reset_logging
+100,99,test,train,coderEval,deepseek-coderEval-analyze-data,62b8b59feb7e40a82d2d1291,_getTargetClass
+101,100,train,test,coderEval,deepseek-coderEval-analyze-data,62b8b590eb7e40a82d2d1275,_legacy_mergeOrderings
+102,101,train,train,coderEval,deepseek-coderEval-analyze-data,62b8b559eb7e40a82d2d11f8,minimalBases
+103,102,val,train,coderEval,deepseek-coderEval-analyze-data,62b8b4b9eb7e40a82d2d1134,namesAndDescriptions
+104,103,val,test,coderEval,deepseek-coderEval-analyze-data,62b8b416eb7e40a82d2d1129,names
+105,104,train,train,coderEval,deepseek-coderEval-analyze-data,62b8b3d5eb7e40a82d2d1110,_c_optimizations_available
+106,105,train,train,coderEval,deepseek-coderEval-analyze-data,62b87b989a0c4fa8b80b35ee,reset
+107,106,train,val,coderEval,deepseek-coderEval-analyze-data,62b87b839a0c4fa8b80b35cb,_get_err_indices
+108,107,train,train,coderEval,deepseek-coderEval-analyze-data,62b87b7e9a0c4fa8b80b35bc,_update_context
+109,108,test,test,coderEval,deepseek-coderEval-analyze-data,62b87b4f9a0c4fa8b80b3580,integral
+110,109,train,val,coderEval,deepseek-coderEval-analyze-data,62b87b199a0c4fa8b80b354e,is_fill_request_seq
+111,110,train,train,coderEval,deepseek-coderEval-analyze-data,62b87af19a0c4fa8b80b34f7,difference
+112,111,train,train,coderEval,deepseek-coderEval-analyze-data,62b87af09a0c4fa8b80b34f1,fill
+113,112,train,train,coderEval,deepseek-coderEval-analyze-data,62b86aa3b4d922cb0e688d36,_validate_labels
+114,113,train,train,coderEval,deepseek-coderEval-analyze-data,62b86a9eb4d922cb0e688d25,_get_resource_name_regex
+115,114,train,train,coderEval,deepseek-coderEval-analyze-data,62b86a4fb4d922cb0e688cf8,validate_value
+116,115,train,test,coderEval,deepseek-coderEval-analyze-data,62b86a4fb4d922cb0e688cf7,validate_key
+117,116,train,train,coderEval,deepseek-coderEval-analyze-data,62b86a01b4d922cb0e688ccc,generate_default_observer_schema_dict
+118,117,train,train,coderEval,deepseek-coderEval-analyze-data,62b869eab4d922cb0e688cc5,update_last_applied_manifest_dict_from_resp
+119,118,train,train,coderEval,deepseek-coderEval-analyze-data,62b43427903eeb48555d3ea5,format
+120,119,train,test,coderEval,deepseek-coderEval-analyze-data,62b43428903eeb48555d3eaa,formatmany
+121,120,train,test,coderEval,deepseek-coderEval-analyze-data,62b45df05108cfac7f2109ce,validate
+122,121,train,train,coderEval,deepseek-coderEval-analyze-data,62b45df15108cfac7f2109dd,status_str
+123,122,val,train,coderEval,deepseek-coderEval-analyze-data,62b45e145108cfac7f210a07,validate
+124,123,train,train,coderEval,deepseek-coderEval-analyze-data,62b45e145108cfac7f210a09,check_digests_present_and_used
+125,124,train,train,coderEval,deepseek-coderEval-analyze-data,62b45e165108cfac7f210a16,validate_as_prior_version
+126,125,val,train,coderEval,deepseek-coderEval-analyze-data,62b45e165108cfac7f210a17,get_logical_path_map
+127,126,val,train,coderEval,deepseek-coderEval-analyze-data,62b45e175108cfac7f210a19,validate_fixity
+128,127,train,test,coderEval,deepseek-coderEval-analyze-data,62b463153879012d19481498,files_list
+129,128,val,train,coderEval,deepseek-coderEval-analyze-data,62b463153879012d1948149a,_group_files_by_xml_filename
+130,129,train,train,coderEval,deepseek-coderEval-analyze-data,62b463153879012d1948149d,_explore_folder
+131,130,train,test,coderEval,deepseek-coderEval-analyze-data,62b463153879012d1948149f,_eval_file
+132,131,train,test,coderEval,deepseek-coderEval-analyze-data,62b463153879012d194814a1,add_rendition
+133,132,test,train,coderEval,deepseek-coderEval-analyze-data,62b463163879012d194814a2,add_asset
+134,133,train,test,coderEval,deepseek-coderEval-analyze-data,62b463163879012d194814a4,_explore_zipfile
+135,134,val,train,coderEval,deepseek-coderEval-analyze-data,62b4631b3879012d194814dd,fix_namespace_prefix_w
+136,135,train,train,coderEval,deepseek-coderEval-analyze-data,62b463303879012d19481579,_extract_number_and_supplment_from_issue_element
+137,136,train,val,coderEval,deepseek-coderEval-analyze-data,62b46746d2f69a53b4661722,absorb
+138,137,train,val,coderEval,deepseek-coderEval-analyze-data,62b86729b4d922cb0e688c2f,base_config
+139,138,train,train,coderEval,deepseek-coderEval-analyze-data,62b8a4a4755ee91dce50a3d2,_fromutc
+140,139,train,val,coderEval,deepseek-coderEval-analyze-data,62b87d24d292efb640a55670,get_versions
+141,140,train,train,coderEval,deepseek-coderEval-analyze-data,62b87d24d292efb640a5566f,render
+142,141,train,train,coderEval,deepseek-coderEval-analyze-data,62b45b396decaeff903e1001,amend_bzparams
+143,142,train,train,coderEval,deepseek-coderEval-analyze-data,62b4567ed7d32e5b55cc83d9,deep_merge_nodes
+144,143,train,train,coderEval,deepseek-coderEval-analyze-data,62b4567ad7d32e5b55cc83af,parse_arguments
+145,144,train,val,coderEval,deepseek-coderEval-analyze-data,62b45679d7d32e5b55cc83a9,parser_flags
+146,11,train,train,coderEval,deepseek-coderEval-analyze-data,62b45665d7d32e5b55cc8365,parse_arguments
+147,12,train,train,coderEval,deepseek-coderEval-analyze-data,62b45665d7d32e5b55cc8364,parse_subparser_arguments
+148,145,test,val,coderEval,deepseek-coderEval-analyze-data,62b45665d7d32e5b55cc8363,make_parsers
+149,142,train,train,coderEval,deepseek-coderEval-analyze-data,62b438ba66fea644fe22cca2,deep_merge_nodes
+150,143,train,test,coderEval,deepseek-coderEval-analyze-data,62b438b666fea644fe22cc78,parse_arguments
+151,0,test,test,coderEval,gemini-coderEval-analyze-data,62e60f43d76274f8a4026e28,hydrate_time
+152,1,train,train,coderEval,gemini-coderEval-analyze-data,62e60f3bd76274f8a4026e10,dehydrate_timedelta
+153,2,val,test,coderEval,gemini-coderEval-analyze-data,62e60f37d76274f8a4026dfd,dehydrate_time
+154,3,test,train,coderEval,gemini-coderEval-analyze-data,62e60f33d76274f8a4026de9,dehydrate_point
+155,146,test,test,coderEval,gemini-coderEval-analyze-data,62e60ed4d76274f8a4026da0,keys
+156,4,val,train,coderEval,gemini-coderEval-analyze-data,62e60ecfd76274f8a4026d6a,protocol_handlers
+157,5,val,train,coderEval,gemini-coderEval-analyze-data,62e60e05d76274f8a4026cfd,index
+158,6,train,train,coderEval,gemini-coderEval-analyze-data,62e60da4d76274f8a4026cf1,values
+159,7,val,train,coderEval,gemini-coderEval-analyze-data,62e60b10d76274f8a4026ccd,data
+160,8,train,train,coderEval,gemini-coderEval-analyze-data,62e6087bd76274f8a4026bfa,pop_u16
+161,142,train,train,coderEval,gemini-coderEval-analyze-data,62b438ba66fea644fe22cca2,deep_merge_nodes
+162,143,train,train,coderEval,gemini-coderEval-analyze-data,62b438b666fea644fe22cc78,parse_arguments
+163,144,train,test,coderEval,gemini-coderEval-analyze-data,62b438b666fea644fe22cc72,parser_flags
+164,10,train,train,coderEval,gemini-coderEval-analyze-data,62b438b566fea644fe22cc70,bash_completion
+165,11,train,test,coderEval,gemini-coderEval-analyze-data,62b438a266fea644fe22cc2e,parse_arguments
+166,12,train,train,coderEval,gemini-coderEval-analyze-data,62b438a266fea644fe22cc2d,parse_subparser_arguments
+167,13,train,train,coderEval,gemini-coderEval-analyze-data,62ece4982e6aefcf4aabbd60,size_to_bytes
+168,15,train,train,coderEval,gemini-coderEval-analyze-data,62ece4982e6aefcf4aabbd64,strip_root
+169,16,train,train,coderEval,gemini-coderEval-analyze-data,62ece4982e6aefcf4aabbd66,was_processed
+170,18,train,train,coderEval,gemini-coderEval-analyze-data,62ece4982e6aefcf4aabbd69,_replace_register
+171,19,train,train,coderEval,gemini-coderEval-analyze-data,62ece4982e6aefcf4aabbd6b,subclasses
+172,147,train,train,coderEval,gemini-coderEval-analyze-data,62ece4982e6aefcf4aabbd6d,string_to_int
+173,20,train,train,coderEval,gemini-coderEval-analyze-data,62ece4982e6aefcf4aabbd6f,get_repo_archive
+174,21,val,val,coderEval,gemini-coderEval-analyze-data,62ece4982e6aefcf4aabbd71,regex_dict
+175,22,train,test,coderEval,gemini-coderEval-analyze-data,62ece4982e6aefcf4aabbd72,unquote
+176,23,val,val,coderEval,gemini-coderEval-analyze-data,62ece4982e6aefcf4aabbd74,prepare_repository_from_archive
+177,24,val,train,coderEval,gemini-coderEval-analyze-data,62ece4982e6aefcf4aabbd75,addignored
+178,25,train,val,coderEval,gemini-coderEval-analyze-data,62ece4982e6aefcf4aabbd77,parse_frequency
+179,26,train,test,coderEval,gemini-coderEval-analyze-data,62ece4992e6aefcf4aabbd79,make_find_paths
+180,27,train,train,coderEval,gemini-coderEval-analyze-data,62ece4992e6aefcf4aabbd7b,write_configuration
+181,28,test,train,coderEval,gemini-coderEval-analyze-data,62ece4992e6aefcf4aabbd83,run_command
+182,29,train,train,coderEval,gemini-coderEval-analyze-data,62ece4992e6aefcf4aabbd87,build_app_logger
+183,30,train,train,coderEval,gemini-coderEval-analyze-data,62ece4992e6aefcf4aabbd89,gaussian
+184,148,train,test,coderEval,gemini-coderEval-analyze-data,62ece4992e6aefcf4aabbd8b,force_string
+185,149,train,test,coderEval,gemini-coderEval-analyze-data,62e60723d76274f8a4026b76,from_ticks
+186,4,val,train,coderEval,gemini-coderEval-analyze-data,62e60873d76274f8a4026bd8,protocol_handlers
+187,31,train,train,coderEval,gemini-coderEval-analyze-data,62e60e3bd76274f8a4026d1a,from_raw_values
+188,32,train,train,coderEval,gemini-coderEval-analyze-data,62b87b199a0c4fa8b80b354c,_get_seq_with_type
+189,33,train,val,coderEval,gemini-coderEval-analyze-data,62b87b4f9a0c4fa8b80b3581,scale
+190,34,val,train,coderEval,gemini-coderEval-analyze-data,62b87b519a0c4fa8b80b3583,scale
+191,35,train,train,coderEval,gemini-coderEval-analyze-data,62b87b869a0c4fa8b80b35e1,hist_to_graph
+192,36,train,train,coderEval,gemini-coderEval-analyze-data,62b8b4baeb7e40a82d2d1136,_verify
+193,36,train,train,coderEval,gemini-coderEval-analyze-data,62b8b4baeb7e40a82d2d1137,verifyObject
+194,38,train,train,coderEval,gemini-coderEval-analyze-data,62b8d23748ba5a41d1c3f497,popitem
+195,39,val,train,coderEval,gemini-coderEval-analyze-data,62b8d23a48ba5a41d1c3f499,popitem
+196,40,train,train,coderEval,gemini-coderEval-analyze-data,62b8d23c48ba5a41d1c3f49b,popitem
+197,42,train,train,coderEval,gemini-coderEval-analyze-data,62b43425903eeb48555d3ea1,_create_in_regex
+198,43,test,train,coderEval,gemini-coderEval-analyze-data,62b43426903eeb48555d3ea2,_create_converter
+199,44,train,train,coderEval,gemini-coderEval-analyze-data,62b8966c755ee91dce50a154,isoparse
+200,45,train,val,coderEval,gemini-coderEval-analyze-data,62b896de755ee91dce50a183,parse
+201,150,val,train,coderEval,gemini-coderEval-analyze-data,62b8a7b2755ee91dce50a4a7,default_tzinfo
+202,151,test,train,coderEval,gemini-coderEval-analyze-data,6305f9991d275c6667163c50,set_cut_chars
+203,46,val,train,coderEval,gemini-coderEval-analyze-data,6306292052e177c0ba469f09,identify_request
+204,47,test,test,coderEval,gemini-coderEval-analyze-data,6306292152e177c0ba469f0d,identify_request
+205,48,train,train,coderEval,gemini-coderEval-analyze-data,6306292352e177c0ba469f1d,find_tags
+206,49,train,train,coderEval,gemini-coderEval-analyze-data,6306292352e177c0ba469f1e,process_text_links
+207,50,train,train,coderEval,gemini-coderEval-analyze-data,6306292a52e177c0ba469f41,test_tag
+208,51,train,train,coderEval,gemini-coderEval-analyze-data,6306298b52e177c0ba469fdc,xml_children_as_dict
+209,52,train,train,coderEval,gemini-coderEval-analyze-data,630629b952e177c0ba46a043,get_nodeinfo_well_known_document
+210,53,train,train,coderEval,gemini-coderEval-analyze-data,630629d052e177c0ba46a0a1,verify_relayable_signature
+211,54,train,train,coderEval,gemini-coderEval-analyze-data,630629e052e177c0ba46a0c4,parse_diaspora_webfinger
+212,55,train,train,coderEval,gemini-coderEval-analyze-data,630629e152e177c0ba46a0d2,retrieve_and_parse_diaspora_webfinger
+213,56,val,train,coderEval,gemini-coderEval-analyze-data,630629e252e177c0ba46a0d6,retrieve_diaspora_host_meta
+214,57,train,val,coderEval,gemini-coderEval-analyze-data,630629e752e177c0ba46a0fb,send_document
+215,58,val,train,coderEval,gemini-coderEval-analyze-data,6306091073426c38ae68acac,dict_insert
+216,59,train,train,coderEval,gemini-coderEval-analyze-data,6306091a73426c38ae68acc8,list_of_file_names
+217,152,train,train,coderEval,gemini-coderEval-analyze-data,6306091b73426c38ae68acd7,ansible_config_manager
+218,153,test,train,coderEval,gemini-coderEval-analyze-data,6306091b73426c38ae68acd9,workspace_manager
+219,154,train,train,coderEval,gemini-coderEval-analyze-data,6306091b73426c38ae68acda,plugins_manager
+220,60,val,train,coderEval,gemini-coderEval-analyze-data,6306091c73426c38ae68acdc,validate_from_content
+221,61,train,val,coderEval,gemini-coderEval-analyze-data,6306091c73426c38ae68acdd,validate_from_file
+222,62,train,train,coderEval,gemini-coderEval-analyze-data,6306091d73426c38ae68ace5,_include_groups
+223,63,train,train,coderEval,gemini-coderEval-analyze-data,6306092373426c38ae68acfa,get_spec_defaults
+224,64,train,train,coderEval,gemini-coderEval-analyze-data,6306092973426c38ae68ad01,get_deprecated_args
+225,65,train,train,coderEval,gemini-coderEval-analyze-data,6306092c73426c38ae68ad02,validate_arg_deprecation
+226,66,val,train,coderEval,gemini-coderEval-analyze-data,6306092d73426c38ae68ad04,get_parser_option_specs
+227,67,train,train,coderEval,gemini-coderEval-analyze-data,6306092d73426c38ae68ad05,get_option_spec
+228,68,train,train,coderEval,gemini-coderEval-analyze-data,6306092d73426c38ae68ad06,get_silent_args
+229,69,train,train,coderEval,gemini-coderEval-analyze-data,6306092d73426c38ae68ad07,validate_requires_args
+230,155,train,train,coderEval,gemini-coderEval-analyze-data,6306092d73426c38ae68ad08,_get_conditionally_required_args
+231,70,test,train,coderEval,gemini-coderEval-analyze-data,6306092e73426c38ae68ad09,validate_length_args
+232,71,train,train,coderEval,gemini-coderEval-analyze-data,6306092e73426c38ae68ad0a,validate_choices_args
+233,72,train,train,coderEval,gemini-coderEval-analyze-data,6306092e73426c38ae68ad0b,validate_min_max_args
+234,73,train,train,coderEval,gemini-coderEval-analyze-data,6306092e73426c38ae68ad0d,create_complex_argumet_type
+235,74,train,train,coderEval,gemini-coderEval-analyze-data,6306092e73426c38ae68ad0f,get_nested_custom_and_control_args
+236,75,train,train,coderEval,gemini-coderEval-analyze-data,6306092e73426c38ae68ad11,merge_extra_vars
+237,76,test,test,coderEval,gemini-coderEval-analyze-data,6306092f73426c38ae68ad13,ansible_playbook
+238,77,train,train,coderEval,gemini-coderEval-analyze-data,6306093273426c38ae68ad15,_run_playbook
+239,78,val,train,coderEval,gemini-coderEval-analyze-data,63060ada73426c38ae68ad31,_convert_non_cli_args
+240,79,train,train,coderEval,gemini-coderEval-analyze-data,63060b1a73426c38ae68ad3e,get_plugin_spec_flatten_dict
+241,100,train,train,coderEval,gemini-coderEval-analyze-data,62b8b590eb7e40a82d2d1275,_legacy_mergeOrderings
+242,9,train,test,coderEval,gemini-coderEval-analyze-data,62e6087ad76274f8a4026bf2,discard
+243,81,train,val,coderEval,gemini-coderEval-analyze-data,62e60879d76274f8a4026bec,begin
+244,82,train,train,coderEval,gemini-coderEval-analyze-data,62e60707d76274f8a4026b69,point_type
+245,83,train,train,coderEval,gemini-coderEval-analyze-data,62e4fc3c85ea98643089041e,_inline_r_setup
+246,84,val,train,coderEval,gemini-coderEval-analyze-data,62e4fbda85ea986430890405,xargs
+247,156,train,train,coderEval,gemini-coderEval-analyze-data,62e4fbda85ea986430890403,_shuffled
+248,86,test,train,coderEval,gemini-coderEval-analyze-data,62b8d27a48ba5a41d1c3f4c6,cached
+249,87,val,val,coderEval,gemini-coderEval-analyze-data,62b8d24048ba5a41d1c3f49f,ttl_cache
+250,88,train,train,coderEval,gemini-coderEval-analyze-data,62b8d23b48ba5a41d1c3f49a,mru_cache
+251,89,train,train,coderEval,gemini-coderEval-analyze-data,62b8d23948ba5a41d1c3f498,lru_cache
+252,90,test,train,coderEval,gemini-coderEval-analyze-data,62b8d23748ba5a41d1c3f496,lfu_cache
+253,157,train,train,coderEval,gemini-coderEval-analyze-data,62b8d22948ba5a41d1c3f47c,get
+254,93,train,train,coderEval,gemini-coderEval-analyze-data,62b8d22548ba5a41d1c3f472,cachedmethod
+255,94,val,test,coderEval,gemini-coderEval-analyze-data,62b8c517e0d34b282c18122e,extostr
+256,95,train,train,coderEval,gemini-coderEval-analyze-data,62b8bbbfe0d34b282c181210,append_text_to_file
+257,96,train,test,coderEval,gemini-coderEval-analyze-data,62b8bbbfe0d34b282c18120f,file_to_textbuffer
+258,97,train,test,coderEval,gemini-coderEval-analyze-data,62b8bbbce0d34b282c18120d,is_file_exist
+259,98,train,train,coderEval,gemini-coderEval-analyze-data,62b8b99de0d34b282c1811f8,_reset_logging
+260,99,test,val,coderEval,gemini-coderEval-analyze-data,62b8b59feb7e40a82d2d1291,_getTargetClass
+261,100,train,train,coderEval,gemini-coderEval-analyze-data,62b8b590eb7e40a82d2d1275,_legacy_mergeOrderings
+262,158,train,test,coderEval,gemini-coderEval-analyze-data,62b8b58deb7e40a82d2d1269,directlyProvidedBy
+263,101,train,train,coderEval,gemini-coderEval-analyze-data,62b8b559eb7e40a82d2d11f8,minimalBases
+264,102,val,train,coderEval,gemini-coderEval-analyze-data,62b8b4b9eb7e40a82d2d1134,namesAndDescriptions
+265,103,val,test,coderEval,gemini-coderEval-analyze-data,62b8b416eb7e40a82d2d1129,names
+266,159,train,train,coderEval,gemini-coderEval-analyze-data,62b8b3d6eb7e40a82d2d111c,_normalizeargs
+267,104,train,train,coderEval,gemini-coderEval-analyze-data,62b8b3d5eb7e40a82d2d1110,_c_optimizations_available
+268,160,test,train,coderEval,gemini-coderEval-analyze-data,62b8b3d4eb7e40a82d2d110f,_should_attempt_c_optimizations
+269,105,train,val,coderEval,gemini-coderEval-analyze-data,62b87b989a0c4fa8b80b35ee,reset
+270,161,train,test,coderEval,gemini-coderEval-analyze-data,62b87b859a0c4fa8b80b35d7,to_csv
+271,106,train,train,coderEval,gemini-coderEval-analyze-data,62b87b839a0c4fa8b80b35cb,_get_err_indices
+272,107,train,train,coderEval,gemini-coderEval-analyze-data,62b87b7e9a0c4fa8b80b35bc,_update_context
+273,108,test,val,coderEval,gemini-coderEval-analyze-data,62b87b4f9a0c4fa8b80b3580,integral
+274,109,train,train,coderEval,gemini-coderEval-analyze-data,62b87b199a0c4fa8b80b354e,is_fill_request_seq
+275,110,train,val,coderEval,gemini-coderEval-analyze-data,62b87af19a0c4fa8b80b34f7,difference
+276,111,train,train,coderEval,gemini-coderEval-analyze-data,62b87af09a0c4fa8b80b34f1,fill
+277,112,train,train,coderEval,gemini-coderEval-analyze-data,62b86aa3b4d922cb0e688d36,_validate_labels
+278,113,train,val,coderEval,gemini-coderEval-analyze-data,62b86a9eb4d922cb0e688d25,_get_resource_name_regex
+279,114,train,train,coderEval,gemini-coderEval-analyze-data,62b86a4fb4d922cb0e688cf8,validate_value
+280,115,train,test,coderEval,gemini-coderEval-analyze-data,62b86a4fb4d922cb0e688cf7,validate_key
+281,116,train,test,coderEval,gemini-coderEval-analyze-data,62b86a01b4d922cb0e688ccc,generate_default_observer_schema_dict
+282,162,train,val,coderEval,gemini-coderEval-analyze-data,62b869ebb4d922cb0e688cc6,update_last_applied_manifest_list_from_resp
+283,117,train,train,coderEval,gemini-coderEval-analyze-data,62b869eab4d922cb0e688cc5,update_last_applied_manifest_dict_from_resp
+284,118,train,train,coderEval,gemini-coderEval-analyze-data,62b43427903eeb48555d3ea5,format
+285,119,train,val,coderEval,gemini-coderEval-analyze-data,62b43428903eeb48555d3eaa,formatmany
+286,120,train,train,coderEval,gemini-coderEval-analyze-data,62b45df05108cfac7f2109ce,validate
+287,121,train,train,coderEval,gemini-coderEval-analyze-data,62b45df15108cfac7f2109dd,status_str
+288,122,val,test,coderEval,gemini-coderEval-analyze-data,62b45e145108cfac7f210a07,validate
+289,123,train,train,coderEval,gemini-coderEval-analyze-data,62b45e145108cfac7f210a09,check_digests_present_and_used
+290,124,train,train,coderEval,gemini-coderEval-analyze-data,62b45e165108cfac7f210a16,validate_as_prior_version
+291,125,val,train,coderEval,gemini-coderEval-analyze-data,62b45e165108cfac7f210a17,get_logical_path_map
+292,126,val,train,coderEval,gemini-coderEval-analyze-data,62b45e175108cfac7f210a19,validate_fixity
+293,128,val,train,coderEval,gemini-coderEval-analyze-data,62b463153879012d1948149a,_group_files_by_xml_filename
+294,129,train,train,coderEval,gemini-coderEval-analyze-data,62b463153879012d1948149d,_explore_folder
+295,130,train,train,coderEval,gemini-coderEval-analyze-data,62b463153879012d1948149f,_eval_file
+296,131,train,val,coderEval,gemini-coderEval-analyze-data,62b463153879012d194814a1,add_rendition
+297,133,train,test,coderEval,gemini-coderEval-analyze-data,62b463163879012d194814a4,_explore_zipfile
+298,134,val,train,coderEval,gemini-coderEval-analyze-data,62b4631b3879012d194814dd,fix_namespace_prefix_w
+299,135,train,val,coderEval,gemini-coderEval-analyze-data,62b463303879012d19481579,_extract_number_and_supplment_from_issue_element
+300,136,train,val,coderEval,gemini-coderEval-analyze-data,62b46746d2f69a53b4661722,absorb
+301,163,test,train,coderEval,gemini-coderEval-analyze-data,62b86707b4d922cb0e688c2a,on
+302,164,val,train,coderEval,gemini-coderEval-analyze-data,62b45e2eb89c9fd354170232,next_version
+303,165,test,train,coderEval,gemini-coderEval-analyze-data,62b45e23e0d4551b0392c90a,validate_version_inventories
+304,166,train,test,coderEval,gemini-coderEval-analyze-data,62b45e21e0d4551b0392c8ed,find_path_type
+305,141,train,train,coderEval,gemini-coderEval-analyze-data,62b45b396decaeff903e1001,amend_bzparams
+306,142,train,train,coderEval,gemini-coderEval-analyze-data,62b4567ed7d32e5b55cc83d9,deep_merge_nodes
+307,143,train,train,coderEval,gemini-coderEval-analyze-data,62b4567ad7d32e5b55cc83af,parse_arguments
+308,144,train,train,coderEval,gemini-coderEval-analyze-data,62b45679d7d32e5b55cc83a9,parser_flags
+309,11,train,train,coderEval,gemini-coderEval-analyze-data,62b45665d7d32e5b55cc8365,parse_arguments
+310,12,train,val,coderEval,gemini-coderEval-analyze-data,62b45665d7d32e5b55cc8364,parse_subparser_arguments
+311,145,test,train,coderEval,gemini-coderEval-analyze-data,62b45665d7d32e5b55cc8363,make_parsers
+312,0,test,train,coderEval,gpt-coderEval-analyze-data,62e60f43d76274f8a4026e28,hydrate_time
+313,1,train,train,coderEval,gpt-coderEval-analyze-data,62e60f3bd76274f8a4026e10,dehydrate_timedelta
+314,2,val,train,coderEval,gpt-coderEval-analyze-data,62e60f37d76274f8a4026dfd,dehydrate_time
+315,3,test,test,coderEval,gpt-coderEval-analyze-data,62e60f33d76274f8a4026de9,dehydrate_point
+316,4,val,train,coderEval,gpt-coderEval-analyze-data,62e60ecfd76274f8a4026d6a,protocol_handlers
+317,5,val,train,coderEval,gpt-coderEval-analyze-data,62e60e05d76274f8a4026cfd,index
+318,6,train,test,coderEval,gpt-coderEval-analyze-data,62e60da4d76274f8a4026cf1,values
+319,7,val,train,coderEval,gpt-coderEval-analyze-data,62e60b10d76274f8a4026ccd,data
+320,8,train,train,coderEval,gpt-coderEval-analyze-data,62e6087bd76274f8a4026bfa,pop_u16
+321,9,train,train,coderEval,gpt-coderEval-analyze-data,62e6087ad76274f8a4026bf2,discard
+322,11,train,train,coderEval,gpt-coderEval-analyze-data,62b438a266fea644fe22cc2e,parse_arguments
+323,12,train,test,coderEval,gpt-coderEval-analyze-data,62b438a266fea644fe22cc2d,parse_subparser_arguments
+324,13,train,train,coderEval,gpt-coderEval-analyze-data,62ece4982e6aefcf4aabbd60,size_to_bytes
+325,14,val,val,coderEval,gpt-coderEval-analyze-data,62ece4982e6aefcf4aabbd62,_replace_url_args
+326,15,train,train,coderEval,gpt-coderEval-analyze-data,62ece4982e6aefcf4aabbd64,strip_root
+327,16,train,train,coderEval,gpt-coderEval-analyze-data,62ece4982e6aefcf4aabbd66,was_processed
+328,17,train,train,coderEval,gpt-coderEval-analyze-data,62ece4982e6aefcf4aabbd67,vertex3tuple
+329,18,train,train,coderEval,gpt-coderEval-analyze-data,62ece4982e6aefcf4aabbd69,_replace_register
+330,19,train,train,coderEval,gpt-coderEval-analyze-data,62ece4982e6aefcf4aabbd6b,subclasses
+331,20,train,train,coderEval,gpt-coderEval-analyze-data,62ece4982e6aefcf4aabbd6f,get_repo_archive
+332,21,val,train,coderEval,gpt-coderEval-analyze-data,62ece4982e6aefcf4aabbd71,regex_dict
+333,22,train,test,coderEval,gpt-coderEval-analyze-data,62ece4982e6aefcf4aabbd72,unquote
+334,167,train,train,coderEval,gpt-coderEval-analyze-data,62ece4982e6aefcf4aabbd73,split
+335,23,val,train,coderEval,gpt-coderEval-analyze-data,62ece4982e6aefcf4aabbd74,prepare_repository_from_archive
+336,24,val,val,coderEval,gpt-coderEval-analyze-data,62ece4982e6aefcf4aabbd75,addignored
+337,25,train,train,coderEval,gpt-coderEval-analyze-data,62ece4982e6aefcf4aabbd77,parse_frequency
+338,27,train,val,coderEval,gpt-coderEval-analyze-data,62ece4992e6aefcf4aabbd7b,write_configuration
+339,168,val,train,coderEval,gpt-coderEval-analyze-data,62ece4992e6aefcf4aabbd80,remove_ending_os_sep
+340,28,test,train,coderEval,gpt-coderEval-analyze-data,62ece4992e6aefcf4aabbd83,run_command
+341,169,val,train,coderEval,gpt-coderEval-analyze-data,62ece4992e6aefcf4aabbd86,_dump_string
+342,29,train,train,coderEval,gpt-coderEval-analyze-data,62ece4992e6aefcf4aabbd87,build_app_logger
+343,30,train,train,coderEval,gpt-coderEval-analyze-data,62ece4992e6aefcf4aabbd89,gaussian
+344,170,train,train,coderEval,gpt-coderEval-analyze-data,62ece4992e6aefcf4aabbd8a,load_configurations
+345,149,train,train,coderEval,gpt-coderEval-analyze-data,62e60723d76274f8a4026b76,from_ticks
+346,4,val,train,coderEval,gpt-coderEval-analyze-data,62e60873d76274f8a4026bd8,protocol_handlers
+347,31,train,train,coderEval,gpt-coderEval-analyze-data,62e60e3bd76274f8a4026d1a,from_raw_values
+348,32,train,train,coderEval,gpt-coderEval-analyze-data,62b87b199a0c4fa8b80b354c,_get_seq_with_type
+349,33,train,train,coderEval,gpt-coderEval-analyze-data,62b87b4f9a0c4fa8b80b3581,scale
+350,34,val,train,coderEval,gpt-coderEval-analyze-data,62b87b519a0c4fa8b80b3583,scale
+351,35,train,train,coderEval,gpt-coderEval-analyze-data,62b87b869a0c4fa8b80b35e1,hist_to_graph
+352,37,train,test,coderEval,gpt-coderEval-analyze-data,62b8d22a48ba5a41d1c3f47d,pop
+353,38,train,train,coderEval,gpt-coderEval-analyze-data,62b8d23748ba5a41d1c3f497,popitem
+354,40,train,train,coderEval,gpt-coderEval-analyze-data,62b8d23c48ba5a41d1c3f49b,popitem
+355,42,train,train,coderEval,gpt-coderEval-analyze-data,62b43425903eeb48555d3ea1,_create_in_regex
+356,43,test,val,coderEval,gpt-coderEval-analyze-data,62b43426903eeb48555d3ea2,_create_converter
+357,44,train,train,coderEval,gpt-coderEval-analyze-data,62b8966c755ee91dce50a154,isoparse
+358,45,train,val,coderEval,gpt-coderEval-analyze-data,62b896de755ee91dce50a183,parse
+359,46,val,val,coderEval,gpt-coderEval-analyze-data,6306292052e177c0ba469f09,identify_request
+360,47,test,train,coderEval,gpt-coderEval-analyze-data,6306292152e177c0ba469f0d,identify_request
+361,48,train,val,coderEval,gpt-coderEval-analyze-data,6306292352e177c0ba469f1d,find_tags
+362,49,train,train,coderEval,gpt-coderEval-analyze-data,6306292352e177c0ba469f1e,process_text_links
+363,51,train,train,coderEval,gpt-coderEval-analyze-data,6306298b52e177c0ba469fdc,xml_children_as_dict
+364,52,train,train,coderEval,gpt-coderEval-analyze-data,630629b952e177c0ba46a043,get_nodeinfo_well_known_document
+365,53,train,train,coderEval,gpt-coderEval-analyze-data,630629d052e177c0ba46a0a1,verify_relayable_signature
+366,54,train,train,coderEval,gpt-coderEval-analyze-data,630629e052e177c0ba46a0c4,parse_diaspora_webfinger
+367,55,train,test,coderEval,gpt-coderEval-analyze-data,630629e152e177c0ba46a0d2,retrieve_and_parse_diaspora_webfinger
+368,56,val,val,coderEval,gpt-coderEval-analyze-data,630629e252e177c0ba46a0d6,retrieve_diaspora_host_meta
+369,57,train,test,coderEval,gpt-coderEval-analyze-data,630629e752e177c0ba46a0fb,send_document
+370,58,val,train,coderEval,gpt-coderEval-analyze-data,6306091073426c38ae68acac,dict_insert
+371,59,train,train,coderEval,gpt-coderEval-analyze-data,6306091a73426c38ae68acc8,list_of_file_names
+372,153,test,train,coderEval,gpt-coderEval-analyze-data,6306091b73426c38ae68acd9,workspace_manager
+373,154,train,train,coderEval,gpt-coderEval-analyze-data,6306091b73426c38ae68acda,plugins_manager
+374,60,val,train,coderEval,gpt-coderEval-analyze-data,6306091c73426c38ae68acdc,validate_from_content
+375,61,train,train,coderEval,gpt-coderEval-analyze-data,6306091c73426c38ae68acdd,validate_from_file
+376,62,train,train,coderEval,gpt-coderEval-analyze-data,6306091d73426c38ae68ace5,_include_groups
+377,63,train,train,coderEval,gpt-coderEval-analyze-data,6306092373426c38ae68acfa,get_spec_defaults
+378,64,train,val,coderEval,gpt-coderEval-analyze-data,6306092973426c38ae68ad01,get_deprecated_args
+379,65,train,train,coderEval,gpt-coderEval-analyze-data,6306092c73426c38ae68ad02,validate_arg_deprecation
+380,66,val,train,coderEval,gpt-coderEval-analyze-data,6306092d73426c38ae68ad04,get_parser_option_specs
+381,67,train,val,coderEval,gpt-coderEval-analyze-data,6306092d73426c38ae68ad05,get_option_spec
+382,69,train,train,coderEval,gpt-coderEval-analyze-data,6306092d73426c38ae68ad07,validate_requires_args
+383,155,train,train,coderEval,gpt-coderEval-analyze-data,6306092d73426c38ae68ad08,_get_conditionally_required_args
+384,70,test,train,coderEval,gpt-coderEval-analyze-data,6306092e73426c38ae68ad09,validate_length_args
+385,71,train,train,coderEval,gpt-coderEval-analyze-data,6306092e73426c38ae68ad0a,validate_choices_args
+386,72,train,train,coderEval,gpt-coderEval-analyze-data,6306092e73426c38ae68ad0b,validate_min_max_args
+387,74,train,train,coderEval,gpt-coderEval-analyze-data,6306092e73426c38ae68ad0f,get_nested_custom_and_control_args
+388,75,train,val,coderEval,gpt-coderEval-analyze-data,6306092e73426c38ae68ad11,merge_extra_vars
+389,76,test,train,coderEval,gpt-coderEval-analyze-data,6306092f73426c38ae68ad13,ansible_playbook
+390,77,train,train,coderEval,gpt-coderEval-analyze-data,6306093273426c38ae68ad15,_run_playbook
+391,78,val,train,coderEval,gpt-coderEval-analyze-data,63060ada73426c38ae68ad31,_convert_non_cli_args
+392,79,train,train,coderEval,gpt-coderEval-analyze-data,63060b1a73426c38ae68ad3e,get_plugin_spec_flatten_dict
+393,80,train,test,coderEval,gpt-coderEval-analyze-data,63060b1b73426c38ae68ad43,extend_cli
+394,81,train,val,coderEval,gpt-coderEval-analyze-data,62e60879d76274f8a4026bec,begin
+395,82,train,train,coderEval,gpt-coderEval-analyze-data,62e60707d76274f8a4026b69,point_type
+396,83,train,train,coderEval,gpt-coderEval-analyze-data,62e4fc3c85ea98643089041e,_inline_r_setup
+397,84,val,train,coderEval,gpt-coderEval-analyze-data,62e4fbda85ea986430890405,xargs
+398,156,train,test,coderEval,gpt-coderEval-analyze-data,62e4fbda85ea986430890403,_shuffled
+399,86,test,val,coderEval,gpt-coderEval-analyze-data,62b8d27a48ba5a41d1c3f4c6,cached
+400,87,val,train,coderEval,gpt-coderEval-analyze-data,62b8d24048ba5a41d1c3f49f,ttl_cache
+401,88,train,train,coderEval,gpt-coderEval-analyze-data,62b8d23b48ba5a41d1c3f49a,mru_cache
+402,89,train,train,coderEval,gpt-coderEval-analyze-data,62b8d23948ba5a41d1c3f498,lru_cache
+403,90,test,train,coderEval,gpt-coderEval-analyze-data,62b8d23748ba5a41d1c3f496,lfu_cache
+404,91,train,train,coderEval,gpt-coderEval-analyze-data,62b8d22f48ba5a41d1c3f488,popitem
+405,92,train,train,coderEval,gpt-coderEval-analyze-data,62b8d22a48ba5a41d1c3f47e,setdefault
+406,157,train,train,coderEval,gpt-coderEval-analyze-data,62b8d22948ba5a41d1c3f47c,get
+407,93,train,train,coderEval,gpt-coderEval-analyze-data,62b8d22548ba5a41d1c3f472,cachedmethod
+408,94,val,train,coderEval,gpt-coderEval-analyze-data,62b8c517e0d34b282c18122e,extostr
+409,95,train,train,coderEval,gpt-coderEval-analyze-data,62b8bbbfe0d34b282c181210,append_text_to_file
+410,96,train,val,coderEval,gpt-coderEval-analyze-data,62b8bbbfe0d34b282c18120f,file_to_textbuffer
+411,97,train,train,coderEval,gpt-coderEval-analyze-data,62b8bbbce0d34b282c18120d,is_file_exist
+412,98,train,val,coderEval,gpt-coderEval-analyze-data,62b8b99de0d34b282c1811f8,_reset_logging
+413,99,test,test,coderEval,gpt-coderEval-analyze-data,62b8b59feb7e40a82d2d1291,_getTargetClass
+414,100,train,train,coderEval,gpt-coderEval-analyze-data,62b8b590eb7e40a82d2d1275,_legacy_mergeOrderings
+415,101,train,train,coderEval,gpt-coderEval-analyze-data,62b8b559eb7e40a82d2d11f8,minimalBases
+416,102,val,train,coderEval,gpt-coderEval-analyze-data,62b8b4b9eb7e40a82d2d1134,namesAndDescriptions
+417,103,val,train,coderEval,gpt-coderEval-analyze-data,62b8b416eb7e40a82d2d1129,names
+418,104,train,train,coderEval,gpt-coderEval-analyze-data,62b8b3d5eb7e40a82d2d1110,_c_optimizations_available
+419,105,train,val,coderEval,gpt-coderEval-analyze-data,62b87b989a0c4fa8b80b35ee,reset
+420,106,train,train,coderEval,gpt-coderEval-analyze-data,62b87b839a0c4fa8b80b35cb,_get_err_indices
+421,107,train,train,coderEval,gpt-coderEval-analyze-data,62b87b7e9a0c4fa8b80b35bc,_update_context
+422,108,test,train,coderEval,gpt-coderEval-analyze-data,62b87b4f9a0c4fa8b80b3580,integral
+423,109,train,test,coderEval,gpt-coderEval-analyze-data,62b87b199a0c4fa8b80b354e,is_fill_request_seq
+424,110,train,train,coderEval,gpt-coderEval-analyze-data,62b87af19a0c4fa8b80b34f7,difference
+425,111,train,test,coderEval,gpt-coderEval-analyze-data,62b87af09a0c4fa8b80b34f1,fill
+426,112,train,train,coderEval,gpt-coderEval-analyze-data,62b86aa3b4d922cb0e688d36,_validate_labels
+427,113,train,test,coderEval,gpt-coderEval-analyze-data,62b86a9eb4d922cb0e688d25,_get_resource_name_regex
+428,115,train,train,coderEval,gpt-coderEval-analyze-data,62b86a4fb4d922cb0e688cf7,validate_key
+429,116,train,val,coderEval,gpt-coderEval-analyze-data,62b86a01b4d922cb0e688ccc,generate_default_observer_schema_dict
+430,162,train,test,coderEval,gpt-coderEval-analyze-data,62b869ebb4d922cb0e688cc6,update_last_applied_manifest_list_from_resp
+431,117,train,train,coderEval,gpt-coderEval-analyze-data,62b869eab4d922cb0e688cc5,update_last_applied_manifest_dict_from_resp
+432,171,train,val,coderEval,gpt-coderEval-analyze-data,62b869eab4d922cb0e688cbf,generate_default_observer_schema
+433,118,train,train,coderEval,gpt-coderEval-analyze-data,62b43427903eeb48555d3ea5,format
+434,119,train,val,coderEval,gpt-coderEval-analyze-data,62b43428903eeb48555d3eaa,formatmany
+435,120,train,train,coderEval,gpt-coderEval-analyze-data,62b45df05108cfac7f2109ce,validate
+436,121,train,val,coderEval,gpt-coderEval-analyze-data,62b45df15108cfac7f2109dd,status_str
+437,122,val,val,coderEval,gpt-coderEval-analyze-data,62b45e145108cfac7f210a07,validate
+438,123,train,train,coderEval,gpt-coderEval-analyze-data,62b45e145108cfac7f210a09,check_digests_present_and_used
+439,124,train,train,coderEval,gpt-coderEval-analyze-data,62b45e165108cfac7f210a16,validate_as_prior_version
+440,125,val,train,coderEval,gpt-coderEval-analyze-data,62b45e165108cfac7f210a17,get_logical_path_map
+441,126,val,train,coderEval,gpt-coderEval-analyze-data,62b45e175108cfac7f210a19,validate_fixity
+442,127,train,train,coderEval,gpt-coderEval-analyze-data,62b463153879012d19481498,files_list
+443,128,val,train,coderEval,gpt-coderEval-analyze-data,62b463153879012d1948149a,_group_files_by_xml_filename
+444,129,train,train,coderEval,gpt-coderEval-analyze-data,62b463153879012d1948149d,_explore_folder
+445,130,train,test,coderEval,gpt-coderEval-analyze-data,62b463153879012d1948149f,_eval_file
+446,132,test,val,coderEval,gpt-coderEval-analyze-data,62b463163879012d194814a2,add_asset
+447,133,train,val,coderEval,gpt-coderEval-analyze-data,62b463163879012d194814a4,_explore_zipfile
+448,134,val,test,coderEval,gpt-coderEval-analyze-data,62b4631b3879012d194814dd,fix_namespace_prefix_w
+449,135,train,test,coderEval,gpt-coderEval-analyze-data,62b463303879012d19481579,_extract_number_and_supplment_from_issue_element
+450,136,train,train,coderEval,gpt-coderEval-analyze-data,62b46746d2f69a53b4661722,absorb
+451,163,test,train,coderEval,gpt-coderEval-analyze-data,62b86707b4d922cb0e688c2a,on
+452,137,train,train,coderEval,gpt-coderEval-analyze-data,62b86729b4d922cb0e688c2f,base_config
+453,138,train,test,coderEval,gpt-coderEval-analyze-data,62b8a4a4755ee91dce50a3d2,_fromutc
+454,166,train,train,coderEval,gpt-coderEval-analyze-data,62b45e21e0d4551b0392c8ed,find_path_type
+455,141,train,train,coderEval,gpt-coderEval-analyze-data,62b45b396decaeff903e1001,amend_bzparams
+456,142,train,train,coderEval,gpt-coderEval-analyze-data,62b4567ed7d32e5b55cc83d9,deep_merge_nodes
+457,143,train,val,coderEval,gpt-coderEval-analyze-data,62b4567ad7d32e5b55cc83af,parse_arguments
+458,11,train,train,coderEval,gpt-coderEval-analyze-data,62b45665d7d32e5b55cc8365,parse_arguments
+459,12,train,train,coderEval,gpt-coderEval-analyze-data,62b45665d7d32e5b55cc8364,parse_subparser_arguments
+460,145,test,train,coderEval,gpt-coderEval-analyze-data,62b45665d7d32e5b55cc8363,make_parsers
+461,142,train,val,coderEval,gpt-coderEval-analyze-data,62b438ba66fea644fe22cca2,deep_merge_nodes
+462,143,train,test,coderEval,gpt-coderEval-analyze-data,62b438b666fea644fe22cc78,parse_arguments
+463,10,train,train,coderEval,gpt-coderEval-analyze-data,62b438b566fea644fe22cc70,bash_completion
+464,172,train,train,swe-bench,deepseek-swe-bench-analyze-data,,Add an option to django-admin to always colorize output
+465,173,val,val,swe-bench,deepseek-swe-bench-analyze-data,,Trunc() should allow passing is_dst resolution to avoid NonExistentTimeError/AmbiguousTimeError
+466,174,train,train,swe-bench,deepseek-swe-bench-analyze-data,,Allow FilePathField path to accept a callable.
+467,175,train,test,swe-bench,deepseek-swe-bench-analyze-data,,Add autocomplete attribute to contrib.auth fields
+468,176,val,train,swe-bench,deepseek-swe-bench-analyze-data,,add ModelAdmin.get_inlines() hook to allow set inlines based on the request or model instance.
+469,177,train,train,swe-bench,deepseek-swe-bench-analyze-data,,HttpResponse doesn't handle memoryview objects
+470,178,train,train,swe-bench,deepseek-swe-bench-analyze-data,,
+471,179,train,test,swe-bench,deepseek-swe-bench-analyze-data,,Permit migrations in non-namespace packages that don't have __file__
+472,180,train,train,swe-bench,deepseek-swe-bench-analyze-data,,Allow autoreloading of `python -m pkg_other_than_django runserver`
+473,181,train,test,swe-bench,deepseek-swe-bench-analyze-data,,ModelChoiceField does not provide value of invalid choice when raising ValidationError
+474,182,train,val,swe-bench,deepseek-swe-bench-analyze-data,,Add @cached_property in admindocs
+475,183,val,train,swe-bench,deepseek-swe-bench-analyze-data,,Support a default value for Sum (and possibly other aggregation functions)
+476,184,train,train,swe-bench,deepseek-swe-bench-analyze-data,,Add support for PostgreSQL passfile to dbshell.
+477,185,train,train,swe-bench,deepseek-swe-bench-analyze-data,,Allow calling reversed() on an OrderedSet
+478,186,train,train,swe-bench,deepseek-swe-bench-analyze-data,,Change automatic migration naming from date-based to operation-based
+479,187,val,train,swe-bench,deepseek-swe-bench-analyze-data,,Add support for precision argument to Round
+480,188,train,test,swe-bench,deepseek-swe-bench-analyze-data,,Allow autoreloading of `python -m custom_module runserver`
+481,189,train,test,swe-bench,deepseek-swe-bench-analyze-data,,"Make Sitemap's protocol default to ""https""."
+482,190,test,val,swe-bench,deepseek-swe-bench-analyze-data,,adding support for self closing tags in syndication feeds
+483,191,train,train,swe-bench,deepseek-swe-bench-analyze-data,,Add the ability to define comments in table / columns
+484,192,train,train,swe-bench,deepseek-swe-bench-analyze-data,,Better Indication of Squash Migration State in showmigrations
+485,193,val,train,swe-bench,deepseek-swe-bench-analyze-data,,django.db.backends logging output should include the database alias
+486,194,train,train,swe-bench,deepseek-swe-bench-analyze-data,,Allow delete to provide a success message through a mixin.
+487,195,train,train,swe-bench,deepseek-swe-bench-analyze-data,,Make makemigrations scriptable / script-friendly
+488,196,train,train,swe-bench,deepseek-swe-bench-analyze-data,,Refactor AutocompleteJsonView to support extra fields in autocomplete response
+489,197,train,train,swe-bench,deepseek-swe-bench-analyze-data,,Add output to makemigrations and migrate commands with --noinput
+490,198,train,train,swe-bench,deepseek-swe-bench-analyze-data,,Do not ignore transaction durability errors within TestCase
+491,199,train,train,swe-bench,deepseek-swe-bench-analyze-data,,Add makemigrations warning for unique fields with callable defaults
+492,200,test,train,swe-bench,deepseek-swe-bench-analyze-data,,"Django admin allows filtering using the field lookups such as ""in"", but it is impossible to include a value that contain"
+493,201,train,train,swe-bench,deepseek-swe-bench-analyze-data,,Internationalisation didn't support language locale containing both script and region.
+494,202,train,train,swe-bench,deepseek-swe-bench-analyze-data,,path()/re_path() should raise a TypeError when kwargs is not a dict.
+495,203,val,test,swe-bench,deepseek-swe-bench-analyze-data,,Add ability to know where an object was deleted from to pre/post delete signals
+496,204,test,train,swe-bench,deepseek-swe-bench-analyze-data,,Add a management command to optimize a migration
+497,205,train,train,swe-bench,deepseek-swe-bench-analyze-data,,Technical 404 debug page reported incorrect view name for CBVs.
+498,206,train,val,swe-bench,deepseek-swe-bench-analyze-data,,Support prefetch_related() with Queryset.iterator()
+499,207,train,train,swe-bench,deepseek-swe-bench-analyze-data,,Session ID should be cleansed from error reporting
+500,208,test,val,swe-bench,deepseek-swe-bench-analyze-data,,Allow parallel test runner to work with Windows/macOS `spawn` process start method.
+501,209,train,train,swe-bench,deepseek-swe-bench-analyze-data,,ModelAdmin with defined radio_fields override empty_label
+502,210,test,train,swe-bench,deepseek-swe-bench-analyze-data,,set_cookie and set_signed_cookie should accept timedelta object for max_age argument
+503,211,test,train,swe-bench,deepseek-swe-bench-analyze-data,,AppAdmin class for customizing app listing in admin index
+504,212,train,val,swe-bench,deepseek-swe-bench-analyze-data,,Enable cached template loader in development.
+505,213,train,val,swe-bench,deepseek-swe-bench-analyze-data,,Add SQL comment to describe deliberately no-op migration operations
+506,214,train,val,swe-bench,deepseek-swe-bench-analyze-data,,Implement RenameIndex in a backwards compatible way
+507,215,train,test,swe-bench,deepseek-swe-bench-analyze-data,,"Create --update flag for makemigrations management command, mimicking South's one."
+508,216,train,train,swe-bench,deepseek-swe-bench-analyze-data,,Allow overriding FormSet's error messages for too few and too many forms.
+509,217,train,train,swe-bench,deepseek-swe-bench-analyze-data,,Supporting robust on_commit handlers.
+510,218,train,train,swe-bench,deepseek-swe-bench-analyze-data,,Add an encoder parameter to django.utils.html.json_script().
+511,219,train,train,swe-bench,deepseek-swe-bench-analyze-data,,Registering lookups on relation fields should be supported.
+512,220,train,train,swe-bench,deepseek-swe-bench-analyze-data,,Add Field.db_default for defining database defaults
+513,221,test,val,swe-bench,deepseek-swe-bench-analyze-data,,Add transaction handling to Changelist list_editable processing.
+514,222,train,train,swe-bench,deepseek-swe-bench-analyze-data,,Log when DB transactions are commited and rollbacked.
+515,223,test,train,swe-bench,deepseek-swe-bench-analyze-data,,Mitigate the BREACH attack
+516,224,train,test,swe-bench,deepseek-swe-bench-analyze-data,,Deprecate passing positional arguments to Signer.
+517,225,train,train,swe-bench,deepseek-swe-bench-analyze-data,,Choose which items are displayed per language in Sitemap
+518,226,train,val,swe-bench,deepseek-swe-bench-analyze-data,,Admin Site shall filter LogEntries by registered models
+519,227,train,train,swe-bench,deepseek-swe-bench-analyze-data,,Allow to customize the code attribute of ValidationError raised by BaseConstraint.validate
+520,228,train,train,swe-bench,deepseek-swe-bench-analyze-data,,ASGI http.disconnect not handled on requests with body.
+521,229,train,train,swe-bench,deepseek-swe-bench-analyze-data,,Added support for direct usage of Choices classes on model fields
+522,230,train,train,swe-bench,deepseek-swe-bench-analyze-data,,New template filter `escapeseq`
+523,231,train,train,swe-bench,deepseek-swe-bench-analyze-data,,Allow returning IDs in QuerySet.bulk_create() when updating conflicts.
+524,232,train,train,swe-bench,deepseek-swe-bench-analyze-data,,Allow auth machinery to be used without installing auth app
+525,233,train,train,swe-bench,deepseek-swe-bench-analyze-data,,"Add ""unified diff"" output mode to diffsettings management command"
+526,234,val,train,swe-bench,deepseek-swe-bench-analyze-data,,Add next_page to LoginView
+527,235,train,train,swe-bench,deepseek-swe-bench-analyze-data,,Allow management command invocation to suggest commands for mistyped commands
+528,236,train,train,swe-bench,deepseek-swe-bench-analyze-data,,Allow migrations directories without __init__.py files
+529,237,train,test,swe-bench,deepseek-swe-bench-analyze-data,,"Support setting Secure, HttpOnly, SameSite on the language cookie"
+530,238,train,train,swe-bench,deepseek-swe-bench-analyze-data,,Add support for postgresql client certificates and key to dbshell.
+531,239,train,train,swe-bench,deepseek-swe-bench-analyze-data,,Allow app_label and class to be specified in the name argument for indexes and constraints.
+532,240,train,train,swe-bench,deepseek-swe-bench-analyze-data,,Add --skip-checks option to management commands.
+533,241,test,train,swe-bench,deepseek-swe-bench-analyze-data,,Allow ManyToManyField using a intermediary table to be defined as symmetrical.
+534,242,val,test,swe-bench,deepseek-swe-bench-analyze-data,,Add Cache-Control: private to never_cache decorator.
+535,243,train,test,swe-bench,deepseek-swe-bench-analyze-data,,Raise exceptions in mail_admins()/mail_managers() when settings are not in expected formats.
+536,244,test,val,swe-bench,deepseek-swe-bench-analyze-data,,sqlsequencereset should inform that no sequences found.
+537,245,train,train,swe-bench,deepseek-swe-bench-analyze-data,,Add support for SCRIPT_NAME in STATIC_URL and MEDIA_URL
+538,246,train,train,swe-bench,deepseek-swe-bench-analyze-data,,Filter by window expression should raise a descriptive error.
+539,247,val,train,swe-bench,deepseek-swe-bench-analyze-data,,Stop TemplateView automatically passing kwargs into the context
+540,248,train,train,swe-bench,deepseek-swe-bench-analyze-data,,Allow using ExceptionReporter subclass in django.views.debug.technical_500_response
+541,249,train,train,swe-bench,deepseek-swe-bench-analyze-data,,Explicitly SameSite: None cookies.
+542,250,test,train,swe-bench,deepseek-swe-bench-analyze-data,,Add support for adding non-key columns to indexes
+543,251,val,train,swe-bench,deepseek-swe-bench-analyze-data,,Allow disabling of all migrations during tests
+544,252,train,test,swe-bench,deepseek-swe-bench-analyze-data,,Feature/docs: how should url converters decline to match for a named route?
+545,253,train,train,swe-bench,deepseek-swe-bench-analyze-data,,Add subdomains of localhost to ALLOWED_HOSTS in DEBUG mode
+546,254,test,train,swe-bench,deepseek-swe-bench-analyze-data,,Support callable values in through_defaults.
+547,255,train,test,swe-bench,deepseek-swe-bench-analyze-data,,"Add ability to override ""async unsafe"" checks."
+548,256,train,train,swe-bench,deepseek-swe-bench-analyze-data,,Allow configuration of where to save staticfiles manifest.
+549,257,train,train,swe-bench,deepseek-swe-bench-analyze-data,,Allow sensitive_variables() to preserve the signature of its decorated function
+550,258,train,train,swe-bench,deepseek-swe-bench-analyze-data,,Detection of existing total ordering in admin changelist should take into account UniqueConstraints without conditions.
+551,259,train,test,swe-bench,deepseek-swe-bench-analyze-data,,system checks: admin.E002 could provide a hint but doesn't
+552,260,train,val,swe-bench,deepseek-swe-bench-analyze-data,,Add support for ./manage.py dbshell -c SQL
+553,261,test,train,swe-bench,deepseek-swe-bench-analyze-data,,Add support to reset sequences on SQLite
+554,262,val,val,swe-bench,deepseek-swe-bench-analyze-data,,Allow makemigrations to skip database consistency checks
+555,263,train,train,swe-bench,deepseek-swe-bench-analyze-data,,Add an absolute_max parameter to formset_factory
+556,264,train,test,swe-bench,deepseek-swe-bench-analyze-data,,Implement autoreload behaviour for cached template loader
+557,265,test,test,swe-bench,deepseek-swe-bench-analyze-data,,Make django.utils.text.slugify() strip dashes and underscores
+558,266,train,test,swe-bench,deepseek-swe-bench-analyze-data,,formsets with can_delete=True shouldn't add delete field to extra forms
+559,267,train,val,swe-bench,deepseek-swe-bench-analyze-data,,"Support ""%V"" format in WeekArchiveView."
+560,268,test,train,swe-bench,deepseek-swe-bench-analyze-data,,timesince 'depth' parameter
+561,269,val,train,swe-bench,deepseek-swe-bench-analyze-data,,Custom collations
+562,270,train,val,swe-bench,deepseek-swe-bench-analyze-data,,Make validators include the provided value in ValidationError
+563,271,train,train,swe-bench,deepseek-swe-bench-analyze-data,,Allow ValidationErrors to equal each other when created identically
+564,178,train,train,swe-bench-compact,deepseek-swe-bench-analyze-data,django__django-13341,
+565,178,train,train,swe-bench-compact,deepseek-swe-bench-analyze-data,django__django-13363,
+566,178,train,test,swe-bench-compact,deepseek-swe-bench-analyze-data,django__django-13447,
+567,178,train,train,swe-bench-compact,deepseek-swe-bench-analyze-data,django__django-13512,
+568,178,train,train,swe-bench-compact,deepseek-swe-bench-analyze-data,django__django-13528,
+569,178,train,train,swe-bench-compact,deepseek-swe-bench-analyze-data,django__django-13578,
+570,178,train,test,swe-bench,deepseek-swe-bench-analyze-data,,
+571,272,test,train,swe-bench,deepseek-swe-bench-analyze-data,,Improve error messages from forgetting to call .as_view() on a CBV
+572,273,test,train,swe-bench,deepseek-swe-bench-analyze-data,,Add a 'durable' flag to transaction.atomic()
+573,274,train,train,swe-bench,deepseek-swe-bench-analyze-data,,Add a hook to customize the admin's formsets parameters
+574,275,test,val,swe-bench,deepseek-swe-bench-analyze-data,,Add support for fixtures compression in dumpdata
+575,276,train,train,swe-bench,deepseek-swe-bench-analyze-data,,Allow postgresql database connections to use postgres services
+576,277,train,train,swe-bench,deepseek-swe-bench-analyze-data,,Add --skip-checks option to the runserver command.
+577,172,train,train,swe-bench,gemini-swe-bench-analyze-data,,Add an option to django-admin to always colorize output
+578,173,val,test,swe-bench,gemini-swe-bench-analyze-data,,Trunc() should allow passing is_dst resolution to avoid NonExistentTimeError/AmbiguousTimeError
+579,174,train,train,swe-bench,gemini-swe-bench-analyze-data,,Allow FilePathField path to accept a callable.
+580,175,train,train,swe-bench,gemini-swe-bench-analyze-data,,Add autocomplete attribute to contrib.auth fields
+581,176,val,train,swe-bench,gemini-swe-bench-analyze-data,,add ModelAdmin.get_inlines() hook to allow set inlines based on the request or model instance.
+582,177,train,train,swe-bench,gemini-swe-bench-analyze-data,,HttpResponse doesn't handle memoryview objects
+583,179,train,train,swe-bench,gemini-swe-bench-analyze-data,,Permit migrations in non-namespace packages that don't have __file__
+584,180,train,test,swe-bench,gemini-swe-bench-analyze-data,,Allow autoreloading of `python -m pkg_other_than_django runserver`
+585,181,train,train,swe-bench,gemini-swe-bench-analyze-data,,ModelChoiceField does not provide value of invalid choice when raising ValidationError
+586,182,train,train,swe-bench,gemini-swe-bench-analyze-data,,Add @cached_property in admindocs
+587,183,val,val,swe-bench,gemini-swe-bench-analyze-data,,Support a default value for Sum (and possibly other aggregation functions)
+588,184,train,train,swe-bench,gemini-swe-bench-analyze-data,,Add support for PostgreSQL passfile to dbshell.
+589,185,train,train,swe-bench,gemini-swe-bench-analyze-data,,Allow calling reversed() on an OrderedSet
+590,186,train,val,swe-bench,gemini-swe-bench-analyze-data,,Change automatic migration naming from date-based to operation-based
+591,187,val,train,swe-bench,gemini-swe-bench-analyze-data,,Add support for precision argument to Round
+592,188,train,train,swe-bench,gemini-swe-bench-analyze-data,,Allow autoreloading of `python -m custom_module runserver`
+593,189,train,test,swe-bench,gemini-swe-bench-analyze-data,,"Make Sitemap's protocol default to ""https""."
+594,190,test,train,swe-bench,gemini-swe-bench-analyze-data,,adding support for self closing tags in syndication feeds
+595,191,train,train,swe-bench,gemini-swe-bench-analyze-data,,Add the ability to define comments in table / columns
+596,192,train,train,swe-bench,gemini-swe-bench-analyze-data,,Better Indication of Squash Migration State in showmigrations
+597,193,val,train,swe-bench,gemini-swe-bench-analyze-data,,django.db.backends logging output should include the database alias
+598,194,train,train,swe-bench,gemini-swe-bench-analyze-data,,Allow delete to provide a success message through a mixin.
+599,195,train,train,swe-bench,gemini-swe-bench-analyze-data,,Make makemigrations scriptable / script-friendly
+600,196,train,train,swe-bench,gemini-swe-bench-analyze-data,,Refactor AutocompleteJsonView to support extra fields in autocomplete response
+601,197,train,train,swe-bench,gemini-swe-bench-analyze-data,,Add output to makemigrations and migrate commands with --noinput
+602,198,train,val,swe-bench,gemini-swe-bench-analyze-data,,Do not ignore transaction durability errors within TestCase
+603,199,train,train,swe-bench,gemini-swe-bench-analyze-data,,Add makemigrations warning for unique fields with callable defaults
+604,200,test,train,swe-bench,gemini-swe-bench-analyze-data,,"Django admin allows filtering using the field lookups such as ""in"", but it is impossible to include a value that contain"
+605,201,train,train,swe-bench,gemini-swe-bench-analyze-data,,Internationalisation didn't support language locale containing both script and region.
+606,202,train,train,swe-bench,gemini-swe-bench-analyze-data,,path()/re_path() should raise a TypeError when kwargs is not a dict.
+607,203,val,train,swe-bench,gemini-swe-bench-analyze-data,,Add ability to know where an object was deleted from to pre/post delete signals
+608,204,test,train,swe-bench,gemini-swe-bench-analyze-data,,Add a management command to optimize a migration
+609,205,train,train,swe-bench,gemini-swe-bench-analyze-data,,Technical 404 debug page reported incorrect view name for CBVs.
+610,206,train,train,swe-bench,gemini-swe-bench-analyze-data,,Support prefetch_related() with Queryset.iterator()
+611,207,train,train,swe-bench,gemini-swe-bench-analyze-data,,Session ID should be cleansed from error reporting
+612,208,test,test,swe-bench,gemini-swe-bench-analyze-data,,Allow parallel test runner to work with Windows/macOS `spawn` process start method.
+613,209,train,train,swe-bench,gemini-swe-bench-analyze-data,,ModelAdmin with defined radio_fields override empty_label
+614,210,test,train,swe-bench,gemini-swe-bench-analyze-data,,set_cookie and set_signed_cookie should accept timedelta object for max_age argument
+615,211,test,train,swe-bench,gemini-swe-bench-analyze-data,,AppAdmin class for customizing app listing in admin index
+616,212,train,train,swe-bench,gemini-swe-bench-analyze-data,,Enable cached template loader in development.
+617,213,train,val,swe-bench,gemini-swe-bench-analyze-data,,Add SQL comment to describe deliberately no-op migration operations
+618,214,train,test,swe-bench,gemini-swe-bench-analyze-data,,Implement RenameIndex in a backwards compatible way
+619,215,train,val,swe-bench,gemini-swe-bench-analyze-data,,"Create --update flag for makemigrations management command, mimicking South's one."
+620,216,train,train,swe-bench,gemini-swe-bench-analyze-data,,Allow overriding FormSet's error messages for too few and too many forms.
+621,217,train,train,swe-bench,gemini-swe-bench-analyze-data,,Supporting robust on_commit handlers.
+622,218,train,train,swe-bench,gemini-swe-bench-analyze-data,,Add an encoder parameter to django.utils.html.json_script().
+623,219,train,val,swe-bench,gemini-swe-bench-analyze-data,,Registering lookups on relation fields should be supported.
+624,220,train,train,swe-bench,gemini-swe-bench-analyze-data,,Add Field.db_default for defining database defaults
+625,221,test,train,swe-bench,gemini-swe-bench-analyze-data,,Add transaction handling to Changelist list_editable processing.
+626,222,train,train,swe-bench,gemini-swe-bench-analyze-data,,Log when DB transactions are commited and rollbacked.
+627,223,test,train,swe-bench,gemini-swe-bench-analyze-data,,Mitigate the BREACH attack
+628,224,train,test,swe-bench,gemini-swe-bench-analyze-data,,Deprecate passing positional arguments to Signer.
+629,225,train,train,swe-bench,gemini-swe-bench-analyze-data,,Choose which items are displayed per language in Sitemap
+630,226,train,train,swe-bench,gemini-swe-bench-analyze-data,,Admin Site shall filter LogEntries by registered models
+631,227,train,test,swe-bench,gemini-swe-bench-analyze-data,,Allow to customize the code attribute of ValidationError raised by BaseConstraint.validate
+632,228,train,test,swe-bench,gemini-swe-bench-analyze-data,,ASGI http.disconnect not handled on requests with body.
+633,229,train,train,swe-bench,gemini-swe-bench-analyze-data,,Added support for direct usage of Choices classes on model fields
+634,230,train,val,swe-bench,gemini-swe-bench-analyze-data,,New template filter `escapeseq`
+635,231,train,test,swe-bench,gemini-swe-bench-analyze-data,,Allow returning IDs in QuerySet.bulk_create() when updating conflicts.
+636,232,train,train,swe-bench,gemini-swe-bench-analyze-data,,Allow auth machinery to be used without installing auth app
+637,233,train,val,swe-bench,gemini-swe-bench-analyze-data,,"Add ""unified diff"" output mode to diffsettings management command"
+638,234,val,train,swe-bench,gemini-swe-bench-analyze-data,,Add next_page to LoginView
+639,235,train,train,swe-bench,gemini-swe-bench-analyze-data,,Allow management command invocation to suggest commands for mistyped commands
+640,236,train,train,swe-bench,gemini-swe-bench-analyze-data,,Allow migrations directories without __init__.py files
+641,237,train,train,swe-bench,gemini-swe-bench-analyze-data,,"Support setting Secure, HttpOnly, SameSite on the language cookie"
+642,238,train,val,swe-bench,gemini-swe-bench-analyze-data,,Add support for postgresql client certificates and key to dbshell.
+643,239,train,test,swe-bench,gemini-swe-bench-analyze-data,,Allow app_label and class to be specified in the name argument for indexes and constraints.
+644,240,train,test,swe-bench,gemini-swe-bench-analyze-data,,Add --skip-checks option to management commands.
+645,241,test,train,swe-bench,gemini-swe-bench-analyze-data,,Allow ManyToManyField using a intermediary table to be defined as symmetrical.
+646,242,val,train,swe-bench,gemini-swe-bench-analyze-data,,Add Cache-Control: private to never_cache decorator.
+647,243,train,test,swe-bench,gemini-swe-bench-analyze-data,,Raise exceptions in mail_admins()/mail_managers() when settings are not in expected formats.
+648,244,test,train,swe-bench,gemini-swe-bench-analyze-data,,sqlsequencereset should inform that no sequences found.
+649,245,train,train,swe-bench,gemini-swe-bench-analyze-data,,Add support for SCRIPT_NAME in STATIC_URL and MEDIA_URL
+650,246,train,test,swe-bench,gemini-swe-bench-analyze-data,,Filter by window expression should raise a descriptive error.
+651,247,val,train,swe-bench,gemini-swe-bench-analyze-data,,Stop TemplateView automatically passing kwargs into the context
+652,248,train,train,swe-bench,gemini-swe-bench-analyze-data,,Allow using ExceptionReporter subclass in django.views.debug.technical_500_response
+653,249,train,train,swe-bench,gemini-swe-bench-analyze-data,,Explicitly SameSite: None cookies.
+654,250,test,test,swe-bench,gemini-swe-bench-analyze-data,,Add support for adding non-key columns to indexes
+655,251,val,train,swe-bench,gemini-swe-bench-analyze-data,,Allow disabling of all migrations during tests
+656,252,train,train,swe-bench,gemini-swe-bench-analyze-data,,Feature/docs: how should url converters decline to match for a named route?
+657,253,train,train,swe-bench,gemini-swe-bench-analyze-data,,Add subdomains of localhost to ALLOWED_HOSTS in DEBUG mode
+658,254,test,train,swe-bench,gemini-swe-bench-analyze-data,,Support callable values in through_defaults.
+659,255,train,val,swe-bench,gemini-swe-bench-analyze-data,,"Add ability to override ""async unsafe"" checks."
+660,256,train,train,swe-bench,gemini-swe-bench-analyze-data,,Allow configuration of where to save staticfiles manifest.
+661,257,train,train,swe-bench,gemini-swe-bench-analyze-data,,Allow sensitive_variables() to preserve the signature of its decorated function
+662,258,train,train,swe-bench,gemini-swe-bench-analyze-data,,Detection of existing total ordering in admin changelist should take into account UniqueConstraints without conditions.
+663,259,train,train,swe-bench,gemini-swe-bench-analyze-data,,system checks: admin.E002 could provide a hint but doesn't
+664,260,train,train,swe-bench,gemini-swe-bench-analyze-data,,Add support for ./manage.py dbshell -c SQL
+665,261,test,train,swe-bench,gemini-swe-bench-analyze-data,,Add support to reset sequences on SQLite
+666,262,val,test,swe-bench,gemini-swe-bench-analyze-data,,Allow makemigrations to skip database consistency checks
+667,263,train,val,swe-bench,gemini-swe-bench-analyze-data,,Add an absolute_max parameter to formset_factory
+668,264,train,train,swe-bench,gemini-swe-bench-analyze-data,,Implement autoreload behaviour for cached template loader
+669,265,test,train,swe-bench,gemini-swe-bench-analyze-data,,Make django.utils.text.slugify() strip dashes and underscores
+670,266,train,train,swe-bench,gemini-swe-bench-analyze-data,,formsets with can_delete=True shouldn't add delete field to extra forms
+671,267,train,val,swe-bench,gemini-swe-bench-analyze-data,,"Support ""%V"" format in WeekArchiveView."
+672,268,test,train,swe-bench,gemini-swe-bench-analyze-data,,timesince 'depth' parameter
+673,269,val,val,swe-bench,gemini-swe-bench-analyze-data,,Custom collations
+674,270,train,train,swe-bench,gemini-swe-bench-analyze-data,,Make validators include the provided value in ValidationError
+675,271,train,train,swe-bench,gemini-swe-bench-analyze-data,,Allow ValidationErrors to equal each other when created identically
+676,178,train,train,swe-bench-compact,gemini-swe-bench-analyze-data,django__django-13341,
+677,178,train,val,swe-bench-compact,gemini-swe-bench-analyze-data,django__django-13363,
+678,178,train,train,swe-bench-compact,gemini-swe-bench-analyze-data,django__django-13447,
+679,178,train,train,swe-bench-compact,gemini-swe-bench-analyze-data,django__django-13512,
+680,178,train,test,swe-bench-compact,gemini-swe-bench-analyze-data,django__django-13528,
+681,178,train,train,swe-bench-compact,gemini-swe-bench-analyze-data,django__django-13578,
+682,272,test,train,swe-bench,gemini-swe-bench-analyze-data,,Improve error messages from forgetting to call .as_view() on a CBV
+683,273,test,train,swe-bench,gemini-swe-bench-analyze-data,,Add a 'durable' flag to transaction.atomic()
+684,274,train,train,swe-bench,gemini-swe-bench-analyze-data,,Add a hook to customize the admin's formsets parameters
+685,275,test,test,swe-bench,gemini-swe-bench-analyze-data,,Add support for fixtures compression in dumpdata
+686,276,train,val,swe-bench,gemini-swe-bench-analyze-data,,Allow postgresql database connections to use postgres services
+687,277,train,test,swe-bench,gemini-swe-bench-analyze-data,,Add --skip-checks option to the runserver command.
+688,172,train,train,swe-bench,gpt-swe-bench-analyze-data,,Add an option to django-admin to always colorize output
+689,173,val,val,swe-bench,gpt-swe-bench-analyze-data,,Trunc() should allow passing is_dst resolution to avoid NonExistentTimeError/AmbiguousTimeError
+690,174,train,test,swe-bench,gpt-swe-bench-analyze-data,,Allow FilePathField path to accept a callable.
+691,175,train,train,swe-bench,gpt-swe-bench-analyze-data,,Add autocomplete attribute to contrib.auth fields
+692,176,val,val,swe-bench,gpt-swe-bench-analyze-data,,add ModelAdmin.get_inlines() hook to allow set inlines based on the request or model instance.
+693,177,train,train,swe-bench,gpt-swe-bench-analyze-data,,HttpResponse doesn't handle memoryview objects
+694,179,train,train,swe-bench,gpt-swe-bench-analyze-data,,Permit migrations in non-namespace packages that don't have __file__
+695,180,train,test,swe-bench,gpt-swe-bench-analyze-data,,Allow autoreloading of `python -m pkg_other_than_django runserver`
+696,181,train,train,swe-bench,gpt-swe-bench-analyze-data,,ModelChoiceField does not provide value of invalid choice when raising ValidationError
+697,182,train,train,swe-bench,gpt-swe-bench-analyze-data,,Add @cached_property in admindocs
+698,183,val,train,swe-bench,gpt-swe-bench-analyze-data,,Support a default value for Sum (and possibly other aggregation functions)
+699,184,train,test,swe-bench,gpt-swe-bench-analyze-data,,Add support for PostgreSQL passfile to dbshell.
+700,185,train,train,swe-bench,gpt-swe-bench-analyze-data,,Allow calling reversed() on an OrderedSet
+701,186,train,val,swe-bench,gpt-swe-bench-analyze-data,,Change automatic migration naming from date-based to operation-based
+702,187,val,train,swe-bench,gpt-swe-bench-analyze-data,,Add support for precision argument to Round
+703,188,train,train,swe-bench,gpt-swe-bench-analyze-data,,Allow autoreloading of `python -m custom_module runserver`
+704,189,train,train,swe-bench,gpt-swe-bench-analyze-data,,"Make Sitemap's protocol default to ""https""."
+705,190,test,train,swe-bench,gpt-swe-bench-analyze-data,,adding support for self closing tags in syndication feeds
+706,191,train,train,swe-bench,gpt-swe-bench-analyze-data,,Add the ability to define comments in table / columns
+707,192,train,train,swe-bench,gpt-swe-bench-analyze-data,,Better Indication of Squash Migration State in showmigrations
+708,193,val,val,swe-bench,gpt-swe-bench-analyze-data,,django.db.backends logging output should include the database alias
+709,194,train,train,swe-bench,gpt-swe-bench-analyze-data,,Allow delete to provide a success message through a mixin.
+710,195,train,test,swe-bench,gpt-swe-bench-analyze-data,,Make makemigrations scriptable / script-friendly
+711,196,train,train,swe-bench,gpt-swe-bench-analyze-data,,Refactor AutocompleteJsonView to support extra fields in autocomplete response
+712,197,train,train,swe-bench,gpt-swe-bench-analyze-data,,Add output to makemigrations and migrate commands with --noinput
+713,198,train,train,swe-bench,gpt-swe-bench-analyze-data,,Do not ignore transaction durability errors within TestCase
+714,199,train,train,swe-bench,gpt-swe-bench-analyze-data,,Add makemigrations warning for unique fields with callable defaults
+715,200,test,train,swe-bench,gpt-swe-bench-analyze-data,,"Django admin allows filtering using the field lookups such as ""in"", but it is impossible to include a value that contain"
+716,201,train,val,swe-bench,gpt-swe-bench-analyze-data,,Internationalisation didn't support language locale containing both script and region.
+717,202,train,train,swe-bench,gpt-swe-bench-analyze-data,,path()/re_path() should raise a TypeError when kwargs is not a dict.
+718,203,val,test,swe-bench,gpt-swe-bench-analyze-data,,Add ability to know where an object was deleted from to pre/post delete signals
+719,204,test,train,swe-bench,gpt-swe-bench-analyze-data,,Add a management command to optimize a migration
+720,205,train,train,swe-bench,gpt-swe-bench-analyze-data,,Technical 404 debug page reported incorrect view name for CBVs.
+721,206,train,train,swe-bench,gpt-swe-bench-analyze-data,,Support prefetch_related() with Queryset.iterator()
+722,207,train,train,swe-bench,gpt-swe-bench-analyze-data,,Session ID should be cleansed from error reporting
+723,208,test,train,swe-bench,gpt-swe-bench-analyze-data,,Allow parallel test runner to work with Windows/macOS `spawn` process start method.
+724,209,train,test,swe-bench,gpt-swe-bench-analyze-data,,ModelAdmin with defined radio_fields override empty_label
+725,210,test,val,swe-bench,gpt-swe-bench-analyze-data,,set_cookie and set_signed_cookie should accept timedelta object for max_age argument
+726,211,test,test,swe-bench,gpt-swe-bench-analyze-data,,AppAdmin class for customizing app listing in admin index
+727,212,train,train,swe-bench,gpt-swe-bench-analyze-data,,Enable cached template loader in development.
+728,213,train,train,swe-bench,gpt-swe-bench-analyze-data,,Add SQL comment to describe deliberately no-op migration operations
+729,214,train,train,swe-bench,gpt-swe-bench-analyze-data,,Implement RenameIndex in a backwards compatible way
+730,215,train,train,swe-bench,gpt-swe-bench-analyze-data,,"Create --update flag for makemigrations management command, mimicking South's one."
+731,216,train,val,swe-bench,gpt-swe-bench-analyze-data,,Allow overriding FormSet's error messages for too few and too many forms.
+732,217,train,val,swe-bench,gpt-swe-bench-analyze-data,,Supporting robust on_commit handlers.
+733,218,train,test,swe-bench,gpt-swe-bench-analyze-data,,Add an encoder parameter to django.utils.html.json_script().
+734,219,train,train,swe-bench,gpt-swe-bench-analyze-data,,Registering lookups on relation fields should be supported.
+735,220,train,test,swe-bench,gpt-swe-bench-analyze-data,,Add Field.db_default for defining database defaults
+736,221,test,train,swe-bench,gpt-swe-bench-analyze-data,,Add transaction handling to Changelist list_editable processing.
+737,222,train,val,swe-bench,gpt-swe-bench-analyze-data,,Log when DB transactions are commited and rollbacked.
+738,223,test,train,swe-bench,gpt-swe-bench-analyze-data,,Mitigate the BREACH attack
+739,224,train,train,swe-bench,gpt-swe-bench-analyze-data,,Deprecate passing positional arguments to Signer.
+740,225,train,train,swe-bench,gpt-swe-bench-analyze-data,,Choose which items are displayed per language in Sitemap
+741,226,train,train,swe-bench,gpt-swe-bench-analyze-data,,Admin Site shall filter LogEntries by registered models
+742,227,train,val,swe-bench,gpt-swe-bench-analyze-data,,Allow to customize the code attribute of ValidationError raised by BaseConstraint.validate
+743,228,train,train,swe-bench,gpt-swe-bench-analyze-data,,ASGI http.disconnect not handled on requests with body.
+744,229,train,train,swe-bench,gpt-swe-bench-analyze-data,,Added support for direct usage of Choices classes on model fields
+745,230,train,train,swe-bench,gpt-swe-bench-analyze-data,,New template filter `escapeseq`
+746,231,train,train,swe-bench,gpt-swe-bench-analyze-data,,Allow returning IDs in QuerySet.bulk_create() when updating conflicts.
+747,232,train,train,swe-bench,gpt-swe-bench-analyze-data,,Allow auth machinery to be used without installing auth app
+748,233,train,train,swe-bench,gpt-swe-bench-analyze-data,,"Add ""unified diff"" output mode to diffsettings management command"
+749,234,val,val,swe-bench,gpt-swe-bench-analyze-data,,Add next_page to LoginView
+750,235,train,train,swe-bench,gpt-swe-bench-analyze-data,,Allow management command invocation to suggest commands for mistyped commands
+751,236,train,val,swe-bench,gpt-swe-bench-analyze-data,,Allow migrations directories without __init__.py files
+752,237,train,train,swe-bench,gpt-swe-bench-analyze-data,,"Support setting Secure, HttpOnly, SameSite on the language cookie"
+753,238,train,val,swe-bench,gpt-swe-bench-analyze-data,,Add support for postgresql client certificates and key to dbshell.
+754,239,train,train,swe-bench,gpt-swe-bench-analyze-data,,Allow app_label and class to be specified in the name argument for indexes and constraints.
+755,240,train,train,swe-bench,gpt-swe-bench-analyze-data,,Add --skip-checks option to management commands.
+756,241,test,train,swe-bench,gpt-swe-bench-analyze-data,,Allow ManyToManyField using a intermediary table to be defined as symmetrical.
+757,242,val,val,swe-bench,gpt-swe-bench-analyze-data,,Add Cache-Control: private to never_cache decorator.
+758,243,train,train,swe-bench,gpt-swe-bench-analyze-data,,Raise exceptions in mail_admins()/mail_managers() when settings are not in expected formats.
+759,244,test,train,swe-bench,gpt-swe-bench-analyze-data,,sqlsequencereset should inform that no sequences found.
+760,245,train,train,swe-bench,gpt-swe-bench-analyze-data,,Add support for SCRIPT_NAME in STATIC_URL and MEDIA_URL
+761,246,train,train,swe-bench,gpt-swe-bench-analyze-data,,Filter by window expression should raise a descriptive error.
+762,247,val,train,swe-bench,gpt-swe-bench-analyze-data,,Stop TemplateView automatically passing kwargs into the context
+763,248,train,test,swe-bench,gpt-swe-bench-analyze-data,,Allow using ExceptionReporter subclass in django.views.debug.technical_500_response
+764,249,train,train,swe-bench,gpt-swe-bench-analyze-data,,Explicitly SameSite: None cookies.
+765,250,test,train,swe-bench,gpt-swe-bench-analyze-data,,Add support for adding non-key columns to indexes
+766,251,val,val,swe-bench,gpt-swe-bench-analyze-data,,Allow disabling of all migrations during tests
+767,252,train,train,swe-bench,gpt-swe-bench-analyze-data,,Feature/docs: how should url converters decline to match for a named route?
+768,253,train,test,swe-bench,gpt-swe-bench-analyze-data,,Add subdomains of localhost to ALLOWED_HOSTS in DEBUG mode
+769,254,test,test,swe-bench,gpt-swe-bench-analyze-data,,Support callable values in through_defaults.
+770,255,train,val,swe-bench,gpt-swe-bench-analyze-data,,"Add ability to override ""async unsafe"" checks."
+771,256,train,train,swe-bench,gpt-swe-bench-analyze-data,,Allow configuration of where to save staticfiles manifest.
+772,257,train,train,swe-bench,gpt-swe-bench-analyze-data,,Allow sensitive_variables() to preserve the signature of its decorated function
+773,258,train,val,swe-bench,gpt-swe-bench-analyze-data,,Detection of existing total ordering in admin changelist should take into account UniqueConstraints without conditions.
+774,259,train,train,swe-bench,gpt-swe-bench-analyze-data,,system checks: admin.E002 could provide a hint but doesn't
+775,260,train,train,swe-bench,gpt-swe-bench-analyze-data,,Add support for ./manage.py dbshell -c SQL
+776,261,test,train,swe-bench,gpt-swe-bench-analyze-data,,Add support to reset sequences on SQLite
+777,262,val,train,swe-bench,gpt-swe-bench-analyze-data,,Allow makemigrations to skip database consistency checks
+778,263,train,train,swe-bench,gpt-swe-bench-analyze-data,,Add an absolute_max parameter to formset_factory
+779,264,train,train,swe-bench,gpt-swe-bench-analyze-data,,Implement autoreload behaviour for cached template loader
+780,265,test,train,swe-bench,gpt-swe-bench-analyze-data,,Make django.utils.text.slugify() strip dashes and underscores
+781,266,train,train,swe-bench,gpt-swe-bench-analyze-data,,formsets with can_delete=True shouldn't add delete field to extra forms
+782,267,train,train,swe-bench,gpt-swe-bench-analyze-data,,"Support ""%V"" format in WeekArchiveView."
+783,268,test,train,swe-bench,gpt-swe-bench-analyze-data,,timesince 'depth' parameter
+784,269,val,test,swe-bench,gpt-swe-bench-analyze-data,,Custom collations
+785,270,train,train,swe-bench,gpt-swe-bench-analyze-data,,Make validators include the provided value in ValidationError
+786,271,train,val,swe-bench,gpt-swe-bench-analyze-data,,Allow ValidationErrors to equal each other when created identically
+787,178,train,val,swe-bench-compact,gpt-swe-bench-analyze-data,django__django-13363,
+788,178,train,train,swe-bench-compact,gpt-swe-bench-analyze-data,django__django-13447,
+789,178,train,train,swe-bench-compact,gpt-swe-bench-analyze-data,django__django-13512,
+790,178,train,train,swe-bench-compact,gpt-swe-bench-analyze-data,django__django-13528,
+791,178,train,test,swe-bench-compact,gpt-swe-bench-analyze-data,django__django-13578,
+792,272,test,test,swe-bench,gpt-swe-bench-analyze-data,,Improve error messages from forgetting to call .as_view() on a CBV
+793,273,test,train,swe-bench,gpt-swe-bench-analyze-data,,Add a 'durable' flag to transaction.atomic()
+794,274,train,train,swe-bench,gpt-swe-bench-analyze-data,,Add a hook to customize the admin's formsets parameters
+795,275,test,train,swe-bench,gpt-swe-bench-analyze-data,,Add support for fixtures compression in dumpdata
+796,276,train,train,swe-bench,gpt-swe-bench-analyze-data,,Allow postgresql database connections to use postgres services
+797,277,train,train,swe-bench,gpt-swe-bench-analyze-data,,Add --skip-checks option to the runserver command.

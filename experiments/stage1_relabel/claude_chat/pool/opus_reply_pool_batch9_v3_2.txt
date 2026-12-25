@@ -1,0 +1,110 @@
+{"id": "Q0881", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: host string, IP or host:port tuple?; ctx: which class attribute holds the address"}
+{"id": "Q0882", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: what client and how configured; dep: which client class to build; ctx: project's client setup"}
+{"id": "Q0883", "func": 1, "param": 0, "dep": 0, "ctx": 0, "why": "func: compare which dumps, return bool or assert"}
+{"id": "Q0884", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: tokenizer, Symbol, TOKEN_* and simplify interfaces not described; ctx: algebra's configured types"}
+{"id": "Q0885", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: return output, exit code or both; dep: which command-runner helper; ctx: what cm is in the project"}
+{"id": "Q0886", "func": 1, "param": 1, "dep": 1, "ctx": 1, "why": "func: input/output and conflict rules of the merge; param: mapping as YAML nodes or dicts; dep: YAML loader/include constructor; ctx: project's config loading code"}
+{"id": "Q0887", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: direct membership or also extended interfaces; ctx: specification's internal structure"}
+{"id": "Q0888", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: what validation rule; dep: which validator to use; ctx: which attribute holds the string"}
+{"id": "Q0889", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: which extra information to return; ctx: project's db schema"}
+{"id": "Q0890", "func": 1, "param": 0, "dep": 0, "ctx": 0, "why": "func: union of which sets"}
+{"id": "Q0891", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: resolution and precedence rules; dep: answers-file parser; ctx: spec/answers file format"}
+{"id": "Q0892", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: what goes into the fake git plugin repo; dep: IRPluginManager and fixture interface; ctx: InfraRed plugin layout"}
+{"id": "Q0893", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: DateTime's internal time attribute"}
+{"id": "Q0894", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: tags of what; ctx: where the tags are stored"}
+{"id": "Q0895", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: Duration constructor not described; ctx: project's Duration type"}
+{"id": "Q0896", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: how to build the project DateTime; ctx: project's DateTime class"}
+{"id": "Q0897", "func": 0, "param": 1, "dep": 0, "ctx": 0, "why": "param: mask as umask or permission mode"}
+{"id": "Q0898", "func": 1, "param": 1, "dep": 0, "ctx": 0, "why": "func: how names, bounds and pairs are combined; param: placeholders expected in coord_fmt"}
+{"id": "Q0899", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: which transformations apply; dep: which custom type classes; ctx: project's argument types"}
+{"id": "Q0900", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: project's HTTP request helper; ctx: self.repos, origin url and loader internals"}
+{"id": "Q0901", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: path layout not specified; ctx: borgmatic directory conventions and config keys"}
+{"id": "Q0902", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: remove derived interfaces too, return new or mutate; ctx: specification internals"}
+{"id": "Q0903", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: provided by the instance or implemented by its class; dep: providedBy-style helper; ctx: interface machinery"}
+{"id": "Q0904", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: which settings to fill; dep: KubernetesConfiguration constructor; ctx: controller config conventions"}
+{"id": "Q0905", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: leaf value and mutate or return; ctx: observer schema format"}
+{"id": "Q0906", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: internal time attribute to delegate to"}
+{"id": "Q0907", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: lookup inputs and default on missing; ctx: where attribute descriptions are stored"}
+{"id": "Q0908", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: what the identifier is made of; ctx: connection attributes"}
+{"id": "Q0909", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: output format and sample values; dep: YAML library and comment helpers; ctx: schema structure"}
+{"id": "Q0910", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: attribute holding the alphabet"}
+{"id": "Q0911", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: return output, exit code or both; dep: which command-runner helper; ctx: project's execution conventions"}
+{"id": "Q0912", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: logging and filesystem helpers; ctx: error codes and registered_extensions"}
+{"id": "Q0913", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "Q0914", "func": 1, "param": 0, "dep": 0, "ctx": 0, "why": "func: which detection method (os-release, platform, device model)"}
+{"id": "Q0915", "func": 1, "param": 0, "dep": 0, "ctx": 0, "why": "func: tolerance threshold not given"}
+{"id": "Q0916", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: update rules not stated; dep: companion list function interface; ctx: manifest structures"}
+{"id": "Q0917", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "Q0918", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: plugin manager remove API; ctx: config file layout"}
+{"id": "Q0919", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "Q0920", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "Q0921", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: which file, when to load; dep: loader function; ctx: class attributes"}
+{"id": "Q0922", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: what context is added and how; ctx: project's error classes"}
+{"id": "Q0923", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: output format; ctx: log's internal structure"}
+{"id": "Q0924", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "Q0925", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: which scenario and which error; dep: plugin manager API; ctx: project's exceptions"}
+{"id": "Q0926", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: what creating involves; dep: workspace class; ctx: workspace storage layout"}
+{"id": "Q0927", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: structure of histogram bins and edges"}
+{"id": "Q0928", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "Q0929", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: which keys and how transformed; ctx: entity mapping rules"}
+{"id": "Q0930", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: Duration constructor; ctx: Duration internals"}
+{"id": "Q0931", "func": 1, "param": 1, "dep": 1, "ctx": 1, "why": "func: how to pick vertices, return on failure; param: poly format; dep: unit_normal helper; ctx: geometry types"}
+{"id": "Q0932", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: how master is determined; ctx: stored master pid"}
+{"id": "Q0933", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: entry's path attributes"}
+{"id": "Q0934", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: plugin manager config access; ctx: config file format"}
+{"id": "Q0935", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: what is validated and print format; ctx: argument conventions"}
+{"id": "Q0936", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: what the constructor sets up; dep: parser-building helpers; ctx: spec dict structure"}
+{"id": "Q0937", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: name pattern and return shape; ctx: versioneer prefix and return conventions"}
+{"id": "Q0938", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: which plugin and properties to check; dep: plugin manager API; ctx: plugin property names"}
+{"id": "Q0939", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: where the CA and key come from; dep: certificate generation helper; ctx: test cert setup"}
+{"id": "Q0940", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: expression args structure"}
+{"id": "Q0941", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: result type, other operand types; ctx: class internals"}
+{"id": "Q0942", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: configuration class constructor; ctx: configuration storage"}
+{"id": "Q0943", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: record's internal keys/values"}
+{"id": "Q0944", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: Time internals (ticks, tzinfo)"}
+{"id": "Q0945", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: handling nested matches and single remaining arg; ctx: expression structure"}
+{"id": "Q0946", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: process_record interface; ctx: source list structure"}
+{"id": "Q0947", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: expression args and construction"}
+{"id": "Q0948", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "Q0949", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: what counts as available; dep: Glance/Nova client calls; ctx: deployment setup"}
+{"id": "Q0950", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: handlers, levels and formatters; ctx: project logging conventions"}
+{"id": "Q0951", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: mapping scheme; ctx: storage layout rules"}
+{"id": "Q0952", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: plugin manager add API; ctx: spec and git plugin layout"}
+{"id": "Q0953", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: library helpers for literals, flatten and distribute; ctx: expression classes"}
+{"id": "Q0954", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: last change of what; ctx: where change data lives"}
+{"id": "Q0955", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: plugin manager update API; ctx: git fixture layout"}
+{"id": "Q0956", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: inputs and expected values; dep: NestedList interface; ctx: complex type framework"}
+{"id": "Q0957", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: queue append helper and response class; ctx: Bolt message encoding"}
+{"id": "Q0958", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: Duration/Date constructors; ctx: internal date representation"}
+{"id": "Q0959", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: Date internals"}
+{"id": "Q0960", "func": 1, "param": 0, "dep": 0, "ctx": 0, "why": "func: line length and when vt100 is possible"}
+{"id": "Q0961", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: append/send/fetch helpers; ctx: HELLO fields and connection state"}
+{"id": "Q0962", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: Project class and dependency storage"}
+{"id": "Q0963", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: URL building and what is returned; dep: HTTP session/helper; ctx: API base and auth"}
+{"id": "Q0964", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: patterns not given; ctx: Krake label rules and cache location"}
+{"id": "Q0965", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: plotting and interpolation helpers; ctx: spectrogram data attributes"}
+{"id": "Q0966", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: mapping scheme; ctx: storage root layout"}
+{"id": "Q0967", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: which attributes to set; ctx: validator state and options"}
+{"id": "Q0968", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: what client and how configured; dep: which client class; ctx: project's client setup"}
+{"id": "Q0969", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: companion list function; ctx: observer schema format"}
+{"id": "Q0970", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: how violations are reported; ctx: where invariants are defined"}
+{"id": "Q0971", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: return output, exit code or both; dep: which command-runner helper; ctx: project's execution conventions"}
+{"id": "Q0972", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: which digest file and algorithm; dep: digest helpers; ctx: OCFL validator conventions"}
+{"id": "Q0973", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: command execution helper; ctx: entry and repository attributes"}
+{"id": "Q0974", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: ruamel comment API; ctx: schema structure"}
+{"id": "Q0975", "func": 1, "param": 1, "dep": 0, "ctx": 1, "why": "func: how 32-bit execution is enabled; param: command as string or list; ctx: platform conventions"}
+{"id": "Q0976", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: Time internals"}
+{"id": "Q0977", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "Q0978", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: which dirs and contents; ctx: test layout"}
+{"id": "Q0979", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: no task stated; ctx: purpose of the headers"}
+{"id": "Q0980", "func": 1, "param": 1, "dep": 1, "ctx": 1, "why": "func: which gevent patching; param: meaning of aggressive; dep: logging_init interface; ctx: project init conventions"}
+{"id": "Q0981", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: type of self.codes"}
+{"id": "Q0982", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: Time internals"}
+{"id": "Q0983", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "Q0984", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: no task beyond the grammar rule; dep: parser framework; ctx: grammar context"}
+{"id": "Q0985", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: what handling means; dep: ssh/inventory helpers; ctx: infrared parser internals"}
+{"id": "Q0986", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: O2scl string array storage format"}
+{"id": "Q0987", "func": 0, "param": 0, "dep": 1, "ctx": 0, "why": "dep: ruamel.yaml comment internals not described"}
+{"id": "Q0988", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: spec structure"}
+{"id": "Q0989", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: socket/handshake helpers; ctx: supported versions and connection config"}
+{"id": "Q0990", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: observer classes; ctx: controller's observer registry"}

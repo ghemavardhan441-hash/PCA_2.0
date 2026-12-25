@@ -1,0 +1,144 @@
+301 prompts, 277 task groups | device cuda | model microsoft/codebert-base | labels ['new'] | seeds [42, 43, 44]
+  new labels positive rate F/P/D/C: [0.402, 0.126, 0.262, 0.801]
+pool training prompts: 1090, positive rate F/P/D/C [0.422, 0.116, 0.386, 0.772]
+synthetic training prompts: 530, positive rate F/P/D/C [0.208, 0.26, 0.619, 0.589]
+seed 42: frozen folds from data/stage1_v32_cv_folds.csv
+codebert+pool+pw+es seed 42 fold 0: 884 of 1090 pool prompts used (206 share a file with a test prompt)
+  new codebert+pool+pw+es seed 42 fold 0: 18 epochs, kept epoch 5 (val AUC 0.856), last train loss 0.1271, 447s
+codebert+pool+pw+es seed 42 fold 1: 781 of 1090 pool prompts used (309 share a file with a test prompt)
+  new codebert+pool+pw+es seed 42 fold 1: 18 epochs, kept epoch 15 (val AUC 0.768), last train loss 0.1321, 397s
+codebert+pool+pw+es seed 42 fold 2: 983 of 1090 pool prompts used (107 share a file with a test prompt)
+  new codebert+pool+pw+es seed 42 fold 2: 18 epochs, kept epoch 5 (val AUC 0.757), last train loss 0.1204, 478s
+codebert+pool+pw+es seed 42 fold 3: 877 of 1090 pool prompts used (213 share a file with a test prompt)
+  new codebert+pool+pw+es seed 42 fold 3: 18 epochs, kept epoch 14 (val AUC 0.893), last train loss 0.1246, 436s
+codebert+pool+pw+es seed 42 fold 4: 735 of 1090 pool prompts used (355 share a file with a test prompt)
+  new codebert+pool+pw+es seed 42 fold 4: 18 epochs, kept epoch 7 (val AUC 0.810), last train loss 0.1420, 379s
+saved oof_new_codebert+pool+pw+es_seed42.csv
+saved oof_new_predict_every_type_seed42.csv
+saved oof_new_source_seed42.csv
+saved oof_new_tfidf_seed42.csv
+saved oof_new_tfidf+synth_seed42.csv
+tfidf+pool seed 42 fold 0: 884 of 1090 pool prompts used (206 share a file with a test prompt)
+tfidf+pool seed 42 fold 1: 781 of 1090 pool prompts used (309 share a file with a test prompt)
+tfidf+pool seed 42 fold 2: 983 of 1090 pool prompts used (107 share a file with a test prompt)
+tfidf+pool seed 42 fold 3: 877 of 1090 pool prompts used (213 share a file with a test prompt)
+tfidf+pool seed 42 fold 4: 735 of 1090 pool prompts used (355 share a file with a test prompt)
+saved oof_new_tfidf+pool_seed42.csv
+seed 43: frozen folds from data/stage1_v32_cv_folds.csv
+codebert+pool+pw+es seed 43 fold 0: 901 of 1090 pool prompts used (189 share a file with a test prompt)
+  new codebert+pool+pw+es seed 43 fold 0: 18 epochs, kept epoch 15 (val AUC 0.844), last train loss 0.1135, 445s
+codebert+pool+pw+es seed 43 fold 1: 778 of 1090 pool prompts used (312 share a file with a test prompt)
+  new codebert+pool+pw+es seed 43 fold 1: 18 epochs, kept epoch 5 (val AUC 0.786), last train loss 0.1280, 395s
+codebert+pool+pw+es seed 43 fold 2: 858 of 1090 pool prompts used (232 share a file with a test prompt)
+  new codebert+pool+pw+es seed 43 fold 2: 18 epochs, kept epoch 8 (val AUC 0.840), last train loss 0.1199, 429s
+codebert+pool+pw+es seed 43 fold 3: 824 of 1090 pool prompts used (266 share a file with a test prompt)
+  new codebert+pool+pw+es seed 43 fold 3: 18 epochs, kept epoch 5 (val AUC 0.796), last train loss 0.1186, 426s
+codebert+pool+pw+es seed 43 fold 4: 850 of 1090 pool prompts used (240 share a file with a test prompt)
+  new codebert+pool+pw+es seed 43 fold 4: 18 epochs, kept epoch 3 (val AUC 0.804), last train loss 0.1221, 424s
+saved oof_new_codebert+pool+pw+es_seed43.csv
+saved oof_new_predict_every_type_seed43.csv
+saved oof_new_source_seed43.csv
+saved oof_new_tfidf_seed43.csv
+saved oof_new_tfidf+synth_seed43.csv
+tfidf+pool seed 43 fold 0: 901 of 1090 pool prompts used (189 share a file with a test prompt)
+tfidf+pool seed 43 fold 1: 778 of 1090 pool prompts used (312 share a file with a test prompt)
+tfidf+pool seed 43 fold 2: 858 of 1090 pool prompts used (232 share a file with a test prompt)
+tfidf+pool seed 43 fold 3: 824 of 1090 pool prompts used (266 share a file with a test prompt)
+tfidf+pool seed 43 fold 4: 850 of 1090 pool prompts used (240 share a file with a test prompt)
+saved oof_new_tfidf+pool_seed43.csv
+seed 44: frozen folds from data/stage1_v32_cv_folds.csv
+codebert+pool+pw+es seed 44 fold 0: 866 of 1090 pool prompts used (224 share a file with a test prompt)
+  new codebert+pool+pw+es seed 44 fold 0: 18 epochs, kept epoch 14 (val AUC 0.803), last train loss 0.1178, 430s
+codebert+pool+pw+es seed 44 fold 1: 925 of 1090 pool prompts used (165 share a file with a test prompt)
+  new codebert+pool+pw+es seed 44 fold 1: 18 epochs, kept epoch 4 (val AUC 0.859), last train loss 0.1308, 453s
+codebert+pool+pw+es seed 44 fold 2: 739 of 1090 pool prompts used (351 share a file with a test prompt)
+  new codebert+pool+pw+es seed 44 fold 2: 18 epochs, kept epoch 7 (val AUC 0.825), last train loss 0.1536, 382s
+codebert+pool+pw+es seed 44 fold 3: 847 of 1090 pool prompts used (243 share a file with a test prompt)
+  new codebert+pool+pw+es seed 44 fold 3: 18 epochs, kept epoch 14 (val AUC 0.799), last train loss 0.1400, 422s
+codebert+pool+pw+es seed 44 fold 4: 851 of 1090 pool prompts used (239 share a file with a test prompt)
+  new codebert+pool+pw+es seed 44 fold 4: 18 epochs, kept epoch 15 (val AUC 0.836), last train loss 0.1262, 431s
+saved oof_new_codebert+pool+pw+es_seed44.csv
+saved oof_new_predict_every_type_seed44.csv
+saved oof_new_source_seed44.csv
+saved oof_new_tfidf_seed44.csv
+saved oof_new_tfidf+synth_seed44.csv
+tfidf+pool seed 44 fold 0: 866 of 1090 pool prompts used (224 share a file with a test prompt)
+tfidf+pool seed 44 fold 1: 925 of 1090 pool prompts used (165 share a file with a test prompt)
+tfidf+pool seed 44 fold 2: 739 of 1090 pool prompts used (351 share a file with a test prompt)
+tfidf+pool seed 44 fold 3: 847 of 1090 pool prompts used (243 share a file with a test prompt)
+tfidf+pool seed 44 fold 4: 851 of 1090 pool prompts used (239 share a file with a test prompt)
+saved oof_new_tfidf+pool_seed44.csv
+/home/gudahvr_iitp/PCA_2.O/experiments/stage1_relabel/train_codebert_cv.py:321: RuntimeWarning: Mean of empty slice
+  assert v.split("+")[0] in ENCODERS and set(v.split("+")[1:]) <= OPTIONS, f"unknown variant {v}"
+/home/gudahvr_iitp/PCA_2.O/experiments/stage1_relabel/train_codebert_cv.py:322: RuntimeWarning: Mean of empty slice
+  VOTE = None
+/home/gudahvr_iitp/PCA_2.O/experiments/stage1_relabel/train_codebert_cv.py:321: RuntimeWarning: Mean of empty slice
+  assert v.split("+")[0] in ENCODERS and set(v.split("+")[1:]) <= OPTIONS, f"unknown variant {v}"
+/home/gudahvr_iitp/PCA_2.O/experiments/stage1_relabel/train_codebert_cv.py:322: RuntimeWarning: Mean of empty slice
+  VOTE = None
+/home/gudahvr_iitp/PCA_2.O/experiments/stage1_relabel/train_codebert_cv.py:321: RuntimeWarning: Mean of empty slice
+  assert v.split("+")[0] in ENCODERS and set(v.split("+")[1:]) <= OPTIONS, f"unknown variant {v}"
+/home/gudahvr_iitp/PCA_2.O/experiments/stage1_relabel/train_codebert_cv.py:322: RuntimeWarning: Mean of empty slice
+  VOTE = None
+/home/gudahvr_iitp/PCA_2.O/experiments/stage1_relabel/train_codebert_cv.py:321: RuntimeWarning: Mean of empty slice
+  assert v.split("+")[0] in ENCODERS and set(v.split("+")[1:]) <= OPTIONS, f"unknown variant {v}"
+/home/gudahvr_iitp/PCA_2.O/experiments/stage1_relabel/train_codebert_cv.py:322: RuntimeWarning: Mean of empty slice
+  VOTE = None
+/home/gudahvr_iitp/PCA_2.O/experiments/stage1_relabel/train_codebert_cv.py:321: RuntimeWarning: Mean of empty slice
+  assert v.split("+")[0] in ENCODERS and set(v.split("+")[1:]) <= OPTIONS, f"unknown variant {v}"
+/home/gudahvr_iitp/PCA_2.O/experiments/stage1_relabel/train_codebert_cv.py:322: RuntimeWarning: Mean of empty slice
+  VOTE = None
+/home/gudahvr_iitp/PCA_2.O/experiments/stage1_relabel/train_codebert_cv.py:321: RuntimeWarning: Mean of empty slice
+  assert v.split("+")[0] in ENCODERS and set(v.split("+")[1:]) <= OPTIONS, f"unknown variant {v}"
+/home/gudahvr_iitp/PCA_2.O/experiments/stage1_relabel/train_codebert_cv.py:322: RuntimeWarning: Mean of empty slice
+  VOTE = None
+/home/gudahvr_iitp/PCA_2.O/experiments/stage1_relabel/train_codebert_cv.py:321: RuntimeWarning: Mean of empty slice
+  assert v.split("+")[0] in ENCODERS and set(v.split("+")[1:]) <= OPTIONS, f"unknown variant {v}"
+/home/gudahvr_iitp/PCA_2.O/experiments/stage1_relabel/train_codebert_cv.py:322: RuntimeWarning: Mean of empty slice
+  VOTE = None
+/home/gudahvr_iitp/PCA_2.O/experiments/stage1_relabel/train_codebert_cv.py:321: RuntimeWarning: Mean of empty slice
+  assert v.split("+")[0] in ENCODERS and set(v.split("+")[1:]) <= OPTIONS, f"unknown variant {v}"
+/home/gudahvr_iitp/PCA_2.O/experiments/stage1_relabel/train_codebert_cv.py:322: RuntimeWarning: Mean of empty slice
+  VOTE = None
+/home/gudahvr_iitp/PCA_2.O/experiments/stage1_relabel/train_codebert_cv.py:321: RuntimeWarning: Mean of empty slice
+  assert v.split("+")[0] in ENCODERS and set(v.split("+")[1:]) <= OPTIONS, f"unknown variant {v}"
+/home/gudahvr_iitp/PCA_2.O/experiments/stage1_relabel/train_codebert_cv.py:322: RuntimeWarning: Mean of empty slice
+  VOTE = None
+# CodeBERT detector, grouped 5-fold CV over unique prompts
+
+Seeds: [42, 43, 44]. Every prompt is tested once per seed; same folds for all rows.
+Lift = macro-F1 minus the best trivial baseline (predict every type / source only) for the same labels.
+
+## all (n = 301)
+
+| Labels | Method | Macro-F1 (mean ± SD) | Lift | Mean AUC | Mean AP | F1 F/P/D/C | AUC F/P/D/C |
+|---|---|---|---|---|---|---|---|
+| new | predict every type | 0.526 ± 0.000 | -0.036 | nan | nan | 0.57/0.22/0.42/0.89 | –/–/–/– |
+| new | source | 0.562 ± 0.002 | +0.000 | 0.647 | 0.470 | 0.59/0.30/0.47/0.89 | 0.60/0.66/0.64/0.69 |
+| new | tfidf | 0.593 ± 0.021 | +0.031 | 0.768 | 0.654 | 0.58/0.38/0.51/0.90 | 0.69/0.79/0.73/0.86 |
+| new | codebert+pool+pw+es | 0.623 ± 0.031 | +0.061 | 0.754 | 0.652 | 0.63/0.42/0.56/0.88 | 0.72/0.74/0.77/0.78 |
+| new | tfidf+pool | 0.601 ± 0.011 | +0.039 | 0.764 | 0.663 | 0.60/0.39/0.51/0.90 | 0.72/0.73/0.75/0.85 |
+| new | tfidf+synth | 0.589 ± 0.008 | +0.027 | 0.773 | 0.652 | 0.60/0.31/0.56/0.89 | 0.70/0.73/0.78/0.88 |
+
+## coderEval (n = 192)
+
+| Labels | Method | Macro-F1 (mean ± SD) | Lift | Mean AUC | Mean AP | F1 F/P/D/C | AUC F/P/D/C |
+|---|---|---|---|---|---|---|---|
+| new | predict every type | 0.575 ± 0.000 | +0.000 | nan | nan | 0.65/0.31/0.52/0.83 | –/–/–/– |
+| new | source | 0.575 ± 0.000 | +0.000 | 0.500 | 0.428 | 0.65/0.31/0.52/0.83 | 0.50/0.51/0.49/0.49 |
+| new | tfidf | 0.627 ± 0.019 | +0.052 | 0.750 | 0.683 | 0.69/0.41/0.58/0.83 | 0.73/0.75/0.72/0.79 |
+| new | codebert+pool+pw+es | 0.650 ± 0.039 | +0.075 | 0.762 | 0.695 | 0.71/0.44/0.63/0.81 | 0.77/0.72/0.80/0.76 |
+| new | tfidf+pool | 0.644 ± 0.005 | +0.069 | 0.765 | 0.705 | 0.72/0.42/0.60/0.83 | 0.78/0.70/0.78/0.80 |
+| new | tfidf+synth | 0.615 ± 0.007 | +0.040 | 0.751 | 0.683 | 0.68/0.33/0.63/0.82 | 0.74/0.68/0.78/0.81 |
+
+## swe-bench (n = 109)
+
+| Labels | Method | Macro-F1 (mean ± SD) | Lift | Mean AUC | Mean AP | F1 F/P/D/C | AUC F/P/D/C |
+|---|---|---|---|---|---|---|---|
+| new | predict every type | 0.415 ± 0.000 | +0.000 | nan | nan | 0.42/0.05/0.20/0.99 | –/–/–/– |
+| new | source | 0.334 ± 0.035 | -0.081 | 0.389 | 0.336 | 0.19/0.00/0.16/0.99 | 0.47/0.32/0.48/0.28 |
+| new | tfidf | 0.369 ± 0.038 | -0.046 | 0.581 | 0.363 | 0.33/0.02/0.14/0.99 | 0.46/0.52/0.51/0.84 |
+| new | codebert+pool+pw+es | 0.388 ± 0.018 | -0.027 | 0.482 | 0.388 | 0.39/0.00/0.18/0.98 | 0.54/0.46/0.57/0.36 |
+| new | tfidf+pool | 0.361 ± 0.020 | -0.054 | 0.522 | 0.361 | 0.28/0.04/0.14/0.98 | 0.44/0.46/0.51/0.68 |
+| new | tfidf+synth | 0.412 ± 0.013 | -0.003 | 0.648 | 0.379 | 0.39/0.05/0.23/0.99 | 0.55/0.52/0.59/0.93 |
+

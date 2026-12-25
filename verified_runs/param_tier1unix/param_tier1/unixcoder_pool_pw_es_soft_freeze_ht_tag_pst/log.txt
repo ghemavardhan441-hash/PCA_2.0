@@ -1,0 +1,88 @@
+301 prompts, 277 task groups | device cuda | model microsoft/codebert-base | labels ['new'] | seeds [42, 43, 44]
+  new labels positive rate F/P/D/C: [0.402, 0.126, 0.262, 0.801]
+pool training prompts: 1090, positive rate F/P/D/C [0.422, 0.116, 0.386, 0.772]
+soft targets: annotator votes/3 from data/stage1_v32_votes.csv (1921 prompts)
+seed 42: frozen folds from data/stage1_v32_cv_folds.csv
+unixcoder+pool+pw+es+soft+freeze+ht+tag+pst seed 42 fold 0: 884 of 1090 pool prompts used (206 share a file with a test prompt)
+  new unixcoder+pool+pw+es+soft+freeze+ht+tag+pst seed 42 fold 0: 18 epochs, kept epoch 17 (val AUC 0.846), 29.1M trainable, last train loss 0.3824, 262s
+unixcoder+pool+pw+es+soft+freeze+ht+tag+pst seed 42 fold 1: 781 of 1090 pool prompts used (309 share a file with a test prompt)
+  new unixcoder+pool+pw+es+soft+freeze+ht+tag+pst seed 42 fold 1: 18 epochs, kept epoch 15 (val AUC 0.800), 29.1M trainable, last train loss 0.3606, 229s
+unixcoder+pool+pw+es+soft+freeze+ht+tag+pst seed 42 fold 2: 983 of 1090 pool prompts used (107 share a file with a test prompt)
+  new unixcoder+pool+pw+es+soft+freeze+ht+tag+pst seed 42 fold 2: 18 epochs, kept epoch 9 (val AUC 0.765), 29.1M trainable, last train loss 0.3496, 274s
+unixcoder+pool+pw+es+soft+freeze+ht+tag+pst seed 42 fold 3: 877 of 1090 pool prompts used (213 share a file with a test prompt)
+  new unixcoder+pool+pw+es+soft+freeze+ht+tag+pst seed 42 fold 3: 18 epochs, kept epoch 14 (val AUC 0.919), 29.1M trainable, last train loss 0.3615, 250s
+unixcoder+pool+pw+es+soft+freeze+ht+tag+pst seed 42 fold 4: 735 of 1090 pool prompts used (355 share a file with a test prompt)
+  new unixcoder+pool+pw+es+soft+freeze+ht+tag+pst seed 42 fold 4: 18 epochs, kept epoch 13 (val AUC 0.858), 29.1M trainable, last train loss 0.3726, 251s
+saved oof_new_unixcoder+pool+pw+es+soft+freeze+ht+tag+pst_seed42.csv (+ validation probabilities)
+saved oof_new_predict_every_type_seed42.csv (+ validation probabilities)
+saved oof_new_source_seed42.csv (+ validation probabilities)
+saved oof_new_tfidf_seed42.csv (+ validation probabilities)
+tfidf+pool seed 42 fold 0: 884 of 1090 pool prompts used (206 share a file with a test prompt)
+tfidf+pool seed 42 fold 1: 781 of 1090 pool prompts used (309 share a file with a test prompt)
+tfidf+pool seed 42 fold 2: 983 of 1090 pool prompts used (107 share a file with a test prompt)
+tfidf+pool seed 42 fold 3: 877 of 1090 pool prompts used (213 share a file with a test prompt)
+tfidf+pool seed 42 fold 4: 735 of 1090 pool prompts used (355 share a file with a test prompt)
+saved oof_new_tfidf+pool_seed42.csv (+ validation probabilities)
+saved oof_new_tfidf+pst_seed42.csv (+ validation probabilities)
+tfidf+pool+pst seed 42 fold 0: 884 of 1090 pool prompts used (206 share a file with a test prompt)
+tfidf+pool+pst seed 42 fold 1: 781 of 1090 pool prompts used (309 share a file with a test prompt)
+tfidf+pool+pst seed 42 fold 2: 983 of 1090 pool prompts used (107 share a file with a test prompt)
+tfidf+pool+pst seed 42 fold 3: 877 of 1090 pool prompts used (213 share a file with a test prompt)
+tfidf+pool+pst seed 42 fold 4: 735 of 1090 pool prompts used (355 share a file with a test prompt)
+saved oof_new_tfidf+pool+pst_seed42.csv (+ validation probabilities)
+seed 43: frozen folds from data/stage1_v32_cv_folds.csv
+unixcoder+pool+pw+es+soft+freeze+ht+tag+pst seed 43 fold 0: 901 of 1090 pool prompts used (189 share a file with a test prompt)
+  new unixcoder+pool+pw+es+soft+freeze+ht+tag+pst seed 43 fold 0: 18 epochs, kept epoch 12 (val AUC 0.821), 29.1M trainable, last train loss 0.3774, 708s
+unixcoder+pool+pw+es+soft+freeze+ht+tag+pst seed 43 fold 1: 778 of 1090 pool prompts used (312 share a file with a test prompt)
+  new unixcoder+pool+pw+es+soft+freeze+ht+tag+pst seed 43 fold 1: 18 epochs, kept epoch 14 (val AUC 0.895), 29.1M trainable, last train loss 0.3669, 227s
+unixcoder+pool+pw+es+soft+freeze+ht+tag+pst seed 43 fold 2: 858 of 1090 pool prompts used (232 share a file with a test prompt)
+  new unixcoder+pool+pw+es+soft+freeze+ht+tag+pst seed 43 fold 2: 18 epochs, kept epoch 17 (val AUC 0.865), 29.1M trainable, last train loss 0.3486, 247s
+unixcoder+pool+pw+es+soft+freeze+ht+tag+pst seed 43 fold 3: 824 of 1090 pool prompts used (266 share a file with a test prompt)
+  new unixcoder+pool+pw+es+soft+freeze+ht+tag+pst seed 43 fold 3: 18 epochs, kept epoch 17 (val AUC 0.904), 29.1M trainable, last train loss 0.3603, 238s
+unixcoder+pool+pw+es+soft+freeze+ht+tag+pst seed 43 fold 4: 850 of 1090 pool prompts used (240 share a file with a test prompt)
+  new unixcoder+pool+pw+es+soft+freeze+ht+tag+pst seed 43 fold 4: 18 epochs, kept epoch 15 (val AUC 0.841), 29.1M trainable, last train loss 0.3626, 244s
+saved oof_new_unixcoder+pool+pw+es+soft+freeze+ht+tag+pst_seed43.csv (+ validation probabilities)
+saved oof_new_predict_every_type_seed43.csv (+ validation probabilities)
+saved oof_new_source_seed43.csv (+ validation probabilities)
+saved oof_new_tfidf_seed43.csv (+ validation probabilities)
+tfidf+pool seed 43 fold 0: 901 of 1090 pool prompts used (189 share a file with a test prompt)
+tfidf+pool seed 43 fold 1: 778 of 1090 pool prompts used (312 share a file with a test prompt)
+tfidf+pool seed 43 fold 2: 858 of 1090 pool prompts used (232 share a file with a test prompt)
+tfidf+pool seed 43 fold 3: 824 of 1090 pool prompts used (266 share a file with a test prompt)
+tfidf+pool seed 43 fold 4: 850 of 1090 pool prompts used (240 share a file with a test prompt)
+saved oof_new_tfidf+pool_seed43.csv (+ validation probabilities)
+saved oof_new_tfidf+pst_seed43.csv (+ validation probabilities)
+tfidf+pool+pst seed 43 fold 0: 901 of 1090 pool prompts used (189 share a file with a test prompt)
+tfidf+pool+pst seed 43 fold 1: 778 of 1090 pool prompts used (312 share a file with a test prompt)
+tfidf+pool+pst seed 43 fold 2: 858 of 1090 pool prompts used (232 share a file with a test prompt)
+tfidf+pool+pst seed 43 fold 3: 824 of 1090 pool prompts used (266 share a file with a test prompt)
+tfidf+pool+pst seed 43 fold 4: 850 of 1090 pool prompts used (240 share a file with a test prompt)
+saved oof_new_tfidf+pool+pst_seed43.csv (+ validation probabilities)
+seed 44: frozen folds from data/stage1_v32_cv_folds.csv
+unixcoder+pool+pw+es+soft+freeze+ht+tag+pst seed 44 fold 0: 866 of 1090 pool prompts used (224 share a file with a test prompt)
+  new unixcoder+pool+pw+es+soft+freeze+ht+tag+pst seed 44 fold 0: 18 epochs, kept epoch 16 (val AUC 0.852), 29.1M trainable, last train loss 0.3566, 310s
+unixcoder+pool+pw+es+soft+freeze+ht+tag+pst seed 44 fold 1: 925 of 1090 pool prompts used (165 share a file with a test prompt)
+  new unixcoder+pool+pw+es+soft+freeze+ht+tag+pst seed 44 fold 1: 18 epochs, kept epoch 9 (val AUC 0.895), 29.1M trainable, last train loss 0.3684, 292s
+unixcoder+pool+pw+es+soft+freeze+ht+tag+pst seed 44 fold 2: 739 of 1090 pool prompts used (351 share a file with a test prompt)
+  new unixcoder+pool+pw+es+soft+freeze+ht+tag+pst seed 44 fold 2: 18 epochs, kept epoch 16 (val AUC 0.842), 29.1M trainable, last train loss 0.3948, 246s
+unixcoder+pool+pw+es+soft+freeze+ht+tag+pst seed 44 fold 3: 847 of 1090 pool prompts used (243 share a file with a test prompt)
+  new unixcoder+pool+pw+es+soft+freeze+ht+tag+pst seed 44 fold 3: 18 epochs, kept epoch 13 (val AUC 0.846), 29.1M trainable, last train loss 0.3700, 268s
+unixcoder+pool+pw+es+soft+freeze+ht+tag+pst seed 44 fold 4: 851 of 1090 pool prompts used (239 share a file with a test prompt)
+  new unixcoder+pool+pw+es+soft+freeze+ht+tag+pst seed 44 fold 4: 18 epochs, kept epoch 16 (val AUC 0.860), 29.1M trainable, last train loss 0.3733, 295s
+saved oof_new_unixcoder+pool+pw+es+soft+freeze+ht+tag+pst_seed44.csv (+ validation probabilities)
+saved oof_new_predict_every_type_seed44.csv (+ validation probabilities)
+saved oof_new_source_seed44.csv (+ validation probabilities)
+saved oof_new_tfidf_seed44.csv (+ validation probabilities)
+tfidf+pool seed 44 fold 0: 866 of 1090 pool prompts used (224 share a file with a test prompt)
+tfidf+pool seed 44 fold 1: 925 of 1090 pool prompts used (165 share a file with a test prompt)
+tfidf+pool seed 44 fold 2: 739 of 1090 pool prompts used (351 share a file with a test prompt)
+tfidf+pool seed 44 fold 3: 847 of 1090 pool prompts used (243 share a file with a test prompt)
+tfidf+pool seed 44 fold 4: 851 of 1090 pool prompts used (239 share a file with a test prompt)
+saved oof_new_tfidf+pool_seed44.csv (+ validation probabilities)
+saved oof_new_tfidf+pst_seed44.csv (+ validation probabilities)
+tfidf+pool+pst seed 44 fold 0: 866 of 1090 pool prompts used (224 share a file with a test prompt)
+tfidf+pool+pst seed 44 fold 1: 925 of 1090 pool prompts used (165 share a file with a test prompt)
+tfidf+pool+pst seed 44 fold 2: 739 of 1090 pool prompts used (351 share a file with a test prompt)
+tfidf+pool+pst seed 44 fold 3: 847 of 1090 pool prompts used (243 share a file with a test prompt)
+tfidf+pool+pst seed 44 fold 4: 851 of 1090 pool prompts used (239 share a file with a test prompt)
+saved oof_new_tfidf+pool+pst_seed44.csv (+ validation probabilities)

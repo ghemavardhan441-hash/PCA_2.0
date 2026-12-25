@@ -1,0 +1,110 @@
+{"id":"Q0771","func":0,"param":0,"dep":1,"ctx":0,"why":"Memory-mapped array constructor and its interface are unspecified"}
+{"id":"Q0772","func":0,"param":0,"dep":1,"ctx":1,"why":"DateTime conversion interface is unknown | Project-specific datetime representation is missing"}
+{"id":"Q0773","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"Q0774","func":1,"param":0,"dep":1,"ctx":1,"why":"Required list value structure is undefined | Complex type construction API is missing | Project schema conventions are unknown"}
+{"id":"Q0775","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"Q0776","func":1,"param":0,"dep":0,"ctx":0,"why":"Background level selection and subtraction behavior are unspecified"}
+{"id":"Q0777","func":0,"param":0,"dep":1,"ctx":1,"why":"Class declaration binding mechanism is unspecified | Existing interface declaration machinery is needed"}
+{"id":"Q0778","func":1,"param":0,"dep":0,"ctx":1,"why":"Treatment of unregistered extensions is unclear | Storage root access and validation reporting conventions are missing"}
+{"id":"Q0779","func":1,"param":0,"dep":0,"ctx":0,"why":"Error summary contents and division into log records are unspecified"}
+{"id":"Q0780","func":1,"param":1,"dep":1,"ctx":1,"why":"File inclusion criteria are unspecified | Relationship between working and relative directories is unclear | SourceFile construction interface is missing | Project inclusion rules are unknown"}
+{"id":"Q0781","func":0,"param":0,"dep":1,"ctx":1,"why":"Symbol and token constant interfaces are incomplete | Existing algebra token definitions are needed"}
+{"id":"Q0782","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"Q0783","func":1,"param":0,"dep":0,"ctx":0,"why":"Statistical method for estimating the background is unspecified"}
+{"id":"Q0784","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"Q0785","func":1,"param":1,"dep":0,"ctx":1,"why":"Rules for combining arguments and defaults are missing | Structure of spec_defaults is unclear | Answers file schema is unspecified"}
+{"id":"Q0786","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"Q0787","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"Q0788","func":0,"param":0,"dep":1,"ctx":0,"why":"The time unit expected by gevent.sleep is unspecified"}
+{"id":"Q0789","func":1,"param":0,"dep":0,"ctx":1,"why":"Request construction and response handling are unspecified | Internal API conventions are missing"}
+{"id":"Q0790","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"Q0791","func":1,"param":0,"dep":1,"ctx":1,"why":"Fixture lifecycle and random metric range are unspecified | Exporter construction API is missing | Project fixture and metric conventions are unknown"}
+{"id":"Q0792","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"Q0793","func":1,"param":0,"dep":0,"ctx":1,"why":"Settings and command-line options to add are unspecified | Project Object settings definitions are missing"}
+{"id":"Q0794","func":0,"param":0,"dep":1,"ctx":1,"why":"Regex helper and ValidationError interfaces are incomplete | Krake namespace validation implementation is needed"}
+{"id":"Q0795","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"Q0796","func":1,"param":0,"dep":0,"ctx":1,"why":"Fallback parsing behavior is unspecified | Magic Envelope representation and supported formats are unknown"}
+{"id":"Q0797","func":0,"param":0,"dep":1,"ctx":1,"why":"Date.weekday interface is not described | Project date access and weekday conventions are missing"}
+{"id":"Q0798","func":1,"param":1,"dep":0,"ctx":0,"why":"Handling of new keys and list merging is unclear | Second value could be a direct value or another dictionary entry"}
+{"id":"Q0799","func":0,"param":0,"dep":1,"ctx":1,"why":"Face styling interface is unspecified | Existing face representation is unknown"}
+{"id":"Q0800","func":1,"param":0,"dep":0,"ctx":1,"why":"Criteria for excluding addresses are unspecified | Project needinfo exclusion policy is missing"}
+{"id":"Q0801","func":0,"param":1,"dep":0,"ctx":1,"why":"Identifier encoding scheme is unclear | Project escaping conventions are missing"}
+{"id":"Q0802","func":0,"param":0,"dep":0,"ctx":1,"why":"Template filename source and naming conventions are unknown"}
+{"id":"Q0803","func":1,"param":1,"dep":0,"ctx":0,"why":"Command output and return behavior are unspecified | Arguments could be a command string or argument sequence"}
+{"id":"Q0804","func":1,"param":0,"dep":0,"ctx":1,"why":"Size could mean memory usage or value length | Cache element representation is unspecified"}
+{"id":"Q0805","func":0,"param":0,"dep":1,"ctx":1,"why":"Expression traversal and symbol identification interfaces are missing | Project expression tree structure is unknown"}
+{"id":"Q0806","func":1,"param":0,"dep":0,"ctx":0,"why":"Doubling could mean scaling individual functions or combining them"}
+{"id":"Q0807","func":0,"param":0,"dep":1,"ctx":0,"why":"External command and its output interface are unspecified"}
+{"id":"Q0808","func":1,"param":1,"dep":1,"ctx":0,"why":"Preloaded response return behavior is unclear | JSON body could be serialized text or a Python object | urllib3 request interface is incomplete"}
+{"id":"Q0809","func":1,"param":0,"dep":0,"ctx":1,"why":"Selection behavior is unspecified | Existing cache selection conventions are unknown"}
+{"id":"Q0810","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"Q0811","func":1,"param":0,"dep":0,"ctx":1,"why":"Hook behavior is entirely unspecified | Application processing conventions are missing"}
+{"id":"Q0812","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"Q0813","func":0,"param":0,"dep":1,"ctx":1,"why":"GOODBYE message transmission interface is missing | Connection state and protocol representation are unknown"}
+{"id":"Q0814","func":0,"param":0,"dep":1,"ctx":1,"why":"Date.year_month_day interface is unspecified | Internal DateTime date representation is missing"}
+{"id":"Q0815","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"Q0816","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"Q0817","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"Q0818","func":0,"param":0,"dep":1,"ctx":1,"why":"Custom DateTime construction and conversion interfaces are missing | Internal timezone representation is unknown"}
+{"id":"Q0819","func":0,"param":0,"dep":0,"ctx":1,"why":"Cache capacity storage and configuration are unspecified"}
+{"id":"Q0820","func":0,"param":0,"dep":1,"ctx":1,"why":"Plugin manager registration interface is missing | Valid plugin setup and project test conventions are unknown"}
+{"id":"Q0821","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"Q0822","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"Q0823","func":0,"param":0,"dep":0,"ctx":1,"why":"Project MIN_YEAR and MAX_YEAR values are unspecified"}
+{"id":"Q0824","func":0,"param":1,"dep":0,"ctx":1,"why":"ISSN placement and representation within the URI are unclear | Archive naming conventions are missing"}
+{"id":"Q0825","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"Q0826","func":1,"param":0,"dep":0,"ctx":0,"why":"Required numerical precision and rounding rules are unspecified"}
+{"id":"Q0827","func":0,"param":0,"dep":0,"ctx":1,"why":"Attribute chain structure and parent links are unknown"}
+{"id":"Q0828","func":1,"param":0,"dep":0,"ctx":1,"why":"Boolean could indicate availability or enabled status | Source of the ATL setting is unspecified"}
+{"id":"Q0829","func":0,"param":0,"dep":1,"ctx":1,"why":"Server message retrieval interface is missing | Protocol message classification and connection state are unknown"}
+{"id":"Q0830","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"Q0831","func":1,"param":0,"dep":0,"ctx":1,"why":"Required bug processing behavior is unspecified | Bugzilla query integration conventions are missing"}
+{"id":"Q0832","func":0,"param":0,"dep":1,"ctx":1,"why":"Custom Time comparison or conversion interface is missing | Internal time representation is unknown"}
+{"id":"Q0833","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"Q0834","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"Q0835","func":1,"param":0,"dep":0,"ctx":1,"why":"Temporary IR contents and setup are unspecified | Plugin configuration format and directory conventions are unknown"}
+{"id":"Q0836","func":0,"param":0,"dep":1,"ctx":1,"why":"Interface declaration retrieval API is missing | Existing declaration registry and inheritance machinery are needed"}
+{"id":"Q0837","func":0,"param":0,"dep":1,"ctx":1,"why":"Foreground styling interface is unspecified | Rendering environment and color representation are unknown"}
+{"id":"Q0838","func":1,"param":0,"dep":1,"ctx":1,"why":"Expected parsing result is unspecified | Sequence parser interface is missing | Existing parser state and grammar conventions are unknown"}
+{"id":"Q0839","func":1,"param":0,"dep":1,"ctx":1,"why":"Required TLS configuration values are unspecified | TlsClientConfiguration constructor is undocumented | Controller configuration conventions are missing"}
+{"id":"Q0840","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"Q0841","func":0,"param":0,"dep":1,"ctx":1,"why":"Date construction or retrieval interface is missing | Existing date representation is unknown"}
+{"id":"Q0842","func":1,"param":0,"dep":1,"ctx":1,"why":"Expected enum object or collection of members is unclear | ProjectTypes interface is unspecified | Project enum definitions are missing"}
+{"id":"Q0843","func":1,"param":1,"dep":0,"ctx":1,"why":"Required indexing and access structure are unspecified | Session statistics input format is unclear | Backup statistics schema is missing"}
+{"id":"Q0844","func":1,"param":0,"dep":1,"ctx":1,"why":"Precedence between argument sources is unspecified | Default getter calling convention is missing | Specification and answers file schemas are unknown"}
+{"id":"Q0845","func":1,"param":0,"dep":0,"ctx":1,"why":"Initial attribute values are unspecified | Existing class attributes and invariants are unknown"}
+{"id":"Q0846","func":0,"param":0,"dep":1,"ctx":1,"why":"Logical expression constructors and traversal interfaces are missing | Project expression tree representation is unknown"}
+{"id":"Q0847","func":1,"param":0,"dep":0,"ctx":1,"why":"Required failure response is unspecified | Bugzilla failure handling conventions are missing"}
+{"id":"Q0848","func":0,"param":0,"dep":1,"ctx":1,"why":"PyFS opening interface is unspecified | OCFL storage root location and configuration are unknown"}
+{"id":"Q0849","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"Q0850","func":0,"param":0,"dep":1,"ctx":1,"why":"Message construction and queue insertion interfaces are missing | Protocol encoding and outgoing queue structure are unknown"}
+{"id":"Q0851","func":1,"param":1,"dep":0,"ctx":0,"why":"Command output and return behavior are unspecified | Arguments could be a command string or argument sequence"}
+{"id":"Q0852","func":0,"param":0,"dep":0,"ctx":1,"why":"Project sentinel syntax and configuration commenting conventions are missing"}
+{"id":"Q0853","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"Q0854","func":1,"param":0,"dep":1,"ctx":1,"why":"Supported date grammar and parsing results are incomplete | Parserinfo and parsing helper interfaces are missing | Existing parser internals and result conventions are unknown"}
+{"id":"Q0855","func":0,"param":0,"dep":1,"ctx":1,"why":"Duration construction and component access interfaces are unspecified | Custom duration representation is missing"}
+{"id":"Q0856","func":1,"param":0,"dep":1,"ctx":1,"why":"Action ordering and execution rules are unspecified | Action and backup hook interfaces are missing | Configuration schema and orchestration conventions are unknown"}
+{"id":"Q0857","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"Q0858","func":1,"param":1,"dep":0,"ctx":1,"why":"Version validation criteria are unspecified | Nested version entry format is unclear | Inventory and manifest domain rules are missing"}
+{"id":"Q0859","func":1,"param":1,"dep":1,"ctx":1,"why":"XML-to-entity mapping rules are unspecified | XML payload schema is unclear | Entity construction and key retrieval interfaces are missing | Protocol-specific entity conventions are unknown"}
+{"id":"Q0860","func":0,"param":0,"dep":1,"ctx":1,"why":"Sequence filling and source invocation interfaces are incomplete | Existing sequence hierarchy and buffer management conventions are needed"}
+{"id":"Q0861","func":1,"param":1,"dep":0,"ctx":0,"why":"Command output and return behavior are unspecified | Arguments could be a command string or argument sequence"}
+{"id":"Q0862","func":1,"param":0,"dep":0,"ctx":1,"why":"Required extra data is unspecified | Template variables and data sources are unknown"}
+{"id":"Q0863","func":1,"param":1,"dep":0,"ctx":1,"why":"Appending versus merging records is unclear | added_fp could be a path or file object | Current file format and update conventions are missing"}
+{"id":"Q0864","func":1,"param":1,"dep":0,"ctx":1,"why":"Version placement and update behavior are unclear | Roles of class_name and filename are unspecified | Package version storage conventions are unknown"}
+{"id":"Q0865","func":0,"param":0,"dep":0,"ctx":1,"why":"Existing storage location for the fork master flag is unknown"}
+{"id":"Q0866","func":0,"param":0,"dep":0,"ctx":1,"why":"Character source and current cursor representation are unspecified"}
+{"id":"Q0867","func":1,"param":0,"dep":0,"ctx":1,"why":"Date range calculation is unspecified | Bugzilla query date sources and formatting conventions are missing"}
+{"id":"Q0868","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"Q0869","func":0,"param":1,"dep":0,"ctx":1,"why":"CA list entry representation is unclear | Krake hook secret keys and certificate packaging conventions are missing"}
+{"id":"Q0870","func":1,"param":0,"dep":0,"ctx":1,"why":"Duplicate retention and resulting order are unspecified | Parent chain and attribute storage structure are unknown"}
+{"id":"Q0871","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"Q0872","func":1,"param":1,"dep":1,"ctx":1,"why":"Specification combination semantics are unspecified | Specification and interface operand representations are unclear | Combination and construction APIs are missing | Project interface declaration rules are unknown"}
+{"id":"Q0873","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"Q0874","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"Q0875","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"Q0876","func":1,"param":0,"dep":0,"ctx":0,"why":"XML example provides no requested operation or expected result"}
+{"id":"Q0877","func":1,"param":0,"dep":1,"ctx":1,"why":"Required nested list structure is undefined | Complex type construction API is missing | Project schema conventions are unknown"}
+{"id":"Q0878","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"Q0879","func":1,"param":0,"dep":0,"ctx":1,"why":"Replacement behavior is unspecified | Existing clone_from signature and surrounding test setup are missing"}
+{"id":"Q0880","func":0,"param":0,"dep":0,"ctx":0,"why":""}

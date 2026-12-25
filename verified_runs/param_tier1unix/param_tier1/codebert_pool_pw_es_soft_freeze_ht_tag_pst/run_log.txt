@@ -1,0 +1,180 @@
+301 prompts, 277 task groups | device cuda | model microsoft/codebert-base | labels ['new'] | seeds [42, 43, 44]
+  new labels positive rate F/P/D/C: [0.402, 0.126, 0.262, 0.801]
+pool training prompts: 1090, positive rate F/P/D/C [0.422, 0.116, 0.386, 0.772]
+soft targets: annotator votes/3 from data/stage1_v32_votes.csv (1921 prompts)
+seed 42: frozen folds from data/stage1_v32_cv_folds.csv
+codebert+pool+pw+es+soft+freeze+ht+tag+pst seed 42 fold 0: 884 of 1090 pool prompts used (206 share a file with a test prompt)
+Token indices sequence length is longer than the specified maximum sequence length for this model (648 > 512). Running this sequence through the model will result in indexing errors
+  new codebert+pool+pw+es+soft+freeze+ht+tag+pst seed 42 fold 0: 18 epochs, kept epoch 15 (val AUC 0.864), 29.1M trainable, last train loss 0.4381, 259s
+codebert+pool+pw+es+soft+freeze+ht+tag+pst seed 42 fold 1: 781 of 1090 pool prompts used (309 share a file with a test prompt)
+Token indices sequence length is longer than the specified maximum sequence length for this model (1046 > 512). Running this sequence through the model will result in indexing errors
+  new codebert+pool+pw+es+soft+freeze+ht+tag+pst seed 42 fold 1: 18 epochs, kept epoch 18 (val AUC 0.801), 29.1M trainable, last train loss 0.4431, 233s
+codebert+pool+pw+es+soft+freeze+ht+tag+pst seed 42 fold 2: 983 of 1090 pool prompts used (107 share a file with a test prompt)
+Token indices sequence length is longer than the specified maximum sequence length for this model (518 > 512). Running this sequence through the model will result in indexing errors
+  new codebert+pool+pw+es+soft+freeze+ht+tag+pst seed 42 fold 2: 18 epochs, kept epoch 7 (val AUC 0.803), 29.1M trainable, last train loss 0.4075, 277s
+codebert+pool+pw+es+soft+freeze+ht+tag+pst seed 42 fold 3: 877 of 1090 pool prompts used (213 share a file with a test prompt)
+Token indices sequence length is longer than the specified maximum sequence length for this model (745 > 512). Running this sequence through the model will result in indexing errors
+  new codebert+pool+pw+es+soft+freeze+ht+tag+pst seed 42 fold 3: 18 epochs, kept epoch 14 (val AUC 0.904), 29.1M trainable, last train loss 0.4278, 280s
+codebert+pool+pw+es+soft+freeze+ht+tag+pst seed 42 fold 4: 735 of 1090 pool prompts used (355 share a file with a test prompt)
+Token indices sequence length is longer than the specified maximum sequence length for this model (1112 > 512). Running this sequence through the model will result in indexing errors
+  new codebert+pool+pw+es+soft+freeze+ht+tag+pst seed 42 fold 4: 18 epochs, kept epoch 17 (val AUC 0.808), 29.1M trainable, last train loss 0.4457, 442s
+saved oof_new_codebert+pool+pw+es+soft+freeze+ht+tag+pst_seed42.csv (+ validation probabilities)
+saved oof_new_predict_every_type_seed42.csv (+ validation probabilities)
+saved oof_new_source_seed42.csv (+ validation probabilities)
+saved oof_new_tfidf_seed42.csv (+ validation probabilities)
+tfidf+pool seed 42 fold 0: 884 of 1090 pool prompts used (206 share a file with a test prompt)
+tfidf+pool seed 42 fold 1: 781 of 1090 pool prompts used (309 share a file with a test prompt)
+tfidf+pool seed 42 fold 2: 983 of 1090 pool prompts used (107 share a file with a test prompt)
+tfidf+pool seed 42 fold 3: 877 of 1090 pool prompts used (213 share a file with a test prompt)
+tfidf+pool seed 42 fold 4: 735 of 1090 pool prompts used (355 share a file with a test prompt)
+saved oof_new_tfidf+pool_seed42.csv (+ validation probabilities)
+saved oof_new_tfidf+pst_seed42.csv (+ validation probabilities)
+tfidf+pool+pst seed 42 fold 0: 884 of 1090 pool prompts used (206 share a file with a test prompt)
+tfidf+pool+pst seed 42 fold 1: 781 of 1090 pool prompts used (309 share a file with a test prompt)
+tfidf+pool+pst seed 42 fold 2: 983 of 1090 pool prompts used (107 share a file with a test prompt)
+tfidf+pool+pst seed 42 fold 3: 877 of 1090 pool prompts used (213 share a file with a test prompt)
+tfidf+pool+pst seed 42 fold 4: 735 of 1090 pool prompts used (355 share a file with a test prompt)
+saved oof_new_tfidf+pool+pst_seed42.csv (+ validation probabilities)
+seed 43: frozen folds from data/stage1_v32_cv_folds.csv
+codebert+pool+pw+es+soft+freeze+ht+tag+pst seed 43 fold 0: 901 of 1090 pool prompts used (189 share a file with a test prompt)
+Token indices sequence length is longer than the specified maximum sequence length for this model (726 > 512). Running this sequence through the model will result in indexing errors
+  new codebert+pool+pw+es+soft+freeze+ht+tag+pst seed 43 fold 0: 18 epochs, kept epoch 14 (val AUC 0.790), 29.1M trainable, last train loss 0.4202, 523s
+codebert+pool+pw+es+soft+freeze+ht+tag+pst seed 43 fold 1: 778 of 1090 pool prompts used (312 share a file with a test prompt)
+Token indices sequence length is longer than the specified maximum sequence length for this model (542 > 512). Running this sequence through the model will result in indexing errors
+  new codebert+pool+pw+es+soft+freeze+ht+tag+pst seed 43 fold 1: 18 epochs, kept epoch 12 (val AUC 0.891), 29.1M trainable, last train loss 0.4346, 250s
+codebert+pool+pw+es+soft+freeze+ht+tag+pst seed 43 fold 2: 858 of 1090 pool prompts used (232 share a file with a test prompt)
+Token indices sequence length is longer than the specified maximum sequence length for this model (605 > 512). Running this sequence through the model will result in indexing errors
+  new codebert+pool+pw+es+soft+freeze+ht+tag+pst seed 43 fold 2: 18 epochs, kept epoch 15 (val AUC 0.870), 29.1M trainable, last train loss 0.4138, 245s
+codebert+pool+pw+es+soft+freeze+ht+tag+pst seed 43 fold 3: 824 of 1090 pool prompts used (266 share a file with a test prompt)
+Token indices sequence length is longer than the specified maximum sequence length for this model (648 > 512). Running this sequence through the model will result in indexing errors
+  new codebert+pool+pw+es+soft+freeze+ht+tag+pst seed 43 fold 3: 18 epochs, kept epoch 12 (val AUC 0.872), 29.1M trainable, last train loss 0.4277, 236s
+codebert+pool+pw+es+soft+freeze+ht+tag+pst seed 43 fold 4: 850 of 1090 pool prompts used (240 share a file with a test prompt)
+Token indices sequence length is longer than the specified maximum sequence length for this model (693 > 512). Running this sequence through the model will result in indexing errors
+  new codebert+pool+pw+es+soft+freeze+ht+tag+pst seed 43 fold 4: 18 epochs, kept epoch 15 (val AUC 0.807), 29.1M trainable, last train loss 0.4188, 242s
+saved oof_new_codebert+pool+pw+es+soft+freeze+ht+tag+pst_seed43.csv (+ validation probabilities)
+saved oof_new_predict_every_type_seed43.csv (+ validation probabilities)
+saved oof_new_source_seed43.csv (+ validation probabilities)
+saved oof_new_tfidf_seed43.csv (+ validation probabilities)
+tfidf+pool seed 43 fold 0: 901 of 1090 pool prompts used (189 share a file with a test prompt)
+tfidf+pool seed 43 fold 1: 778 of 1090 pool prompts used (312 share a file with a test prompt)
+tfidf+pool seed 43 fold 2: 858 of 1090 pool prompts used (232 share a file with a test prompt)
+tfidf+pool seed 43 fold 3: 824 of 1090 pool prompts used (266 share a file with a test prompt)
+tfidf+pool seed 43 fold 4: 850 of 1090 pool prompts used (240 share a file with a test prompt)
+saved oof_new_tfidf+pool_seed43.csv (+ validation probabilities)
+saved oof_new_tfidf+pst_seed43.csv (+ validation probabilities)
+tfidf+pool+pst seed 43 fold 0: 901 of 1090 pool prompts used (189 share a file with a test prompt)
+tfidf+pool+pst seed 43 fold 1: 778 of 1090 pool prompts used (312 share a file with a test prompt)
+tfidf+pool+pst seed 43 fold 2: 858 of 1090 pool prompts used (232 share a file with a test prompt)
+tfidf+pool+pst seed 43 fold 3: 824 of 1090 pool prompts used (266 share a file with a test prompt)
+tfidf+pool+pst seed 43 fold 4: 850 of 1090 pool prompts used (240 share a file with a test prompt)
+saved oof_new_tfidf+pool+pst_seed43.csv (+ validation probabilities)
+seed 44: frozen folds from data/stage1_v32_cv_folds.csv
+codebert+pool+pw+es+soft+freeze+ht+tag+pst seed 44 fold 0: 866 of 1090 pool prompts used (224 share a file with a test prompt)
+Token indices sequence length is longer than the specified maximum sequence length for this model (518 > 512). Running this sequence through the model will result in indexing errors
+  new codebert+pool+pw+es+soft+freeze+ht+tag+pst seed 44 fold 0: 18 epochs, kept epoch 17 (val AUC 0.835), 29.1M trainable, last train loss 0.4323, 247s
+codebert+pool+pw+es+soft+freeze+ht+tag+pst seed 44 fold 1: 925 of 1090 pool prompts used (165 share a file with a test prompt)
+Token indices sequence length is longer than the specified maximum sequence length for this model (707 > 512). Running this sequence through the model will result in indexing errors
+  new codebert+pool+pw+es+soft+freeze+ht+tag+pst seed 44 fold 1: 18 epochs, kept epoch 8 (val AUC 0.876), 29.1M trainable, last train loss 0.4423, 260s
+codebert+pool+pw+es+soft+freeze+ht+tag+pst seed 44 fold 2: 739 of 1090 pool prompts used (351 share a file with a test prompt)
+Token indices sequence length is longer than the specified maximum sequence length for this model (801 > 512). Running this sequence through the model will result in indexing errors
+  new codebert+pool+pw+es+soft+freeze+ht+tag+pst seed 44 fold 2: 18 epochs, kept epoch 15 (val AUC 0.842), 29.1M trainable, last train loss 0.4649, 218s
+codebert+pool+pw+es+soft+freeze+ht+tag+pst seed 44 fold 3: 847 of 1090 pool prompts used (243 share a file with a test prompt)
+Token indices sequence length is longer than the specified maximum sequence length for this model (542 > 512). Running this sequence through the model will result in indexing errors
+  new codebert+pool+pw+es+soft+freeze+ht+tag+pst seed 44 fold 3: 18 epochs, kept epoch 16 (val AUC 0.843), 29.1M trainable, last train loss 0.4398, 242s
+codebert+pool+pw+es+soft+freeze+ht+tag+pst seed 44 fold 4: 851 of 1090 pool prompts used (239 share a file with a test prompt)
+Token indices sequence length is longer than the specified maximum sequence length for this model (909 > 512). Running this sequence through the model will result in indexing errors
+  new codebert+pool+pw+es+soft+freeze+ht+tag+pst seed 44 fold 4: 18 epochs, kept epoch 17 (val AUC 0.859), 29.1M trainable, last train loss 0.4397, 243s
+saved oof_new_codebert+pool+pw+es+soft+freeze+ht+tag+pst_seed44.csv (+ validation probabilities)
+saved oof_new_predict_every_type_seed44.csv (+ validation probabilities)
+saved oof_new_source_seed44.csv (+ validation probabilities)
+saved oof_new_tfidf_seed44.csv (+ validation probabilities)
+tfidf+pool seed 44 fold 0: 866 of 1090 pool prompts used (224 share a file with a test prompt)
+tfidf+pool seed 44 fold 1: 925 of 1090 pool prompts used (165 share a file with a test prompt)
+tfidf+pool seed 44 fold 2: 739 of 1090 pool prompts used (351 share a file with a test prompt)
+tfidf+pool seed 44 fold 3: 847 of 1090 pool prompts used (243 share a file with a test prompt)
+tfidf+pool seed 44 fold 4: 851 of 1090 pool prompts used (239 share a file with a test prompt)
+saved oof_new_tfidf+pool_seed44.csv (+ validation probabilities)
+saved oof_new_tfidf+pst_seed44.csv (+ validation probabilities)
+tfidf+pool+pst seed 44 fold 0: 866 of 1090 pool prompts used (224 share a file with a test prompt)
+tfidf+pool+pst seed 44 fold 1: 925 of 1090 pool prompts used (165 share a file with a test prompt)
+tfidf+pool+pst seed 44 fold 2: 739 of 1090 pool prompts used (351 share a file with a test prompt)
+tfidf+pool+pst seed 44 fold 3: 847 of 1090 pool prompts used (243 share a file with a test prompt)
+tfidf+pool+pst seed 44 fold 4: 851 of 1090 pool prompts used (239 share a file with a test prompt)
+saved oof_new_tfidf+pool+pst_seed44.csv (+ validation probabilities)
+/home/gudahvr_iitp/PCA_2.O/experiments/stage1_relabel/train_codebert_cv.py:426: RuntimeWarning: Mean of empty slice
+  **{f"f1_{k}": v for k, v in zip(K, f1)}, mean_auc=np.nanmean(auc),
+/home/gudahvr_iitp/PCA_2.O/experiments/stage1_relabel/train_codebert_cv.py:427: RuntimeWarning: Mean of empty slice
+  **{f"auc_{k}": v for k, v in zip(K, auc)}, mean_ap=np.nanmean(ap)))
+/home/gudahvr_iitp/PCA_2.O/experiments/stage1_relabel/train_codebert_cv.py:426: RuntimeWarning: Mean of empty slice
+  **{f"f1_{k}": v for k, v in zip(K, f1)}, mean_auc=np.nanmean(auc),
+/home/gudahvr_iitp/PCA_2.O/experiments/stage1_relabel/train_codebert_cv.py:427: RuntimeWarning: Mean of empty slice
+  **{f"auc_{k}": v for k, v in zip(K, auc)}, mean_ap=np.nanmean(ap)))
+/home/gudahvr_iitp/PCA_2.O/experiments/stage1_relabel/train_codebert_cv.py:426: RuntimeWarning: Mean of empty slice
+  **{f"f1_{k}": v for k, v in zip(K, f1)}, mean_auc=np.nanmean(auc),
+/home/gudahvr_iitp/PCA_2.O/experiments/stage1_relabel/train_codebert_cv.py:427: RuntimeWarning: Mean of empty slice
+  **{f"auc_{k}": v for k, v in zip(K, auc)}, mean_ap=np.nanmean(ap)))
+/home/gudahvr_iitp/PCA_2.O/experiments/stage1_relabel/train_codebert_cv.py:426: RuntimeWarning: Mean of empty slice
+  **{f"f1_{k}": v for k, v in zip(K, f1)}, mean_auc=np.nanmean(auc),
+/home/gudahvr_iitp/PCA_2.O/experiments/stage1_relabel/train_codebert_cv.py:427: RuntimeWarning: Mean of empty slice
+  **{f"auc_{k}": v for k, v in zip(K, auc)}, mean_ap=np.nanmean(ap)))
+/home/gudahvr_iitp/PCA_2.O/experiments/stage1_relabel/train_codebert_cv.py:426: RuntimeWarning: Mean of empty slice
+  **{f"f1_{k}": v for k, v in zip(K, f1)}, mean_auc=np.nanmean(auc),
+/home/gudahvr_iitp/PCA_2.O/experiments/stage1_relabel/train_codebert_cv.py:427: RuntimeWarning: Mean of empty slice
+  **{f"auc_{k}": v for k, v in zip(K, auc)}, mean_ap=np.nanmean(ap)))
+/home/gudahvr_iitp/PCA_2.O/experiments/stage1_relabel/train_codebert_cv.py:426: RuntimeWarning: Mean of empty slice
+  **{f"f1_{k}": v for k, v in zip(K, f1)}, mean_auc=np.nanmean(auc),
+/home/gudahvr_iitp/PCA_2.O/experiments/stage1_relabel/train_codebert_cv.py:427: RuntimeWarning: Mean of empty slice
+  **{f"auc_{k}": v for k, v in zip(K, auc)}, mean_ap=np.nanmean(ap)))
+/home/gudahvr_iitp/PCA_2.O/experiments/stage1_relabel/train_codebert_cv.py:426: RuntimeWarning: Mean of empty slice
+  **{f"f1_{k}": v for k, v in zip(K, f1)}, mean_auc=np.nanmean(auc),
+/home/gudahvr_iitp/PCA_2.O/experiments/stage1_relabel/train_codebert_cv.py:427: RuntimeWarning: Mean of empty slice
+  **{f"auc_{k}": v for k, v in zip(K, auc)}, mean_ap=np.nanmean(ap)))
+/home/gudahvr_iitp/PCA_2.O/experiments/stage1_relabel/train_codebert_cv.py:426: RuntimeWarning: Mean of empty slice
+  **{f"f1_{k}": v for k, v in zip(K, f1)}, mean_auc=np.nanmean(auc),
+/home/gudahvr_iitp/PCA_2.O/experiments/stage1_relabel/train_codebert_cv.py:427: RuntimeWarning: Mean of empty slice
+  **{f"auc_{k}": v for k, v in zip(K, auc)}, mean_ap=np.nanmean(ap)))
+/home/gudahvr_iitp/PCA_2.O/experiments/stage1_relabel/train_codebert_cv.py:426: RuntimeWarning: Mean of empty slice
+  **{f"f1_{k}": v for k, v in zip(K, f1)}, mean_auc=np.nanmean(auc),
+/home/gudahvr_iitp/PCA_2.O/experiments/stage1_relabel/train_codebert_cv.py:427: RuntimeWarning: Mean of empty slice
+  **{f"auc_{k}": v for k, v in zip(K, auc)}, mean_ap=np.nanmean(ap)))
+# CodeBERT detector, grouped 5-fold CV over unique prompts
+
+Seeds: [42, 43, 44]. Every prompt is tested once per seed; same folds for all rows.
+Lift = macro-F1 minus the best trivial baseline (predict every type / source only) for the same labels.
+
+## all (n = 301)
+
+| Labels | Method | Macro-F1 (mean ± SD) | Lift | Mean AUC | Mean AP | F1 F/P/D/C | AUC F/P/D/C |
+|---|---|---|---|---|---|---|---|
+| new | predict every type | 0.526 ± 0.000 | -0.036 | nan | nan | 0.57/0.22/0.42/0.89 | –/–/–/– |
+| new | source | 0.562 ± 0.002 | +0.000 | 0.647 | 0.470 | 0.59/0.30/0.47/0.89 | 0.60/0.66/0.64/0.69 |
+| new | tfidf | 0.593 ± 0.021 | +0.031 | 0.768 | 0.654 | 0.58/0.38/0.51/0.90 | 0.69/0.79/0.73/0.86 |
+| new | codebert+pool+pw+es+soft+freeze+ht+tag+pst | 0.633 ± 0.040 | +0.071 | 0.800 | 0.701 | 0.61/0.51/0.53/0.89 | 0.75/0.82/0.82/0.82 |
+| new | tfidf+pool | 0.601 ± 0.011 | +0.039 | 0.764 | 0.663 | 0.60/0.39/0.51/0.90 | 0.72/0.73/0.75/0.85 |
+| new | tfidf+pool+pst | 0.583 ± 0.016 | +0.021 | 0.764 | 0.663 | 0.60/0.35/0.48/0.90 | 0.72/0.73/0.75/0.85 |
+| new | tfidf+pst | 0.575 ± 0.021 | +0.013 | 0.768 | 0.654 | 0.59/0.35/0.47/0.90 | 0.69/0.79/0.73/0.86 |
+
+## coderEval (n = 192)
+
+| Labels | Method | Macro-F1 (mean ± SD) | Lift | Mean AUC | Mean AP | F1 F/P/D/C | AUC F/P/D/C |
+|---|---|---|---|---|---|---|---|
+| new | predict every type | 0.575 ± 0.000 | +0.000 | nan | nan | 0.65/0.31/0.52/0.83 | –/–/–/– |
+| new | source | 0.575 ± 0.000 | +0.000 | 0.500 | 0.428 | 0.65/0.31/0.52/0.83 | 0.50/0.51/0.49/0.49 |
+| new | tfidf | 0.627 ± 0.019 | +0.052 | 0.750 | 0.683 | 0.69/0.41/0.58/0.83 | 0.73/0.75/0.72/0.79 |
+| new | codebert+pool+pw+es+soft+freeze+ht+tag+pst | 0.684 ± 0.041 | +0.109 | 0.797 | 0.734 | 0.69/0.55/0.67/0.82 | 0.78/0.80/0.85/0.77 |
+| new | tfidf+pool | 0.644 ± 0.005 | +0.069 | 0.765 | 0.705 | 0.72/0.42/0.60/0.83 | 0.78/0.70/0.78/0.80 |
+| new | tfidf+pool+pst | 0.637 ± 0.007 | +0.062 | 0.765 | 0.705 | 0.71/0.42/0.58/0.83 | 0.78/0.70/0.78/0.80 |
+| new | tfidf+pst | 0.626 ± 0.020 | +0.051 | 0.750 | 0.683 | 0.69/0.41/0.57/0.84 | 0.73/0.75/0.72/0.79 |
+
+## swe-bench (n = 109)
+
+| Labels | Method | Macro-F1 (mean ± SD) | Lift | Mean AUC | Mean AP | F1 F/P/D/C | AUC F/P/D/C |
+|---|---|---|---|---|---|---|---|
+| new | predict every type | 0.415 ± 0.000 | +0.000 | nan | nan | 0.42/0.05/0.20/0.99 | –/–/–/– |
+| new | source | 0.334 ± 0.035 | -0.081 | 0.389 | 0.336 | 0.19/0.00/0.16/0.99 | 0.47/0.32/0.48/0.28 |
+| new | tfidf | 0.369 ± 0.038 | -0.046 | 0.581 | 0.363 | 0.33/0.02/0.14/0.99 | 0.46/0.52/0.51/0.84 |
+| new | codebert+pool+pw+es+soft+freeze+ht+tag+pst | 0.387 ± 0.010 | -0.028 | 0.581 | 0.397 | 0.36/0.04/0.17/0.98 | 0.63/0.55/0.53/0.63 |
+| new | tfidf+pool | 0.361 ± 0.020 | -0.054 | 0.522 | 0.361 | 0.28/0.04/0.14/0.98 | 0.44/0.46/0.51/0.68 |
+| new | tfidf+pool+pst | 0.386 ± 0.013 | -0.029 | 0.522 | 0.361 | 0.35/0.01/0.19/0.98 | 0.44/0.46/0.51/0.68 |
+| new | tfidf+pst | 0.377 ± 0.006 | -0.038 | 0.581 | 0.363 | 0.34/0.01/0.18/0.98 | 0.46/0.52/0.51/0.84 |
+

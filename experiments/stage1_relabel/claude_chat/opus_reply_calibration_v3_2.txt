@@ -1,0 +1,50 @@
+{"id": "P01", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: the regex source or getter is not named; ctx: the project's key regex rules are not given"}
+{"id": "P02", "func": 1, "param": 1, "dep": 0, "ctx": 1, "why": "func: what to extract and return is open; param: format of issue unknown; ctx: domain meaning of number/suppl"}
+{"id": "P03", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "P04", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: depends on Django's deletion Collector and signal code"}
+{"id": "P05", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: depends on the existing autoreloader argument-building code"}
+{"id": "P06", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: unnamed key/value validators or regexes; ctx: project label regex rules"}
+{"id": "P07", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: histogram/graph interfaces (bins, constructor, scale) not described; ctx: project's own classes"}
+{"id": "P08", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: the required spec fields are a project rule that is not given"}
+{"id": "P09", "func": 1, "param": 1, "dep": 0, "ctx": 1, "why": "func: limiting behaviour of absolute_max not specified; param: meaning/default of absolute_max undefined; ctx: existing formset code"}
+{"id": "P10", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: histogram's internal edges/bins structure not given"}
+{"id": "P11", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: in-style object and escape attributes not described; ctx: project's parameter-style definitions"}
+{"id": "P12", "func": 1, "param": 1, "dep": 0, "ctx": 1, "why": "func: what makes an argument silenced is open; param: structure of args unclear; ctx: project's silencing rules"}
+{"id": "P13", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: depends on the existing ModelAdmin.get_inline_instances code"}
+{"id": "P14", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: existing json_script code and the docs file to update are not given"}
+{"id": "P15", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: exact --update semantics left to South reference; dep: autodetector/writer units not named; ctx: makemigrations internals"}
+{"id": "P16", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: fetch helper and XRD parsing interface not described; ctx: project's federation utilities"}
+{"id": "P17", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: depends on admindocs model-detail view code"}
+{"id": "P18", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: depends on Field choices handling and checks code"}
+{"id": "P19", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: how to obtain the plugin manager is not named; ctx: project's service registry"}
+{"id": "P20", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: the project's CLI arguments and subcommands are not given"}
+{"id": "P21", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: append method and Response class interface not described; ctx: Bolt message format and queue internals"}
+{"id": "P22", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: structure of the project's spec dictionary not given"}
+{"id": "P23", "func": 1, "param": 0, "dep": 0, "ctx": 0, "why": "func: 'minimum equivalent' rule (which bases to drop, duplicate handling) not defined"}
+{"id": "P24", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: the script's command-line options are not given"}
+{"id": "P25", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: fetch and webfinger-parsing helpers not named; ctx: project's federation utilities and dict format"}
+{"id": "P26", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: depends on the ASGIHandler request-handling code"}
+{"id": "P27", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: the regex source or getter is not named; ctx: the project's value regex rules are not given"}
+{"id": "P28", "func": 0, "param": 1, "dep": 0, "ctx": 1, "why": "param: before/after could be single bytes or a collection of delimiters; ctx: instance attributes to set are not given"}
+{"id": "P29", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: existing option-lookup helper not named; ctx: spec dict structure not given"}
+{"id": "P30", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: recursive context-update helper and parsed error names not described; ctx: graph internals"}
+{"id": "P31", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: add a skip flag or fail gracefully, left open; ctx: makemigrations command code"}
+{"id": "P32", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: Krake resource-name rules are not given"}
+{"id": "P33", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "P34", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: prefetch_related_objects not named; ctx: QuerySet iterator internals"}
+{"id": "P35", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: which fields count as identifying fields is a project rule that is not given"}
+{"id": "P36", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: what to reset is unspecified; ctx: the object's state is not given"}
+{"id": "P37", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: depends on BaseCommand/OutputWrapper color handling code"}
+{"id": "P38", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: subclass name, fields and behaviour open; dep: Point interface not described; ctx: project's Point class"}
+{"id": "P39", "func": 1, "param": 1, "dep": 0, "ctx": 1, "why": "func: db_default semantics not concretely specified; param: literal vs expression values unclear; ctx: schema editor and field internals"}
+{"id": "P40", "func": 1, "param": 0, "dep": 0, "ctx": 0, "why": "func: dict values could be child text or child nodes"}
+{"id": "P41", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "P42", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: how to obtain the workspace manager is not named; ctx: project's service registry"}
+{"id": "P43", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: depends on the existing sensitive_variables decorator code"}
+{"id": "P44", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "P45", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: how to construct Bookmarks is not described; ctx: Bookmarks internal representation"}
+{"id": "P46", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: depends on the existing json_script implementation"}
+{"id": "P47", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: SQLParams converter internals not described; ctx: project's style-conversion classes"}
+{"id": "P48", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: depends on M2M field checks and related manager add code"}
+{"id": "P49", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "P50", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: depends on the PostgreSQL dbshell client code"}

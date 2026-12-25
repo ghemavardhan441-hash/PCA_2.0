@@ -1,0 +1,50 @@
+{"id": "R052", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: unnamed context-update helper; ctx: graph's internal field/error-name structures"}
+{"id": "R053", "func": 1, "param": 1, "dep": 0, "ctx": 0, "why": "func: content/layout of the readable string unspecified; param: meaning of max_path_level unclear"}
+{"id": "R054", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: return shape and whether inherited attributes are included open; ctx: interface class internals"}
+{"id": "R055", "func": 1, "param": 0, "dep": 0, "ctx": 0, "why": "func: NodeInfo schema version and default document path not decided"}
+{"id": "R056", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: depends on Django's existing atomic/connection implementation"}
+{"id": "R057", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: keys/values of returned dict undefined; ctx: project's option definitions"}
+{"id": "R058", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: depends on existing changelist_view code"}
+{"id": "R059", "func": 1, "param": 0, "dep": 0, "ctx": 0, "why": "func: recursive or not, names vs full paths unspecified"}
+{"id": "R060", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: depends on BaseCommand parser/skip_checks internals"}
+{"id": "R061", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: 'data' refers to an existing object buffer not shown"}
+{"id": "R062", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: 'data' refers to an existing object buffer not shown"}
+{"id": "R063", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: depends on existing auth system check code"}
+{"id": "R064", "func": 1, "param": 1, "dep": 0, "ctx": 0, "why": "func: behaviour when overwrite is false (append or refuse) open; param: binary vs text buffer contradictory"}
+{"id": "R065", "func": 1, "param": 0, "dep": 0, "ctx": 0, "why": "func: where the cache comes from and how keys/per-instance caching work is open"}
+{"id": "R066", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: depends on migration SQL collection code"}
+{"id": "R067", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: which validation checks to perform unspecified; dep: unnamed validator/error-reporting helpers; ctx: validator class state and spec rules"}
+{"id": "R068", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: depends on existing get_child_arguments code"}
+{"id": "R069", "func": 1, "param": 0, "dep": 0, "ctx": 0, "why": "func: which git command, sort vs filter, separator format unclear"}
+{"id": "R070", "func": 1, "param": 0, "dep": 0, "ctx": 0, "why": "func: exact Windows/CMD splitting rules (quotes, backslashes, operators) unspecified"}
+{"id": "R071", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: depends on existing _get_deterministic_ordering code"}
+{"id": "R072", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: unnamed fold/conversion helpers; ctx: target timezone is the enclosing tzinfo object"}
+{"id": "R073", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: depends on how models attach indexes/constraints"}
+{"id": "R074", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: existing backend logging and transaction code and log style"}
+{"id": "R075", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: unnamed Structure type to build; ctx: project's packstream dehydration format"}
+{"id": "R076", "func": 0, "param": 1, "dep": 0, "ctx": 1, "why": "param: format of observer_schema list unclear; ctx: project's manifest/schema conventions"}
+{"id": "R077", "func": 1, "param": 0, "dep": 0, "ctx": 0, "why": "func: keep only vs filter out ignored files contradictory; git command and sorting unclear"}
+{"id": "R078", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: depends on existing backend logging code"}
+{"id": "R079", "func": 1, "param": 0, "dep": 0, "ctx": 0, "why": "func: where the cache comes from and how keys are built is open"}
+{"id": "R080", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "R081", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: unnamed test-DB clone/connection setup helpers; ctx: parallel runner internals"}
+{"id": "R082", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: unnamed project deprecation warning class; ctx: Signer code and deprecation conventions"}
+{"id": "R083", "func": 0, "param": 1, "dep": 1, "ctx": 1, "why": "param: 'Time' could be datetime.time or a custom class; dep: unnamed Structure type; ctx: packstream format"}
+{"id": "R084", "func": 1, "param": 0, "dep": 0, "ctx": 0, "why": "func: what to extract and return from the webfinger is unspecified"}
+{"id": "R085", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: remove at once vs deprecation path open; ctx: generic view internals"}
+{"id": "R086", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: _use_c_impl and its helpers named but not described; ctx: project's PURE_PYTHON semantics"}
+{"id": "R087", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: unnamed bin-initialization helper; ctx: histogram's internal attributes"}
+{"id": "R088", "func": 1, "param": 0, "dep": 0, "ctx": 0, "why": "func: which quote characters and where (ends only or all) unspecified"}
+{"id": "R089", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: asset/rendition rule and returned dict open; ctx: external 'packages' structure and domain rules"}
+{"id": "R090", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: depends on existing built-in validators code"}
+{"id": "R091", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: depends on existing slugify implementation"}
+{"id": "R092", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "R093", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "R094", "func": 0, "param": 1, "dep": 0, "ctx": 1, "why": "param: format of observer_schema list unclear; ctx: project's manifest/schema conventions"}
+{"id": "R095", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: depends on dbshell command and backend client code"}
+{"id": "R096", "func": 1, "param": 0, "dep": 0, "ctx": 0, "why": "func: only the literal 'w:st=\"' or every 'w:xxx=\"' prefix unclear"}
+{"id": "R097", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: contents and defaults of configuration unspecified; ctx: project's config schema"}
+{"id": "R098", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: OPTIONS service vs SERVICE key left open; ctx: postgres backend connection code"}
+{"id": "R099", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: new mixin vs reuse, message behaviour open; dep: unnamed messages/success-message mixin; ctx: DeleteView internals"}
+{"id": "R100", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: Response class and queue-append method not described; ctx: Bolt message encoding and version checks"}
+{"id": "R101", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: structure of the completion script open; dep: unnamed parser-building function; ctx: borgmatic's argument parsers"}

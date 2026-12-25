@@ -1,0 +1,50 @@
+{"id": "P01", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: which regex object/getter and which ValidationError class are not named; ctx: the project's rule for valid keys (the regex itself) is not given"}
+{"id": "P02", "func": 1, "param": 1, "dep": 0, "ctx": 1, "why": "func: return shape and multiple/no-match handling are open; param: type and format of issue are not given; ctx: domain format of number/suppl inside an issue is unknown"}
+{"id": "P03", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "P04", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "P05", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "P06", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: the key/value regexes or validators to use are not named; ctx: the label naming rules and full error message wording ([...]) are not given"}
+{"id": "P07", "func": 0, "param": 1, "dep": 1, "ctx": 0, "why": "param: default for field_names and the signature are not given; dep: how to iterate histogram bins/edges and build a graph is not described"}
+{"id": "P08", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: which fields the spec schema requires is not stated"}
+{"id": "P09", "func": 1, "param": 1, "dep": 0, "ctx": 0, "why": "func: what happens when absolute_max is exceeded and how it relates to max_num are open; param: absolute_max default and meaning are not given"}
+{"id": "P10", "func": 0, "param": 1, "dep": 1, "ctx": 0, "why": "param: coord format (scalar or tuple, multi-dim) and weight default are not given; dep: bin lookup helper and bins/edges structure are not described"}
+{"id": "P11", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: in-style object/attributes it relies on are not described; ctx: the project's param-style patterns, group names and escape rules are not given"}
+{"id": "P12", "func": 1, "param": 1, "dep": 1, "ctx": 1, "why": "func: 'silenced' args vs args that silence others is unclear; param: structure of args is not given; dep: how to get option specs is not stated; ctx: project rule for silencing is not stated"}
+{"id": "P13", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "P14", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: the required docs addition does not name the project's docs file or format"}
+{"id": "P15", "func": 1, "param": 0, "dep": 1, "ctx": 0, "why": "func: what 'update' does (merge into latest migration, rename, handle applied migrations) is not described beyond 'mimic South'; dep: migration loader/writer/optimizer units are not named"}
+{"id": "P16", "func": 1, "param": 0, "dep": 1, "ctx": 0, "why": "func: behaviour on fetch failure (None or raise) is open; dep: the fetch utility and how to build/parse an XRD are not described"}
+{"id": "P17", "func": 1, "param": 0, "dep": 0, "ctx": 0, "why": "func: whether to also include other or all descriptors is left open"}
+{"id": "P18", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "P19", "func": 0, "param": 0, "dep": 1, "ctx": 0, "why": "dep: the service registry or getter that provides the plugin manager is not named"}
+{"id": "P20", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: whether 'subparsers' means the action object or a dict of parsers is open; ctx: which arguments and subcommands the project CLI defines is not given"}
+{"id": "P21", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: the queue-append method and Response class interface are not described; ctx: Bolt DISCARD message signature and field format are not given"}
+{"id": "P22", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: the spec helper or iterator to use is not named; ctx: structure of the command spec (parsers/groups/options) is not given"}
+{"id": "P23", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "P24", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: return parser vs parsed namespace is contradictory; ctx: which arguments the script defines is not given"}
+{"id": "P25", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: failure/fallback behaviour is open; dep: fetch and parse utilities are not named; ctx: keys of the returned dict and webfinger endpoint conventions are not given"}
+{"id": "P26", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "P27", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: which regex object/getter and which ValidationError class are not named; ctx: the project's rule for valid values (the regex itself) is not given"}
+{"id": "P28", "func": 0, "param": 1, "dep": 0, "ctx": 1, "why": "param: whether before/after are single bytes, iterables or None is not given; ctx: how the class stores delimiter state for later use is not stated"}
+{"id": "P29", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: return value when the option is not found is open; dep: spec iteration helper is not named; ctx: spec structure is not given"}
+{"id": "P30", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: context update helper and parsed error-name attributes are not described; ctx: error field naming convention (error_<field>_<suffix>) is only partly given"}
+{"id": "P31", "func": 1, "param": 1, "dep": 0, "ctx": 0, "why": "func: add a skip flag or fail gracefully, two options left open; param: flag name and default are not given"}
+{"id": "P32", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: Krake's resource naming rule (the regex) is not given"}
+{"id": "P33", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "P34", "func": 0, "param": 0, "dep": 1, "ctx": 0, "why": "dep: the existing prefetch routine to call per chunk is not named"}
+{"id": "P35", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: which Kubernetes 'identifying fields' to copy is not stated"}
+{"id": "P36", "func": 1, "param": 0, "dep": 0, "ctx": 0, "why": "func: what is to be reset is not stated at all"}
+{"id": "P37", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "P38", "func": 1, "param": 0, "dep": 1, "ctx": 0, "why": "func: name, fields and attributes of the new subclass are not specified; dep: Point base class interface is not described"}
+{"id": "P39", "func": 1, "param": 1, "dep": 1, "ctx": 0, "why": "func: how db_default interacts with default and migrations is unspecified; param: allowed types for db_default (literal or expression) are not given; dep: schema editor and migration units to change are not named"}
+{"id": "P40", "func": 1, "param": 0, "dep": 0, "ctx": 0, "why": "func: dict values (child element or text) and handling of duplicate tags are open"}
+{"id": "P41", "func": 1, "param": 0, "dep": 0, "ctx": 0, "why": "func: how 'requested' actions are found and how leftover arguments are computed across subparsers is open"}
+{"id": "P42", "func": 0, "param": 0, "dep": 1, "ctx": 0, "why": "dep: the service registry or getter that provides the workspace manager is not named"}
+{"id": "P43", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "P44", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "P45", "func": 0, "param": 0, "dep": 1, "ctx": 0, "why": "dep: Bookmarks is named but how to build one or set its raw values is not described"}
+{"id": "P46", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "P47", "func": 0, "param": 0, "dep": 1, "ctx": 0, "why": "dep: the internal converter and in-style regex units the conversion relies on are not described"}
+{"id": "P48", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "P49", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "P50", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}

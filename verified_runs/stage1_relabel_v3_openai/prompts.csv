@@ -1,0 +1,511 @@
+prompt_id,source,n_rows,prompt,old_func,old_param,old_dep,old_ctx
+5182fc0d5b6eaea1,coderEval,3,"Appends a DISCARD message to the output queue.
+
+:param n: number of records to discard, default = -1 (ALL)
+:param qid: query ID to discard for, default = -1 (last query)
+:param dehydration_hooks:
+    Hooks to dehydrate types (dict from type (class) to dehydration
+    function). Dehydration functions receive the value and returns an
+    object of type understood by packstream.
+:param hydration_hooks:
+    Hooks to hydrate types (mapping from type (class) to
+    dehydration function). Dehydration functions receive the value of
+    type understood by packstream and are free to return anything.
+:param handlers: handler functions passed into the returned Response object",0.333,0.0,0.667,0.667
+832d8de17c2b896b,coderEval,6,"Given a sequence of arguments and a dict from subparser name to argparse.ArgumentParser
+instance, give each requested action's subparser a shot at parsing all arguments. This allows
+common arguments like ""--repository"" to be shared across multiple subparsers.
+
+Return the result as a tuple of (a dict mapping from subparser name to a parsed namespace of
+arguments, a list of remaining arguments not claimed by any subparser).",0.5,0.667,0.0,0.0
+31a00accc1a68e5a,coderEval,3,"Create a Bookmarks object from a list of raw bookmark string values.
+
+You should not need to use this method unless you want to deserialize
+bookmarks.
+
+:param values: ASCII string values (raw bookmarks)
+:type values: Iterable[str]",0.333,0.0,1.0,1.0
+87cd82f8b34ef851,coderEval,3,"Convert a :class:`.histogram` to a :class:`.graph`.
+
+*make_value* is a function to set the value of a graph's point.
+By default it is bin content.
+*make_value* accepts a single value (bin content) without context.
+
+This option could be used to create graph's error bars.
+For example, to create a graph with errors
+from a histogram where bins contain
+a named tuple with fields *mean*, *mean_error* and a context
+one could use
+
+>>> make_value = lambda bin_: (bin_.mean, bin_.mean_error)
+
+*get_coordinate* defines what the coordinate
+of a graph point created from a histogram bin will be.
+It can be ""left"" (default), ""right"" and ""middle"".
+
+*field_names* set field names of the graph. Their number
+must be the same as the dimension of the result.
+For a *make_value* above they would be
+*(""x"", ""y_mean"", ""y_mean_error"")*.
+
+*scale* becomes the graph's scale (unknown by default).
+If it is ``True``, it uses the histogram scale.
+
+*hist* must contain only numeric bins (without context)
+or *make_value* must remove context when creating a numeric graph.
+
+Return the resulting graph.",1.0,1.0,0.667,0.667
+b2b2a52f58d40de2,coderEval,1,"Remove and return a random `(key, value)` pair.",0.0,0.0,1.0,0.0
+3bc6e57da128a026,coderEval,3,"Create the in-style parameter regular expression.
+
+Returns the in-style parameter regular expression (:class:`re.Pattern`).",1.0,0.0,0.0,0.667
+924ab53a41030345,coderEval,3,"Turn the children of node <xml> into a dict, keyed by tag name.
+
+This is only a shallow conversation - child nodes are not recursively processed.",1.0,0.0,0.0,0.0
+3048a1d51140e7dd,coderEval,3,"Retrieve a and parse a remote Diaspora webfinger document.
+
+:arg handle: Remote handle to retrieve
+:returns: dict",0.0,0.667,0.333,0.333
+2ccb99232edf48e7,coderEval,3,"Retrieve a remote Diaspora host-meta document.
+
+:arg host: Host to retrieve from
+:returns: ``XRD`` instance",0.0,0.0,0.667,0.667
+bb973b8a5e92f21d,coderEval,3,"validates that spec (YAML) content has all required fields
+
+:param spec_content: content of spec file
+:raise IRValidatorException: when mandatory data
+is missing in spec file
+:return: Dictionary with data loaded from a spec (YAML) file",0.667,1.0,0.667,0.333
+0293624f7709df48,coderEval,3,"Gets all the options for the specified command
+
+:param command_name: the command name (main, virsh, ospd, etc...)
+:return: the list of all command options",0.0,0.0,0.667,0.333
+9ac5cb6e6c746d61,coderEval,3,Gets the specification for the specified option name.,0.667,1.0,0.667,0.333
+d69f38774f95518c,coderEval,2,"list of silenced argument
+
+:param args: The received arguments.
+:return: list, slienced argument names",1.0,1.0,0.0,0.5
+1ed39294e25720a2,coderEval,3,Dynamically create a Point subclass.,1.0,1.0,0.333,1.0
+54978368ce89e00a,coderEval,3,"Check if file name exist.
+:param file_name: File name.
+:type file_name: str
+:return: Return true (exist), false (do not exist, or invalid file name)
+:rtype bool",0.667,0.0,0.0,0.0
+daee7606b339f3c3,coderEval,3,Reset,1.0,0.333,0.0,0.333
+7b44a6c35bb639a0,coderEval,3,Reduce a list of base classes to its ordered minimum equivalent,1.0,0.667,0.0,0.0
+5f8ceb892b750520,coderEval,3,"Fill histogram at *coord* with the given *weight*.
+
+Coordinates outside the histogram edges are ignored.",1.0,1.0,0.0,0.667
+f7b484038414eb68,coderEval,1,"Check that keys and values in the given labels match against their corresponding
+regular expressions.
+
+Args:
+    labels (dict): the different labels to validate.
+
+Raises:
+    ValidationError: if any of the keys and labels does not match their respective
+        regular expression. The error contains as message the list of all errors
+        which occurred in the labels. Each element of the list is a dictionary with
+        one key-value pair:
+        - key: the label key or label value for which an error occurred as string.
+        - value: the error message.
+
+        .. code:: python
+
+            # Example:
+            labels = {
+                ""key1"": ""valid"",
+                ""key2"": [""invalid""],
+                ""$$"": ""invalid"",
+                True: True,
+            }
+            try:
+                _validate_labels(labels)
+            except ValidationError as err:
+                assert err.messages == [
+                    {""['invalid']"": 'expected string or bytes-like object'},
+                    {'$$': ""Label key '$$' does not match the regex [...]""},
+                    {'True': 'expected string or bytes-like object'},
+                    {'True': 'expected string or bytes-like object'},
+                ]",1.0,1.0,1.0,0.0
+dff5c3b94e3c1643,coderEval,3,"Build or return the regular expressions that are used to validate
+the name of the Krake resources.
+
+Returns:
+    (re.Pattern): the compiled regular expressions, to validate
+    the resource name.",1.0,0.0,0.0,0.667
+1b780d9c8692a878,coderEval,2,"Validate the given value against the corresponding regular expression.
+
+Args:
+    value: the string to validate
+
+Raises:
+    ValidationError: if the given value is not conform to the regular expression.",1.0,0.5,0.0,0.5
+b6114f9322447e1f,coderEval,2,"Validate the given key against the corresponding regular expression.
+
+Args:
+    key: the string to validate
+
+Raises:
+    ValidationError: if the given key is not conform to the regular expression.",1.0,0.5,0.0,0.5
+5ab48083fc5a3526,coderEval,3,"Convert the SQL query to use the out-style parameters instead of
+the in-style parameters.
+
+*sql* (:class:`str` or :class:`bytes`) is the SQL query.
+
+*params* (:class:`~collections.abc.Mapping` or :class:`~collections.abc.Sequence`)
+contains the set of in-style parameters. It maps each parameter
+(:class:`str` or :class:`int`) to value. If :attr:`.SQLParams.in_style`
+is a named parameter style. then *params* must be a :class:`~collections.abc.Mapping`.
+If :attr:`.SQLParams.in_style` is an ordinal parameter style, then
+*params* must be a :class:`~collections.abc.Sequence`.
+
+Returns a :class:`tuple` containing:
+
+-       The formatted SQL query (:class:`str` or :class:`bytes`).
+
+-       The set of converted out-style parameters (:class:`dict` or
+        :class:`list`).",0.667,0.0,1.0,1.0
+db4fcbc4eb34223a,coderEval,3,Extract the possible values of number and suppl from the contents of issue.,1.0,1.0,0.0,0.0
+a3425e4925a5548f,coderEval,6,"Given a nested borgmatic configuration data structure as a list of tuples in the form of:
+
+    (
+        ruamel.yaml.nodes.ScalarNode as a key,
+        ruamel.yaml.nodes.MappingNode or other Node as a value,
+    ),
+
+... deep merge any node values corresponding to duplicate keys and return the result. If
+there are colliding keys with non-MappingNode values (e.g., integers or strings), the last
+of the values wins.
+
+For instance, given node values of:
+
+    [
+        (
+            ScalarNode(tag='tag:yaml.org,2002:str', value='retention'),
+            MappingNode(tag='tag:yaml.org,2002:map', value=[
+                (
+                    ScalarNode(tag='tag:yaml.org,2002:str', value='keep_hourly'),
+                    ScalarNode(tag='tag:yaml.org,2002:int', value='24')
+                ),
+                (
+                    ScalarNode(tag='tag:yaml.org,2002:str', value='keep_daily'),
+                    ScalarNode(tag='tag:yaml.org,2002:int', value='7')
+                ),
+            ]),
+        ),
+        (
+            ScalarNode(tag='tag:yaml.org,2002:str', value='retention'),
+            MappingNode(tag='tag:yaml.org,2002:map', value=[
+                (
+                    ScalarNode(tag='tag:yaml.org,2002:str', value='keep_daily'),
+                    ScalarNode(tag='tag:yaml.org,2002:int', value='5')
+                ),
+            ]),
+        ),
+    ]
+
+... the returned result would be:
+
+    [
+        (
+            ScalarNode(tag='tag:yaml.org,2002:str', value='retention'),
+            MappingNode(tag='tag:yaml.org,2002:map', value=[
+                (
+                    ScalarNode(tag='tag:yaml.org,2002:str', value='keep_hourly'),
+                    ScalarNode(tag='tag:yaml.org,2002:int', value='24')
+                ),
+                (
+                    ScalarNode(tag='tag:yaml.org,2002:str', value='keep_daily'),
+                    ScalarNode(tag='tag:yaml.org,2002:int', value='5')
+                ),
+            ]),
+        ),
+    ]
+
+The purpose of deep merging like this is to support, for instance, merging one borgmatic
+configuration file into another for reuse, such that a configuration section (""retention"",
+etc.) does not completely replace the corresponding section in a merged file.",0.333,0.0,0.833,0.5
+d147def1abb772d7,coderEval,6,"Given command-line arguments with which this script was invoked, parse the arguments and return
+them as an ArgumentParser instance.",1.0,0.833,0.0,0.0
+67a51ebe8165a780,coderEval,3,Build a top-level parser and its subparsers and return them as a tuple.,1.0,0.0,0.0,0.333
+a2172def23b316b0,coderEval,1,"Set the bytes used to delimit slice points.
+
+Args:
+    before: Split file before these delimiters.
+    after: Split file after these delimiters.",1.0,1.0,0.0,0.0
+5cb25489eaec10fd,coderEval,2,Gets the workspace manager.,1.0,0.0,1.0,1.0
+f941e14aa4e63a5e,coderEval,2,Gets the plugin manager.,1.0,0.0,1.0,1.0
+c5d3aaff789fe384,coderEval,1,"Update *context* with the properties of this graph.
+Update the context with the properties of this graph
+*context.error* is appended with indices of errors.
+Example subcontext for a graph with fields ""E,t,error_E_low"":
+{""error"": {""x_low"": {""index"": 2}}}.
+Note that error names are called ""x"", ""y"" and ""z""
+(this corresponds to first three coordinates,
+if they are present), which allows to simplify plotting.
+Existing values are not removed
+from *context.value* and its subcontexts.
+
+Called on ""destruction"" of the graph (for example,
+in :class:`.ToCSV`). By destruction we mean conversion
+to another structure (like text) in the flow.
+The graph object is not really destroyed in this process.",1.0,1.0,1.0,1.0
+11d91337f62ebfc0,coderEval,1,"Together with :func:``generate_default_observer_schema_list``, this function is
+called recursively to generate part of a default ``observer_schema`` from part of a
+Kubernetes resource, defined respectively by ``manifest_dict`` or ``manifest_list``.
+
+Args:
+    manifest_dict (dict): Partial Kubernetes resources
+    first_level (bool, optional): If True, indicates that the dictionary represents
+        the whole observer schema of a Kubernetes resource
+
+Returns:
+    dict: Generated partial observer_schema
+
+This function creates a new dictionary from ``manifest_dict`` and replaces all
+non-list and non-dict values by ``None``.
+
+In case of ``first_level`` dictionary (i.e. complete ``observer_schema`` for a
+resource), the values of the identifying fields are copied from the manifest file.
+
+ Recursively generates the default observer_schema for Kubernetes resources with generate_default_observer_schema_list.
+ Enter parameters:
+manifest_dict:Section of Kubernetes resources.
+first_level: Boolean value, if True, means that the dictionary represents the observer_schema of the entire resource.
+ Return value: The generated observer_schema partial dictionary.
+ Behavior:
+Create a new dictionary from manifest_dict, replacing non-list and non-dictionary values ​​with None.
+When first_level is True, copy the value of ""identifying fields"".",1.0,0.0,0.0,1.0
+ae884a266ecd44a7,swe-bench,3,"Add an option to django-admin to always colorize output
+Description
+
+With Django management commands, it is currently possible disable colors with the --no-colors flag.
+What I'd like to have is basically the other side of the coin: a --force-colors flag that instructs Django to output ANSI color sequences in cases it would disable colors by default (typically, when the output is piped to another command, as documented).
+My real world use-case is the following one: I have a custom Django command to import data. I run this command myself, and I'd like to send a colored log (HTML seems perfect for this) to the data curators. I can use the ​https://github.com/theZiz/aha utility for this, but that doesn't work since Django disable colors when the output is piped.
+Other *nix commands have a special flag for this exact use-case, for example $ ls --color=always",0.333,0.0,0.0,0.667
+20e11fb4a726361b,swe-bench,1,"add ModelAdmin.get_inlines() hook to allow set inlines based on the request or model instance.
+Description
+
+add ModelAdmin.get_inlines() hook to allow set inlines based on the request or model instance.
+Currently, We can override the method get_inline_instances to do such a thing, but a for loop should be copied to my code. So I wished add a hook get_inlines(request, obj=None)
+
+Add ModelAdmin.getinlines() to set up inline based on request or model instance.
+Currently, the method getinlineinstances can be rewritable, but requires copying a loop into the code. So I want to add this feature.",1.0,0.0,0.0,0.0
+d981d1b1976572b1,swe-bench,3,"Add @cached_property in admindocs
+Description
+
+		(last modified by Nat S Dunn)
+
+From the documentation (​https://docs.djangoproject.com/en/3.1/ref/contrib/admin/admindocs/): ""The models section of the admindocs page describes each model in the system along with all the fields, properties, and methods available on it.""
+Currently, properties decorated with @cached_property are not included. Please include them. And possibly include other (or all) descriptors/attributes.",1.0,0.0,1.0,1.0
+1b55440372659cf2,swe-bench,3,"Allow autoreloading of `python -m custom_module runserver`
+Description
+
+		(last modified by Mariusz Felisiak)
+
+The original fix [1] only attempted to deal with -m foo.bar where bar is a package and __main__.py exists under foo/bar.
+When a dotted name for a module (for example, foo.bar.baz where baz.py resides under foo/bar) is specified like -m foo.bar.baz, the resulting arguments end up being -m foo.bar, which is uncalled for.
+[1] ​https://github.com/django/django/commit/ec6d2531c59466924b645f314ac33f54470d7ac3
+Fixed detection when started non-django modules with ""python -m"" in autoreloader.",0.667,0.0,0.0,1.0
+7756760f134f3870,swe-bench,3,"Add ability to know where an object was deleted from to pre/post delete signals
+Description
+
+Since deleting objects deletes related objects, it would be good to know the origin of the delete.
+It lets the signal listeners know why an object is being delete. If it's deleted from a model.delete(), you know which instance initiated the delete and if it's from a queryset.delete() you know which queryset initiated the delete, with the models in that queryset. Using this you know if the instance is being deleted directly or because it's related to another instance.",1.0,1.0,0.0,1.0
+2df3403c3f41cfc0,swe-bench,3,"Support prefetch_related() with Queryset.iterator()
+Description
+
+		(last modified by Asif Saifuddin Auvi)
+
+I was surprised when I found out that prefetch_related calls are ignored when using Queryset.iterator. I noticed in the docs here ​https://docs.djangoproject.com/en/dev/ref/models/querysets/#iterator that it is because the ""these two optimizations do not make sense together."" That may have been true in the past, but it is definitely not the case now. The iterator allows chunking (by default 2000) and it would be very helpful to prefetch related for each chunk.",1.0,0.0,0.0,0.667
+66eb8c2a4a492f66,swe-bench,3,"ModelAdmin with defined radio_fields override empty_label
+Description
+
+ModelAdmin drops my ""empty_label"" and set ""default_empty_label"". For example:
+class MyModelAdmin(ModelAdmin):
+	radio_fields = 'myfield',
+	def formfield_for_foreignkey(self, db_field, *args, **kwargs):
+		if db_field.name == 'myfield':
+			kwargs['empty_label'] = ""I WANT TO SET MY OWN EMPTY LABEL""
+		return super().formfield_for_foreignkey(db_field, *args, **kwargs)
+You get never the ""I WANT TO SET MY OWN EMPTY LABEL""
+How to fix it:
+In django\contrib\admin\options.py, row 234:
+kwargs['empty_label'] = _('None') if db_field.blank else None
+Should be changed on:
+kwargs['empty_label'] = (kwargs.get('empty_label') or _('None')) if db_field.blank else None",0.0,0.0,0.0,0.0
+9e80357235321a5a,swe-bench,3,"Create --update flag for makemigrations management command, mimicking South's one.
+Description
+
+When I was developing with South I was able to use the --update flag for the schemamigration management command (​http://south.readthedocs.org/en/latest/commands.html#schemamigration) to refine the latest migration.
+This was very convenient for iterative development. Could we have an equivalent of the --update flag for Django>=1.7 makemigrations?
+(I've taken it from ​http://stackoverflow.com/questions/30487909/what-is-the-equivalent-of-souths-schemamigration-update-for-django-1-7)",1.0,0.0,0.0,1.0
+af0bd5455b282801,swe-bench,1,"Add an encoder parameter to django.utils.html.json_script().
+Description
+
+I have a use case where I want to customize the JSON encoding of some values to output to the template layer. It looks like django.utils.html.json_script is a good utility for that, however the JSON encoder is hardcoded to DjangoJSONEncoder. I think it would be nice to be able to pass a custom encoder class.
+By the way, django.utils.html.json_script is not documented (only its template filter counterpart is), would it be a good thing to add to the docs? Note: issue requires adding a document, but propt does not give the relevant document file",0.0,1.0,0.0,1.0
+a250ff8a5f8e4bf6,swe-bench,3,"Add Field.db_default for defining database defaults
+Description
+
+		(last modified by Anders Hovmöller)
+
+​https://github.com/django/django/pull/13709
+Apply this diff to django/core/mamagement.py
+Should work on any database.
+75a76,77
+if f.default <> meta.fields.NOT_PROVIDED:
+field_output.append(""DEFAULT '%s'"" % (f.default,))",1.0,0.667,1.0,1.0
+218216afc036a85d,swe-bench,3,"ASGI http.disconnect not handled on requests with body.
+Description
+
+Noticed whilst reviewing ​PR 15704 for #33699, we're not handling the ASGI http.disconnect message correctly. Since it's only dealt with whilst reading the request body, http.disconnect is not processed on a request that includes a body.
+​https://github.com/django/django/blob/241fe59b74bb6031fa644f3ad55e6ad6a9187510/django/core/handlers/asgi.py#L189
+	async def read_body(self, receive):
+		""""""Reads an HTTP body from an ASGI connection.""""""
+		# Use the tempfile that auto rolls-over to a disk file as it fills up.
+		body_file = tempfile.SpooledTemporaryFile(
+			max_size=settings.FILE_UPLOAD_MAX_MEMORY_SIZE, mode=""w+b""
+		)
+		while True:
+			message = await receive()
+			if message[""type""] == ""http.disconnect"":	# This is the only place `http.disconnect` is handled.
+				body_file.close()
+				# Early client disconnect.
+				raise RequestAborted()
+			# Add a body chunk from the message, if provided.
+			if ""body"" in message:
+				body_file.write(message[""body""])
+			# Quit out if that's the end.
+			if not message.get(""more_body"", False):
+				break
+		body_file.seek(0)
+		return body_file
+http.disconnect is designed for long-polling — so we imagine a client opening a request, with a request body, and then disconnecting before the response is generated.
+The protocol server (Daphne/uvicorn/...) will send the http.diconnect message, but it's not handled.
+This test fails on main (at 9f5548952906c6ea97200c016734b4f519520a64 — 4.2 pre-alpha)
+diff --git a/tests/asgi/tests.py b/tests/asgi/tests.py
+index ef7b55724e..a68ca8a473 100644
+--- a/tests/asgi/tests.py
++++ b/tests/asgi/tests.py
+@@ -188,6 +188,18 @@ class ASGITest(SimpleTestCase):
+		 with self.assertRaises(asyncio.TimeoutError):
+			 await communicator.receive_output()
+
++	async def test_disconnect_with_body(self):
++		application = get_asgi_application()
++		scope = self.async_request_factory._base_scope(path=""/"")
++		communicator = ApplicationCommunicator(application, scope)
++		await communicator.send_input({
++			""type"": ""http.request"",
++			""body"": b""some body"",
++		})
++		await communicator.send_input({""type"": ""http.disconnect""})
++		with self.assertRaises(asyncio.TimeoutError):
++			await communicator.receive_output()
++
+	 async def test_wrong_connection_type(self):
+		 application = get_asgi_application()
+		 scope = self.async_request_factory._base_scope(path=""/"", type=""other"")
+To handle this correctly it looks like we'd need something like Channel's ​`await_many_dispatch()` to keep receiving from the input queue whilst dispatching the request. 🤔",1.0,0.0,0.0,0.333
+c0d272ae45d79d4f,swe-bench,3,"Added support for direct usage of Choices classes on model fields
+Description
+
+		(last modified by T. Franzel)
+
+Hi,
+I would like to propose a feature addition on how Choices are handled when used on model fields. Currently, Field.choices only accepts iterables. This has 2 shortcommings imho:
+- Rejecting a Choices class as argument to Field(choices=...) seems counter-intuitive. Providing the class directly currently results in a fields.E005 error.
+To make this more pythonic, the field should also accept the Choice class directly and deal with the variation internally.
+I really can't come up with a scenario where a user would want a different behavior or rather that a user would be surprised by the implicit resolution.
+2. By forcing the user to expand the Choices class manually, essentially all meta information is lost. Downstream packages may benefit from this lost information.
+Specifically, as maintainer of ​drf-spectcular (OpenAPI generator for DRF), I am interested in the name of the choice set (e.g. Suit, Vehicle, Gender) and potentially also the docstring. This would greatly improve OpenAPI generation of choice sets and take out the unnecessary guesswork to find a proper name. (And if anyone wonders, the model field name is not a good candidate for a choice set name.)
+This PR allows to use Choices classes directly as argument, while being transparent. No behavioral changes otherwise.
+I marked this as dev, but it would be awesome if it could still slip into 4.2. Not sure if the feature window is still open, but this is more or less a trivial and backwards-compatible change with little risk. PR is still missing some docs, which I will write if this is considered.
+class Suit(models.IntegerChoices):
+	"""""" All possible card categories in a deck """"""
+	DIAMOND = 1, _(""Diamond"")
+	SPADE = 2, _(""Spade"")
+	HEART = 3, _(""Heart"")
+	CLUB = 4, _(""Club"")
+
+class Choiceful(models.Model):
+	# CURRENTLY:
+	from_enum_old = models.IntegerField(choices=Suit.choices)
+
+	# NEW: raised an fields.E005 prior to proposed PR. Now, retains reference
+	# to class and transparently resolves via implicit `.choices` call
+	from_new = models.IntegerField(choices=Suit)",0.333,0.0,1.0,1.0
+86cb3f846b3e21e4,swe-bench,3,"Add support for postgresql client certificates and key to dbshell.
+Description
+
+This bug is very similar to the #28322
+A common security procedure for DB access is to require mutual TLS for the DB connection.
+This involves specifying a server certificate, client certificate, and client key when connecting.
+Django already supports this configuration, it looks like this:
+DATABASES = {
+	'default': {
+		'ENGINE': 'django.db.backends.postgresql',
+		'NAME': os.environ.get('POSTGRES_DB_NAME'),
+		'USER': os.environ.get('POSTGRES_DB_USER'),
+		'HOST': 'postgres',
+		'PORT': '5432',
+		'SCHEMA': os.environ.get('POSTGRES_DB_SCHEMA'),
+		'OPTIONS': {
+			 'sslmode': 'verify-ca',
+			 'sslrootcert': os.environ.get('POSTGRES_CLI_SSL_CA', 'ca.crt'),
+			 'sslcert': os.environ.get('POSTGRES_CLI_SSL_CRT', 'client_cert_chain.crt'),
+			 'sslkey': os.environ.get('POSTGRES_CLI_SSL_KEY', 'client_key.key')
+		}
+	}
+}
+However the dbshell command does not support the client cert params.
+Should be a trivial fix to add in support for the other 'ssl' parameters required here.",0.0,0.0,0.0,0.333
+9074f5d889eedfae,swe-bench,3,"Allow ManyToManyField using a intermediary table to be defined as symmetrical.
+Description
+
+Thanks to the work made by Collin Anderson in #9475 I think we can remove the check
+""fields.E332 Many-to-many fields with intermediate tables must not be symmetrical."" with a little adjustment.
+This change was discussed in the django-dev mailing list ​https://groups.google.com/forum/#!topic/django-developers/BuT0-Uq8pyc.
+This would let have
+class Person(models.Model):
+	name = models.CharField(max_length=20)
+	friends = models.ManyToManyField('self', through='Friendship')
+class Friendship(models.Model):
+	first = models.ForeignKey(Person, models.CASCADE, related_name=""+"")
+	second = models.ForeignKey(Person, models.CASCADE)
+	friendship_date = models.DateTimeField()
+and just do something like
+joe.friends.add(anna, through_defaults={'friendship_date': date.datetime(...)})
+where currently we would have to do
+joe.friends.add(anna, through_defaults={'friendship_date': date.datetime(...)})
+anna.friends.add(joe, through_defaults={'friendship_date': date.datetime(...)})",1.0,0.0,0.0,1.0
+2201cc03c7f87b00,swe-bench,3,"Allow sensitive_variables() to preserve the signature of its decorated function
+Description
+
+When the method authenticate of a custom AuthenticationBackend is decorated with sensitive_variables, inspect.getcallargs will always match.
+Calling the authenticate function will attempt to call this backend with any set of credentials and will raise an uncaught TypeError for an unmatching backend.
+Authentication with such decorated backends used to work in version 1.6.",1.0,0.0,0.667,1.0
+f69ed4250f6b2f80,swe-bench,3,"Allow makemigrations to skip database consistency checks
+Description
+
+Currently makemigrations always requires an active database connection, due to it executing loader.check_consistent_history() here: ​https://github.com/django/django/blob/290d8471bba35980f3e228f9c171afc40f2550fa/django/core/management/commands/makemigrations.py#L93-L101
+Sometimes you are making a change on a machine that doesn't have a database set up or is configured to use a database on a host that isn't resolvable (i.e a postgres host that's only resolvable within docker-compose). If you run makemigrations on such a machine it will fail while attempting to check the migrations consistency, which is quite annoying. The solution seems to either add a django.db.backends.dummy backend for such cases or start a database server locally.
+I'd like to add a flag to skip the consistency check in these situations, or fail gracefully if the connection to the database isn't available.",1.0,0.667,0.0,1.0
+22df0bffd2996443,swe-bench,3,"Add an absolute_max parameter to formset_factory
+Description
+
+The documentation at ​https://docs.djangoproject.com/en/1.5/topics/forms/formsets/#limiting-the-maximum-number-of-forms seems to indicate (if I understood it correctly) that the purpose of the max_num parameter is to prevent that someone sends a manipulated, excessively large value in the hidden form field that states the number of (extra) forms that are submitted, whereas it is not (directly) related to the number of forms that are actually POSTed, or initialized via parameter initials.
+However, following the example at that page, with MyInitials being a list of e.g. 1500 initial values and request.POST containing more than 1500 formsets:
+>>> ArticleFormSet = formset_factory(ArticleForm, extra=0)
+>>> formset1 = ArticleFormSet(initial=MyInitials)
+>>> formset2 = ArticleFormSet(request.POST)
+Now, accessing formset1.forms[1000] throws an IndexError exception.
+The max_num is at its default value of 1000, but in the above context, it is not expected that formset1 or formset2 is reduced to max_num forms -- I'd have expected each to have the full number of forms as initialized.
+Related thread at django-users: ​http://thread.gmane.org/gmane.comp.python.django.user/152946",1.0,1.0,0.0,0.0
+3bb921ab1f8786e6,swe-bench,2,"Add an encoder parameter to django.utils.html.json_script().
+Description
+
+I have a use case where I want to customize the JSON encoding of some values to output to the template layer. It looks like django.utils.html.json_script is a good utility for that, however the JSON encoder is hardcoded to DjangoJSONEncoder. I think it would be nice to be able to pass a custom encoder class.
+By the way, django.utils.html.json_script is not documented (only its template filter counterpart is), would it be a good thing to add to the docs?",0.0,1.0,0.0,0.0

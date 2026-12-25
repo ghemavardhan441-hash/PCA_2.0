@@ -1,0 +1,89 @@
+{"id": "S268", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "S269", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: test_config, test_catalog, and shared fixtures interfaces undescribed; ctx: project test config, catalog, guidelines, and TestResult schema not provided"}
+{"id": "S270", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "S271", "func": 1, "param": 1, "dep": 0, "ctx": 0, "why": "func: number of test cases to generate is unspecified; param: input_schema structure format is unspecified"}
+{"id": "S272", "func": 0, "param": 1, "dep": 1, "ctx": 1, "why": "param: filters format is unspecified; dep: database client/interface is unnamed; ctx: repository database setup and schema not provided"}
+{"id": "S273", "func": 1, "param": 0, "dep": 0, "ctx": 0, "why": "func: return data format and retry/failure criteria are unspecified"}
+{"id": "S274", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "S275", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: returned response dict structure is unspecified; dep: input validator, security helper, and ORM model are unnamed/undescribed; ctx: project validator, ORM model, and security helper not provided"}
+{"id": "S276", "func": 0, "param": 1, "dep": 1, "ctx": 1, "why": "param: filters format is unspecified; dep: database client/interface is unnamed; ctx: repository database setup and schema not provided"}
+{"id": "S277", "func": 1, "param": 1, "dep": 1, "ctx": 1, "why": "func: model architecture, preprocessing, and training logic are unspecified; param: dataset type and config structure are unspecified; dep: ML, data loading, and saving libraries/interfaces are unnamed; ctx: project custom pipeline and data loader not provided"}
+{"id": "S278", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "S279", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "S280", "func": 1, "param": 1, "dep": 1, "ctx": 1, "why": "func: output dictionary structure and detail level behavior are unspecified; param: date format and detail_level scale are unspecified; dep: data source/DB client is unnamed; ctx: repository activity log storage and schema not provided"}
+{"id": "S281", "func": 0, "param": 1, "dep": 1, "ctx": 1, "why": "param: query format and session type are unspecified; dep: project auth utilities and session interface are undescribed; ctx: project auth setup, endpoint type, and user schema not provided"}
+{"id": "S282", "func": 1, "param": 1, "dep": 1, "ctx": 0, "why": "func: data processing and cache key generation are unspecified; param: backend interface and supported strategy values are unspecified; dep: external caching library and backend interface are unspecified"}
+{"id": "S283", "func": 0, "param": 1, "dep": 1, "ctx": 1, "why": "param: config schema for transformation rules and destination is unspecified; dep: validator, transformation engine, serializer, and loader factory are unnamed/undescribed; ctx: project pipeline components and config schema not provided"}
+{"id": "S284", "func": 1, "param": 0, "dep": 1, "ctx": 0, "why": "func: accepted JWT signing algorithm is unspecified; dep: JWT decoding library is unnamed"}
+{"id": "S285", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: db_connection, transform_user_data, and user_pagination_state interfaces are undescribed; ctx: global DB connection, pagination state, and user schema not provided"}
+{"id": "S286", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: cache client, ORM user model, serializer, and cache key generator are unnamed/undescribed; ctx: project cache setup, ORM model, and expiration config not provided"}
+{"id": "S287", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: DB connection handler and ApiError are undescribed; ctx: project DB handler, timeout config, activity schema, and exception conventions not provided"}
+{"id": "S288", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: Structure, Node, Registry, Handler, and Config interfaces are undescribed; ctx: project queue, registry, handler, and config classes not provided"}
+{"id": "S289", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: global cache client and merge_metric_values interfaces are undescribed; ctx: project cache client and merge helper not provided"}
+{"id": "S290", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: auth_db, session cache utilities, JWT validator, and AuthError are undescribed; ctx: project JWT rules, auth config, API response schema, and middleware not provided"}
+{"id": "S291", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "S292", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "S293", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: ArchiveManager, BackupResult, filesystem abstraction, and compression utility are undescribed; ctx: project archiving classes and naming conventions not provided"}
+{"id": "S294", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: get_global_logging_config, correlation ID middleware, and log_error interfaces are undescribed; ctx: project logging config, request context, and logging policy not provided"}
+{"id": "S295", "func": 0, "param": 1, "dep": 1, "ctx": 1, "why": "param: expire unit/format is unspecified; dep: cache backend/client is unnamed; ctx: repository cache setup not provided"}
+{"id": "S296", "func": 1, "param": 1, "dep": 1, "ctx": 0, "why": "func: supported formats and XML/output structure are unspecified; param: data types, format values, and indent meaning are unspecified; dep: YAML/XML serialization libraries are unnamed"}
+{"id": "S297", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: auth.gateway, key provider, and AuthError interfaces are undescribed; ctx: project auth gateway, user schema, and logging/error conventions not provided"}
+{"id": "S298", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: plugin compatibility validation rules and False vs ValueError conditions are unspecified; dep: Registry, Handler, and Config interfaces are undescribed; ctx: project plugin registry classes and registration rules not provided"}
+{"id": "S299", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: log parser utility and log entry validator are unnamed/undescribed; ctx: project parser, validator, and log entry format not provided"}
+{"id": "S300", "func": 1, "param": 1, "dep": 1, "ctx": 0, "why": "func: test execution logic, metrics, and report format are unspecified; param: test_config structure and max_duration unit are unspecified; dep: performance testing framework is unnamed"}
+{"id": "S301", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "S302", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: Registry, Structure, Node, and Config interfaces are undescribed; ctx: project distributed cache classes not provided"}
+{"id": "S303", "func": 0, "param": 1, "dep": 1, "ctx": 1, "why": "param: config dictionary schema and keys are unspecified; dep: standard loader, Model, EarlyStopper, training loop, and logger are undescribed; ctx: project training utilities and config conventions not provided"}
+{"id": "S304", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: fetch_pipeline_config and apply_transform interfaces are undescribed; ctx: project utils helpers, repository structure, and pipeline config schema not provided"}
+{"id": "S305", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: auth token cache, auth middleware, and audit logger are unnamed/undescribed; ctx: project auth cache, gateway headers/cookies, and error/audit conventions not provided"}
+{"id": "S306", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "S307", "func": 0, "param": 1, "dep": 1, "ctx": 1, "why": "param: profile_data structure and type are unspecified; dep: external validator and Serializer class interfaces are undescribed; ctx: project Serializer, intermediate representation, and required fields not provided"}
+{"id": "S308", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "S309", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "S310", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: cache_manager.get_client, logger, error_codes, and cache_invalidation_signal are undescribed; ctx: project cache settings, format, error codes, and invalidation signal not provided"}
+{"id": "S311", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: shared test runner, project.env_utils, and TestExecutionError are undescribed; ctx: project test runner, catalog, env utils, and CI report schema not provided"}
+{"id": "S312", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: sanitize_record and add_geo_info interfaces are undescribed; ctx: project etl.preprocessing helpers and conventions not provided"}
+{"id": "S313", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: neural network architecture, training objective, and augmentation details are unspecified; dep: ModelOutput, DataLoader, callbacks, logger, and ML framework are undescribed; ctx: project DataLoader, ModelOutput, callbacks, and logger not provided"}
+{"id": "S314", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: custom auth backend, Session, and utils.errors.handle_auth_error are undescribed; ctx: project core.auth, JWT scheme, and error handler not provided"}
+{"id": "S315", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: serializer, ORM model, token generator, and ValidationError are unnamed/undescribed; ctx: project serializer, ORM model, and token generator not provided"}
+{"id": "S316", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: validation utilities, serialization library, and SerializationError are unnamed/undescribed; ctx: project validation utilities, serializers, and error class not provided"}
+{"id": "S317", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: deserializer, message validator, state update handler, logger, and ack object are unnamed/undescribed; ctx: project queue processing utilities and ack class not provided"}
+{"id": "S318", "func": 1, "param": 1, "dep": 1, "ctx": 0, "why": "func: query result format and option behaviors are unspecified; param: options format/values and connection type are unspecified; dep: database connection interface is unnamed"}
+{"id": "S319", "func": 0, "param": 1, "dep": 1, "ctx": 0, "why": "param: test_suite and env_config formats/types are unspecified; dep: external testing framework and environment setup utilities are unnamed"}
+{"id": "S320", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: database client/connection is unnamed; ctx: repository database connection, table, and column schema not provided"}
+{"id": "S321", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: setup_archive_path, _filter_logs_by_date, and global config are undescribed; ctx: project archive helpers, config, and retention policy not provided"}
+{"id": "S322", "func": 0, "param": 1, "dep": 1, "ctx": 1, "why": "param: plugin_config structure and env object interface are unspecified; dep: load_plugin_module and register_plugin_hooks interfaces are undescribed; ctx: project plugin helpers and env descriptor not provided"}
+{"id": "S323", "func": 0, "param": 1, "dep": 1, "ctx": 1, "why": "param: filters format and limit type/interpretation are unspecified; dep: database client/connection is unnamed; ctx: repository database setup and schema not provided"}
+{"id": "S324", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "S325", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: formatter utility and path validator are unnamed/undescribed; ctx: project formatter and path validator not provided"}
+{"id": "S326", "func": 1, "param": 1, "dep": 1, "ctx": 1, "why": "func: transformation rules and insert-vs-update logic are unspecified; param: dataset structure/type is unspecified; dep: validate, sanitize, and ORM session interfaces are undescribed; ctx: project utilities and ORM models/session not provided"}
+{"id": "S327", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: DB session context manager, transaction_mapper, and Transaction/QuerySet interfaces are undescribed; ctx: project ORM session, mapper, and entity definitions not provided"}
+{"id": "S328", "func": 1, "param": 0, "dep": 0, "ctx": 0, "why": "func: how api_key is sent in the HTTP request and the API response JSON structure are unspecified"}
+{"id": "S329", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: custom markup format specification is unspecified; dep: Structure, Node, Handler, Registry, and Config interfaces are undescribed; ctx: project serialization classes and custom markup format not provided"}
+{"id": "S330", "func": 0, "param": 1, "dep": 1, "ctx": 0, "why": "param: dataset structure and transformer interface are unspecified; dep: external transformation utilities/libraries are unnamed"}
+{"id": "S331", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "S332", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "S333", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: unified query interface, errors.py, and metrics.py interfaces are undescribed; ctx: project analytics DB schema, error patterns, response schema, and metrics pipeline not provided"}
+{"id": "S334", "func": 1, "param": 1, "dep": 1, "ctx": 1, "why": "func: credential verification logic and auth token format are unspecified; param: credentials formats and expiry units/types are unspecified; dep: auth backend and token library are unnamed; ctx: project user store and auth scheme not provided"}
+{"id": "S335", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: Request/Response classes, registration validator, user factory, and ORM model are unnamed/undescribed; ctx: project web framework, validator, user factory, and ORM model not provided"}
+{"id": "S336", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: JWT library, session store, UserSession, and AuthenticationError are undescribed; ctx: project secret key source, session store, and auth classes not provided"}
+{"id": "S337", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: Registry, Handler, and Structure interfaces are undescribed; ctx: project command execution classes not provided"}
+{"id": "S338", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "S339", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "S340", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "S341", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: auth_manager, analytics_validator, AnalyticsReport, and monitoring client are undescribed; ctx: project auth manager, validator, report class, and monitoring service endpoint not provided"}
+{"id": "S342", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "S343", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: configured serializer and global cache client are unnamed/undescribed; ctx: project serializer and global cache client not provided"}
+{"id": "S344", "func": 1, "param": 1, "dep": 1, "ctx": 1, "why": "func: column to sort by for sort_order is unspecified; param: filter format/type is unspecified; dep: database client/connection is unnamed; ctx: repository database setup and table schema not provided"}
+{"id": "S345", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: config loader, centralized logger, datastore client, DataValidationError, and LoadError are undescribed; ctx: project transformation schema YAML, config loader, exceptions, and monitoring pipeline not provided"}
+{"id": "S346", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: api_client, serialize_response, global cache handler, ApiAuthError, and ResourceNotFound are undescribed; ctx: project API client, schema serializer, cache handler, and config defaults not provided"}
+{"id": "S347", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "S348", "func": 1, "param": 1, "dep": 0, "ctx": 0, "why": "func: transformation rules, cutoff comparison, and mode behaviors are unspecified; param: data structure, cutoff type/range, and valid mode values are unspecified"}
+{"id": "S349", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: Config, Registry, Handler, Structure, and Node interfaces are undescribed; ctx: project test environment classes not provided"}
+{"id": "S350", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: extraction helper, transformation pipeline, validator, serializer, loader, and error logger are unnamed/undescribed; ctx: project ETL utilities and pipeline components not provided"}
+{"id": "S351", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: REST API endpoint URL, query parameters, auth, and response schema are unspecified; ctx: target API URL and contract in the project not provided"}
+{"id": "S352", "func": 1, "param": 1, "dep": 0, "ctx": 0, "why": "func: returned parsed format and HTTP/auth details are unspecified; param: query_params format and timeout unit/type are unspecified"}
+{"id": "S353", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: config.TEST_ENVIRONMENTS, utils.test_client_factory, and custom logger are undescribed; ctx: project test config, client factory, report schema, and CI conventions not provided"}
+{"id": "S354", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: validate_test_file and load_test_config interfaces are undescribed; ctx: project test_utils helpers and config format not provided"}
+{"id": "S355", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "S356", "func": 1, "param": 1, "dep": 0, "ctx": 0, "why": "func: output record structure and handling of empty lines/trailing delimiters are unspecified; param: delimiter format and file structure are unspecified"}

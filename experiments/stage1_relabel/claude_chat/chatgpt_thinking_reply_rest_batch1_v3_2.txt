@@ -1,0 +1,51 @@
+{"id":"R001","func":1,"param":0,"dep":0,"ctx":0,"why":"Relative ordering of unrelated items is unspecified"}
+{"id":"R002","func":0,"param":0,"dep":0,"ctx":1,"why":"Requires existing authentication form and field definitions"}
+{"id":"R003","func":1,"param":0,"dep":0,"ctx":1,"why":"Output formatting is unspecified, validation log structure is unknown"}
+{"id":"R004","func":1,"param":1,"dep":0,"ctx":1,"why":"Individual versus combined length checks are unclear, argument representation is unspecified, project length constraints are missing"}
+{"id":"R005","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"R006","func":0,"param":0,"dep":0,"ctx":1,"why":"Requires existing ModelAdmin inline construction logic"}
+{"id":"R007","func":1,"param":1,"dep":0,"ctx":1,"why":"Source precedence is unspecified, specification format is unclear, project configuration sources are unknown"}
+{"id":"R008","func":1,"param":0,"dep":0,"ctx":1,"why":"Language-specific selection mechanism is unspecified, existing Sitemap implementation is required"}
+{"id":"R009","func":1,"param":0,"dep":0,"ctx":0,"why":"Example mapping provides no requested operation"}
+{"id":"R010","func":0,"param":1,"dep":1,"ctx":1,"why":"Option specification format is unclear, complex type constructor is unspecified, project type definitions are missing"}
+{"id":"R011","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"R012","func":0,"param":0,"dep":0,"ctx":1,"why":"Requires Django's existing gzip compression implementation"}
+{"id":"R013","func":1,"param":0,"dep":1,"ctx":1,"why":"Default schema generation rules are unspecified, Application schema access interface is incomplete, project observer schema conventions are missing"}
+{"id":"R014","func":0,"param":0,"dep":0,"ctx":1,"why":"Requires existing SQLite backend sequence management code"}
+{"id":"R015","func":1,"param":1,"dep":0,"ctx":1,"why":"Coordinate-to-error mapping is unspecified, coordinate representation is unclear, project error indexing conventions are missing"}
+{"id":"R016","func":1,"param":0,"dep":0,"ctx":0,"why":"Supported xargs behavior and partitioning rules are unspecified"}
+{"id":"R017","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"R018","func":0,"param":0,"dep":1,"ctx":1,"why":"Graph point access interface is unspecified, project coordinate and value structures are unknown"}
+{"id":"R019","func":0,"param":1,"dep":0,"ctx":0,"why":"Example passes a key list while the description specifies separate key arguments"}
+{"id":"R020","func":0,"param":0,"dep":1,"ctx":1,"why":"LenaValueError construction interface is unspecified, histogram storage and cached scale implementation are unknown"}
+{"id":"R021","func":0,"param":1,"dep":1,"ctx":1,"why":"Observer schema encoding is unclear, recursive list helper interface is unspecified, project manifest conventions are missing"}
+{"id":"R022","func":0,"param":0,"dep":0,"ctx":1,"why":"Requires existing bulk insertion and returning_fields logic"}
+{"id":"R023","func":1,"param":0,"dep":0,"ctx":1,"why":"Tag acceptance criteria are unspecified, project tag naming rules are missing"}
+{"id":"R024","func":1,"param":0,"dep":0,"ctx":1,"why":"Soft-applied migration display format is undecided, existing migration state reporting logic is required"}
+{"id":"R025","func":0,"param":0,"dep":0,"ctx":1,"why":"Requires existing template loader configuration and development defaults"}
+{"id":"R026","func":1,"param":1,"dep":0,"ctx":1,"why":"Custom argument placement in the two outputs is unclear, argument representation is unspecified, project classification rules are missing"}
+{"id":"R027","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"R028","func":0,"param":0,"dep":0,"ctx":1,"why":"Requires existing LoginView redirect logic and settings integration"}
+{"id":"R029","func":0,"param":1,"dep":1,"ctx":1,"why":"Nanosecond reference point and timezone representation are unclear, Time construction interface is unspecified, project temporal conventions are missing"}
+{"id":"R030","func":1,"param":0,"dep":0,"ctx":0,"why":"Regex strings versus compiled pattern keys are unspecified"}
+{"id":"R031","func":1,"param":0,"dep":1,"ctx":1,"why":"Identifying fields to preserve are unspecified, recursive list helper interface is missing, project resource identification conventions are unknown"}
+{"id":"R032","func":0,"param":0,"dep":0,"ctx":1,"why":"Requires existing Trunc initialization and timezone conversion logic"}
+{"id":"R033","func":0,"param":1,"dep":0,"ctx":1,"why":"Pattern recognition syntax is incomplete, project-specific --find pattern conventions are missing"}
+{"id":"R034","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"R035","func":1,"param":1,"dep":0,"ctx":1,"why":"Condition matching rules are unspecified, option and argument formats are unclear, project required_when conventions are missing"}
+{"id":"R036","func":0,"param":0,"dep":1,"ctx":1,"why":"Migration and database helper interfaces are unspecified, existing migration state and autodetector architecture are required"}
+{"id":"R037","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"R038","func":0,"param":0,"dep":0,"ctx":1,"why":"Requires existing FormSet validation and error message handling"}
+{"id":"R039","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"R040","func":0,"param":0,"dep":1,"ctx":1,"why":"ExceptionReporter construction and override interfaces are incomplete, existing debug reporting and settings integration are required"}
+{"id":"R041","func":0,"param":0,"dep":0,"ctx":1,"why":"Requires the container's existing recency tracking structure"}
+{"id":"R042","func":1,"param":0,"dep":0,"ctx":1,"why":"Equality treatment of error codes and parameters is unspecified, existing ValidationError representation is required"}
+{"id":"R043","func":0,"param":0,"dep":0,"ctx":1,"why":"Requires existing timesince calculation and formatting implementation"}
+{"id":"R044","func":1,"param":1,"dep":0,"ctx":1,"why":"Replacement behavior is unspecified, URL placeholder and argument formats are unclear, project substitution conventions are missing"}
+{"id":"R045","func":0,"param":0,"dep":0,"ctx":1,"why":"Script-specific command-line options and subparser definitions are missing"}
+{"id":"R046","func":0,"param":0,"dep":0,"ctx":1,"why":"Requires existing migration loader package detection logic"}
+{"id":"R047","func":1,"param":0,"dep":1,"ctx":1,"why":"Serialized output representation is unspecified, Time access interface is missing, project dehydration conventions are unknown"}
+{"id":"R048","func":0,"param":0,"dep":0,"ctx":1,"why":"Requires existing cookie expiration and signed cookie handling code"}
+{"id":"R049","func":1,"param":0,"dep":0,"ctx":0,"why":"Content and serialization format of the dump are unspecified"}
+{"id":"R050","func":0,"param":1,"dep":0,"ctx":1,"why":"Bin and edge layouts are unspecified, referenced project histogram format is missing"}
+{"id":"R051","func":0,"param":0,"dep":0,"ctx":0,"why":""}

@@ -1,0 +1,89 @@
+{"id":"S357","func":0,"param":0,"dep":1,"ctx":1,"why":"Unknown parser helper interfaces | Missing TYPE_MAP rules"}
+{"id":"S358","func":0,"param":0,"dep":1,"ctx":1,"why":"Unknown cache refresh interface | Missing TTL and retry conventions"}
+{"id":"S359","func":1,"param":1,"dep":0,"ctx":0,"why":"Unspecified transformation operations | Unclear record structure and mode semantics"}
+{"id":"S360","func":1,"param":0,"dep":0,"ctx":0,"why":"Unspecified aggregation and prediction formulas"}
+{"id":"S361","func":0,"param":0,"dep":1,"ctx":1,"why":"Unknown mock setup and TestRunner interfaces | Missing project testing conventions"}
+{"id":"S362","func":0,"param":0,"dep":1,"ctx":1,"why":"Unknown configuration loader and runner interfaces | Missing fixture and reporting conventions"}
+{"id":"S363","func":0,"param":0,"dep":1,"ctx":1,"why":"Unknown validator, normalizer and CleanEvent interfaces | Missing pipeline schema and logging conventions"}
+{"id":"S364","func":0,"param":0,"dep":1,"ctx":1,"why":"Unknown prediction retrieval interface | Missing cached prediction storage details"}
+{"id":"S365","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"S366","func":0,"param":0,"dep":1,"ctx":1,"why":"Unknown configuration loader and compressor interfaces | Missing log directory and naming conventions"}
+{"id":"S367","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"S368","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"S369","func":0,"param":1,"dep":1,"ctx":1,"why":"Unclear session object type | Unknown response transformation helper | Missing service endpoint and response conventions"}
+{"id":"S370","func":1,"param":1,"dep":1,"ctx":0,"why":"Undecided string or bytes output | Unclear serialization options and custom input structures | Unspecified external serialization utilities"}
+{"id":"S371","func":0,"param":0,"dep":1,"ctx":1,"why":"Unknown validator and handler interfaces | Missing webhook registry conventions"}
+{"id":"S372","func":0,"param":1,"dep":0,"ctx":0,"why":"Unclear key representation and expiry units or semantics"}
+{"id":"S373","func":0,"param":1,"dep":1,"ctx":1,"why":"Unspecified dataset target column and configuration structure | Unknown pipeline, Trainer and MetricsCalculator interfaces | Missing project training and logging conventions"}
+{"id":"S374","func":1,"param":1,"dep":1,"ctx":1,"why":"Unspecified training objective | Unclear dataset and configuration structures | Unknown preprocessing and model-building helpers | Missing project model and preprocessing conventions"}
+{"id":"S375","func":0,"param":0,"dep":1,"ctx":1,"why":"Unknown dataset loader, transformer and optimizer interfaces | Missing repository dataset and training conventions"}
+{"id":"S376","func":0,"param":0,"dep":1,"ctx":1,"why":"Unknown Registry, Handler and User interfaces | Missing authentication framework and request context conventions"}
+{"id":"S377","func":0,"param":0,"dep":1,"ctx":1,"why":"Unknown rate limiter and caching interfaces | Missing API configuration and request conventions"}
+{"id":"S378","func":0,"param":0,"dep":1,"ctx":1,"why":"Unknown credential validator, session manager and Token interfaces | Missing authentication security policies"}
+{"id":"S379","func":1,"param":1,"dep":1,"ctx":1,"why":"Unspecified field to aggregate | Unclear filter condition syntax | Unknown database connection interface | Missing database schema"}
+{"id":"S380","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"S381","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"S382","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"S383","func":0,"param":0,"dep":1,"ctx":1,"why":"Unknown configuration and mock initialization helper interfaces | Missing fixture and database setup conventions"}
+{"id":"S384","func":0,"param":0,"dep":1,"ctx":1,"why":"Unknown cache backend and CachedEntry interfaces | Missing project cache storage and synchronization conventions"}
+{"id":"S385","func":0,"param":0,"dep":1,"ctx":1,"why":"Unknown runner, dispatcher and TestReport interfaces | Missing testing framework lifecycle conventions"}
+{"id":"S386","func":0,"param":0,"dep":1,"ctx":1,"why":"Unknown staleness and data-fetching helper interfaces | Missing internal cache and service configuration"}
+{"id":"S387","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"S388","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"S389","func":1,"param":0,"dep":1,"ctx":1,"why":"Unspecified business transformations | Unknown authentication and validation utilities | Missing payload schema and gateway response format"}
+{"id":"S390","func":0,"param":1,"dep":0,"ctx":0,"why":"Unclear test representation and verbosity scale"}
+{"id":"S391","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"S392","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"S393","func":0,"param":1,"dep":1,"ctx":0,"why":"Unclear dataset and configuration structures and optimizer representation | Unknown model and optimizer interfaces"}
+{"id":"S394","func":0,"param":1,"dep":0,"ctx":0,"why":"Unclear output target representation and formatting style semantics"}
+{"id":"S395","func":1,"param":0,"dep":1,"ctx":1,"why":"Unspecified deployment update and rollback behavior | Unknown Config, Registry and Structure interfaces | Missing deployment framework conventions"}
+{"id":"S396","func":0,"param":0,"dep":1,"ctx":1,"why":"Unknown cache manager, database connector and CachedResponse interfaces | Missing standard query result format"}
+{"id":"S397","func":1,"param":1,"dep":1,"ctx":0,"why":"Unspecified metadata fields to extract | Unclear input file format | Unknown external reference resolver"}
+{"id":"S398","func":1,"param":1,"dep":1,"ctx":1,"why":"Unspecified report statistics | Unclear parser configuration structure | Unknown Report construction interface | Missing log format and reporting conventions"}
+{"id":"S399","func":0,"param":0,"dep":1,"ctx":1,"why":"Unknown Registry and Node interfaces | Missing CLI grammar and handler conventions"}
+{"id":"S400","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"S401","func":1,"param":1,"dep":1,"ctx":0,"why":"Unspecified report contents and environment preparation | Unclear test case and environment representations | Unknown external test runner interface"}
+{"id":"S402","func":1,"param":1,"dep":0,"ctx":0,"why":"Unspecified field mapping and conversion behavior | Unclear record, schema and options structures"}
+{"id":"S403","func":1,"param":0,"dep":0,"ctx":0,"why":"Unclear whether setup only loads settings or also modifies environment variables"}
+{"id":"S404","func":0,"param":0,"dep":1,"ctx":1,"why":"Unknown reload_plugins and validate_config interfaces | Missing plugin configuration schema and lifecycle conventions"}
+{"id":"S405","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"S406","func":0,"param":0,"dep":1,"ctx":1,"why":"Unknown configuration parser and Logger interfaces | Missing logging configuration schema"}
+{"id":"S407","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"S408","func":1,"param":0,"dep":1,"ctx":1,"why":"Undecided ORM objects or serialized results | Unknown ORM, paginator and transaction manager interfaces | Missing relationship mappings and fetch conventions"}
+{"id":"S409","func":1,"param":0,"dep":1,"ctx":1,"why":"Unspecified normalization behavior | Unknown validator, enricher and repository interfaces | Missing customer schema and processing conventions"}
+{"id":"S410","func":0,"param":0,"dep":1,"ctx":1,"why":"Unknown test executor and results database interfaces | Missing retry, logging and result format conventions"}
+{"id":"S411","func":0,"param":0,"dep":1,"ctx":1,"why":"Unknown API client permission methods | Missing permission naming and failure handling conventions"}
+{"id":"S412","func":0,"param":0,"dep":1,"ctx":1,"why":"Unknown transformer, queue and error reporting interfaces | Missing pipeline configuration and output schema"}
+{"id":"S413","func":1,"param":0,"dep":0,"ctx":0,"why":"Unspecified accepted JWT signing algorithms"}
+{"id":"S414","func":0,"param":0,"dep":1,"ctx":1,"why":"Unknown authentication service, query builder and QueryResult interfaces | Missing activity schema and pagination conventions"}
+{"id":"S415","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"S416","func":1,"param":1,"dep":0,"ctx":0,"why":"Unspecified mapping of arbitrary content to serialized structures | Unclear content representation and indentation semantics"}
+{"id":"S417","func":1,"param":1,"dep":1,"ctx":0,"why":"Undecided preprocessing and unsupported-format behavior | Unclear supported format labels | Unknown transform_structure interface"}
+{"id":"S418","func":0,"param":1,"dep":1,"ctx":0,"why":"Unclear log level and destination representations | Unspecified external logging framework"}
+{"id":"S419","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"S420","func":1,"param":1,"dep":0,"ctx":0,"why":"Unspecified metadata fields to extract | Undefined extraction options structure and meanings"}
+{"id":"S421","func":0,"param":0,"dep":1,"ctx":1,"why":"Unknown model, LOSS_FN and compute_metrics interfaces | Missing project training and metrics conventions"}
+{"id":"S422","func":1,"param":1,"dep":0,"ctx":0,"why":"Unspecified model architecture and training objective | Unclear training data structure"}
+{"id":"S423","func":0,"param":1,"dep":1,"ctx":1,"why":"Unclear key representation and timeout units | Unknown cache client and fetcher interfaces | Missing externally configured project utilities"}
+{"id":"S424","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"S425","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"S426","func":1,"param":1,"dep":0,"ctx":0,"why":"Unspecified serialization rules for varying structures | Unclear data types, supported formats and indentation semantics"}
+{"id":"S427","func":1,"param":1,"dep":1,"ctx":1,"why":"Unspecified segmentation and filtering behavior | Unclear text or binary input representation | Unknown transformation and filtering utilities | Missing external formatting rules"}
+{"id":"S428","func":0,"param":0,"dep":1,"ctx":1,"why":"Unknown query builder and activity serializer interfaces | Missing database schema and activity serialization conventions"}
+{"id":"S429","func":0,"param":0,"dep":1,"ctx":1,"why":"Unknown Registry and Route interfaces | Missing route identity and registration conventions"}
+{"id":"S430","func":0,"param":0,"dep":1,"ctx":1,"why":"Unknown profile retrieval, serialization and encryption interfaces | Missing project encoding and encryption conventions"}
+{"id":"S431","func":1,"param":1,"dep":0,"ctx":0,"why":"Unspecified processing operations and summary contents | Unclear file representation, modes and delimiter format"}
+{"id":"S432","func":0,"param":0,"dep":1,"ctx":1,"why":"Unknown query optimization helper and database session interfaces | Missing ORM schema and pagination settings"}
+{"id":"S433","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"S434","func":1,"param":1,"dep":1,"ctx":0,"why":"Unspecified refresh scheduling and per-entry status rules | Unclear source representation and refresh interval units | Unknown data source and cache client interfaces"}
+{"id":"S435","func":0,"param":1,"dep":1,"ctx":0,"why":"Unclear credential structure and supported authentication methods | Unknown authentication backend and token generator interfaces"}
+{"id":"S436","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"S437","func":0,"param":1,"dep":0,"ctx":0,"why":"Unclear input data structures and supported format values"}
+{"id":"S438","func":1,"param":1,"dep":0,"ctx":0,"why":"Unspecified cleaning steps and numeric normalization method | Unclear record structure and field meanings"}
+{"id":"S439","func":0,"param":0,"dep":1,"ctx":1,"why":"Unknown project serialization utility interfaces | Missing UserProfile schema and downstream encoding conventions"}
+{"id":"S440","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"S441","func":0,"param":0,"dep":1,"ctx":1,"why":"Unknown input validator, OAuth client and SessionToken interfaces | Missing provider configuration and session conventions"}
+{"id":"S442","func":0,"param":0,"dep":1,"ctx":1,"why":"Unknown cache manager, database and CacheEntry interfaces | Missing project database and cache metadata conventions"}
+{"id":"S443","func":1,"param":1,"dep":0,"ctx":0,"why":"Unspecified cache key construction | Unclear source representation, key prefix format and expiry units"}
+{"id":"S444","func":0,"param":0,"dep":1,"ctx":1,"why":"Unknown Dataset, Handler and Registry interfaces | Missing framework training lifecycle and artifact conventions"}
+{"id":"S445","func":0,"param":0,"dep":1,"ctx":1,"why":"Unknown transformation registry, connection pool and PipelineError interfaces | Missing pipeline rules, destinations and structured error conventions"}

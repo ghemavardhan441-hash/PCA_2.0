@@ -1,0 +1,50 @@
+{"id":"V01","func":0,"param":0,"dep":0,"ctx":1,"why":"ctx — Django's existing cache-header handling"}
+{"id":"V02","func":0,"param":0,"dep":0,"ctx":1,"why":"ctx — existing migration generation and warning logic"}
+{"id":"V03","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"V04","func":0,"param":1,"dep":0,"ctx":1,"why":"param — valid settings structure unspecified, ctx — Django's email settings conventions"}
+{"id":"V05","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"V06","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"V07","func":0,"param":1,"dep":0,"ctx":1,"why":"param — fixity block representation unspecified, ctx — inventory schema and validation rules"}
+{"id":"V08","func":0,"param":0,"dep":0,"ctx":1,"why":"ctx — existing transaction callback registration and execution"}
+{"id":"V09","func":0,"param":0,"dep":1,"ctx":1,"why":"dep — migration optimizer interface unspecified, ctx — migration loading and rewriting conventions"}
+{"id":"V10","func":1,"param":0,"dep":0,"ctx":0,"why":"func — evaluate a Gaussian function or generate random samples"}
+{"id":"V11","func":1,"param":1,"dep":0,"ctx":1,"why":"func — automatic versus opt-in header emission, param — Python None versus string 'None', ctx — Django's cookie-setting implementation"}
+{"id":"V12","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"V13","func":0,"param":0,"dep":1,"ctx":1,"why":"dep — declaration retrieval API unspecified, ctx — object interface metadata conventions"}
+{"id":"V14","func":0,"param":0,"dep":0,"ctx":1,"why":"ctx — existing language cookie creation and settings integration"}
+{"id":"V15","func":1,"param":0,"dep":0,"ctx":1,"why":"func — use an existing passfile or generate a temporary one, ctx — database shell configuration and execution logic"}
+{"id":"V16","func":0,"param":0,"dep":1,"ctx":1,"why":"dep — Time constructor unspecified, ctx — project's nanosecond time representation"}
+{"id":"V17","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"V18","func":1,"param":0,"dep":0,"ctx":0,"why":"func — eviction policy for equally frequent entries unspecified"}
+{"id":"V19","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"V20","func":1,"param":0,"dep":0,"ctx":1,"why":"func — dictionary values could contain filenames, contents or parsed data, ctx — package archive organization unspecified"}
+{"id":"V21","func":0,"param":0,"dep":1,"ctx":1,"why":"dep — declaration and interface inspection APIs unspecified, ctx — declaration expansion conventions"}
+{"id":"V22","func":0,"param":0,"dep":1,"ctx":1,"why":"dep — FillRequest and Source identification interfaces unspecified, ctx — project-specific sequence representations"}
+{"id":"V23","func":0,"param":0,"dep":0,"ctx":1,"why":"ctx — Django's model metadata and database schema generation"}
+{"id":"V24","func":0,"param":1,"dep":0,"ctx":0,"why":"param — expression representation could be strings, trees or symbolic objects"}
+{"id":"V25","func":0,"param":0,"dep":0,"ctx":1,"why":"ctx — command-specific argument type mappings unspecified"}
+{"id":"V26","func":1,"param":0,"dep":0,"ctx":1,"why":"func — collation configuration API and supported operations undecided, ctx — Django ORM and database backend integration"}
+{"id":"V27","func":1,"param":0,"dep":0,"ctx":1,"why":"func — which files qualify as ignored is unclear, ctx — project ignore rules and directory conventions"}
+{"id":"V28","func":1,"param":0,"dep":0,"ctx":0,"why":"func — remove the filesystem anchor or a root directory prefix"}
+{"id":"V29","func":1,"param":1,"dep":0,"ctx":1,"why":"func — required amendments unspecified, param — Bugzilla configuration versus request parameters, ctx — existing Bugzilla integration conventions"}
+{"id":"V30","func":1,"param":0,"dep":0,"ctx":0,"why":"func — rename the dictionary key or replace its associated value"}
+{"id":"V31","func":1,"param":0,"dep":0,"ctx":1,"why":"func — scripting output format and stream behavior remain proposals, ctx — existing makemigrations output handling"}
+{"id":"V32","func":1,"param":0,"dep":0,"ctx":1,"why":"func — validation and reporting behavior unspecified, ctx — project-specific deprecated argument list and rules"}
+{"id":"V33","func":0,"param":0,"dep":0,"ctx":1,"why":"ctx — existing OrderedSet storage and iteration implementation"}
+{"id":"V34","func":1,"param":0,"dep":0,"ctx":1,"why":"func — create inventories or validate existing ones, ctx — version inventory schema and digest tracking conventions"}
+{"id":"V35","func":1,"param":0,"dep":0,"ctx":0,"why":"func — configure a logger, return one or emit log messages"}
+{"id":"V36","func":1,"param":0,"dep":0,"ctx":0,"why":"func — selection among equally frequent pairs unspecified"}
+{"id":"V37","func":0,"param":0,"dep":1,"ctx":1,"why":"dep — FillRequest and Source identification interfaces unspecified, ctx — project-specific sequence representations"}
+{"id":"V38","func":1,"param":0,"dep":0,"ctx":1,"why":"func — change exception handling or document the existing workaround, ctx — Django's URL reversal implementation"}
+{"id":"V39","func":0,"param":0,"dep":0,"ctx":1,"why":"ctx — Django's template tags, storage backends and dynamic URL handling"}
+{"id":"V40","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"V41","func":1,"param":0,"dep":1,"ctx":1,"why":"func — wrapper output and execution behavior unspecified, dep — workspace and plugin object interfaces missing, ctx — Infrared's execution conventions"}
+{"id":"V42","func":0,"param":0,"dep":0,"ctx":1,"why":"ctx — Django's existing DEBUG host validation logic"}
+{"id":"V43","func":1,"param":0,"dep":0,"ctx":1,"why":"func — optional fallback versus automatic zero and aggregate scope undecided, ctx — Django's aggregation and SQL generation logic"}
+{"id":"V44","func":0,"param":0,"dep":0,"ctx":1,"why":"ctx — existing through_defaults processing and relationship creation logic"}
+{"id":"V45","func":0,"param":1,"dep":1,"ctx":1,"why":"param — supported date formats and keyword options unspecified, dep — _parse interface and return structure missing, ctx — parser-specific format and option conventions"}
+{"id":"V46","func":0,"param":0,"dep":0,"ctx":1,"why":"ctx — required argument list and related project rules unspecified"}
+{"id":"V47","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"V48","func":0,"param":1,"dep":0,"ctx":0,"why":"param — extra-vars list entries could be mappings, pairs or key-value strings"}
+{"id":"V49","func":1,"param":0,"dep":0,"ctx":0,"why":"func — deterministic ordering method and in-place versus returned result unspecified"}
+{"id":"V50","func":0,"param":0,"dep":0,"ctx":1,"why":"ctx — Django's test database setup and migration loading implementation"}

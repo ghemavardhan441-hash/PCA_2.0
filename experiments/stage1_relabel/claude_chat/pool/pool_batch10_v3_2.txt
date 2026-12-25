@@ -1,0 +1,771 @@
+You are annotating code-generation prompts for four types of ambiguity. You see ONLY the prompt text: no code, no function signature, no repository.
+
+Core test for every type: a type is present (1) only if a competent developer who receives just this prompt would have to ask a clarifying question of that type before writing correct code, AND different plausible answers to that question would lead to different code. If a reasonable developer would simply make the obvious choice, mark 0. Shortness alone is never ambiguity. Judge each type on its own; a prompt can have several types or none.
+
+1. Functional (func). Question: "What exactly should the code do?"
+   Mark 1 only when the MAIN behaviour is open: for ordinary, valid input, at least two plausible implementations would return different results or have different side effects (for example: which order, which items to keep, what exactly to return), and the prompt does not decide between them.
+   Do NOT count: unstated error handling, behaviour on invalid, missing or empty input, rare edge cases, or the exact names of things the developer creates, unless the prompt itself raises them or they are central to the task. Also mark 0 when the only open points are about inputs (param), code units to use (dep) or project conventions (ctx).
+   1 e.g. "Remove duplicates from the list" (keep the first or the last occurrence? modify the list in place?).
+   0 e.g. "Return the squares of the numbers in a list, in the same order"; "Return the user's age in whole years from their birth date" (what to do with a missing birth date is an edge case, not the main behaviour).
+
+2. Parametric (param). Question: "What exactly does this input mean?"
+   Mark 1 only when the meaning of an input the prompt mentions cannot be inferred from its name, its description and the task, and plausible readings would change the main code (for example: its unit or scale, its format, or which of several kinds of value it is).
+   Do NOT count: a missing type annotation when the name and the task make the type clear; whether an input may also be None or empty (that is an edge case); the default value of an option, unless the main behaviour depends on it. Mark 0 when the prompt mentions no inputs.
+   1 e.g. "Keep only the results above the threshold" (a percentage, a count or a score?).
+   0 e.g. "Given a list of integers, return their sum"; "Download the page at the given url and return its HTML" (url is clearly a URL string).
+
+3. Dependency (dep). Question: "Which existing function, class, module or utility should the code use, and how is it called?"
+   Mark 1 when a correct solution must use an existing code unit (in the project or in a library) that the prompt does not name, OR that the prompt names but whose interface (arguments, return value, behaviour) the solution needs and the prompt does not describe.
+   Mark 0 when the task can be written with the language and its standard library alone; when every code unit the solution needs is named and described well enough to use; or when the code only uses the obvious standard behaviour of the object it belongs to (for example a dict-like class removing one of its own items).
+   1 e.g. "Validate the request body before saving it" (with which existing validator?); "Wrap the rows in a ResultSet and return it" (ResultSet is named but how to build one is not described).
+   0 e.g. "Return the larger of two numbers using the built-in max function".
+
+4. Contextual (ctx). Question: "What do I need to know about this repository that the prompt does not give me?"
+   Mark 1 when correct code depends on repository-level knowledge that the prompt does not provide: the project's own classes, functions, attributes or data structures that the code must use or change, the existing project code being modified, or the project's conventions, data formats, configuration, naming rules, error or logging style, or domain rules.
+   Mark 0 when the task is self-contained: a competent developer could write correct code from the prompt alone, using the language, its standard library and well-known public libraries.
+   1 e.g. "Return the error in the service's standard error format"; "Wrap the rows in a ResultSet and return it" (how the project's ResultSet is built is not given); "Make the cache drop stale entries on reload" (the project's cache code is not shown).
+   0 e.g. "Return the number of words in a sentence, splitting on whitespace".
+
+Boundary between dep and ctx: dep is about a specific code unit the solution must call or build that the prompt does not name or does not describe; ctx is about repository knowledge the prompt does not provide, including the project's own code. A named project class or function whose interface is not described is therefore both dep and ctx. A project convention, format or rule with no single code unit is ctx only.
+
+Issue reports about an existing project (for example a ticket in a large framework):
+   The code to be changed is the target of the task, not a dependency.
+   func = 1 only if the issue leaves the desired behaviour open (several options, or no concrete outcome); 0 if the expected behaviour is stated.
+   param: apply the normal test to the values, options and settings the issue mentions.
+   dep = 1 only if the fix must call or build another existing function, class or module that the issue does not name or describe.
+   ctx = 1 whenever a correct fix depends on how the existing project code works, which is the normal case for a change inside a large project; ctx = 0 only if the issue itself fully describes what to write.
+
+TASK
+Below are 100 code-generation prompts, each starting with a line "### Q0991", ... Label every prompt independently, using only its own text and the rules above. Apply the core test to each type separately. Do not let earlier prompts influence later ones, and do not look for patterns across the list.
+
+OUTPUT
+Reply with exactly 100 lines and nothing else (no introduction, no markdown fences, no summary). One JSON object per line, in order Q0991 to Q1090:
+{"id": "Q0991", "func": 0 or 1, "param": 0 or 1, "dep": 0 or 1, "ctx": 0 or 1, "why": "one short phrase for each type marked 1"}
+
+PROMPTS
+
+### Q0991
+Generate table schema for a specific output format and write
+
+Current supported output formats: 'txt', 'sql' and 'django'.
+The table name and all fields names pass for a slugifying process (table
+name is taken from file name).
+
+### Q0992
+Se há uma função de validação associada com o atributo,
+verificar se é permitido atualizar o atributo, dados seus valores
+atual e/ou novo
+
+### Q0993
+Return the path separator.
+https://docs.python.org/library/os.html#os.sep
+:param cls: Our class
+:return: The path separator (string)
+
+### Q0994
+Return the project list for all projects.
+@details
+Iterate over every project and sub project and return
+a flattened list.
+
+Returns:
+    list of every project in the solution.
+
+### Q0995
+Check if the resolution order for *C*, as computed by :func:`ro`, is consistent
+according to C3.
+
+### Q0996
+Line iterator for _comm. Yields ListLine instances.
+
+### Q0997
+Wait until the Prometheus server is booted up and the first metric
+is scraped.
+
+### Q0998
+returns all lines that contain what
+:param lines:
+:param what:
+:return:
+
+### Q0999
+Generate object paths for every obect in the OCFL storage root.
+
+Yields (dirpath) that is the path to the directory for each object
+located, relative to the OCFL storage root and without a preceding /.
+
+Will log any errors seen while traversing the directory tree under the
+storage root.
+
+### Q1000
+Return a nested list/tuple structure representing the tree
+built by the transitive property given, starting from the root given
+
+i.e.
+
+get_tree(graph,
+   rdflib.URIRef("http://xmlns.com/foaf/0.1/Person"),
+   rdflib.RDFS.subClassOf)
+
+will return the structure for the subClassTree below person.
+
+dir='down' assumes triple of the form (child, prop, parent),
+i.e. the direction of RDFS.subClassOf or SKOS.broader
+Any other dir traverses in the other direction
+
+### Q1001
+executes rsync with the given arguments
+:param args:
+:return:
+
+### Q1002
+Get use of Microsoft Foundation class boolean
+
+### Q1003
+Return the next base.
+
+The return value will either fit the C3 constraints or be our best
+guess about what to do. If we cannot guess, this may raise an exception.
+
+### Q1004
+Get remote endpoint for delivering public payloads.
+
+### Q1005
+Parse command-line argument vector.
+
+If options_first:
+    argv ::= [ longer | shorts ]* [ argument ]* [ '--' [ argument ]* ] ;
+else:
+    argv ::= [ longer | shorts | argument ]* [ '--' [ argument ]* ] ;
+
+### Q1006
+Write to the specified filename, the provided binary buffer.
+Create the file if required.
+:param file_name:  File name.
+:type file_name: str
+:param bin_buf: Binary buffer to write.
+:type bin_buf: bytes
+:return: The number of bytes written or lt 0 if error.
+:rtype int
+
+### Q1007
+Set the alphabet to be used for new UUIDs.
+
+### Q1008
+Very simple grep that returns the first matching line in a file.
+String matching only, does not do REs as currently implemented.
+
+### Q1009
+Convert the date to :class:`ClockTime` relative to `epoch`.
+
+:param epoch: the epoch to which the date is relative
+:type epoch: Date
+
+:rtype: ClockTime
+
+### Q1010
+Merge "add" success_fp into (the big) .cur list.
+
+NOTE: merge_success will close success_fp.
+
+### Q1011
+angle between two vectors
+
+### Q1012
+Create a dictionary from a dot-separated string *s*.
+
+If the *value* is provided, it becomes the value of 
+the deepest key represented by *s*.
+
+Dots represent nested dictionaries.
+If *s* is non-empty and *value* is not provided,
+then *s* must have at least two dot-separated parts
+(*"a.b"*), otherwise :exc:`.LenaValueError` is raised.
+If a *value* is provided, *s* must be non-empty.
+
+If *s* is empty, an empty dictionary is returned.
+
+Examples:
+
+>>> str_to_dict("a.b.c d")
+{'a': {'b': 'c d'}}
+>>> str_to_dict("output.changed", True)
+{'output': {'changed': True}}
+
+### Q1013
+Return a disjunctive normal form of the `expr` expression.
+
+### Q1014
+Generate a kerberos auth token with the base64 encoded ticket.
+
+This will set the scheme to "kerberos" for the auth token.
+
+:param base64_encoded_ticket: a base64 encoded service ticket, this will set
+                              the credentials
+:type base64_encoded_ticket: str
+
+:return: auth token for use with :meth:`GraphDatabase.driver` or
+    :meth:`AsyncGraphDatabase.driver`
+:rtype: :class:`neo4j.Auth`
+
+### Q1015
+Create ansible config file
+
+### Q1016
+Handles all the plugin manager commands
+
+:param parser: the infrared parser object.
+:param args: the list of arguments received from cli.
+
+### Q1017
+Create a configuration for the API component without database being created and
+running in the background.
+
+Returns:
+    ApiConfiguration: the generated configuration.
+
+### Q1018
+Returns a dict with image data for the given opaque image id.
+
+### Q1019
+Return regex for validating un-normalized digest format.
+
+### Q1020
+Parse all the fields we can from a hCard document to get a Profile.
+
+:arg hcard: HTML hcard document (str)
+:arg handle: User handle in username@domain.tld format
+:returns: ``federation.entities.diaspora.entities.DiasporaProfile`` instance
+
+### Q1021
+The hour_minute_second_nanosecond of the :class:`.DateTime`'s time.
+
+See :attr:`.Time.hour_minute_second_nanosecond`.
+
+### Q1022
+Convert a Kubernetes object to dict based on its attribute mapping
+
+Example:
+    .. code:: python
+
+    from kubernetes_asyncio.client import V1VolumeMount
+
+    d = attribute_map(
+            V1VolumeMount(name="name", mount_path="path")
+    )
+    assert d == {'mountPath': 'path', 'name': 'name'}
+
+Args:
+    obj (object): Kubernetes object
+
+Returns:
+    dict: Converted Kubernetes object
+
+### Q1023
+Generate a project file and write it out to disk.
+
+### Q1024
+The month of the date.
+
+:type: int
+
+### Q1025
+The CPython version of ``fromutc`` checks that the input is a ``datetime``
+object and that ``self`` is attached as its ``tzinfo``.
+
+### Q1026
+Set defaults.
+
+Args:
+    name: Name of the project
+    kargs: dict of arguments.
+
+### Q1027
+always returns seconds in UTC
+
+# tests are written like this to make any errors easier to understand
+>>> parse_date_time('2005-09-11T23:54:10Z') - 1126482850.0
+0.0
+
+>>> parse_date_time('2005-09-11T16:54:10-07:00') - 1126482850.0
+0.0
+
+>>> parse_date_time('1970-01-01T00:00:01Z') - 1.0
+0.0
+
+>>> parse_date_time('1970-01-01T00:00:00Z') - 0.0
+0.0
+>>> parse_date_time("2005-09-05T10:42:00") - 1125916920.0
+0.0
+
+### Q1028
+Declare interfaces provided by a module
+
+This function is used in a module definition.
+
+The arguments are one or more interfaces or interface specifications
+(`~zope.interface.interfaces.IDeclaration` objects).
+
+The given interfaces (including the interfaces in the specifications) are
+used to create the module's direct-object interface specification.  An
+error will be raised if the module already has an interface specification.
+In other words, it is an error to call this function more than once in a
+module definition.
+
+This function is provided for convenience. It provides a more convenient
+way to call directlyProvides. For example::
+
+  moduleImplements(I1)
+
+is equivalent to::
+
+  directlyProvides(sys.modules[__name__], I1)
+
+### Q1029
+executes rackdiag with the given arguments
+:param args:
+:return:
+
+### Q1030
+Return the plugin name based on the MIME type
+
+### Q1031
+For fuzzy parsing, 'a' or 'am' (both valid English words)
+may erroneously trigger the AM/PM flag. Deal with that
+here.
+
+### Q1032
+Set the foreground color to green
+
+### Q1033
+Return the interfaces provided by *ob*.
+
+If *ob* is a :class:`super` object, then only interfaces implemented
+by the remainder of the classes in the method resolution order are
+considered. Interfaces directly provided by the object underlying *ob*
+are not.
+
+### Q1034
+Whether the next character is part of a number
+
+### Q1035
+Return new spectrogram reduced to the values passed as slices.
+
+Implementation detail.
+
+### Q1036
+If `True`, then remove bugs that have no actions from the email (e.g.,
+needinfo got ignored due to exceeding the limit). This is applied only
+when using the `add_prioritized_action()` method.
+
+Returning `False` could be useful if we want to list all actions the tool
+would do if it had no limits.
+
+### Q1037
+Return current seconds since epoch
+:return float
+:rtype float
+
+### Q1038
+converts unicode data to a string
+:param data: the data to convert
+:return:
+
+### Q1039
+Iterates over all the option specs.
+
+Returns pair of parser and option on every iteration.
+
+### Q1040
+Tries to convert value into boolean.
+
+Args:
+    value       (str): Value that should be converted into boolean.
+
+    strict_mode (bool):
+        - If strict_mode is True, Only string representation of str(True)
+          and str(False) are converted into booleans;
+        - If strict_mode is False, anything that looks like True or False
+          is converted into booleans:
+
+          - Values accepted as True are: 'true', 'on', 'yes' (case
+            independent)
+          - Values accepted as False are: 'false', 'off', 'no' (case
+            independent)
+
+Returns:
+    True, False, or original value in case of failed conversion.
+
+### Q1041
+3-tuple of (year, week_of_year, day_of_week) describing the date.
+
+`day_of_week` will be 1 for Monday and 7 for Sunday.
+
+:rtype: (int, int, int)
+
+### Q1042
+Adapt an object to the interface
+
+### Q1043
+Verifies the return value of 'resolve' method in 'IniType' Complex type
+
+### Q1044
+Update server information with extra metadata. This is
+typically drawn from the metadata received after successful
+connection initialisation.
+
+### Q1045
+Given an optional source configuration filename, and a required destination configuration
+filename, the path to a schema filename in a YAML rendition of the JSON Schema format, and
+whether to overwrite a destination file, write out a sample configuration file based on that
+schema. If a source filename is provided, merge the parsed contents of that configuration into
+the generated configuration.
+
+### Q1046
+Process a single record: download it.
+
+Raises ProcessRecordFailure on error.
+
+### Q1047
+Set the enums.ProjectTypes with validation
+Args:
+    self: The 'this' reference.
+    value: None or enums.ProjectTypes
+
+### Q1048
+Retrieve remote content and return an Entity class instance.
+
+This is basically the inverse of receiving an entity. Instead, we fetch it, then call "handle_receive".
+
+:param sender_key_fetcher: Function to use to fetch sender public key. If not given, network will be used
+    to fetch the profile and the key. Function must take handle as only parameter and return a public key.
+:returns: Entity object instance or ``None``
+
+### Q1049
+Return x-coordinate in spectrogram that corresponds to the passed
+datetime value.
+
+Parameters
+----------
+time : `~sunpy.time.parse_time` compatible str
+    `datetime.datetime` to find the x coordinate for.
+
+### Q1050
+Store success in the success list.
+
+### Q1051
+executes scp with the given arguments
+:param args:
+:return:
+
+### Q1052
+Prepares the testing dirs for dir tests
+
+### Q1053
+>>> divmod(0.7, 0.2)
+    (3.0, 0.09999999999999992)
+    >>> nano_divmod(0.7, 0.2)
+    (3, 0.1)
+
+:param x:
+:param y:
+:return:
+
+### Q1054
+Set the foreground color to the default
+
+### Q1055
+Returns image with timestamp fields converted to datetime objects.
+
+### Q1056
+Convert to a native Python :class:`datetime.datetime` value.
+
+This conversion is lossy as the native time implementation only supports
+a resolution of microseconds instead of nanoseconds.
+
+:rtype: datetime.datetime
+
+### Q1057
+Make sure that a class __provides__ doesn't leak to an instance
+
+### Q1058
+Return a term where the leading AND or OR terms are switched.
+
+This is done by applying the distributive laws::
+
+    A & (B|C) = (A&B) | (A&C)
+    A | (B&C) = (A|B) & (A|C)
+
+### Q1059
+The time as a tuple of (hour, minute, second, nanosecond).
+
+:type: (int, int, int, int)
+
+### Q1060
+Return a dictionary, such that each of its items
+are contained in all *dicts* (recursively).
+
+*dicts* are several dictionaries.
+If *dicts* is empty, an empty dictionary is returned.
+
+A keyword argument *level* sets maximum number of recursions.
+For example, if *level* is 0, all *dicts* must be equal
+(otherwise an empty dict is returned).
+If *level* is 1, the result contains those subdictionaries
+which are equal.
+For arbitrarily nested subdictionaries set *level* to -1 (default).
+
+Example:
+
+>>> from lena.context import intersection
+>>> d1 = {1: "1", 2: {3: "3", 4: "4"}}
+>>> d2 = {2: {4: "4"}}
+>>> # by default level is -1, which means infinite recursion
+>>> intersection(d1, d2) == d2
+True
+>>> intersection(d1, d2, level=0)
+{}
+>>> intersection(d1, d2, level=1)
+{}
+>>> intersection(d1, d2, level=2)
+{2: {4: '4'}}
+
+This function always returns a dictionary
+or its subtype (copied from dicts[0]).
+All values are deeply copied.
+No dictionary or subdictionary is changed.
+
+If any of *dicts* is not a dictionary
+or if some *kwargs* are unknown,
+:exc:`.LenaTypeError` is raised.
+
+### Q1061
+Modulo operation by an :class:`int`.
+
+The operation is performed element-wise on
+``(months, days, nanaoseconds)`` where
+
+* years go into months,
+* weeks go into days,
+* seconds and all sub-second units go into nanoseconds.
+
+:rtype: Duration
+
+### Q1062
+True if you run in powershell
+
+:return: True if you run in powershell
+
+### Q1063
+Get the bin index for *arg* in a multidimensional array *edges*.
+
+*arg* is a 1-dimensional array of numbers
+(or a number for 1-dimensional *edges*),
+and corresponds to a point in N-dimensional space.
+
+*edges* is an array of N-1 dimensional arrays (lists or tuples) of numbers.
+Each 1-dimensional subarray consists of increasing numbers.
+
+*arg* and *edges* must have the same length
+(otherwise :exc:`.LenaValueError` is raised).
+*arg* and *edges* must be iterable and support *len()*.
+
+Return list of indices in *edges* corresponding to *arg*.
+
+If any coordinate is out of its corresponding edge range,
+its index will be ``-1`` for underflow
+or ``len(edge)-1`` for overflow.
+
+Examples:
+
+>>> from lena.structures import get_bin_on_value
+>>> edges = [[1, 2, 3], [1, 3.5]]
+>>> get_bin_on_value((1.5, 2), edges)
+[0, 0]
+>>> get_bin_on_value((1.5, 0), edges)
+[0, -1]
+>>> # the upper edge is excluded
+>>> get_bin_on_value((3, 2), edges)
+[2, 0]
+>>> # one-dimensional edges
+>>> edges = [1, 2, 3]
+>>> get_bin_on_value(2, edges)
+[1]
+
+### Q1064
+Determine the fold status of a "wall" datetime, given a representation
+of the same datetime as a (naive) UTC datetime. This is calculated based
+on the assumption that ``dt.utcoffset() - dt.dst()`` is constant for all
+datetimes, and that this offset is the actual number of hours separating
+``dt_utc`` and ``dt_wall``.
+
+:param dt_utc:
+    Representation of the datetime as UTC
+
+:param dt_wall:
+    Representation of the datetime as "wall time". This parameter must
+    either have a `fold` attribute or have a fold-naive
+    :class:`datetime.tzinfo` attached, otherwise the calculation may
+    fail.
+
+### Q1065
+Check if dir name exist.
+:param dir_name: Directory name.
+:type dir_name: str
+:return: Return true (exist), false (do not exist, or invalid file name)
+:rtype bool
+
+### Q1066
+Iterate on *bins*. Yield *(index, bin content)*.
+
+Edges with higher index are iterated first
+(that is z, then y, then x for a 3-dimensional histogram).
+
+### Q1067
+Hook run after the creation or update of an application in order to update the
+`status.last_applied_manifest` using the k8s response.
+
+Args:
+    app (krake.data.kubernetes.Application): Application the service belongs to
+    response (kubernetes_asyncio.client.V1Status): Response of the Kubernetes API
+
+After a Kubernetes resource has been created/updated, the
+`status.last_applied_manifest` has to be updated. All fields already initialized
+(either from the mangling of `spec.manifest`, or by a previous call to this
+function) should be left untouched. Only observed fields which are not present in
+`status.last_applied_manifest` should be initialized.
+
+### Q1068
+Display a link to get help and exit with an error code.
+
+### Q1069
+Record error traversing OCFL storage root.
+
+### Q1070
+http://www.w3.org/TR/NOTE-datetime ex: 1997-07-16T19:20:30Z
+
+>>> date_time(1126482850)
+'2005-09-11T23:54:10Z'
+
+@@ this will change depending on where it is run
+#>>> date_time(1126482850, local_time_zone=True)
+#'2005-09-11T19:54:10-04:00'
+
+>>> date_time(1)
+'1970-01-01T00:00:01Z'
+
+>>> date_time(0)
+'1970-01-01T00:00:00Z'
+
+### Q1071
+Checks if the os is windows
+
+:return: True is windows
+:rtype: bool
+
+### Q1072
+Returns the value associated with 'tag'.
+
+### Q1073
+Return the value of SourceSize for the given file.
+path is the relative path from repo root.
+
+### Q1074
+Obtain the default user agent string sent to the server after
+a successful handshake.
+
+### Q1075
+Cache instance declarations
+
+Instance declarations are shared among instances that have the same
+declaration. The declarations are cached in a weak value dictionary.
+
+### Q1076
+Get extra data to put in the needinfo template
+
+### Q1077
+Convert the solultion record into a human readable description
+
+Returns:
+    Human readable string or None if the solution is invalid
+
+### Q1078
+:return: repr string with sorted values
+
+### Q1079
+Given a consistency config with a "checks" sequence of dicts and an optional list of override
+checks, return a tuple of named checks to run.
+
+For example, given a retention config of:
+
+    {'checks': ({'name': 'repository'}, {'name': 'archives'})}
+
+This will be returned as:
+
+    ('repository', 'archives')
+
+If no "checks" option is present in the config, return the DEFAULT_CHECKS. If a checks value
+has a name of "disabled", return an empty tuple, meaning that no checks should be run.
+
+If the "data" check is present, then make sure the "archives" check is included as well.
+
+### Q1080
+Azimuth of a polygon poly
+
+### Q1081
+Tests that it's not possible to add plugin without a spec file
+
+:param plugin_manager_fixture: Fixture object which yields
+InfraredPluginManger object
+
+### Q1082
+Returns the documentation for the object.
+
+### Q1083
+Return edges of the bin for the given *edges* of a histogram.
+
+In one-dimensional case *index* must be an integer and a tuple
+of *(x_low_edge, x_high_edge)* for that bin is returned.
+
+In a multidimensional case *index* is a container of numeric indices
+in each dimension.
+A list of bin edges in each dimension is returned.
+
+### Q1084
+Returns 1 if sequence has more items than number and 0 if not.
+
+### Q1085
+Read stderr and pipe each line to logger.
+
+### Q1086
+Recursively flatten, simplify and apply the distributive laws to the
+`expr` expression. Distributivity is considered for the AND or OR
+`operation_inst` instance.
+
+### Q1087
+executes blockdiag with the given arguments
+:param args:
+:return:
+
+### Q1088
+Convert to :class:`.ClockTime`.
+
+:rtype: ClockTime
+
+### Q1089
+Parse a ISO formatted Date string.
+
+Accepted formats:
+    'YYYY-MM-DD'
+
+:param s: the string to be parsed.
+:type s: str
+
+:rtype: Date
+
+:raises ValueError: if the string could not be parsed.
+
+### Q1090
+Return this date as seconds since epoch.
+
+### END (100 prompts). Now reply with the 100 JSON lines, one per line.

@@ -5,3 +5,14 @@ __pycache__/
 *.pyc
 .env
 annotations_checkpoint.json
+
+# old code copy with the 500 MB checkpoint (checkpoint is on Hugging Face)
+PCA_1.0/
+# raw LLM call logs (large; may contain full prompts)
+llm_calls.jsonl
+*llm_calls*.jsonl
+# third-party data downloaded or copied locally (re-download instead)
+data/external/
+data/repo_snapshot/
+# blinding keys for human annotation sheets
+*DO_NOT_SEND*

@@ -1,0 +1,89 @@
+{"id": "S090", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "S091", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: User, build_filter_expression, and pagination interfaces unspecified; ctx: repo User model, deactivated flag, and global pagination settings missing"}
+{"id": "S092", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: get_required_keys and check_field_format interfaces unspecified; ctx: global schema config object and repo helpers missing"}
+{"id": "S093", "func": 0, "param": 1, "dep": 1, "ctx": 1, "why": "param: data_source format and pipeline_config schema unspecified; dep: extractor, validator, loader, and TransformationReport interfaces unspecified; ctx: project ETL modules and datastore conventions missing"}
+{"id": "S094", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: session manager, DB query interface, and ActivityReport class unspecified; ctx: project DB schema, session manager, and ActivityReport definition missing"}
+{"id": "S095", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: Model, loss_fn, optimizer, and evaluator interfaces unspecified; ctx: project training components not provided"}
+{"id": "S096", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "S097", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "S098", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: web API client not named or described; ctx: API endpoint URL, auth, and response schema missing"}
+{"id": "S099", "func": 0, "param": 1, "dep": 1, "ctx": 1, "why": "param: event and config formats and keys unspecified; dep: external signature verification and workflow dispatch helpers unspecified; ctx: repo webhook sources, config schema, and helpers missing"}
+{"id": "S100", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "S101", "func": 0, "param": 1, "dep": 1, "ctx": 1, "why": "param: data structure and config keys unspecified; dep: preprocess_data, initialize_model, and model.train interfaces unspecified; ctx: project training helpers and model class missing"}
+{"id": "S102", "func": 0, "param": 1, "dep": 1, "ctx": 1, "why": "param: supported data types and format_type values unspecified; dep: external serialization and compression modules not named; ctx: repo configured serialization and compression setup missing"}
+{"id": "S103", "func": 1, "param": 1, "dep": 1, "ctx": 1, "why": "func: model type, training objective, and validation handling open; param: training_data, validation_data, and model_config formats unspecified; dep: ML framework and evaluation utility not named; ctx: repo ML stack and downstream evaluation requirements missing"}
+{"id": "S104", "func": 0, "param": 1, "dep": 1, "ctx": 1, "why": "param: env_config schema unspecified; dep: test loader, runner, TestReport, and reporting utility unspecified; ctx: repo test case format, environment setup, and reporting classes missing"}
+{"id": "S105", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: authorization service client and AuthResult class unspecified; ctx: env secret key name, JWT settings, auth service, and AuthResult missing"}
+{"id": "S106", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: utils/serializers.py, sensitive-data cleaner, and User interface unspecified; ctx: repo User model, serializer utilities, and pretty-print config missing"}
+{"id": "S107", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: get_cache_client, data source, and cache hooks unspecified; ctx: repo cache key format, logging/error conventions, and pipeline hooks missing"}
+{"id": "S108", "func": 0, "param": 1, "dep": 1, "ctx": 1, "why": "param: session type and query_params schema unspecified; dep: remote client, session interface, and auth methods unspecified; ctx: remote service endpoint, auth setup, and user record schema missing"}
+{"id": "S109", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "S110", "func": 1, "param": 1, "dep": 1, "ctx": 1, "why": "func: return value type and format unspecified; param: queue_id, msg, and options types and schemas unspecified; dep: connect_to_queue and connection interface unspecified; ctx: project queue helper and messaging conventions missing"}
+{"id": "S111", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: LOGGER, decompress_if_needed, error_handling.py, and settings interfaces unspecified; ctx: internal JSONL log format, session rules, and repo utilities missing"}
+{"id": "S112", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "S113", "func": 0, "param": 1, "dep": 1, "ctx": 1, "why": "param: profile_data schema and custom format_type identifier unspecified; dep: validation routines, SerializationError, and ProfileSerializer unspecified; ctx: custom binary format and repo serialization interfaces missing"}
+{"id": "S114", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "S115", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: database client/connection utility not named; ctx: database connection setup, table name, and column schema missing"}
+{"id": "S116", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: schema validator, plugin factory, and plugin_manager interfaces unspecified; ctx: project plugin schema, factory, and manager conventions missing"}
+{"id": "S117", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: models.user.User attributes and relationships unspecified; ctx: repo User model column and relationship names missing"}
+{"id": "S118", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "S119", "func": 1, "param": 1, "dep": 0, "ctx": 0, "why": "func: summary report structure and fields unspecified; param: test_suite structure, retries type, and timeout unit unspecified"}
+{"id": "S120", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: SQLite table name and column schema not provided"}
+{"id": "S121", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "S122", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: deploy_package, deployment_utils, logger, and config interfaces unspecified; ctx: team deployment conventions, config env keys, and pipeline utilities missing"}
+{"id": "S123", "func": 0, "param": 1, "dep": 1, "ctx": 1, "why": "param: parser_config dict schema unspecified; dep: ReportSummary class and config validator unspecified; ctx: server log format and analytics.ReportSummary definition missing"}
+{"id": "S124", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: social media API client and AuthenticationError class unspecified; ctx: API endpoints, auth mechanism, response format, and custom exception missing"}
+{"id": "S125", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "S126", "func": 0, "param": 1, "dep": 1, "ctx": 1, "why": "param: input_data structure and config schema unspecified; dep: external helpers like transform_record and validate_entry unspecified; ctx: project transformation and validation helpers missing"}
+{"id": "S127", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: RetentionPolicy, directory checker, compression utility, archival index, ArchiveSummary, and ArchiveError unspecified; ctx: project archival classes, utilities, and index format missing"}
+{"id": "S128", "func": 0, "param": 1, "dep": 1, "ctx": 1, "why": "param: transform_config schema unspecified; dep: schema validator, storage handler, and ProcessingReport unspecified; ctx: repo file format, custom rules, and pipeline classes missing"}
+{"id": "S129", "func": 1, "param": 1, "dep": 1, "ctx": 1, "why": "func: exact aggregations to compute per window open; param: arbitrary event schema lacks timestamp and metric fields; dep: validation function, windowing utility, and AggregatedResult unspecified; ctx: project normalization rules and AggregatedResult class missing"}
+{"id": "S130", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "S131", "func": 0, "param": 1, "dep": 1, "ctx": 1, "why": "param: config schema and data_loader batch format unspecified; dep: external model, optimizer, loss, logger, and checkpoint manager unspecified; ctx: project model architecture, validation dataset, and training utilities missing"}
+{"id": "S132", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: credential verifier, Token, and AuthenticationError interfaces unspecified; ctx: project auth verifier, Token, and exception definitions missing"}
+{"id": "S133", "func": 1, "param": 1, "dep": 1, "ctx": 1, "why": "func: return value format for status or error info unspecified; param: configData and envInfo schemas unspecified; dep: external validation and deployment utilities not named; ctx: project deployment config and helper setup missing"}
+{"id": "S134", "func": 0, "param": 1, "dep": 1, "ctx": 1, "why": "param: req structure varies and is unspecified; dep: cache_store, validate_and_parse, build_response, and data source interfaces unspecified; ctx: API framework and project request/cache helpers missing"}
+{"id": "S135", "func": 0, "param": 1, "dep": 1, "ctx": 1, "why": "param: credentials keys and token_source type unspecified; dep: token_source and external validation utilities unspecified; ctx: project authentication service and credential format missing"}
+{"id": "S136", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "S137", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: tokenizer helper, schema validator, ConfigParseException, and logger unspecified; ctx: custom hierarchical config format and repo parser utilities missing"}
+{"id": "S138", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "S139", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: Structure, Node, Handler, Registry, and Config interfaces unspecified; ctx: project message-processing classes and retry config rules missing"}
+{"id": "S140", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "S141", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "S142", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: Structure, Node, Handler, and Registry interfaces unspecified; ctx: project hierarchy and registry classes missing"}
+{"id": "S143", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "S144", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: report contents and output filename unspecified; dep: validator, serializer, and logger not named or described; ctx: project YAML config schema, report format, and utilities missing"}
+{"id": "S145", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "S146", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: Registry, Node, and Config interfaces unspecified; ctx: project cache classes and update policies missing"}
+{"id": "S147", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "S148", "func": 1, "param": 1, "dep": 1, "ctx": 1, "why": "func: attempt tracking and token generation behavior open; param: credentials format unspecified; dep: credential validator and token generator not named; ctx: project auth backend and user store missing"}
+{"id": "S149", "func": 0, "param": 1, "dep": 1, "ctx": 1, "why": "param: filter_set container type and options schema unspecified; dep: parse_filters, format_query, and ORM query interfaces unspecified; ctx: project ORM and query helpers missing"}
+{"id": "S150", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: exact normalization and aggregation operations open; dep: validator, Schema, and TransformationResult interfaces unspecified; ctx: project Schema, validator, and TransformationResult definitions missing"}
+{"id": "S151", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "S152", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: Registry, Handler, and Config interfaces unspecified; ctx: project plugin registry and hook attachment conventions missing"}
+{"id": "S153", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: preprocessing utilities, model factory, scheduler, and callbacks unspecified; ctx: project dataset format, model factory, and weight saving conventions missing"}
+{"id": "S154", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "S155", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: PostgreSQL table name and column schema not provided"}
+{"id": "S156", "func": 1, "param": 1, "dep": 1, "ctx": 0, "why": "func: model architecture, loss, and training objective unspecified; param: dataset, optimizer, and learning_rate types and formats unspecified; dep: ML framework and model class not named"}
+{"id": "S157", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "S158", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "S159", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: internal messaging client, serializer, validator, and MessagingError unspecified; ctx: project messaging client, serializer, and validation rules missing"}
+{"id": "S160", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: standard db session, error handler, utils.pagination, and settings unspecified; ctx: project activity_log schema, timezone settings, sharding scheme, and utilities missing"}
+{"id": "S161", "func": 1, "param": 1, "dep": 0, "ctx": 0, "why": "func: response parsing format and retry failure criteria unspecified; param: token format and auth header scheme unspecified"}
+{"id": "S162", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: cache_manager method signatures and fetch_data_from_source interface unspecified; ctx: project cache_manager and data source function missing"}
+{"id": "S163", "func": 0, "param": 1, "dep": 1, "ctx": 1, "why": "param: data_loader batch format and config schema unspecified; dep: model factory, validation utility, experiment logger, and ML framework unspecified; ctx: project model factory, validation utility, and logger missing"}
+{"id": "S164", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: config loader, environment preparer, mock service registry, and test runner unspecified; ctx: project test config schema and environment setup utilities missing"}
+{"id": "S165", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: User model, encryption utility, config.SERIALIZATION_FORMAT, and SerializationError unspecified; ctx: project models.py, encryption scheme, timezone settings, and API spec missing"}
+{"id": "S166", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: http_client, retry_strategy, UserProfile, and NotFoundError interfaces unspecified; ctx: user endpoint URL, auth header, and project client/model classes missing"}
+{"id": "S167", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: Registry, Config, and Handler interfaces unspecified; ctx: project routing and registry classes missing"}
+{"id": "S168", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "S169", "func": 1, "param": 1, "dep": 1, "ctx": 0, "why": "func: model type, loss, and optimizer unspecified; param: data format and structure unspecified; dep: ML framework and model class not named"}
+{"id": "S170", "func": 1, "param": 1, "dep": 1, "ctx": 1, "why": "func: credential validation and attempt tracking behavior open; param: credentials format and max_attempts type/unit unspecified; dep: credential store/validator not named; ctx: project authentication backend missing"}
+{"id": "S171", "func": 1, "param": 1, "dep": 0, "ctx": 0, "why": "func: file reading mode (text/binary/streaming) open; param: input file format/encoding and handler calling interface unspecified"}
+{"id": "S172", "func": 0, "param": 1, "dep": 1, "ctx": 1, "why": "param: page_number indexing base and filter_criteria schema unspecified; dep: schema validator, ORM layer, and paginated QuerySet class unspecified; ctx: project ORM, User model, and indexing strategies missing"}
+{"id": "S173", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: transforms module, pipeline_settings, logger, and load_to_store interfaces unspecified; ctx: project pipeline settings, retry/error strategy, and input schema missing"}
+{"id": "S174", "func": 1, "param": 1, "dep": 1, "ctx": 0, "why": "func: cache storage mechanism unspecified; param: expire unit and type unspecified; dep: cache backend/client not named"}
+{"id": "S175", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: data loader, preprocessing.py, model, monitoring system, and DataLoadingError unspecified; ctx: project architecture specs, training pipeline, and results format missing"}
+{"id": "S176", "func": 1, "param": 1, "dep": 0, "ctx": 0, "why": "func: file parsing logic and output structure unspecified; param: input file format and buffer type/meaning unspecified"}
+{"id": "S177", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: log_storage, logging adapter, formatter, storage client, and ArchiveError unspecified; ctx: project logging adapter, formatter, and archive destination missing"}
+{"id": "S178", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: AuthService client, auth_settings.py, and standard logger interfaces unspecified; ctx: project AuthService, env configs, auth_settings.py, and logging conventions missing"}

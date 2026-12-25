@@ -1,0 +1,1316 @@
+You are annotating code-generation prompts for four types of ambiguity. You see ONLY the prompt text: no code, no function signature, no repository.
+
+Core test for every type: a type is present (1) only if a competent developer who receives just this prompt would have to ask a clarifying question of that type before writing correct code, AND different plausible answers to that question would lead to different code. If a reasonable developer would simply make the obvious choice, mark 0. Shortness alone is never ambiguity. Judge each type on its own; a prompt can have several types or none.
+
+1. Functional (func). Question: "What exactly should the code do?"
+   Mark 1 only when the MAIN behaviour is open: for ordinary, valid input, at least two plausible implementations would return different results or have different side effects (for example: which order, which items to keep, what exactly to return), and the prompt does not decide between them.
+   Do NOT count: unstated error handling, behaviour on invalid, missing or empty input, rare edge cases, or the exact names of things the developer creates, unless the prompt itself raises them or they are central to the task. Also mark 0 when the only open points are about inputs (param), code units to use (dep) or project conventions (ctx).
+   1 e.g. "Remove duplicates from the list" (keep the first or the last occurrence? modify the list in place?).
+   0 e.g. "Return the squares of the numbers in a list, in the same order"; "Return the user's age in whole years from their birth date" (what to do with a missing birth date is an edge case, not the main behaviour).
+
+2. Parametric (param). Question: "What exactly does this input mean?"
+   Mark 1 only when the meaning of an input the prompt mentions cannot be inferred from its name, its description and the task, and plausible readings would change the main code (for example: its unit or scale, its format, or which of several kinds of value it is).
+   Do NOT count: a missing type annotation when the name and the task make the type clear; whether an input may also be None or empty (that is an edge case); the default value of an option, unless the main behaviour depends on it. Mark 0 when the prompt mentions no inputs.
+   1 e.g. "Keep only the results above the threshold" (a percentage, a count or a score?).
+   0 e.g. "Given a list of integers, return their sum"; "Download the page at the given url and return its HTML" (url is clearly a URL string).
+
+3. Dependency (dep). Question: "Which existing function, class, module or utility should the code use, and how is it called?"
+   Mark 1 when a correct solution must use an existing code unit (in the project or in a library) that the prompt does not name, OR that the prompt names but whose interface (arguments, return value, behaviour) the solution needs and the prompt does not describe.
+   Mark 0 when the task can be written with the language and its standard library alone; when every code unit the solution needs is named and described well enough to use; or when the code only uses the obvious standard behaviour of the object it belongs to (for example a dict-like class removing one of its own items).
+   1 e.g. "Validate the request body before saving it" (with which existing validator?); "Wrap the rows in a ResultSet and return it" (ResultSet is named but how to build one is not described).
+   0 e.g. "Return the larger of two numbers using the built-in max function".
+
+4. Contextual (ctx). Question: "What do I need to know about this repository that the prompt does not give me?"
+   Mark 1 when correct code depends on repository-level knowledge that the prompt does not provide: the project's own classes, functions, attributes or data structures that the code must use or change, the existing project code being modified, or the project's conventions, data formats, configuration, naming rules, error or logging style, or domain rules.
+   Mark 0 when the task is self-contained: a competent developer could write correct code from the prompt alone, using the language, its standard library and well-known public libraries.
+   1 e.g. "Return the error in the service's standard error format"; "Wrap the rows in a ResultSet and return it" (how the project's ResultSet is built is not given); "Make the cache drop stale entries on reload" (the project's cache code is not shown).
+   0 e.g. "Return the number of words in a sentence, splitting on whitespace".
+
+Boundary between dep and ctx: dep is about a specific code unit the solution must call or build that the prompt does not name or does not describe; ctx is about repository knowledge the prompt does not provide, including the project's own code. A named project class or function whose interface is not described is therefore both dep and ctx. A project convention, format or rule with no single code unit is ctx only.
+
+Issue reports about an existing project (for example a ticket in a large framework):
+   The code to be changed is the target of the task, not a dependency.
+   func = 1 only if the issue leaves the desired behaviour open (several options, or no concrete outcome); 0 if the expected behaviour is stated.
+   param: apply the normal test to the values, options and settings the issue mentions.
+   dep = 1 only if the fix must call or build another existing function, class or module that the issue does not name or describe.
+   ctx = 1 whenever a correct fix depends on how the existing project code works, which is the normal case for a change inside a large project; ctx = 0 only if the issue itself fully describes what to write.
+
+TASK
+Below are 64 code-generation prompts (issue reports about an existing project), each starting with a line "### W0001", ... Label every prompt independently, using only its own text and the rules above. Apply the core test to each type separately. Do not let earlier prompts influence later ones, and do not look for patterns across the list.
+
+OUTPUT
+Reply with exactly 64 lines and nothing else (no introduction, no markdown fences, no summary). One JSON object per line, in order W0001 to W0064:
+{"id": "W0001", "func": 0 or 1, "param": 0 or 1, "dep": 0 or 1, "ctx": 0 or 1, "why": "one short phrase for each type marked 1"}
+
+PROMPTS
+
+### W0001
+Convert max_age to an int in set_cookie()
+Description
+	
+The max-age attribute of cookie is supposed to be an integer
+​https://tools.ietf.org/html/rfc6265#page-20
+I think it would be helpful to convert the max_age parameter of set_cookie() to an integer for the user. The benefit is simply that there are some cookie parsers that don't handle decimals gracefully. It's pretty easy to pass in a float without understanding the consequences. I spent a good chunk of time today trying to track down the problem.
+Things to consider:
+Do we only convert floats where the decimal part is 0? Or do we round or truncate?
+If we can't successfully convert to an int, do we throw an exception, or just pass in the original value?
+
+### W0002
+Allow ModelForm meta to specify formfield_callback.
+Description
+	 
+		(last modified by Klaas-Jan Gorter)
+	 
+The function django.forms.modelform_factory returns a form class based on the class it recieves as form argument. As an additional argument it accepts a formfield_callback function. When no callback is provided the class uses no callback instead of the formfield_callback of the base form provided.
+Example:
+from django import forms
+form django.db import models
+class MyModel(forms.Model):
+	active = models.BooleanField()
+	name = models.CharField(max_length=64, blank=True, null=True)
+	
+def all_required(field, **kwargs):
+	formfield = field.formfield(**kwargs)
+	formfield.required = True
+	return formfield
+class MyForm(forms.ModelForm):
+	formfield_callback = all_required
+	class Meta:
+		model = MyModel
+		formfield_callback = all_required
+		fields = ['active', 'name']
+FactoryForm = forms.modelform_factory(MyModel, form=MyForm)
+The expected behavior would be that the FactoryForm uses the formfield_callback specified in the Meta attribute of MyForm and that therefore the fields would be required in both the FactoryForm and MyForm. However, under the current behavior of modelform_factory the formfield_callback is overwritten (with the default argument None) before the new class is constructed and in FactoryForm the fields are not required.
+I believe this is a bug, because this behavior has been observed before in Ticket #18573 in Django 1.3. The test that was proposed there was incorrect, because under the expected behavior the callback should have been called four times not two times as was asserted. (I believe this test has been removed from version 2, because I find no equivalent test in tests/model_formsets_regress.)
+
+### W0003
+Disallow non-uppercase settings in settings.configure()
+Description
+	
+Contradictory to the documentation, settings.configure() and UserSettingsHolder.__getattr__() allow non-upper settings to be set and retrieved, respectively. This allows for the following to happen:
+import types
+from django.conf import settings
+settings.configure(types.SimpleNamespace(foo="bar"), baz="qux")
+print(settings.foo, settings.baz) # Doesn't error
+
+### W0004
+Using multiple FilteredRelation with different filters but for same relation is ignored.
+Description
+	 
+		(last modified by lind-marcus)
+	 
+I have a relation that ALWAYS have at least 1 entry with is_all=True and then I have an optional entry that could have is_all=False but instead have zone set.
+I'm trying to use FilteredRelation together with Case(When()) to ensure that it use the zone level one (if exist) and fall back on "All" if zone do not exist.
+from django.db.models import FilteredRelation
+qs.alias(
+	relation_zone=FilteredRelation(
+		"myrelation__nested",
+		condition=Q(myrelation__nested__zone=F("zone"))
+	),
+	relation_all=FilteredRelation(
+		"myrelation__nested",
+		condition=Q(myrelation__nested__is_all=True)
+	),
+	price_zone=F("relation_zone__price")
+).annotate(
+	price_final=Case(
+		When(
+			price_zone__isnull=True,
+			then=F("relation_all__price"),
+		),
+		default=F("price_zone")
+	)
+)
+I noticed that when using multiple FilteredRelation with the same relation (myrelation__nested) it actually just generates a single SQL JOIN (if inspecting the raw SQL) and ignores the other. So in this case if I do print(str(qs.query)) I would only see a join for relation_zone. Not for relation_all.
+Is this intended behavior or should I be able to do the thing above?
+
+### W0005
+Query optimization in YearLookup breaks filtering by "__iso_year"
+Description
+	 
+		(last modified by Florian Demmer)
+	 
+The optimization to use BETWEEN instead of the EXTRACT operation in ​YearLookup is also registered for the ​"__iso_year" lookup, which breaks the functionality provided by ​ExtractIsoYear when used via the lookup.
+This has unfortunately been broken ever since ExtractIsoYear was introduced in ​Django 2.2 via #28649 and wasn't easy to track down since ExtractIsoYear when used by itself eg. in an annotation works perfectly fine. Just when using the lookup in a filter, the optimization is used (even when explicitly using an annotation):
+# annotation works
+>>> qs = DTModel.objects.annotate(extracted=ExtractIsoYear('start_date')).only('id')
+>>> print(qs.query)
+SELECT "db_functions_dtmodel"."id", EXTRACT('isoyear' FROM "db_functions_dtmodel"."start_date") AS "extracted" FROM "db_functions_dtmodel"
+# explicit annotation used in filter does not use "extracted" and adds BETWEEN
+>>> print(qs.filter(extracted=2020).query)
+SELECT "db_functions_dtmodel"."id", EXTRACT('isoyear' FROM "db_functions_dtmodel"."start_date") AS "extracted" FROM "db_functions_dtmodel" WHERE "db_functions_dtmodel"."start_date" BETWEEN 2020-01-01 AND 2020-12-31
+# implicit lookup uses BETWEEN
+>>> print(DTModel.objects.filter(start_date__iso_year=2020).only('id').query)
+SELECT "db_functions_dtmodel"."id" FROM "db_functions_dtmodel" WHERE "db_functions_dtmodel"."start_date" BETWEEN 2020-01-01 AND 2020-12-31
+This results in the wrong data being returned by filters using iso_year.
+This PR fixes the behaviour, reverts the invalid changes to the tests and extends one test to catch this problem: ​https://github.com/django/django/pull/14157
+
+### W0006
+Time-related _check_fix_default_value() methods can be optimized / simplified and have a bug
+Description
+	
+I noticed that three of the _check_fix_default_value() method definitions in django/db/models/fields/__init__.py can be simplified. Here is one of them: ​https://github.com/django/django/blob/fe074c96a343530beea50fbdd0803d3e7b739e8e/django/db/models/fields/__init__.py#L1156-L1167
+For example, in each of them, timezone.now() is called even when the return value isn't needed / won't be used.
+
+### W0007
+Use Admin Inline verbose_name as default for Inline verbose_name_plural
+Description
+	
+Django allows specification of a verbose_name and a verbose_name_plural for Inline classes in admin views. However, verbose_name_plural for an Inline is not currently based on a specified verbose_name. Instead, it continues to be based on the model name, or an a verbose_name specified in the model's Meta class. This was confusing to me initially (I didn't understand why I had to specify both name forms for an Inline if I wanted to overrule the default name), and seems inconsistent with the approach for a model's Meta class (which does automatically base the plural form on a specified verbose_name). I propose that verbose_name_plural for an Inline class should by default be based on the verbose_name for an Inline if that is specified.
+I have written a patch to implement this, including tests. Would be happy to submit that.
+
+### W0008
+Show applied datetime in showmigrations
+Description
+	 
+		(last modified by Timothy Schilling)
+	 
+My idea is to add the applied datetime value to the showmigrations command.
+I've run into the case where I'm working on a branch that involves a number of migrations across various apps, but then have to switch to a different branch which has different migrations. It can be troublesome to determine which migrations are new and need to be rolled back. I've recently started looking at the django_migrations table sorted on the applied column to determine which I've run recently. This would make switching between branches involving conflicting migrations easier.
+There was some brief discussion ​here.
+I've initially implemented this so that it would only apply to the --list option with a --verbosity of 2 and above. ​Here's what I have so far. I wasn't sure how to handle backporting.
+​PR
+Edited to strikeout old PR and reference the one to origin.
+
+### W0009
+Allow overridding widget in formfield_for_manytomany().
+Description
+	 
+		(last modified by Mariusz Felisiak)
+	 
+It does not work when I set widget param to function formfield_for_manytomany().
+This is different from the formfield_for_foreignkey() function.
+
+### W0010
+Improve exceptions about mixed types in Expressions.
+Description
+	
+The ​source which raises the exception has enough information to say both what types were found, and which of those were unexpected, and probably have a useful repr()
+In the test suite, the unexpected output types encountered seem to be DurationField and IntegerField, so a more thorough message might be something like:
+Expression repr(self) contained mixed types: DateField, DurationField. DurationField was unexpected; you must set the output_field= for this Expression to either DurationField(), DateField() or ... (??? I dunno, some concrete explanation of what the output_field has to be/implement if you're not going to use any of the builtins)
+The merit of including the repr is arguable, as the Expression may not what the user put in (eg: in the test suite it always seems to be a CombinedExpression(lhs, connector, rhs)) but it gives more of a hint in a query which contains multiple expressions (either nested or separate) as to which one is actually causing the problem vs just being told "something was wrong. Put an output_field= everywhere until it ceases, your guess is as good as mine"; at the very least the word Expression could be replaced with the class name which is actually raising it.
+
+### W0011
+Combining Q() objects with boolean expressions crashes.
+Description
+	 
+		(last modified by jonathan-golorry)
+	 
+Currently Q objects with 1 child are treated differently during deconstruct.
+>>> from django.db.models import Q
+>>> Q(x=1).deconstruct()
+('django.db.models.Q', (), {'x': 1})
+>>> Q(x=1, y=2).deconstruct()
+('django.db.models.Q', (('x', 1), ('y', 2)), {})
+This causes issues when deconstructing Q objects with a non-subscriptable child.
+>>> from django.contrib.auth import get_user_model
+>>> from django.db.models import Exists
+>>> Q(Exists(get_user_model().objects.filter(username='jim'))).deconstruct()
+Traceback (most recent call last):
+ File "<console>", line 1, in <module>
+ File "...", line 90, in deconstruct
+	kwargs = {child[0]: child[1]}
+TypeError: 'Exists' object is not subscriptable
+Patch ​https://github.com/django/django/pull/14126 removes the special case, meaning single-child Q objects deconstruct into args instead of kwargs. A more backward-compatible approach would be to keep the special case and explicitly check that the child is a length-2 tuple, but it's unlikely that anyone is relying on this undocumented behavior.
+
+### W0012
+force_insert flag is not passed when saving parents on inherited models.
+Description
+	
+We're using non-abstract model inheritance (table per model class) and issuing our own primary keys. When saving we pass force_insert=True to prevent the extra UPDATE statement that precedes the INSERT. The force_insert flag is respected on the child table but not on the parent. So given:
+class ParentModel(models.Model):
+	id = models.BigIntegerField(primary_key=True)
+class ChildModel(ParentModel):
+	pass
+ChildModel(id=1).save(force_insert=True)
+We'll see queries:
+UPDATE app_parentmodel (no rows affected)
+INSERT app_parentmodel
+INSERT app_childmodel
+This is because Model.save_base doesn't pass force_insert along to Model._save_parents, and onto Model._save_table. Doing so would prevent the extra UPDATE and respect the spirit of the force_insert feature. This is a change I've made locally and seems to work / is pretty straightforward. I'm curious though if there's intent behind not carrying the force_insert functionality through for parents. I couldn't find any discussion on the topic.
+For context about why this is particularly problematic in our case -- we're using MySQL w/ Innodb and Innodb will take out different exclusive locks for the UPDATE and INSERT in question -- so if you're creating new ChildModel instances in parallel you can get deadlocks when multiple threads issue query #1 and then need a lock with insert intention in order to get #2.
+
+### W0013
+Migration crashes deleting an index_together if there is a unique_together on the same fields
+Description
+	
+Happens with Django 1.11.10
+Steps to reproduce:
+1) Create models with 2 fields, add 2 same fields to unique_together and to index_together
+2) Delete index_together -> Fail
+It will fail at django/db/backends/base/schema.py, line 378, in _delete_composed_index(), ValueError: Found wrong number (2) of constraints for as this one will find two constraints, the _uniq and the _idx one. No way to get out of this...
+The worst in my case is that happened as I wanted to refactor my code to use the "new" (Dj 1.11) Options.indexes feature. I am actually not deleting the index, just the way it is declared in my code.
+I think there are 2 different points here:
+1) The deletion of index_together should be possible alone or made coherent (migrations side?) with unique_together
+2) Moving the declaration of an index should not result in an index re-creation
+
+### W0014
+Right() function on Oracle and SQLite returns improper value when the length is zero.
+Description
+	
+Hi
+I have found that the RIGHT database function on Oracle returns the whole string instead of empty string when the given length is 0. You can't explicitly give 0 to the RIGHT function, but it may be computed by the database. Basic example (you can use any model with a CharField):
+from django.db.models.functions import Right, Length
+MyModel.objects.annotate(suffix=Right("foo", Length("foo") - Length("foo")))
+On PostgreSQL this will return an empty string under the field suffix, but on Oracle this will return the whole contents of the field foo. This is because Django uses the SUBSTR function on Oracle by multiplying the given length value by -1 and giving it as a position argument. I think it is not intended behavior and it should return the empty string as PostgreSQL does. Or at least be documented as a Note in the Right function documentation.
+
+### W0015
+Dev Server fails to restart after adding BASE_DIR to TEMPLATES[0]['DIRS'] in settings
+Description
+	
+Repro steps:
+$ pip install -U django
+$ django-admin startproject <name>
+Open settings.py, copy the BASE_DIR variable from line 16 and paste it into the empty DIRS list on line 57
+$ ./manage.py runserver
+Back in your IDE, save a file and watch the dev server *NOT* restart.
+Back in settings.py, remove BASE_DIR from the templates DIRS list. Manually CTRL-C your dev server (as it won't restart on its own when you save), restart the dev server. Now return to your settings.py file, re-save it, and notice the development server once again detects changes and restarts.
+This bug prevents the dev server from restarting no matter where you make changes - it is not just scoped to edits to settings.py.
+
+### W0016
+Formsets' add_fields() method fails in some circumstances if the argument index is None.
+Description
+	
+Formsets' add_fields() method fails in some circumstances if the argument index is None.
+When a FormSet has the attributes self.can_delete == True and self.can_delete_extra == False, calling the add_fields() method on that FormSet fails if the argument index is None. This occurs for example when calling FormSet.empty_form(). The result is that the method raises the exception TypeError: '<' not supported between instances of 'NoneType' and 'int'. 
+Code example:
+MyFormSet = forms.formset_factory(
+	form=MyForm,
+	can_delete=True,
+	can_delete_extra=False,
+)
+my_formset = MyFormSet(
+	initial=None,
+)
+print(my_formset.empty_form)
+The reason this happens is that in in line 493 of [django.forms.formsets](​https://github.com/django/django/blob/main/django/forms/formsets.py) index is compared to initial_form_count:
+if self.can_delete and (self.can_delete_extra or index < initial_form_count):
+Checking for index not None should fix the issue:
+if self.can_delete and (self.can_delete_extra or (index is not None and index < initial_form_count)):
+How to Reproduce
+A self-contained example to reproduce this bug is as follows:
+#!/usr/bin/env python3
+import os
+import django
+from django import forms
+class MyForm(forms.Form):
+	my_field = forms.CharField()
+if __name__ == "__main__":
+	settings_file = os.path.splitext(os.path.basename(__file__))[0]
+	django.conf.settings.configure(
+		DEBUG=True,
+		MIDDLEWARE_CLASSES=[],
+		ROOT_URLCONF=settings_file,
+	)
+	django.setup()
+	MyFormSet = forms.formset_factory(
+		form=MyForm,
+		can_delete=True,
+		can_delete_extra=False,
+	)
+	my_formset = MyFormSet(
+		initial=None,
+	)
+	print(my_formset.empty_form)
+
+### W0017
+Paginator just implement the __iter__ function
+Description
+	 
+		(last modified by Alex Gaynor)
+	 
+Right now, when you want to iter into all the pages of a Paginator object you to use the page_range function. It would be more logical and naturel to use the normal python of doing that by implementing the iter function like that:
+def __iter__(self):
+	for page_num in self.page_range:
+		yield self.page(page_num)
+
+### W0018
+Improve error message for admin.E202.
+Description
+	
+If an inline has mutliple foreign keys to the same parent model, you get an error message like so:
+(admin.E202) 'account.PaymentApplication' has more than one ForeignKey to 'account.Invoice'.
+This error message should recommend specifying fk_name.
+
+### W0019
+Migration changing ManyToManyField target to 'self' doesn't work correctly
+Description
+	
+Steps to reproduce:
+Create Models:
+class Bar(models.Model):
+	pass
+class Foo(models.Model):
+	bar = models.ManyToManyField('Bar', blank=True)
+Migrate:
+./manage.py makemigrations app
+./manage.py migrate
+Change type of the ManyToManyField to Foo:
+class Bar(models.Model):
+	pass
+class Foo(models.Model):
+	bar = models.ManyToManyField('Foo', blank=True)
+Migrate (see above)
+In the admin page, navigate to "add Foo", click save
+You should see an OperationalError, "no such column: app_foo_bar.from_foo_id"
+
+### W0020
+Pickling a QuerySet evaluates the querysets given to Subquery in annotate.
+Description
+	
+I wrote a test case for tests/queryset_pickle/tests.py modeled after the test from bug #27499 which is very similar.
+	def test_pickle_subquery_queryset_not_evaluated(self):
+		"""
+		Verifies that querysets passed into Subquery expressions
+		are not evaluated when pickled
+		"""
+		groups = Group.objects.annotate(
+			has_event=models.Exists(Event.objects.filter(group_id=models.OuterRef('id')))
+		)
+		with self.assertNumQueries(0):
+			pickle.loads(pickle.dumps(groups.query))
+The Subquery class (which is the base for Exists) only stores the underlying query object and throws the QuerySet away (as of this ​commit, although I don't think it worked before that). So in theory it shouldn't be pickling the QuerySet.
+However, the QuerySet is still stored on the instance within the _constructor_args attribute added by the @deconstructible decorator on the BaseExpression base class. So when the inner query object gets pickled, so does the QuerySet, which attempts to evaluate it. In this case, it gets the error "ValueError: This queryset contains a reference to an outer query and may only be used in a subquery." since the inner queryset is being evaluated independently when called from pickle: it calls QuerySet.__getstate__().
+I'm not sure what the best solution is here. I made a patch that adds the following override to __getstate__ to the SubQuery class, which fixes the problem and passes all other Django tests on my machine. I'll submit a PR shortly, but welcome any better approaches since I'm not sure what else that may effect.
+class Subquery(Expression):
+	...
+	def __getstate__(self):
+		obj_dict = super().__getstate__()
+		obj_dict.pop('_constructor_args', None)
+		return obj_dict
+
+### W0021
+Cloaking PermissionErrors raised in ManifestFilesMixin.read_manifest().
+Description
+	
+While using the ManifestStaticFilesStorage, I encountered the ValueError shown below.
+ <trim>
+ File "/<some venv>/site-packages/django/contrib/staticfiles/storage.py", line 134, in _url
+	hashed_name = hashed_name_func(*args)
+ File "/<some venv>/site-packages/django/contrib/staticfiles/storage.py", line 422, in stored_name
+	raise ValueError("Missing staticfiles manifest entry for '%s'" % clean_name)
+ValueError: Missing staticfiles manifest entry for 'images/twitter.png'
+Further debugging showed that staticfile_storage.hashed_files was empty. This was odd to me because staticfiles.json existed on my system in its proper location in STATIC_ROOT. Additionally, the 'images/twitter.png' existed as a key in the staticfiles.json so I was very confused.
+I did more debugging of the manifest loading process and hit the root problem. Reading the manifest file raised a PermissionError because the user account running the Django app did not have proper permission to read from where the file was stored on the filesystem. Unfortunately, ​https://github.com/django/django/blob/master/django/contrib/staticfiles/storage.py#L385 catches any OSError and proceeds by returning no content.
+This was in a Vagrant virtual machine so I switched to the root user to bypass any permission errors and the manifest loading worked. I confirmed that I was able to load a page without any issue.
+I'd like to suggest that ManifestFilesMixin.read_manifest either a) not catch OSError at all to let the system fail so a developer can fix it, b) have more granular error handling of different OSError exception subclasses, or c) do some kind of logging to hint to the app developer that there was a problem.
+I'm making this suggestion because catching this error and proceeding left the app in an unrecoverable state. The ValueError listed at the beginning of the issue was actually a side effect of the deeper underlying PermissionError problem from attempting to read the manifest file.
+If there is any more info you need from me, please let me know. Thanks!
+
+### W0022
+Unexpected behavior for django.utils.http.urlencode
+Description
+	
+The function django.utils.http.urlencode has been changed to give unexpected result for tuple values (and other iterable objects) in the case when no iterations is expected:
+>>> django.utils.http.urlencode(dict(a=('a','b')), doseq=False)
+'a=%5B%27a%27%2C+%27b%27%5D'
+One would expect the same as the standard library version (Note the first and last characters has been replaced by square brackets):
+>>> urllib.parse.urlencode(dict(a=('a', 'b')), doseq=False)
+'a=%28%27a%27%2C+%27b%27%29'
+If the value is a list, the result if what one would expect:
+>>> django.utils.http.urlencode(dict(a=['a','b']), doseq=False)
+'a=%5B%27a%27%2C+%27b%27%5D'
+>>> urllib.parse.urlencode(dict(a=['a', 'b']), doseq=False)
+'a=%5B%27a%27%2C+%27b%27%5D'
+Note: This is a problem when one has objects that has a __str__ method defined, returning the value one would want to be in the urlencode result, but the object by coincidence is also iterable.
+
+### W0023
+LEVEL_TAGS not updated when using @override_settings
+Description
+	
+When reading messages inside tests, new message tags created using @override_settings is not updated.
+That causes the django.contrib.messages.storage.base.Message.level_tag property results to be an empty string and not know the new tags.
+
+### W0024
+Generated migration file is not detected by django because of the name of newly generated migration file
+Description
+	
+After a new project is created we run:
+python manage.py migrate to sync with our auth database models.
+Lets create an app called myapp, register this app on settings. Now we create a model inside myapp as:
+class MyModel(models.Model):
+	name = models.CharField(max_length=100)
+	age = models.IntegerField()
+Lets run makemigrations and migrate command for the app. This will generate a migration file with name 0001_initial.py inside myapp/migrations/ folder.
+Now let us create a constraints for the model as:
+class MyModel(models.Model):
+	name = models.CharField(max_length=100)
+	age = models.IntegerField()
+	class Meta:
+		constraints = [
+			models.CheckConstraint(
+				check=models.Q(age__gte=1),
+				name="Age should not be.less.than.one."
+			)
+		]
+When we added CheckConstraint for our previous model, we need to run makemigrations and migrate to reflect the new changes on database.
+Running makemigrations will generate a migration file inside user/migrations/ with name 0002_mymodel_age should not be.less.than.one..py. When we try to run migrate, django will not be able to detect this file and NO changes will be applied to existing database. If we run makemigrations again, the same file will be generated again. No matter how many time we run makemigrations, the same file will be generated again and again. The newly generated migration file is not detected by django migrate and showmigrations command. This is because of the name of migration file. The new migration file name contains serveral dots and because of this name, migrate/showmigration is not able to find the file.
+There are mutiple solutions for this:
+First: Renaming the generated migration file. Remove . (dot) (excluding the .py)from the newly generated migration file. This will make sure that the file is recognized as python file by django migrate/showmigrations command.
+Second: We can change the name of our constraint name inside the migration as : 
+class Meta:
+		constraints = [
+			models.CheckConstraint(
+				check=models.Q(age__gte=1),
+				name="Age should not be less than one"
+			)
+		]
+The only difference between the constraint that was above and the constraint that is implemented now is in the value of name parameter for models.Q(). We removed the exisiting "dot" . from the name. Running makemigration will generate a migration file with name 0002_mymodel_age should not be less than one.py. Now running the migrate/showmigrations command will find the new migration file. This example is also commited in the repository​https://github.com/bisalgt/test-django-migrations. One can look at the commit history and checkout to proper stage as needed , described by commit message on the repository commit history.
+Third: I have replaced the name of the migration file in django source code so that .(dot) gets replaced by some character_. I am also attaching the associated pull request ​https://github.com/django/django/pull/16080.
+Using third approach makes sure that no one has to go through the step First and Second as described above. The solution would work out of the box.
+
+### W0025
+migrate management command does not respect database parameter when adding Permissions.
+Description
+	 
+		(last modified by Vasanth)
+	 
+When invoking migrate with a database parameter, the migration runs successfully. However, there seems to be a DB read request that runs after the migration. This call does not respect the db param and invokes the db router .
+When naming the db as a parameter, all DB calls in the context of the migrate command are expected to use the database specified.
+I came across this as I am currently using a thread-local variable to get the active DB with a custom DB router for a multi-tenant service .
+Minimal example 
+Setup the custom middleware and custom DB Router as show below. Then run any DB migration. We see that "read {}" is being printed before the exception message.
+Ideally none of this code must be called as the DB was specified during management command.
+from threading import local
+from django.conf import settings
+local_state = local()
+class InvalidTenantException(Exception):
+	pass
+class TenantSubdomainMiddleware:
+	def __init__(self, get_response):
+		self.get_response = get_response
+	def __call__(self, request):
+		## Get Subdomain
+		host = request.get_host().split(":")[0]
+		local_state.subdomain = (
+			# We assume single level of subdomain : app.service.com 
+			# HOST_IP : used to for local dev. 
+			host if host in settings.HOST_IP else host.split(".")[0]
+		)
+		response = self.get_response(request)
+		return response
+class TenantDatabaseRouter:
+	def _default_db(self):
+		subdomain = getattr(local_state, "subdomain", None)
+		if subdomain is not None and subdomain in settings.TENANT_MAP:
+			db_name = settings.TENANT_MAP[local_state.subdomain]
+			return db_name
+		else:
+			raise InvalidTenantException()
+	def db_for_read(self, model, **hints):
+		print("read", hints)
+		return self._default_db()
+	def db_for_write(self, model, **hints):
+		print("write", hints)
+		return self._default_db()
+	def allow_relation(self, obj1, obj2, **hints):
+		return None
+	def allow_migrate(self, db, app_label, model_name=None, **hints):
+		return None
+## settings.py
+MIDDLEWARE = [
+	"utils.tenant_db_router.TenantSubdomainMiddleware",
+	"django.middleware.security.SecurityMiddleware",
+	...
+]
+TENANT_MAP = {"localhost":"default", "tenant_1":"default"}
+DATABASE_ROUTERS = ["utils.tenant_db_router.TenantDatabaseRouter"]
+
+### W0026
+ManagementUtility instantiates CommandParser without passing already-computed prog argument
+Description
+	
+ManagementUtility ​goes to the trouble to parse the program name from the argv it's passed rather than from sys.argv: 
+	def __init__(self, argv=None):
+		self.argv = argv or sys.argv[:]
+		self.prog_name = os.path.basename(self.argv[0])
+		if self.prog_name == '__main__.py':
+			self.prog_name = 'python -m django'
+But then when it needs to parse --pythonpath and --settings, it ​uses the program name from sys.argv: 
+		parser = CommandParser(usage='%(prog)s subcommand [options] [args]', add_help=False, allow_abbrev=False)
+Above "%(prog)s" ​refers to sys.argv[0]. Instead, it should refer to self.prog_name. This can fixed as follows:
+		parser = CommandParser(
+			prog=self.prog_name,
+			usage='%(prog)s subcommand [options] [args]',
+			add_help=False,
+			allow_abbrev=False)
+I'm aware that execute_from_command_line is a private API, but it'd be really convenient for me if it worked properly in my weird embedded environment where sys.argv[0] is ​incorrectly None. If passing my own argv to execute_from_command_line avoided all the ensuing exceptions, I wouldn't have to modify sys.argv[0] globally as I'm doing in the meantime.
+
+### W0027
+"&" and "|" operators are silently ignored after QuerySet.union(), intersection(), and difference().
+Description
+	
+This looks like a similar issue to the one fixed in #27995
+Example:
+class MyModel(models.Model):
+	name = models.CharField()
+for name in ['a', 'b', 'c']:
+ MyModel.objects.create(name=name)
+group1 = MyModel.objects.filter(name='a')
+group2 = MyModel.objects.filter(name='b')
+group3 = MyModel.objects.filter(name='c')
+combined_group = group1.union(group2)
+group_and = combined_group & group1
+group_or = combined_group | group 3
+In this example, combined_group, group_and and group_or all have the same SQL. These operators should raise an exception if they can not be applied after combinator functions.
+
+### W0028
+Class methods from nested classes cannot be used as Field.default.
+Description
+	 
+		(last modified by Mariusz Felisiak)
+	 
+Given the following model:
+ 
+class Profile(models.Model):
+	class Capability(models.TextChoices):
+		BASIC = ("BASIC", "Basic")
+		PROFESSIONAL = ("PROFESSIONAL", "Professional")
+		
+		@classmethod
+		def default(cls) -> list[str]:
+			return [cls.BASIC]
+	capabilities = ArrayField(
+		models.CharField(choices=Capability.choices, max_length=30, blank=True),
+		null=True,
+		default=Capability.default
+	)
+The resulting migration contained the following:
+ # ...
+	 migrations.AddField(
+		 model_name='profile',
+		 name='capabilities',
+		 field=django.contrib.postgres.fields.ArrayField(base_field=models.CharField(blank=True, choices=[('BASIC', 'Basic'), ('PROFESSIONAL', 'Professional')], max_length=30), default=appname.models.Capability.default, null=True, size=None),
+	 ),
+ # ...
+As you can see, migrations.AddField is passed as argument "default" a wrong value "appname.models.Capability.default", which leads to an error when trying to migrate. The right value should be "appname.models.Profile.Capability.default".
+
+### W0029
+SelectDateWidget can crash with OverflowError.
+Description
+	
+Given a relatively common view like this:
+from django import forms
+from django.forms import SelectDateWidget
+from django.http import HttpResponse
+class ReproForm(forms.Form):
+	 my_date = forms.DateField(widget=SelectDateWidget())
+def repro_view(request):
+	 form = ReproForm(request.GET) # for ease of reproducibility
+	 if form.is_valid():
+		 return HttpResponse("ok")
+	 else:
+		 return HttpResponse("not ok")
+# urls.py
+urlpatterns = [path('repro/', views.repro_view, name='repro')]
+A user can trigger a server crash, reproducible by running locally and visiting ​http://127.0.0.1:8000/repro/?my_date_day=1&my_date_month=1&my_date_year=1234567821345678, which results in
+[...] - ERROR - django.request: Internal Server Error: /repro/
+Traceback (most recent call last):
+[...]
+ File "[...]/site-packages/django/forms/widgets.py", line 1160, in value_from_datadict
+	date_value = datetime.date(int(y), int(m), int(d))
+OverflowError: signed integer is greater than maximum
+This can be triggered similarly for a post request.
+The issue happens as part of the validation logic run in form.is_valid, specifically, when calling the SelectDateWidget.value_from_datadict, where the user-controlled value is converted into a date without guarding against a possible OverflowError.
+Specifically, y, m and d are user controlled, and the code does this:
+ date_value = datetime.date(int(y), int(m), int(d)) 
+When large integers (larger than sys.maxsize) are supplied to date's constructor it will throw an OverflowError:
+>>> import datetime, sys
+>>> datetime.date(sys.maxsize+1, 3, 4)
+Traceback (most recent call last):
+ File "<stdin>", line 1, in <module>
+OverflowError: Python int too large to convert to C long
+
+### W0030
+Migration import ordering violates coding style and isort defaults
+Description
+	
+New migration files are generated with imports sorted by module, independent of import style. For example:
+import datetime
+from django.db import migrations, models
+import time
+The ​Django coding style specifies:
+Place all import module statements before from module import objects in each section.
+This guidance is the same as what isort does by default, ​as documented here. Newly generated migrations can fail isort for this reason.
+This would mean migration files should instead be generated like this:
+import datetime
+import time
+from django.db import migrations, models
+For reference, previous issues related to migration import sorting: #24155, #25384.
+
+### W0031
+ModelAdmin for proxy model with InlineModelAdmin for proxy superclass reference results in admin.E202
+Description
+	 
+		(last modified by Lucas Weyne)
+	 
+This is similar to #30273, but in this case, the InlineModelAdmin.model is a model with references to a proxy superclass
+Assume the following Django models:
+class Reporter(models.Model):
+	name = models.CharField(max_length=50)
+class Journalist(Reporter):
+	class Meta:
+		proxy = True
+class SpecialJournalist(Journalist):
+	class Meta:
+		proxy = True 
+class Article(models.Model):
+	journalist = models.ForeignKey(Journalist, on_delete=models.CASCADE)
+Register model admins as follows (exemplary):
+class ArticleInline(admin.TabularInline):
+	model = Article
+	fk_name = 'journalist'
+@admin.register(SpecialJournalist)
+class SpecialJournalistAdmin(admin.ModelAdmin):
+	inlines = [ArticleInline]
+This will result in the following error:
+<class 'ArticleInline'>: (admin.E202) fk_name 'journalist' is not a ForeignKey to 'SpecialJournalist'.
+This problem occurs on this check this check: ​https://github.com/django/django/blob/3.1.13/django/forms/models.py#L1006
+A ValueError is raised because the result for SpecialJournalist._meta.get_parent_list() does not include Journalist:
+>>> SpecialJournalist._meta.get_parent_list()
+[<class 'Reporter'>]
+
+### W0032
+Using __isnull=True on a KeyTransform should not match JSON null on SQLite and Oracle
+Description
+	
+The KeyTransformIsNull lookup borrows the logic from HasKey for isnull=False, which is correct. If isnull=True, the query should only match objects that do not have the key. The query is correct for MariaDB, MySQL, and PostgreSQL. However, on SQLite and Oracle, the query also matches objects that have the key with the value null, which is incorrect.
+To confirm, edit tests.model_fields.test_jsonfield.TestQuerying.test_isnull_key. For the first assertion, change
+		self.assertSequenceEqual(
+			NullableJSONModel.objects.filter(value__a__isnull=True),
+			self.objs[:3] + self.objs[5:],
+		)
+to
+		self.assertSequenceEqual(
+			NullableJSONModel.objects.filter(value__j__isnull=True),
+			self.objs[:4] + self.objs[5:],
+		)
+The test previously only checks with value__a which could not catch this behavior because the value is not JSON null.
+
+### W0033
+RenameIndex() crashes when unnamed index is moving backward and forward.
+Description
+	
+RenameIndex() should restore the old auto-generated name when an unnamed index for unique_together is moving backward. Now re-applying RenameIndex() crashes. For example:
+tests/migrations/test_operations.py
+diff --git a/tests/migrations/test_operations.py b/tests/migrations/test_operations.py
+index cfd28b1b39..c0a55023bb 100644
+					
+					 a
+				 
+					
+					 b
+				 
+ class OperationTests(OperationTestBase): 
+29882988        with connection.schema_editor() as editor, self.assertNumQueries(0):
+29892989            operation.database_backwards(app_label, editor, new_state, project_state)
+29902990        self.assertIndexNameExists(table_name, "new_pony_test_idx")
+ 2991        # Re-apply renaming.
+ 2992        with connection.schema_editor() as editor:
+ 2993            operation.database_forwards(app_label, editor, project_state, new_state)
+ 2994        self.assertIndexNameExists(table_name, "new_pony_test_idx")
+29912995        # Deconstruction.
+29922996        definition = operation.deconstruct()
+29932997        self.assertEqual(definition[0], "RenameIndex")
+crashes on PostgreSQL:
+django.db.utils.ProgrammingError: relation "new_pony_test_idx" already exists
+
+### W0034
+BaseFormSet.is_valid() produces ValidationError when there is no management form
+Description
+	
+I was torn between reporting this as a bug or a feature request, but then I thought if I make it a feature request it will most likely break a lot of Django apps and hence I guess that means it's more of a bug...
+Anyway so the line in question is django/forms/formsets.py:292 (in Django version 1.6.1):
+for i in range(0, self.total_form_count()):
+...where the self.total_form_count() executes this line django/forms/formsets.py:106 (in Django version 1.6.1):
+return min(self.management_form.cleaned_data[TOTAL_FORM_COUNT], self.absolute_max)
+..which then raises this exception django/forms/formsets.py:87 (in Django version 1.6.1):
+raise ValidationError(
+					_('ManagementForm data is missing or has been tampered with'),
+					code='missing_management_form',
+				)
+That stack trace occurs if/when a user submits a formset after stripping out the management form hidden fields.
+I have been using Django for a few years now and have never come across an exception being raised by a form/formset is_valid() call before. So my point is that I believe this exception should never be allowed to leave the BaseFormSet.is_valid() call, because it is an oddball behaviour compared to the rest of the is_valid() implementations.
+I.e. I believe there should be a check in BaseFormSet.is_valid() which checks for the presence of a valid management form (first) and returns False if it is not present, as opposed to raising an exception.
+Yes I could wrap the is_valid() call in a try/catch, but I believe this is an unnecessary hack caused by a bad design deviation of the implementation of the BaseFormSet.is_valid() method.
+I didn't bother creating a patch and test cases, because I have a feeling this will get rejected or something like that, but I just thought I should bring this up, as I can't find mention of it anywhere and it seems important to me.
+
+### W0035
+Aggregation over subquery annotation GROUP BY produces wrong results
+Description
+	 
+		(last modified by Christian Klus)
+	 
+Starting in django 3.0.7, specifically after patch #31566 I noticed some of my more complex queries returning incorrect results. I think I've narrowed it down to a simpler test case:
+Example query:
+Book.objects.all().annotate(
+	pub_year=TruncYear('pubdate')
+).order_by().values('pub_year').annotate(
+	total_pages=Sum('pages'),
+	top_rating=Subquery(
+		Book.objects.filter(
+			pubdate__year=OuterRef('pub_year')
+		).order_by('rating').values('rating')[:1]
+	)
+).values('pub_year', 'total_pages', 'top_rating')
+Generated SQL on 3.0.6:
+SELECT
+ django_date_trunc('year', "aggregation_regress_book"."pubdate") AS "pub_year",
+ SUM("aggregation_regress_book"."pages") AS "total_pages",
+ (
+	SELECT U0."rating"
+	FROM "aggregation_regress_book" U0
+	WHERE
+	 django_date_extract('year', U0."pubdate") = django_date_trunc('year', "aggregation_regress_book"."pubdate")
+	ORDER BY U0."rating" ASC LIMIT 1
+ ) AS "top_rating"
+FROM "aggregation_regress_book"
+GROUP BY
+ django_date_trunc('year', "aggregation_regress_book"."pubdate"),
+ "top_rating"
+Generated SQL on current master:
+SELECT
+ django_date_trunc('year', "aggregation_regress_book"."pubdate", NULL, NULL) AS "pub_year",
+ SUM("aggregation_regress_book"."pages") AS "total_pages",
+ (
+	SELECT U0."rating"
+	FROM "aggregation_regress_book" U0
+	WHERE
+	 django_date_extract('year', U0."pubdate") = django_date_trunc('year', "aggregation_regress_book"."pubdate", NULL, NULL)
+	ORDER BY U0."rating" ASC LIMIT 1
+ ) AS "top_rating"
+FROM "aggregation_regress_book"
+GROUP BY
+ django_date_trunc('year', "aggregation_regress_book"."pubdate", NULL, NULL),
+ (
+	SELECT U0."rating"
+	FROM "aggregation_regress_book" U0
+	WHERE
+	 django_date_extract('year', U0."pubdate") = django_date_trunc('year', "aggregation_regress_book"."pubdate", NULL, NULL)
+	ORDER BY U0."rating" ASC LIMIT 1
+ ),
+ "aggregation_regress_book"."pubdate"
+I see two separate issues here:
+"aggregation_regress_book"."pubdate" is being added to the group by clause incorrectly (this issue probably predates the patch mentioned above)
+Even though the subquery is in the select statement, the alias is not being used and instead the subquery is reevaluated. This nearly doubles the cost of one of my queries that is experiencing this problem.
+I don't know much about the ORM internals, but here is my naive patch for the second issue:
+diff --git a/django/db/models/sql/query.py b/django/db/models/sql/query.py
+index ee98984826..6ea287d6cb 100644
+--- a/django/db/models/sql/query.py
++++ b/django/db/models/sql/query.py
+@@ -2220,7 +2220,7 @@ class Query(BaseExpression):
+			 # the selected fields anymore.
+			 group_by = []
+			 for expr in self.group_by:
+-				if isinstance(expr, Ref) and expr.refs not in field_names:
++				if isinstance(expr, Ref) and expr.refs not in field_names + annotation_names:
+					 expr = self.annotations[expr.refs]
+				 group_by.append(expr)
+			 self.group_by = tuple(group_by)
+I'd appreciate anyone with deeper knowlege of the ORM to chime in and let me know if I'm on the right track. Tests are passing locally.
+The resulting query on master:
+SELECT
+ django_date_trunc('year', "aggregation_regress_book"."pubdate", NULL, NULL) AS "pub_year",
+ SUM("aggregation_regress_book"."pages") AS "total_pages",
+ (
+	SELECT U0."rating"
+	FROM "aggregation_regress_book" U0
+	WHERE
+	 django_date_extract('year', U0."pubdate") = django_date_trunc('year', "aggregation_regress_book"."pubdate", NULL, NULL)
+	ORDER BY U0."rating" ASC LIMIT 1
+ ) AS "top_rating"
+FROM "aggregation_regress_book"
+GROUP BY
+ django_date_trunc('year', "aggregation_regress_book"."pubdate", NULL, NULL),
+ "top_rating"
+
+### W0036
+Inconsistent key validation checks in cache backends.
+Description
+	 
+		(last modified by Nick Pope)
+	 
+The fix for CVE2020-13254 ensured that validate_key() was called for most cache-related operations to avoid a potential get/set key-clash.
+There are some other operations that are not properly validated in some of the backend (sub)classes:
+LocMemcache.touch()
+BaseMemcachedCache.delete_many()
+MemcachedCache.touch()
+MemcachedCache.get()
+MemcachedCache.delete()
+PyLibMCCache.touch()
+The fix to this should also include a test to ensure that self.validate_key(key) is called for all operations to avoid this issue in future.
+Note that this was originally raised via the security mailing list, but the decision was to handle this by raising a pull request.
+The main concern here is the potential for data loss in the unvalidated delete() and delete_many() operations.
+
+### W0037
+QuerySet.order_by() crashes on union() queryset with a single non-empty query.
+Description
+	 
+		(last modified by Hannes Ljungberg)
+	 
+I noticed this error while implementing a dynamic union like this:
+union = reduce(
+	lambda qs1, qs2: qs1.union(qs2),
+	querysets,
+	queryset.none(),
+)
+If len(querysets) == 1 it will result in a pretty weird query throwing a database error when both querysets are ordered, another example recreating this in the test suite:
+qs1 = Number.objects.all().order_by(‘pk’)
+qs2 = Number.objects.none().union(qs1).order_by(‘pk’)
+Executing qs2 result in the following query:
+(SELECT "queries_number"."id", "queries_number"."num", "queries_number"."other_num", "queries_number"."another_num" FROM "queries_number" ORDER BY "queries_number"."id" ASC) ORDER BY (1) ASC
+Result in the following error on PostgresSQL:
+psycopg2.errors.SyntaxError: multiple ORDER BY clauses not allowed
+LINE 1: ...umber" ORDER BY "queries_number"."id" DESC) ORDER BY (1) ASC
+And sqlite:
+django.db.utils.DatabaseError: ORDER BY not allowed in subqueries of compound statements.
+MySQL seems to accept this query but it's most likely not the query the user expects the be executed.
+My proposal is to simply return the non-empty query and make the union a no-op set in this case.
+
+### W0038
+Support for list arguments inside exclusive required groups
+Description
+	 
+		(last modified by Mark Gajdosik)
+	 
+Are there any plans to add support for the following?
+from django.core.management import BaseCommand
+class Command(BaseCommand):
+	def add_arguments(self, parser):
+		group = parser.add_mutually_exclusive_group(required=True)
+		group.add_argument('--foo', nargs='+', type=int)
+	def handle(self, *args, **options):
+		pass
+When calling the above using call_command:
+call_command('call_command_test', foo=[1, 2, 3])
+# Raises: django.core.management.base.CommandError: Error: argument --foo: invalid int value: '[1, 2, 3]'
+call_command('call_command_test', '--foo=1', '--foo=2', '--foo=3')
+# Option 'foo' will be of value [3]
+I can't think of any workarounds other than setting type=str (somehow, that works fine) and coercing manually. Thank you!
+
+### W0039
+RenameField with db_column should be a noop.
+Description
+	 
+		(last modified by Iuri de Silvio)
+	 
+RenameField with db_column should be a noop because it is only the Django column that changed, the database still have the same db_column.
+
+### W0040
+Overwriting a property with field during model inheritance.
+Description
+	
+Documentation says (in ​https://docs.djangoproject.com/en/1.3/topics/db/models/#field-name-hiding-is-not-permitted paragraph) that:
+This restriction only applies to attributes which are Field instances. Normal Python attributes can be overridden if you wish. It also only applies to the name of the attribute as Python sees it: if you are manually specifying the database column name, you can have the same column name appearing in both a child and an ancestor model for multi-table inheritance (they are columns in two different database tables).
+However.. I came up today with setup like this:
+ 1 from django.db import models
+ 2 
+ 3 # Create your models here.
+ 4 
+ 5 class SomeTestModel(models.Model):
+ 6	 some_field = models.CharField(max_length=100)
+ 7 
+ 8	 class Meta:
+ 9		 abstract = True
+10 
+11	 @property																						 
+12	 def other_field(self):
+13		 return "[OTHER] %s" % self.some_field
+14 
+15 
+16 
+17 class OtherModel(SomeTestModel):
+18	 other_field = models.CharField(max_length=100)
+19 
+20 
+21 class AndMoreOther(SomeTestModel):
+22	 not_important_field = models.CharField(max_length=100)
+And then if you do:
+>>> from testapp.models import *
+>>> o = OtherModel()
+Traceback (most recent call last):
+ File "<console>", line 1, in <module>
+ File "/home/arturstudio/PROJEKTY/tempdjango/inh/src/django/django/db/models/base.py", line 357, in __init__
+	setattr(self, field.attname, val)
+AttributeError: can't set attribute
+Since my models where a lot bigger and more complicate, it took me almost all day to figure out that the problem was a @property from a base model, and my suggestion is that there should be at least a warning somewhere (during model's init perhaps) that could be more precise about why attribute couldn't been set. (or attribute to which object (either Model or Field).
+I tried it on 1.2 and 1.4 pre-alpha SVN-16338
+To reproduce you just need to put the models.py from above in some app.
+
+### W0041
+Depracate passing False to OrderBy's nulls_first and nulls_last.
+Description
+	
+Consider the following:
+In [11]: [tv.published_at for tv in TemplateVersion.objects.order_by(F("published_at").desc(nulls_first=True))]
+Out[11]: 
+[None,
+ datetime.datetime(2022, 2, 25, 13, 0, 12, 91916, tzinfo=<UTC>),
+ datetime.datetime(2022, 2, 21, 10, 18, 0, 169248, tzinfo=<UTC>)]
+In [12]: [tv.published_at for tv in TemplateVersion.objects.order_by(F("published_at").desc(nulls_first=False))]
+Out[12]: 
+[None,
+ datetime.datetime(2022, 2, 25, 13, 0, 12, 91916, tzinfo=<UTC>),
+ datetime.datetime(2022, 2, 21, 10, 18, 0, 169248, tzinfo=<UTC>)]
+In [13]: [tv.published_at for tv in TemplateVersion.objects.order_by(F("published_at").desc(nulls_last=True))]
+Out[13]: 
+[datetime.datetime(2022, 2, 25, 13, 0, 12, 91916, tzinfo=<UTC>),
+ datetime.datetime(2022, 2, 21, 10, 18, 0, 169248, tzinfo=<UTC>),
+ None]
+In [14]: [tv.published_at for tv in TemplateVersion.objects.order_by(F("published_at").desc(nulls_last=False))]
+Out[14]: 
+[None,
+ datetime.datetime(2022, 2, 25, 13, 0, 12, 91916, tzinfo=<UTC>),
+ datetime.datetime(2022, 2, 21, 10, 18, 0, 169248, tzinfo=<UTC>)]
+Observe how nulls_first=False still puts the nulls first.
+This happens because they both default False and when they are both False it lets the DB decide.
+This is surprising behaviour, it also makes changing the null positioning based on a variable more awkward than it needs to be.
+I think it would be better if they defaulted to None, let the DB decide when both are None and when one is not None do the ordering that implies.
+
+### W0042
+Admin date_hierarchy filter by month displays an extra day at timezone boundary.
+Description
+	 
+		(last modified by Lavrenov Ivan)
+	 
+When I authorized by user with not-UTC timezone, like America/Los_Angeles , and open filter by date in month, I see one extra day, that follows to the first day of the previous month
+
+### W0043
+Query.resolve_lookup_value coerces value of type list to tuple
+Description
+	
+Changes introduced in #30687 cause an input value list to be coerced to tuple breaking exact value queries. This affects ORM field types that are dependent on matching input types such as PickledField.
+The expected iterable return type should match input iterable type.
+
+### W0044
+Deprecate PickleSerializer and move it out of core
+Description
+	
+Pickle serializer has long been known to be dangerous. This is mitigated by requiring MAC on pickle in cookies, but nevertheless, RCEs continue to happen: ​https://blog.scrt.ch/2018/08/24/remote-code-execution-on-a-facebook-server/
+To further discourage it's use, we should consider deprecating PickleSerializer and moving it into a third party package.
+
+### W0045
+Remove UPDATE query when saving a new model instance with a primary key that has a default
+Description
+	 
+		(last modified by user0007)
+	 
+Using a model's instance:
+class Account(models.Model):
+	id = models.UUIDField(
+		primary_key=True,
+		default=uuid.uuid4,
+		editable=False
+	)
+	title = models.TextField()
+>> account = Account()
+>> account.title = "abc"
+>> account.save()
+1. UPDATE "app_account" SET "title" = \'\', WHERE "app_account"."id" = \'67c9327d-150e-419f-b493-0c2c59a045c3\'::uuid',
+2. INSERT INTO "app_account" ("title", "id") VALUES (\'abc\', \'3d8c1b3c-214a-4798-a0fa-d4c22c2b877f\'::uuid)
+Using a model's manager method:
+>> Account.objects.create(title="abc")
+1. INSERT INTO "app_account" ("title", "id") VALUES (\'abc\', \'3d8c1b3c-214a-4798-a0fa-d4c22c2b877f\'::uuid)
+Using a model's instance with force_insert argument:
+>> account = Account()
+>> account.title = "abc"
+>> account.save(force_insert=true)
+1. INSERT INTO "app_account" ("title", "id") VALUES (\'abc\', \'3d8c1b3c-214a-4798-a0fa-d4c22c2b877f\'::uuid)
+Related issue? https://code.djangoproject.com/ticket/29129
+
+### W0046
+Prefetch objects don't work with slices
+Description
+	
+​Prefetch() objects does not work with sliced querysets. For example the following code results in AssertionError: Cannot filter a query once a slice has been taken.:
+Category.objects.prefetch_related(Prefetch(
+	'post_set',
+	queryset=Post.objects.all()[:3],
+	to_attr='example_posts',
+))
+This behavior is also mentioned in ​this StackOverflow answer. On the other hand it does not seem to be documented in Django Docs.
+Why is it needed?
+My use case seems to be a common one: I want to display a list of categories while displaying couple of example objects from each category next to it. If I'm not mistaken there isn't currently an efficient way of doing this. Prefetching without slicing would prefetch all objects (and there may be thousands of them) instead of the three examples that are needed.
+
+### W0047
+ModelAdmin.lookup_allowed() incorrectly raises DisallowedModelAdminLookup lookup with foreign key as primary key
+Description
+	 
+		(last modified by Tim Graham)
+	 
+Wrote a failing test for tests/modeladmin/tests.py to demonstrate - same test/code passes on 1.8
+@isolate_apps('modeladmin')
+def test_lookup_allowed_foreign_primary(self):
+	class Country(models.Model):
+		name = models.CharField(max_length=256)
+	class Place(models.Model):
+		country = models.ForeignKey(Country, models.CASCADE)
+	class Restaurant(models.Model):
+		place = models.OneToOneField(Place, models.CASCADE, primary_key=True)
+	class Waiter(models.Model):
+		restaurant = models.ForeignKey(Restaurant, models.CASCADE)
+	class WaiterAdmin(ModelAdmin):
+		list_filter = [
+			'restaurant__place__country',
+		]
+	ma = WaiterAdmin(Waiter, self.site)
+	self.assertIs(ma.lookup_allowed('restaurant__place__country', 'test_value'), True)
+I think this is caused by the admin thinking that having a foreign key field as a primary key is the same as concrete inheritance. So when you try and check lookups for restaurant__place__country it thinks 'place' is the concrete parent of 'restaurant' and shortcuts it to restaurant__country which isn't in 'list_filter'. And you can't add restaurant__country to list_filter because country isn't actually on restaurant.
+
+### W0048
+Translatable URL patterns raise 404 for non-English default language when prefix_default_language=False is used.
+Description
+	
+A simple django project with instruction to replicate the bug can be found here:
+​github repo
+In brief: prefix_default_language = False raises HTTP 404 for the default unprefixed pages if LANGUAGE_CODE is not "en".
+I think the problem is that the function get_language_from_path in django/utils/translation/trans_real.py returns None in case of failure instead of LANGUAGE_CODE: ​diff in 4.2
+Consequently, other mechanisms are used to get the language (cookies or headers) that do not work neither.
+Related issue with my last comment adding some extra context: https://code.djangoproject.com/ticket/34455
+It is the first time I contribute to django, I hope the bug report is OK. I am also willing to write the patch and test if required.
+
+### W0049
+object HttpResponseNotAllowed can't be used in 'await' expression
+Description
+	
+When defining a simple View subclass with only an async "post" method, GET requests to this view cause the following exception:
+[29/Sep/2022 07:50:48] "GET /demo HTTP/1.1" 500 81134
+Method Not Allowed (GET): /demo
+Internal Server Error: /demo
+Traceback (most recent call last):
+ File "/home/alorence/.cache/pypoetry/virtualenvs/dj-bug-demo-FlhD0jMY-py3.10/lib/python3.10/site-packages/django/core/handlers/exception.py", line 55, in inner
+	response = get_response(request)
+ File "/home/alorence/.cache/pypoetry/virtualenvs/dj-bug-demo-FlhD0jMY-py3.10/lib/python3.10/site-packages/django/core/handlers/base.py", line 197, in _get_response
+	response = wrapped_callback(request, *callback_args, **callback_kwargs)
+ File "/home/alorence/.cache/pypoetry/virtualenvs/dj-bug-demo-FlhD0jMY-py3.10/lib/python3.10/site-packages/asgiref/sync.py", line 218, in __call__
+	return call_result.result()
+ File "/usr/lib/python3.10/concurrent/futures/_base.py", line 451, in result
+	return self.__get_result()
+ File "/usr/lib/python3.10/concurrent/futures/_base.py", line 403, in __get_result
+	raise self._exception
+ File "/home/alorence/.cache/pypoetry/virtualenvs/dj-bug-demo-FlhD0jMY-py3.10/lib/python3.10/site-packages/asgiref/sync.py", line 284, in main_wrap
+	result = await self.awaitable(*args, **kwargs)
+TypeError: object HttpResponseNotAllowed can't be used in 'await' expression
+This can be easily reproduced with an empty project (no external dependencies) started with Django 4.1.1 and python 3.10.6.
+Basic view to reproduce the bug:
+from django.views import View
+from django.http import HttpResponse
+class Demo(View):
+	"""This basic view supports only POST requests"""
+	async def post(self, request):
+		return HttpResponse("ok")
+URL pattern to access it:
+from django.urls import path
+from views import Demo
+urlpatterns = [
+	path("demo", Demo.as_view()),
+]
+Start the local dev server (manage.py runserver) and open ​http://127.0.0.1:8000/demo in the browser.
+Server crash with 500 error with the given traceback.
+
+### W0050
+cache_control() "max_age" overrides cache_page() "timeout"
+Description
+	
+If you decorate a view with both cache_control(max_age=3600) and cache_page(timeout=3600*24), the server side cache uses the max_age value instead of the timeout value. 
+The comments in UpdateCacheMiddleware.process_response() indicate it's trying to set the timeout by first looking for the max-age header before reverting to the default cache_timeout :
+Try to get the timeout from the "max-age" section of the "Cache-
+Control" header before reverting to using the default cache_timeout
+length.
+However, cache_page(timeout=3600*24) is explicitly setting the cache_timeout so that is what should be used. 
+In summary, if a user wants the client-side cache to be shorter-lived than the server-side cache, it is currently not possible using these two decorators.
+
+### W0051
+Allow expressions in .filter() calls
+Description
+	
+Expressions in filter calls will allow 3rd party apps to create query syntax extensions (for example .filter(F('some_field').lower() == 'anssi')) style). In addition, having the ability to use expressions everywhere unifies the ORM experience.
+
+### W0052
+An incorrect language is sometimes displayed - redirects adding a language code to a path can be inappropriate cached by HTTP caches
+Description
+	
+We have a multi-lingual site using LocaleMiddleware. With a CDN and caching reverse proxy in use, the following sequence of events can happen:
+Fetch ​https://example.com/some-page/ with Accept-Language header 'de-DE,de;q=0.9'. A redirect to ​https://example.com/de/some-page/ is returned.
+Fetch it again with Accept-Language header 'fr-FR,fr;q=0.9'. The cached redirect is returned by HTTP caches and the German page is displayed instead of the French one.
+LocaleMiddleware is issuing a redirect based on the detected language from the Accept-Language header or from the cookie chosen by settings.LANGUAGE_COOKIE_NAME but is not telling caches that it has used these headers.
+Adding a Vary header fixes this.
+
+### W0053
+Q(...) & Exists(...) raises a TypeError
+Description
+	
+Exists(...) & Q(...) works, but Q(...) & Exists(...) raise a TypeError
+Here's a minimal example:
+In [3]: Exists(Product.objects.all()) & Q()
+Out[3]: <Q: (AND: <django.db.models.expressions.Exists object at 0x7fc18dd0ed90>, (AND: ))>
+In [4]: Q() & Exists(Product.objects.all())
+---------------------------------------------------------------------------
+TypeError								 Traceback (most recent call last)
+<ipython-input-4-21d3dea0fcb9> in <module>
+----> 1 Q() & Exists(Product.objects.all())
+~/Code/venv/ecom/lib/python3.8/site-packages/django/db/models/query_utils.py in __and__(self, other)
+	 90 
+	 91	 def __and__(self, other):
+---> 92		 return self._combine(other, self.AND)
+	 93 
+	 94	 def __invert__(self):
+~/Code/venv/ecom/lib/python3.8/site-packages/django/db/models/query_utils.py in _combine(self, other, conn)
+	 71	 def _combine(self, other, conn):
+	 72		 if not isinstance(other, Q):
+---> 73			 raise TypeError(other)
+	 74 
+	 75		 # If the other Q() is empty, ignore it and just use `self`.
+TypeError: <django.db.models.expressions.Exists object at 0x7fc18dd21400>
+The & (and |) operators should be commutative on Q-Exists pairs, but it's not
+I think there's a missing definition of __rand__ somewhere.
+
+### W0054
+Make security headers default.
+Description
+	 
+		(last modified by Adam Johnson)
+	 
+Following my security headers talk at DjangoCon Europe and its related blog post ( ​https://adamj.eu/tech/2019/04/10/how-to-score-a+-for-security-headers-on-your-django-website/ ), I'd like to make Django use more of these security headers by default on new projects. They're always harder to roll out on existing projects than to just bake in to the new project template.
+On current master, running python manage.py check --deploy on a fresh project created with startproject yields these warnings:
+System check identified some issues:
+WARNINGS:
+?: (security.W004) You have not set a value for the SECURE_HSTS_SECONDS setting. If your entire site is served only over SSL, you may want to consider setting a value and enabling HTTP Strict Transport Security. Be sure to read the documentation first; enabling HSTS carelessly can cause serious, irreversible problems.
+?: (security.W006) Your SECURE_CONTENT_TYPE_NOSNIFF setting is not set to True, so your pages will not be served with an 'X-Content-Type-Options: nosniff' header. You should consider enabling this header to prevent the browser from identifying content types incorrectly.
+?: (security.W007) Your SECURE_BROWSER_XSS_FILTER setting is not set to True, so your pages will not be served with an 'X-XSS-Protection: 1; mode=block' header. You should consider enabling this header to activate the browser's XSS filtering and help prevent XSS attacks.
+?: (security.W008) Your SECURE_SSL_REDIRECT setting is not set to True. Unless your site should be available over both SSL and non-SSL connections, you may want to either set this setting True or configure a load balancer or reverse-proxy server to redirect all connections to HTTPS.
+?: (security.W012) SESSION_COOKIE_SECURE is not set to True. Using a secure-only session cookie makes it more difficult for network traffic sniffers to hijack user sessions.
+?: (security.W016) You have 'django.middleware.csrf.CsrfViewMiddleware' in your MIDDLEWARE, but you have not set CSRF_COOKIE_SECURE to True. Using a secure-only CSRF cookie makes it more difficult for network traffic sniffers to steal the CSRF token.
+?: (security.W018) You should not have DEBUG set to True in deployment.
+?: (security.W019) You have 'django.middleware.clickjacking.XFrameOptionsMiddleware' in your MIDDLEWARE, but X_FRAME_OPTIONS is not set to 'DENY'. The default is 'SAMEORIGIN', but unless there is a good reason for your site to serve other parts of itself in a frame, you should change it to 'DENY'.
+?: (security.W020) ALLOWED_HOSTS must not be empty in deployment.
+System check identified 9 issues (0 silenced).
+Three of these come from security headers that we could activate by default in the settings SECURE_CONTENT_TYPE_NOSNIFF, SECURE_BROWSER_XSS_FILTER, and X_FRAME_OPTIONS.
+I'd like to propose making them default in the startproject settings and even changing their global defaults (through a deprecation period) so they are activated by default.
+
+### W0055
+Incorrect removal of order_by clause created as multiline RawSQL
+Description
+	
+Hi.
+The SQLCompiler is ripping off one of my "order by" clause, because he "thinks" the clause was already "seen" (in SQLCompiler.get_order_by()). I'm using expressions written as multiline RawSQLs, which are similar but not the same. 
+The bug is located in SQLCompiler.get_order_by(), somewhere around line computing part of SQL query without ordering:
+without_ordering = self.ordering_parts.search(sql).group(1)
+The sql variable contains multiline sql. As a result, the self.ordering_parts regular expression is returning just a line containing ASC or DESC words. This line is added to seen set, and because my raw queries have identical last lines, only the first clasue is returing from SQLCompiler.get_order_by().
+As a quick/temporal fix I can suggest making sql variable clean of newline characters, like this:
+sql_oneline = ' '.join(sql.split('\n'))
+without_ordering = self.ordering_parts.search(sql_oneline).group(1)
+Note: beware of unicode (Py2.x u'') and EOL dragons (\r).
+Example of my query:
+	return MyModel.objects.all().order_by(
+		RawSQL('''
+			case when status in ('accepted', 'verification')
+				 then 2 else 1 end''', []).desc(),
+		RawSQL('''
+			case when status in ('accepted', 'verification')
+				 then (accepted_datetime, preferred_datetime)
+				 else null end''', []).asc(),
+		RawSQL('''
+			case when status not in ('accepted', 'verification')
+				 then (accepted_datetime, preferred_datetime, created_at)
+				 else null end''', []).desc())
+The ordering_parts.search is returing accordingly:
+'				 then 2 else 1 end)'
+'				 else null end'
+'				 else null end'
+Second RawSQL with a				 else null end part is removed from query.
+The fun thing is that the issue can be solved by workaround by adding a space or any other char to the last line. 
+So in case of RawSQL I can just say, that current implementation of avoiding duplicates in order by clause works only for special/rare cases (or does not work in all cases). 
+The bug filed here is about wrong identification of duplicates (because it compares only last line of SQL passed to order by clause).
+Hope my notes will help you fixing the issue. Sorry for my english.
+
+### W0056
+SplitArrayField with BooleanField always has widgets checked after the first True value.
+Description
+	 
+		(last modified by Peter Andersen)
+	 
+When providing a SplitArrayField BooleanField with preexisting data, the final_attrs dict is updated to include 'checked': True after the for loop has reached the first True value in the initial data array. Once this occurs every widget initialized after that defaults to checked even though the backing data may be False. This is caused by the CheckboxInput widget's get_context() modifying the attrs dict passed into it. This is the only widget that modifies the attrs dict passed into its get_context().
+CheckboxInput setting attrs['checked'] to True: ​https://github.com/django/django/blob/master/django/forms/widgets.py#L527
+
+### W0057
+Admin foreign key raw inputs are too small when referring to a UUID field
+Description
+	
+PR: ​https://github.com/django/django/pull/12926
+
+### W0058
+Optimize CreateModel + AlterModelManagers to CreateModel
+Description
+	
+During migration optimization, CreateModel + AlterModelOptions is reduced to just CreateModel, with the model options. Similarly, CreateModel + AlterModelManagers can become just CreateModel.
+
+### W0059
+Support nested relations in FilteredRelation's condition
+Description
+	
+As the documentation explains, FilteredRelation's condition do not support nested relations:
+	>>> Restaurant.objects.annotate(
+	...	pizzas_with_toppings_startswith_n=FilteredRelation(
+	...		'pizzas__toppings',
+	...		condition=Q(pizzas__toppings__name__startswith='n'),
+	...	),
+	... )
+	Traceback (most recent call last):
+	...
+	ValueError: FilteredRelation's condition doesn't support nested relations (got 'pizzas__toppings__name__startswith').
+It would be great to support nested relations in FilteredRelation's condition (I encountered this limitation multiple times recently).
+
+### W0060
+BaseForm's _clean_fields() and changed_data should access values via BoundField
+Description
+	 
+		(last modified by Chris Jerdonek)
+	 
+While working on #32917, I noticed that ​BaseForm._clean_fields() and ​BaseForm.changed_data don't currently access their values through a BoundField object. It would be better for consistency if they did, and to reduce the number of code paths.
+One consequence of the current code is that form._clean_fields() can return a different value from form[name].initial when they should be the same. This case is almost, but not quite, covered by ​test_datetime_clean_initial_callable_disabled() (the test can be adjusted to cover this case).
+As part of this ticket and in line with accessing data through the BoundField objects, I noticed that the code would also be simpler if the per-field logic of changed_data() were moved into a method of the BoundField class. It could be called something like bf.did_change(). This would be more appropriate because whether form data changed for a field is a property of its BoundField (as it depends on the underlying form data), as opposed to the unbound field. With this change, the method could change from its current ~20 lines to something like this--
+@cached_property
+def changed_data(self):
+	return [name for name, bf in self._bound_items() if bf._did_change()]
+A similar change could be made to BaseForm._clean_fields().
+
+### W0061
+Add a helper function to make and validate cache keys.
+Description
+	
+Following from ​this thread the following pattern is repeated a lot in the cache backends:
+		key = self.make_key(key, version=version)
+		self.validate_key(key)
+We can define a helper function on the base cache backend that can be used to avoid repetitiveness and help ensure that we consistently call .validate_key() after .make_key():
+	def make_and_validate_key(self, key, version=None):
+		key = self.make_key(key, version=version)
+		self.validate_key(key)
+		return key
+An alternative proposal is to have .make_key() learn a validate flag, but we'd probably need to have it as False by default for backward compatibility and we'd may still have issues if users have overridden .make_key(). So it would require documentation changes, release notes, and a deprecation period.
+
+### W0062
+DateTimeField doesn't accept ISO 8601 formatted date string
+Description
+	
+DateTimeField doesn't accept ISO 8601 formatted date string. Differene is that ISO format allows date and time separator to be capital T letter. (Format being YYYY-MM-DDTHH:MM:SS. Django expects to have only space as a date and time separator.
+
+### W0063
+DecimalField.to_python() raises TypeError on dict values.
+Description
+	
+A call to DecimalField.to_python() with a dictionary as the value parameter produces TypeError instead of ValidationError. This is a problem, for example, when you try to save a model object, and a decimal field got set to a dictionary by mistake. The TypeError exception that comes back makes it hard to track the problem to the field if the object has a lot of fields.
+I am proposing a patch to fix it:
+​https://github.com/django/django/pull/13023
+
+### W0064
+Set default FILE_UPLOAD_PERMISSION to 0o644.
+Description
+	
+Hello,
+As far as I can see, the ​File Uploads documentation page does not mention any permission issues.
+What I would like to see is a warning that in absence of explicitly configured FILE_UPLOAD_PERMISSIONS, the permissions for a file uploaded to FileSystemStorage might not be consistent depending on whether a MemoryUploadedFile or a TemporaryUploadedFile was used for temporary storage of the uploaded data (which, with the default FILE_UPLOAD_HANDLERS, in turn depends on the uploaded data size).
+The tempfile.NamedTemporaryFile + os.rename sequence causes the resulting file permissions to be 0o0600 on some systems (I experience it here on CentOS 7.4.1708 and Python 3.6.5). In all probability, the implementation of Python's built-in tempfile module explicitly sets such permissions for temporary files due to security considerations.
+I found mentions of this issue ​on GitHub, but did not manage to find any existing bug report in Django's bug tracker.
+
+### END (64 prompts). Now reply with the 64 JSON lines, one per line.

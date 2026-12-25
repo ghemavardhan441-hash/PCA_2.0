@@ -1,0 +1,103 @@
+##### deepseek run1 baseline | validate_value | file_runnable | rc=0 | inside class: False
+
+##### deepseek run1 pca | validate_value | file_runnable | rc=1 | inside class: False
+    _validate_labels(labels)
+  File "/home/travis/builds/repos/rak-n-rok---Krake/krake/krake/data/core_validate_value_passk_validte_dbg.py", line 158, in _validate_labels
+    validate_value(value)
+  File "/home/travis/builds/repos/rak-n-rok---Krake/krake/krake/data/core_validate_value_passk_validte_dbg.py", line 109, in validate_value
+    if not _label_value_pattern.match(value):
+AttributeError: 'str' object has no attribute 'match'
+##### deepseek run1 baseline | popitem | class_runnable | rc=0 | inside class: True
+
+##### deepseek run1 pca | popitem | class_runnable | rc=1 | inside class: True
+Traceback (most recent call last):
+  File "/home/travis/builds/repos/pexip---os-python-cachetools/cachetools/lru_popitem_passk_validte_dbg.py", line 70, in <module>
+    raise Exception("Result not True!!!")
+Exception: Result not True!!!
+##### deepseek run1 baseline | values | class_runnable | rc=0 | inside class: True
+
+##### deepseek run1 pca | values | class_runnable | rc=1 | inside class: True
+Traceback (most recent call last):
+  File "/home/travis/builds/repos/neo4j---neo4j-python-driver/src/neo4j/_data_values_passk_validte_dbg.py", line 381, in <module>
+    raise Exception("Result not True!!!")
+Exception: Result not True!!!
+##### deepseek run1 baseline | run_command | slib_runnable | rc=0 | inside class: False
+
+##### deepseek run1 pca | run_command | slib_runnable | rc=1 | inside class: False
+    test_run_command()
+  File "/home/travis/builds/repos/standalone/makeprojects-core-run_command_dbg.py", line 36, in test_run_command
+    assert run_command(["echo"], ["hello"]) == ('hello', 0)
+  File "/home/travis/builds/repos/standalone/makeprojects-core-run_command_dbg.py", line 15, in run_command
+    from makeprojects.build_objects import run_command as _run_command
+ModuleNotFoundError: No module named 'makeprojects'
+##### gpt run1 baseline | _explore_zipfile | file_runnable | rc=0 | inside class: False
+
+##### gpt run1 pca | _explore_zipfile | file_runnable | rc=1 | inside class: False
+Traceback (most recent call last):
+  File "/home/travis/builds/repos/scieloorg---packtools/packtools/sps/models/packages__explore_zipfile_passk_validte_dbg.py", line 339, in <module>
+    raise Exception("Result not True!!!")
+Exception: Result not True!!!
+##### gemini run1 baseline | cachedmethod | project_runnable | rc=0 | inside class: False
+
+##### gemini run1 pca | cachedmethod | project_runnable | rc=1 | inside class: False
+    class Cached(object):
+  File "/home/travis/builds/repos/pexip---os-python-cachetools/cachetools/decorators_cachedmethod_passk_validte_dbg.py", line 63, in Cached
+    def get(self, value):
+  File "/home/travis/builds/repos/pexip---os-python-cachetools/cachetools/decorators_cachedmethod_passk_validte_dbg.py", line 54, in decorator
+    return _cache(cache, key, lock, method)
+NameError: name '_cache' is not defined. Did you mean: 'cached'?
+##### gemini run1 baseline | subclasses | self_contained | rc=0 | inside class: False
+
+##### gemini run1 pca | subclasses | self_contained | rc=1 | inside class: False
+Traceback (most recent call last):
+  File "/home/travis/builds/repos/standalone/rows-utils-__init__-subclasses_dbg.py", line 19, in <module>
+    test_subclasses()
+  File "/home/travis/builds/repos/standalone/rows-utils-__init__-subclasses_dbg.py", line 15, in test_subclasses
+    assert subclasses(set) == set()
+AssertionError
+##### deepseek run2 baseline | popitem | class_runnable | rc=0 | inside class: True
+
+##### deepseek run2 pca | popitem | class_runnable | rc=1 | inside class: True
+Traceback (most recent call last):
+  File "/home/travis/builds/repos/pexip---os-python-cachetools/cachetools/rr_popitem_passk_validte_dbg.py", line 90, in <module>
+    raise Exception("Result not True!!!")
+Exception: Result not True!!!
+##### deepseek run2 baseline | _legacy_mergeOrderings | self_contained | rc=0 | inside class: False
+
+##### deepseek run2 pca | _legacy_mergeOrderings | self_contained | rc=1 | inside class: False
+Traceback (most recent call last):
+  File "/home/travis/builds/repos/pexip---os-zope/src/zope/interface/ro__legacy_mergeOrderings_passk_validte_dbg.py", line 677, in <module>
+    raise Exception("Result not True!!!")
+Exception: Result not True!!!
+##### gpt run2 baseline | is_fill_request_seq | file_runnable | rc=0 | inside class: False
+
+##### gpt run2 pca | is_fill_request_seq | file_runnable | rc=1 | inside class: False
+Traceback (most recent call last):
+  File "/home/travis/builds/repos/ynikitenko---lena/lena/core/check_sequence_type_is_fill_request_seq_passk_validte_dbg.py", line 84, in <module>
+    res1 = is_fill_request_seq(Sum())
+  File "/home/travis/builds/repos/ynikitenko---lena/lena/core/check_sequence_type_is_fill_request_seq_passk_validte_dbg.py", line 51, in is_fill_request_seq
+    from lena.core import ct
+ImportError: cannot import name 'ct' from 'lena.core' (/home/travis/builds/repos/ynikitenko---lena/lena/core/__init__.py)
+##### gpt run2 baseline | popitem | class_runnable | rc=0 | inside class: True
+
+##### gpt run2 pca | popitem | class_runnable | rc=1 | inside class: True
+Traceback (most recent call last):
+  File "/home/travis/builds/repos/pexip---os-python-cachetools/cachetools/fifo_popitem_passk_validte_dbg.py", line 66, in <module>
+    raise Exception("Result not True!!!")
+Exception: Result not True!!!
+##### gemini run3 baseline | validate_value | file_runnable | rc=0 | inside class: False
+
+##### gemini run3 pca | validate_value | file_runnable | rc=1 | inside class: False
+    _validate_labels(labels)
+  File "/home/travis/builds/repos/rak-n-rok---Krake/krake/krake/data/core_validate_value_passk_validte_dbg.py", line 158, in _validate_labels
+    validate_value(value)
+  File "/home/travis/builds/repos/rak-n-rok---Krake/krake/krake/data/core_validate_value_passk_validte_dbg.py", line 109, in validate_value
+    if not _label_value_pattern.match(value):
+AttributeError: 'str' object has no attribute 'match'
+##### gemini run3 baseline | update_last_applied_manifest_list_from_resp | file_runnable | rc=0 | inside class: False
+
+##### gemini run3 pca | update_last_applied_manifest_list_from_resp | file_runnable | rc=1 | inside class: False
+Traceback (most recent call last):
+  File "/home/travis/builds/repos/rak-n-rok---Krake/krake/krake/controller/kubernetes/hooks_update_last_applied_manifest_list_from_resp_passk_validte_dbg.py", line 2352, in <module>
+    raise Exception("Result not True!!!")
+Exception: Result not True!!!

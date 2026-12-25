@@ -1,0 +1,774 @@
+You are annotating code-generation prompts for four types of ambiguity. You see ONLY the prompt text: no code, no function signature, no repository.
+
+Core test for every type: a type is present (1) only if a competent developer who receives just this prompt would have to ask a clarifying question of that type before writing correct code, AND different plausible answers to that question would lead to different code. If a reasonable developer would simply make the obvious choice, mark 0. Shortness alone is never ambiguity. Judge each type on its own; a prompt can have several types or none.
+
+1. Functional (func). Question: "What exactly should the code do?"
+   Mark 1 only when the MAIN behaviour is open: for ordinary, valid input, at least two plausible implementations would return different results or have different side effects (for example: which order, which items to keep, what exactly to return), and the prompt does not decide between them.
+   Do NOT count: unstated error handling, behaviour on invalid, missing or empty input, rare edge cases, or the exact names of things the developer creates, unless the prompt itself raises them or they are central to the task. Also mark 0 when the only open points are about inputs (param), code units to use (dep) or project conventions (ctx).
+   1 e.g. "Remove duplicates from the list" (keep the first or the last occurrence? modify the list in place?).
+   0 e.g. "Return the squares of the numbers in a list, in the same order"; "Return the user's age in whole years from their birth date" (what to do with a missing birth date is an edge case, not the main behaviour).
+
+2. Parametric (param). Question: "What exactly does this input mean?"
+   Mark 1 only when the meaning of an input the prompt mentions cannot be inferred from its name, its description and the task, and plausible readings would change the main code (for example: its unit or scale, its format, or which of several kinds of value it is).
+   Do NOT count: a missing type annotation when the name and the task make the type clear; whether an input may also be None or empty (that is an edge case); the default value of an option, unless the main behaviour depends on it. Mark 0 when the prompt mentions no inputs.
+   1 e.g. "Keep only the results above the threshold" (a percentage, a count or a score?).
+   0 e.g. "Given a list of integers, return their sum"; "Download the page at the given url and return its HTML" (url is clearly a URL string).
+
+3. Dependency (dep). Question: "Which existing function, class, module or utility should the code use, and how is it called?"
+   Mark 1 when a correct solution must use an existing code unit (in the project or in a library) that the prompt does not name, OR that the prompt names but whose interface (arguments, return value, behaviour) the solution needs and the prompt does not describe.
+   Mark 0 when the task can be written with the language and its standard library alone; when every code unit the solution needs is named and described well enough to use; or when the code only uses the obvious standard behaviour of the object it belongs to (for example a dict-like class removing one of its own items).
+   1 e.g. "Validate the request body before saving it" (with which existing validator?); "Wrap the rows in a ResultSet and return it" (ResultSet is named but how to build one is not described).
+   0 e.g. "Return the larger of two numbers using the built-in max function".
+
+4. Contextual (ctx). Question: "What do I need to know about this repository that the prompt does not give me?"
+   Mark 1 when correct code depends on repository-level knowledge that the prompt does not provide: the project's own classes, functions, attributes or data structures that the code must use or change, the existing project code being modified, or the project's conventions, data formats, configuration, naming rules, error or logging style, or domain rules.
+   Mark 0 when the task is self-contained: a competent developer could write correct code from the prompt alone, using the language, its standard library and well-known public libraries.
+   1 e.g. "Return the error in the service's standard error format"; "Wrap the rows in a ResultSet and return it" (how the project's ResultSet is built is not given); "Make the cache drop stale entries on reload" (the project's cache code is not shown).
+   0 e.g. "Return the number of words in a sentence, splitting on whitespace".
+
+Boundary between dep and ctx: dep is about a specific code unit the solution must call or build that the prompt does not name or does not describe; ctx is about repository knowledge the prompt does not provide, including the project's own code. A named project class or function whose interface is not described is therefore both dep and ctx. A project convention, format or rule with no single code unit is ctx only.
+
+Issue reports about an existing project (for example a ticket in a large framework):
+   The code to be changed is the target of the task, not a dependency.
+   func = 1 only if the issue leaves the desired behaviour open (several options, or no concrete outcome); 0 if the expected behaviour is stated.
+   param: apply the normal test to the values, options and settings the issue mentions.
+   dep = 1 only if the fix must call or build another existing function, class or module that the issue does not name or describe.
+   ctx = 1 whenever a correct fix depends on how the existing project code works, which is the normal case for a change inside a large project; ctx = 0 only if the issue itself fully describes what to write.
+
+TASK
+Below are 110 code-generation prompts, each starting with a line "### Q0111", ... Label every prompt independently, using only its own text and the rules above. Apply the core test to each type separately. Do not let earlier prompts influence later ones, and do not look for patterns across the list.
+
+OUTPUT
+Reply with exactly 110 lines and nothing else (no introduction, no markdown fences, no summary). One JSON object per line, in order Q0111 to Q0220:
+{"id": "Q0111", "func": 0 or 1, "param": 0 or 1, "dep": 0 or 1, "ctx": 0 or 1, "why": "one short phrase for each type marked 1"}
+
+PROMPTS
+
+### Q0111
+Returns the anme of a function.
+
+### Q0112
+Get the current time.
+
+:param tz: optional timezone
+:type tz: datetime.tzinfo
+:rtype: Time
+
+:raises OverflowError: if the timestamp is out of the range of values
+    supported by the platform C localtime() function. It’s common for
+    this to be restricted to years from 1970 through 2038.
+
+### Q0113
+Return current millis since epoch
+:return float
+:rtype float
+
+### Q0114
+Get the data structure to use in the bughandler
+
+### Q0115
+Should be used to open the increment file. This method handle
+compressed vs not-compressed file.
+
+### Q0116
+Convert from a ClockTime relative to a given epoch.
+
+:param clock_time: the clock time as :class:`.ClockTime` or as tuple of
+    (seconds, nanoseconds)
+:type clock_time: ClockTime or (float, int)
+:param epoch: the epoch to which `clock_time` is relative
+:type epoch: DateTime
+
+:rtype: Date
+
+### Q0117
+Get the difference in seconds between the current time and the current UTC time.
+
+Returns:
+    int: the time difference in seconds.
+
+### Q0118
+Sequence is a Source, if and only if its type is Source.
+
+### Q0119
+Execute application complete hook defined by :class:`Complete`.
+Hook mangles given application and injects complete hooks variables.
+
+Application complete hook is disabled by default.
+User enables this hook by the --hook-complete argument in rok cli.
+
+Args:
+    app (krake.data.kubernetes.Application): Application object processed
+        when the hook is called
+    api_endpoint (str): the given API endpoint
+    ssl_context (ssl.SSLContext): SSL context to communicate with the API endpoint
+    config (krake.data.config.HooksConfiguration): Complete hook
+        configuration.
+
+### Q0120
+Remove planb-swiftsync.new so we'll fetch a fresh one on the next run.
+
+### Q0121
+Check if the tool has enough data to run
+
+### Q0122
+Merges first and second lists
+
+### Q0123
+Create a log record based on the given makeLogRecord() arguments, one of which must be
+named "levelno". Log the record (unless suppress log is set) and return it.
+
+### Q0124
+Check arguments set with add_shared_args.
+
+### Q0125
+Start a KSQL database. Insert some dummy metrics inside. The state of the
+database at the end of this fixture is the following:
+
+ * a stream called "heat_demand_zones", with the following attributes:
+     * zone (as string): the name of the zone;
+     * value (as integer): an arbitrary value;
+ * a table created from the stream, it has the following attributes:
+     * zone (as string): same as for the stream;
+     * num_write (as integer): the amount of time an entry was added for the current
+       zone.
+ * Three entries added to the stream:
+     * two for the zone "heat_demand_1";
+     * one for the zone "heat_demand_2".
+
+### Q0126
+Create a configuration for the Scheduler.
+
+Returns:
+    SchedulerConfiguration: the created configuration.
+
+### Q0127
+Validate sequence of version names in versions block in inventory.
+
+Returns an array of in-sequence version directories that are part
+of a valid sequences. May exclude other version directory names that are
+not part of the valid sequence if an error is thrown.
+
+### Q0128
+Check if a given TeX system + pgf is available
+
+Parameters
+----------
+texsystem : str
+    The executable name to check
+
+### Q0129
+Parse the date portion of an ISO string.
+
+:param datestr:
+    The string portion of an ISO string, without a separator
+
+:return:
+    Returns a :class:`datetime.date` object
+
+### Q0130
+- `quota_name` is the key used to apply the limits, e.g., triage owner, team, or component
+
+### Q0131
+removes duplicate strings from the sequence.
+
+### Q0132
+Return the integer error code.
+
+### Q0133
+Add a backend location url to an image.
+
+Returns a dict containing image metadata on success.
+
+### Q0134
+Get deployment folder string
+
+### Q0135
+Init defaults.
+
+Args:
+    name: Name of the Solution
+    kargs: dict of arguments.
+
+### Q0136
+List contents of this OCFL storage root.
+
+### Q0137
+Temporary directory holding all certificates, keys and config
+files. It is created when entering the context and removed on exit.
+
+### Q0138
+Register endpoint of Kubernetes Service object on creation and update.
+
+Args:
+    app (krake.data.kubernetes.Application): Application the service belongs to
+    cluster (krake.data.kubernetes.Cluster): The cluster on which the
+        application is running
+    resource (dict): Kubernetes object description as specified in the
+        specification of the application.
+    response (kubernetes_asyncio.client.V1Service): Response of the
+        Kubernetes API
+
+### Q0139
+Merge "update" success_fp into (the big) .cur list.
+
+NOTE: merge_success will close success_fp.
+
+### Q0140
+Iterate graph coords one by one.
+
+### Q0141
+executes pwd with the given arguments
+:param args:
+:return:
+
+### Q0142
+Computes the Levenshtein
+(https://en.wikipedia.org/wiki/Levenshtein_distance)
+and restricted Damerau-Levenshtein
+(https://en.wikipedia.org/wiki/Damerau%E2%80%93Levenshtein_distance)
+distances between two Unicode strings with given lengths using the
+Wagner-Fischer algorithm
+(https://en.wikipedia.org/wiki/Wagner%E2%80%93Fischer_algorithm).
+These distances are defined recursively, since the distance between two
+strings is just the cost of adjusting the last one or two characters plus
+the distance between the prefixes that exclude these characters (e.g. the
+distance between "tester" and "tested" is 1 + the distance between "teste"
+and "teste"). The Wagner-Fischer algorithm retains this idea but eliminates
+redundant computations by storing the distances between various prefixes in
+a matrix that is filled in iteratively.
+
+### Q0143
+The offset from UTC for local time read from this clock.
+This may raise OverflowError if not supported, because of platform depending C libraries.
+
+:returns:
+:rtype:
+
+:raises OverflowError:
+
+### Q0144
+Add pre-constructed object from object_path.
+
+### Q0145
+Get basic or digest auth by username/password
+
+### Q0146
+Read and return the current UTC time from this clock, measured
+relative to the Unix Epoch.
+
+### Q0147
+Get graph points (read only).
+
+### Q0148
+Together with :func:``update_last_applied_manifest_dict_from_spec``, this
+function is called recursively to update a partial ``last_applied_manifest``
+
+Args:
+    resource_status_new (list): partial ``last_applied_manifest`` being updated
+    resource_status_old (list): partial of the current ``last_applied_manifest``
+    resource_observed (list): partial observer_schema for the manifest file
+        being updated
+
+### Q0149
+Division and modulo operation by an :class:`int`.
+
+See :meth:`__floordiv__` and :meth:`__mod__`.
+
+:rtype: (Duration, Duration)
+
+### Q0150
+Get difference in millis between two datetime
+:param dt_start: Start datetime
+:type dt_start: datetime.datetime
+:param dt_end: End datetime (will use current utc if not provided)
+:type dt_end: datetime.datetime
+:return float
+:rtype float
+
+### Q0151
+Support plus (+) timedelta
+
+### Q0152
+Verifies the string value can be resolved to the list.
+
+### Q0153
+Calculates the normalized Levenshtein distance between two string
+arguments. The result will be a float in the range [0.0, 1.0], with 1.0
+signifying the biggest possible distance between strings with these lengths
+
+### Q0154
+Server agent string by which the remote server identifies
+itself.
+
+### Q0155
+Add the bug keys to cache
+
+### Q0156
+Return a file size in bytes.
+:param file_name: File name.
+:type file_name: str
+:return: An integer, gt-eq 0 if file exist, lt 0 if error.
+:rtype int
+
+### Q0157
+Return a list of RdiffDirEntry each representing a file or a folder in the given path.
+
+### Q0158
+Same interface or extends?
+
+### Q0159
+executes nova with the given arguments
+:param args:
+:return:
+
+### Q0160
+`>=` comparison with :class:`.DateTime` or :class:`datetime.datetime`.
+
+### Q0161
+Unicode to binary buffer, using the specified encoding
+:param unicode_buf: String to convert.
+:type unicode_buf: str
+:param encoding: Encoding to use.
+:type encoding: str
+:return bytes
+:rtype bytes
+
+### Q0162
+Cleans up the directory on an exceptional failure.
+
+### Q0163
+asks for a yes/no question.
+
+:param tries: the number of tries
+:param message: the message containing the question
+:param default: the default answer
+
+### Q0164
+Reset points to an empty list
+and current context to an empty dict.
+
+### Q0165
+Return slice of spectrograms that is present in all of the ones passed.
+
+Parameters
+----------
+specs : list
+    List of spectrograms of which to find the time intersections.
+
+### Q0166
+Lookup for `rdiff-backup-delete` executable. Raise an exception if not found.
+
+### Q0167
+Return the last known backup dates.
+
+### Q0168
+Returns a collection of all tags.
+
+### Q0169
+Return process ID from a current mirror marker, if any
+
+### Q0170
+Add a :class:`datetime.timedelta`.
+
+:rtype: DateTime
+
+### Q0171
+Build POST data for sending out to remotes.
+
+:param entity: The outbound ready entity for this protocol.
+:param from_user: The user sending this payload. Must have ``private_key`` and ``id`` properties.
+:param to_user_key: (Optional) Public key of user we're sending a private payload to.
+:returns: dict or string depending on if private or public payload.
+
+### Q0172
+Update dictionary *d* with items from *other* dictionary.
+
+*other* can be a dot-separated string. In this case
+:func:`str_to_dict` is used to convert it and the *value*
+to a dictionary.
+A *value* argument is allowed only when *other* is a string,
+otherwise :exc:`.LenaValueError` is raised.
+
+Existing values are updated recursively,
+that is including nested subdictionaries.
+Example:
+
+>>> d1 = {"a": 1, "b": {"c": 3}}
+>>> d2 = {"b": {"d": 4}}
+>>> update_recursively(d1, d2)
+>>> d1 == {'a': 1, 'b': {'c': 3, 'd': 4}}
+True
+>>> # Usual update would have made d1["b"] = {"d": 4}, erasing "c".
+
+Non-dictionary items from *other* overwrite those in *d*:
+
+>>> update_recursively(d1, {"b": 2})
+>>> d1 == {'a': 1, 'b': 2}
+True
+
+### Q0173
+Attaches a tagged value to an interface at definition time.
+
+### Q0174
+Return proper display name of the given path according to repository encoding and quoted characters.
+
+### Q0175
+Does the specification extend the given interface?
+
+Test whether an interface in the specification extends the
+given interface
+
+### Q0176
+Convert the configuration record into a human readable description.
+
+Returns:
+    Human readable string.
+
+### Q0177
+Execute an ``cfssl`` command. The output is directly parsed as JSON
+and returned.
+
+Args:
+    *command: command line arguments for ``cfssl``
+
+Returns:
+    JSON output of the cfssl command
+
+### Q0178
+Calls `fn` until it returns True, with an exponentially increasing wait
+time between calls
+
+:param fn: the function to be called that returns Truw or False
+:type fn: object
+:param sleeptime_s_max: the sleep time in milliseconds
+:type sleeptime_s_max: int
+:return: None
+
+### Q0179
+Find filepath with string appended that makes it disjoint from those in used.
+
+### Q0180
+Whether or not the "wall time" of a given datetime is ambiguous in this
+zone.
+
+:param dt:
+    A :py:class:`datetime.datetime`, naive or time zone aware.
+
+
+:return:
+    Returns ``True`` if ambiguous, ``False`` otherwise.
+
+.. versionadded:: 2.6.0
+
+### Q0181
+Fetch public key over the network.
+
+:param handle: Remote handle to retrieve public key for.
+:return: Public key in str format from parsed profile.
+
+### Q0182
+Given a location config, a consistency config with a "checks" sequence of dicts, a Borg
+repository ID, and sequence of checks, filter down those checks based on the configured
+"frequency" for each check as compared to its check time file.
+
+In other words, a check whose check time file's timestamp is too new (based on the configured
+frequency) will get cut from the returned sequence of checks. Example:
+
+consistency_config = {
+    'checks': [
+        {
+            'name': 'archives',
+            'frequency': '2 weeks',
+        },
+    ]
+}
+
+When this function is called with that consistency_config and "archives" in checks, "archives"
+will get filtered out of the returned result if its check time file is newer than 2 weeks old,
+indicating that it's not yet time to run that check again.
+
+Raise ValueError if a frequency cannot be parsed.
+
+### Q0183
+Perform randomized constant background subtraction. Does not produce
+the same result every time it is run.
+
+Parameters
+----------
+amount : int
+    Size of random sample that is considered for calculation of
+    the background.
+
+### Q0184
+Test if expr is a subterm of this expression.
+
+### Q0185
+Add a role and role binding for the provided resource in the given namespace.
+This can then be leveraged to test the RBAC mechanism.
+
+Args:
+    api (str): name of the API of the resource for which a role has to be given
+        permission:
+    resource (str): name of the resource's kind for which a role has to be given
+        permission:
+    verb (str, Verb): verb or name of the verb that corresponds to the action
+        which should be allowed on the resource.
+    namespace (str): namespace where the action is allowed.
+    override_user (str): if provided, change the user for which the permission
+        is added. Otherwise, use the tests default.
+
+Returns:
+    RecordsContext: context manager in which the permission is added.
+
+### Q0186
+Fill the graph with *value*.
+
+*Value* can be a *(data, context)* tuple.
+*Data* part must be a *(coordinates, value)* pair,
+where both coordinates and value are also tuples.
+For example, *value* can contain the principal number
+and its precision.
+
+### Q0187
+Return the previous backup date.
+
+### Q0188
+Delete the repository permanently.
+
+### Q0189
+Return the most human representation of the repository name.
+
+### Q0190
+Get version information from git keywords.
+
+### Q0191
+Get image metadata from glance image.
+
+Extract metadata from image and convert it's properties
+to type cinder expected.
+
+:param image: glance image object
+:return: image metadata dictionary
+
+### Q0192
+`==` comparison with :class:`.Time` or :class:`datetime.time`.
+
+### Q0193
+Map standard library attribute names to local attribute names,
+for compatibility.
+
+### Q0194
+Try to resolve the identities of year/month/day elements using
+ystridx, mstridx, and dstridx, if enough of these are specified.
+
+### Q0195
+Return an iterator for the interfaces in the specification
+
+### Q0196
+Convert from a :class:`ClockTime` relative to a given epoch.
+
+:param clock_time: the clock time as :class:`.ClockTime` or as tuple of
+    (seconds, nanoseconds)
+:type clock_time: ClockTime or (float, int)
+:param epoch: the epoch to which `clock_time` is relative
+:type epoch: DateTime
+
+:rtype: DateTime
+
+:raises ValueError: if `clock_time` is invalid.
+
+### Q0197
+Open a new Bolt connection to a given server address.
+
+:param address:
+:param auth:
+:param timeout: the connection timeout in seconds
+:param routing_context: dict containing routing context
+:param pool_config:
+
+:return: connected AsyncBolt instance
+
+:raise BoltHandshakeError:
+    raised if the Bolt Protocol can not negotiate a protocol version.
+:raise ServiceUnavailable: raised if there was a connection issue.
+
+### Q0198
+Load in the file ``build_rules.py``
+
+Load the build_rules.py file. If the variable ``*_GENERIC`` is ``True``
+or if ``is_root`` is ``True``, append the module to ``build_rules_list``.
+If the variable ``*_CONTINUE`` was found in the file, check if it is set
+to ``True``. If so, return ``True`` to allow processing to continue. If
+the file is not found, return ``True`` to allow processing the parent
+folder.
+
+Since this is called from ``buildme``, ``cleanme``, and ``makeprojects``,
+the prefix needed for the tool is passed in ``basename``. An example is
+"CLEANME".
+
+Args:
+    build_rules_list: List to add ``build_rules.py`` instances.
+    file_name: Full path name of the build_rules.py to load.
+    verbose: True for verbose output.
+    is_root: True if *_GENERIC is ignored.
+    basename: Variable prefix to substitute * in *_GENERIC
+Returns:
+    True if the parent folder should be checked, False if not.
+
+### Q0199
+Remove search options that are not valid for non-admin API/context.
+
+### Q0200
+mounts a given mountpoint to a file
+:param args:
+:return:
+
+### Q0201
+Return context for object *obj*.
+
+*attrs* is a list of attributes of *obj* to be inserted
+into the context.
+If an attribute starts with an underscore '_',
+it is inserted without the underscore.
+If an attribute is absent or None, it is skipped.
+
+### Q0202
+Generate the configuration for using the hooks of the KubernetesController.
+
+Args:
+    pki (PublicKeyRepository): Already-prepared certificate environment.
+
+Returns:
+    HooksConfiguration: the generated configuration.
+
+### Q0203
+Modify the given image with the new data.
+
+### Q0204
+writes the content into the file
+:param filename: the filename
+:param content: teh content
+:return:
+
+### Q0205
+Subtract a :class:`.Date` or :class:`.Duration`.
+
+:returns: If a :class:`.Date` is subtracted, the time between the two
+    dates is returned as :class:`.Duration`. If a :class:`.Duration` is
+    subtracted, a new :class:`.Date` is returned.
+:rtype: Date or Duration
+
+:raises ValueError: if the added duration has a time component.
+
+### Q0206
+Provides a unified interface for assigning the ``fold`` attribute to
+datetimes both before and after the implementation of PEP-495.
+
+:param fold:
+    The value for the ``fold`` attribute in the returned datetime. This
+    should be either 0 or 1.
+
+:return:
+    Returns an object for which ``getattr(dt, 'fold', 0)`` returns
+    ``fold`` for all versions of Python. In versions prior to
+    Python 3.6, this is a ``_DatetimeWithFold`` object, which is a
+    subclass of :py:class:`datetime.datetime` with the ``fold``
+    attribute added, if ``fold`` is 1.
+
+.. versionadded:: 2.6.0
+
+### Q0207
+Test if target belongs to given IPv4 network
+
+### Q0208
+Calculate and return the resolution order for this object, using its ``__bases__``.
+
+Ensures that ``Interface`` is always the last (lowest priority) element.
+
+### Q0209
+executes keystone with the given arguments
+:param args:
+:return:
+
+### Q0210
+Return the :class:`.Date` as ISO formatted string.
+
+:rtype: str
+
+### Q0211
+creates a directory with all its parents in ots name
+:param directory: the path of the directory
+:return:
+
+### Q0212
+Given a sequence of configuration file override strings in the form of "section.option=value"
+and a configuration dict, parse each override and set it the configuration dict.
+
+### Q0213
+Load the given YAML filename (ignoring the given loader so we can use our own) and return its
+contents as a data structure of nested dicts and lists. If the filename is relative, probe for
+it within 1. the current working directory and 2. the directory containing the YAML file doing
+the including.
+
+Raise FileNotFoundError if an included file was not found.
+
+### Q0214
+Return tuple with filename, date, suffix
+
+### Q0215
+Convert to int
+:param v: int,str
+:type v: int,str
+:return: int
+:rtype int
+
+### Q0216
+Process a single record: download it.
+
+If there was an error, it cleans up after itself and raises a
+ProcessRecordFailure.
+
+### Q0217
+executes git with the given arguments
+:param args:
+:return:
+
+### Q0218
+Send a byte string to a specific port on the provided host. Read the complete
+output and return it.
+
+Args:
+    loop (asyncio.AbstractEventLoop): the current loop.
+    host (str): the host to which the command should be sent.
+    port (int): the port on which the command should be sent.
+    command (bytes): the command to send.
+
+Returns:
+    bytes: the output read from the host.
+
+### Q0219
+Division by an :class:`int` or :class:`float`.
+
+The operation is performed element-wise on
+``(months, days, nanaoseconds)`` where
+
+* years go into months,
+* weeks go into days,
+* seconds and all sub-second units go into nanoseconds.
+
+Each element will be rounded to the nearest integer (.5 towards even).
+
+:rtype: Duration
+
+### Q0220
+Parse a ISO formatted date with time string.
+
+:param s: String to parse
+:type s: str
+
+:rtype: Time
+
+:raises ValueError: if the string does not match the ISO format.
+
+### END (110 prompts). Now reply with the 110 JSON lines, one per line.

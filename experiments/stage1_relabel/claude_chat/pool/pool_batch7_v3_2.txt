@@ -1,0 +1,937 @@
+You are annotating code-generation prompts for four types of ambiguity. You see ONLY the prompt text: no code, no function signature, no repository.
+
+Core test for every type: a type is present (1) only if a competent developer who receives just this prompt would have to ask a clarifying question of that type before writing correct code, AND different plausible answers to that question would lead to different code. If a reasonable developer would simply make the obvious choice, mark 0. Shortness alone is never ambiguity. Judge each type on its own; a prompt can have several types or none.
+
+1. Functional (func). Question: "What exactly should the code do?"
+   Mark 1 only when the MAIN behaviour is open: for ordinary, valid input, at least two plausible implementations would return different results or have different side effects (for example: which order, which items to keep, what exactly to return), and the prompt does not decide between them.
+   Do NOT count: unstated error handling, behaviour on invalid, missing or empty input, rare edge cases, or the exact names of things the developer creates, unless the prompt itself raises them or they are central to the task. Also mark 0 when the only open points are about inputs (param), code units to use (dep) or project conventions (ctx).
+   1 e.g. "Remove duplicates from the list" (keep the first or the last occurrence? modify the list in place?).
+   0 e.g. "Return the squares of the numbers in a list, in the same order"; "Return the user's age in whole years from their birth date" (what to do with a missing birth date is an edge case, not the main behaviour).
+
+2. Parametric (param). Question: "What exactly does this input mean?"
+   Mark 1 only when the meaning of an input the prompt mentions cannot be inferred from its name, its description and the task, and plausible readings would change the main code (for example: its unit or scale, its format, or which of several kinds of value it is).
+   Do NOT count: a missing type annotation when the name and the task make the type clear; whether an input may also be None or empty (that is an edge case); the default value of an option, unless the main behaviour depends on it. Mark 0 when the prompt mentions no inputs.
+   1 e.g. "Keep only the results above the threshold" (a percentage, a count or a score?).
+   0 e.g. "Given a list of integers, return their sum"; "Download the page at the given url and return its HTML" (url is clearly a URL string).
+
+3. Dependency (dep). Question: "Which existing function, class, module or utility should the code use, and how is it called?"
+   Mark 1 when a correct solution must use an existing code unit (in the project or in a library) that the prompt does not name, OR that the prompt names but whose interface (arguments, return value, behaviour) the solution needs and the prompt does not describe.
+   Mark 0 when the task can be written with the language and its standard library alone; when every code unit the solution needs is named and described well enough to use; or when the code only uses the obvious standard behaviour of the object it belongs to (for example a dict-like class removing one of its own items).
+   1 e.g. "Validate the request body before saving it" (with which existing validator?); "Wrap the rows in a ResultSet and return it" (ResultSet is named but how to build one is not described).
+   0 e.g. "Return the larger of two numbers using the built-in max function".
+
+4. Contextual (ctx). Question: "What do I need to know about this repository that the prompt does not give me?"
+   Mark 1 when correct code depends on repository-level knowledge that the prompt does not provide: the project's own classes, functions, attributes or data structures that the code must use or change, the existing project code being modified, or the project's conventions, data formats, configuration, naming rules, error or logging style, or domain rules.
+   Mark 0 when the task is self-contained: a competent developer could write correct code from the prompt alone, using the language, its standard library and well-known public libraries.
+   1 e.g. "Return the error in the service's standard error format"; "Wrap the rows in a ResultSet and return it" (how the project's ResultSet is built is not given); "Make the cache drop stale entries on reload" (the project's cache code is not shown).
+   0 e.g. "Return the number of words in a sentence, splitting on whitespace".
+
+Boundary between dep and ctx: dep is about a specific code unit the solution must call or build that the prompt does not name or does not describe; ctx is about repository knowledge the prompt does not provide, including the project's own code. A named project class or function whose interface is not described is therefore both dep and ctx. A project convention, format or rule with no single code unit is ctx only.
+
+Issue reports about an existing project (for example a ticket in a large framework):
+   The code to be changed is the target of the task, not a dependency.
+   func = 1 only if the issue leaves the desired behaviour open (several options, or no concrete outcome); 0 if the expected behaviour is stated.
+   param: apply the normal test to the values, options and settings the issue mentions.
+   dep = 1 only if the fix must call or build another existing function, class or module that the issue does not name or describe.
+   ctx = 1 whenever a correct fix depends on how the existing project code works, which is the normal case for a change inside a large project; ctx = 0 only if the issue itself fully describes what to write.
+
+TASK
+Below are 110 code-generation prompts, each starting with a line "### Q0661", ... Label every prompt independently, using only its own text and the rules above. Apply the core test to each type separately. Do not let earlier prompts influence later ones, and do not look for patterns across the list.
+
+OUTPUT
+Reply with exactly 110 lines and nothing else (no introduction, no markdown fences, no summary). One JSON object per line, in order Q0661 to Q0770:
+{"id": "Q0661", "func": 0 or 1, "param": 0 or 1, "dep": 0 or 1, "ctx": 0 or 1, "why": "one short phrase for each type marked 1"}
+
+PROMPTS
+
+### Q0661
+Plot the spectrum.
+
+Parameters
+----------
+time_fmt : str
+    The time format in a `~datetime.datetime` compatible format
+
+**kwargs : dict
+    Any additional plot arguments that should be used
+    when plotting.
+
+Returns
+-------
+fig : `~matplotlib.Figure`
+    A plot figure.
+
+### Q0662
+Tests the ability to remove a plugin
+
+:param plugin_manager_fixture: Fixture object which yields
+InfraredPluginManger object
+
+### Q0663
+sets the error
+:param cmd: the command executed
+:param returncode: the return code
+:param stderr: the stderr
+:param stdout: the stdout
+
+### Q0664
+The nanosecond of the :class:`.DateTime`'s time.
+
+See :attr:`.Time.nanosecond`.
+
+### Q0665
+Generate a default configuration for the API, which leverages a test instance of
+etcd.
+
+Args:
+    etcd_server ((str, int)): the information to connect to the etcd instance.
+    user (str): the name of the user for the static authentication.
+
+Returns:
+    ApiConfiguration: the generated configuration.
+
+### Q0666
+Add id/primary key to url
+
+### Q0667
+Return the project list for all sub projects.
+@details
+Create a flattened list by iterating over every sub project.
+
+Returns:
+    List of every project in the project.
+
+### Q0668
+returns True if the command exists
+:param name:
+:return:
+
+### Q0669
+Decorator to wrap a function with a memoizing callable that saves
+up to `maxsize` results based on a First In First Out (FIFO)
+algorithm.
+
+### Q0670
+Together with :func:``generate_default_observer_schema_dict``, this function is
+called recursively to generate part of a default ``observer_schema`` from part of a
+Kubernetes resource, defined respectively by ``manifest_list`` or ``manifest_dict``.
+
+Args:
+    manifest_list (list): Partial Kubernetes resources
+
+Returns:
+    list: Generated partial observer_schema
+
+This function creates a new list from ``manifest_list`` and replaces all non-list
+and non-dict elements by ``None``.
+
+Additionally, it generates the default list control dictionary, using the current
+length of the list as default minimum and maximum values.
+
+### Q0671
+Arbitrarily return the local path from the first configuration dict. Default to "borg" if not
+set.
+
+### Q0672
+Instance of dispositor class.
+
+Lazily initialized.
+
+### Q0673
+`>=` comparison with :class:`.Date` or :class:`datetime.date`.
+
+### Q0674
+Adds the user defined shared groups
+
+:param list_of_groups: list, of group dicts
+
+### Q0675
+Check that every content path starts with a valid version.
+
+The content directory component has already been checked in
+check_content_path(). We have already tested all paths enough
+to know that they can be split into at least 2 components.
+
+### Q0676
+Return a set of all literals contained in this expression.
+Include recursively subexpressions literals.
+
+### Q0677
+Get frequency range present in both spectrograms. Returns (min, max)
+tuple.
+
+Parameters
+----------
+other : Spectrogram
+    other spectrogram with which to look for frequency overlap
+
+### Q0678
+Validate a given inventory file, record errors with self.log.error().
+
+Returns inventory object for use in later validation
+of object content. Does not look at anything else in the
+object itself.
+
+where - used for reporting messages of where inventory is in object
+
+extract_spec_version - if set True will attempt to take spec_version from the
+    inventory itself instead of using the spec_version provided
+
+### Q0679
+Add arguments to be shared by any ocfl-py scripts.
+
+### Q0680
+Lazy check if entry is a directory
+
+### Q0681
+The year_day of the :class:`.DateTime`'s date.
+
+See :attr:`.Date.year_day`.
+
+### Q0682
+Run Shell command
+
+:param witherror: if set to False the error will not be printed
+:param traceflag: if set to true the trace is printed in case of an error
+:param cwd: the current working directory in which the command is
+supposed to be executed.
+:param shell: if set to true the subprocess is called as part of a shell
+:param cmd: command to run
+:param arguments: we do not know yet
+:return:
+
+### Q0683
+Update a deep copy of *context* with the context
+of a :class:`.histogram` *hist*.
+
+.. deprecated:: 0.5
+   histogram context is updated automatically
+   during conversion in :class:`~.output.ToCSV`.
+   Use histogram._update_context explicitly if needed.
+
+### Q0684
+Create an applications' hook URL.
+Function needs to be specified for each hook.
+
+Args:
+    name (str): Application name
+    namespace (str): Application namespace
+    api_endpoint (str): Krake API endpoint
+
+Returns:
+    str: Application shutdown url
+
+### Q0685
+Tests the add and remove all plugins functioning
+
+:param plugin_manager_fixture: Fixture object which yields
+InfraredPluginManger object
+
+### Q0686
+Tests that plugin CLI works
+
+:param plugin_manager_fixture: Fixture object which yields
+InfraredPluginManger object
+:param input_args: infrared's testing arguments
+:param plugins_conf: Plugins conf data as a dictionary
+
+### Q0687
+Get backend storage location url.
+
+Returns a tuple containing the direct url and locations representing
+the backend storage location, or (None, None) if these attributes are
+not shown by Glance.
+
+### Q0688
+Return the check time based on the modification time of the given path. Return None if the path
+doesn't exist.
+
+### Q0689
+Calls out to Glance for a list of detailed image information.
+
+### Q0690
+Return bin with zero index on each axis of the histogram bins.
+
+For example, if the histogram is two-dimensional, return hist[0][0].
+
+*struct* can be a :class:`.histogram`
+or an array of bins.
+
+### Q0691
+Returns the key to sort columns
+
+### Q0692
+Get the enums.PlatformTypes
+
+### Q0693
+a test that should actually be added into a pytest
+:return:
+
+### Q0694
+Build planb-swiftsync.add, planb-swiftsync.del, planb-swiftsync.utime.
+
+### Q0695
+Create complete hooks secret resource.
+
+Complete hook secret stores Krake authentication token
+and complete hook URL for given application.
+
+Args:
+    secret_name (str): Secret name
+    name (str): Application name
+    namespace (str): Application namespace
+    resource_namespace (str): Kubernetes namespace where the
+        Secret will be created.
+    api_endpoint (str): Krake API endpoint
+    token (str): Complete hook authentication token
+
+Returns:
+    dict: complete hook secret resource
+
+### Q0696
+Parse a valid ISO time zone string.
+
+See :func:`isoparser.isoparse` for details on supported formats.
+
+:param tzstr:
+    A string representing an ISO time zone offset
+
+:param zero_as_utc:
+    Whether to return :class:`dateutil.tz.tzutc` for zero-offset zones
+
+:return:
+    Returns :class:`dateutil.tz.tzoffset` for offsets and
+    :class:`dateutil.tz.tzutc` for ``Z`` and (if ``zero_as_utc`` is
+    specified) offsets equivalent to UTC.
+
+### Q0697
+Send all queued messages to the server.
+
+### Q0698
+The nanoseconds of the time.
+
+:type: int
+
+### Q0699
+Update planb-swiftsync.cur by updating all from updated_fp.
+
+### Q0700
+Generate an auth token for Single-Sign-On providers.
+
+This will set the scheme to "bearer" for the auth token.
+
+:param base64_encoded_token: a base64 encoded authentication token generated
+                             by a Single-Sign-On provider.
+:type base64_encoded_token: str
+
+:return: auth token for use with :meth:`GraphDatabase.driver` or
+    :meth:`AsyncGraphDatabase.driver`
+:rtype: :class:`neo4j.Auth`
+
+### Q0701
+The day of the week where Monday is 0 and Sunday is 6.
+
+:rtype: int
+
+### Q0702
+Convert the object into a string.
+
+Returns:
+    A full string.
+
+### Q0703
+Ensure dt is naive. Return dt, switched to UTC (if applicable), and naive.
+:param dt: datetime.datetime
+:type dt:datetime.datetime
+:return datetime.datetime
+:rtype datetime.datetime
+
+### Q0704
+TAG[.postDISTANCE[.dev0]+gHEX] .
+
+The ".dev0" means dirty. Note that .dev0 sorts backwards
+(a dirty tree will appear "older" than the corresponding clean one),
+but you shouldn't be releasing software with -dirty anyways.
+
+Exceptions:
+1: no tags. 0.postDISTANCE[.dev0]
+
+### Q0705
+Replace reg_(port|net) values with defined register numbers
+
+### Q0706
+Create the hooks' environment variables sub-resources.
+Function needs to be specified for each hook.
+
+Creates hook environment variables to store Krake authentication token
+and a hook URL for the given applications.
+
+Args:
+    secret_name (str): Secret name
+
+Returns:
+    list: List of shutdown hook environment variables sub-resources
+
+### Q0707
+Return index for value in one-dimensional array.
+
+*arr* must contain strictly increasing values
+(not necessarily equidistant),
+it is not checked.
+
+"Linear binary search" is used,
+that is our array search by default assumes
+the array to be split on equidistant steps.
+
+Example:
+
+>>> from lena.structures import get_bin_on_value_1d
+>>> arr = [0, 1, 4, 5, 7, 10]
+>>> get_bin_on_value_1d(0, arr)
+0
+>>> get_bin_on_value_1d(4.5, arr)
+2
+>>> # upper range is excluded
+>>> get_bin_on_value_1d(10, arr)
+5
+>>> # underflow
+>>> get_bin_on_value_1d(-10, arr)
+-1
+
+### Q0708
+Return a new spectrogram only consisting of frequencies in the
+interval.
+
+[vmin, vmax].
+
+Parameters
+----------
+vmin : float
+    All frequencies in the result are greater or equal to this.
+vmax : float
+    All frequencies in the result are smaller or equal to this.
+
+### Q0709
+Lookup for `rdiff-backup` executable. Raise an exception if not found.
+
+### Q0710
+Given a source url and a destination filename, download the file at the source url
+to the destination.
+
+If provider is None, the request lib is used
+If provider is 'system', wget, curl, and requests lib are attempted in that order
+
+### Q0711
+Get an object specification for an object
+
+### Q0712
+Warning with added context.
+
+### Q0713
+Get the current time as UTC local time.
+
+:rtype: Time
+
+### Q0714
+`>` comparison with :class:`.DateTime` or :class:`datetime.datetime`.
+
+### Q0715
+Test if other element is structurally the same as itself.
+
+This method does not make any simplification or transformation, so it
+will return False although the expression terms may be mathematically
+equal. Use simplify() before testing equality to check the mathematical
+equality.
+
+For literals, plain equality is used.
+
+For functions, equality uses the facts that operations are:
+
+- commutative: order does not matter and different orders are equal.
+- idempotent: so args can appear more often in one term than in the other.
+
+### Q0716
+Delete old files (from planb-swiftsync.del) and store which files we
+deleted in the success_fp.
+
+### Q0717
+Return the short code
+
+### Q0718
+Declare interfaces provided directly by a class
+
+This function is called in a class definition.
+
+The arguments are one or more interfaces or interface specifications
+(`~zope.interface.interfaces.IDeclaration` objects).
+
+The given interfaces (including the interfaces in the specifications)
+are used to create the class's direct-object interface specification.
+An error will be raised if the module class has an direct interface
+specification. In other words, it is an error to call this function more
+than once in a class definition.
+
+Note that the given interfaces have nothing to do with the interfaces
+implemented by instances of the class.
+
+This function is provided for convenience. It provides a more convenient
+way to call `directlyProvides` for a class. For example::
+
+  classProvides(I1)
+
+is equivalent to calling::
+
+  directlyProvides(theclass, I1)
+
+after the class has been created.
+
+### Q0719
+Convert path relative to root to identifier.
+
+### Q0720
+Given a local or remote repository path, a storage config dict, a consistency config dict,
+local/remote commands to run, whether to include progress information, whether to attempt a
+repair, and an optional list of checks to use instead of configured checks, check the contained
+Borg archives for consistency.
+
+If there are no consistency checks to run, skip running them.
+
+Raises ValueError if the Borg repository ID cannot be determined.
+
+### Q0721
+Alias for :attr:`.year_week_day`
+
+### Q0722
+Fetch a routing table from the server for the given
+`database`. For Bolt 4.3 and above, this appends a ROUTE
+message; for earlier versions, a procedure call is made via
+the regular Cypher execution mechanism. In all cases, this is
+sent to the network, and a response is fetched.
+
+:param database: database for which to fetch a routing table
+    Requires Bolt 4.0+.
+:param imp_user: the user to impersonate
+    Requires Bolt 4.4+.
+:param bookmarks: iterable of bookmark values after which this
+                  transaction should begin
+:param dehydration_hooks:
+    Hooks to dehydrate types (dict from type (class) to dehydration
+    function). Dehydration functions receive the value and returns an
+    object of type understood by packstream.
+:param hydration_hooks:
+    Hooks to hydrate types (mapping from type (class) to
+    dehydration function). Dehydration functions receive the value of
+    type understood by packstream and are free to return anything.
+
+### Q0723
+Call a glance client method.
+
+If we get a connection error,
+retry the request according to CONF.glance_num_retries.
+
+### Q0724
+Alternative to os.popen() to support a `cmd` with a list of arguments and
+return a file object that return bytes instead of string.
+
+`stderr` could be subprocess.STDOUT or subprocess.DEVNULL or a function.
+Otherwise, the error is redirect to logger.
+
+### Q0725
+Create an applications' complete URL.
+
+Args:
+    name (str): Application name
+    namespace (str): Application namespace
+    api_endpoint (str): Krake API endpoint
+
+Returns:
+    str: Application complete url
+
+### Q0726
+Validate manifest block in inventory.
+
+Returns:
+  * manifest_files - a mapping from file to digest for each file in
+      the manifest
+  * manifest_files_correct_format - a simple list of the manifest file
+      path that passed initial checks. They need to be checked for valid
+      version directories later, when we know what version directories
+      are valid
+  * unnormalized_digests - a set of the original digests in unnormalized
+      form that MUST match exactly the values used in state blocks
+
+### Q0727
+Perform the build operation
+
+Returns:
+    BuildError object as Unimplemented build.
+
+### Q0728
+A boolean flag to indicate whether or not this clock
+implementation is available on this platform.
+
+### Q0729
+Bolt protocol version with which the remote server
+communicates. This is returned as a :class:`.Version`
+object, which itself extends a simple 2-tuple of
+(major, minor) integers.
+
+### Q0730
+Checkouts (activate) a workspace
+
+:param name: The name of the workspace to checkout
+:param create: if set to true will create a new workspace
+before checking out to it
+
+### Q0731
+Return a new simplified expression in canonical form from this
+expression.
+
+For simplification of AND and OR fthe ollowing rules are used
+recursively bottom up:
+
+- Associativity (output does not contain same operations nested)::
+
+    (A & B) & C = A & (B & C) = A & B & C
+    (A | B) | C = A | (B | C) = A | B | C
+ 
+ 
+- Annihilation::
+
+    A & 0 = 0, A | 1 = 1
+
+- Idempotence (e.g. removing duplicates)::
+
+    A & A = A, A | A = A
+
+- Identity::
+
+    A & 1 = A, A | 0 = A
+
+- Complementation::
+
+    A & ~A = 0, A | ~A = 1
+
+- Elimination::
+
+    (A & B) | (A & ~B) = A, (A | B) & (A | ~B) = A
+
+- Absorption::
+
+    A & (A | B) = A, A | (A & B) = A
+
+- Negative absorption::
+
+    A & (~A | B) = A & B, A | (~A & B) = A | B
+
+- Commutativity (output is always sorted)::
+
+    A & B = B & A, A | B = B | A
+
+Other boolean objects are also in their canonical form.
+
+### Q0732
+Fix path and env for popen calls toward current project
+Mainly used for unittests, which requires current env to be propagated while testing command line invocation within same project
+
+### Q0733
+Downloads the file from source to destination
+
+For large files, see cloudmesh.common.Shell.download
+
+:param source: The http source
+:param destination: The destination in the file system
+:param force: If True the file will be downloaded even if
+              it already exists
+
+### Q0734
+Using a CSS selector, get the element and return the given attribute value, or None if no element.
+
+Args:
+    document (HTMLElement) - HTMLElement document
+    selector (str) - CSS selector
+    attribute (str) - The attribute to get from the element
+
+### Q0735
+Generate OAuth access token
+
+### Q0736
+Method to verify project exists in keystone
+
+### Q0737
+executes the command and returns the output as string
+:param command:
+:param encoding:
+:return:
+
+### Q0738
+Initialize the default attributes.
+
+Args:
+    build_rules_list: List to append a valid build_rules file instance.
+    working_directory: Full path name of the build_rules.py to load.
+
+### Q0739
+Find an attribute in a list of build rules.
+
+Iterate over the build rules list until an entry has an attribute value.
+It will return the first one found. If none are found, or there were no
+entries in ``build_rules_list``, this function returns ``value``.
+
+Args:
+    build_rules_list: List of ``build_rules.py`` instances.
+    attributes: Attribute name(s) to check for.
+    value: Value to return if the attribute was not found.
+
+Returns:
+    Attribute value found in ``build_rules_list`` entry, or ``value``.
+
+### Q0740
+check if I am the root user. If not, simply exits the program.
+:param dryrun: if set to true, does not terminate if not root user
+:type dryrun: bool
+:param terminate: terminates if not root user and dryrun is False
+:type terminate: bool
+
+### Q0741
+Encode identifier to get rid of unsafe chars.
+
+### Q0742
+The minutes of the time.
+
+:type: int
+
+### Q0743
+Get optimization boolean
+
+### Q0744
+*expand_tuples* (:class:`bool`) is whether to convert tuples into a
+sequence of parameters.
+
+### Q0745
+Compute the length of strt, ignoring characters which correspond
+to VT100 formatting sequences
+
+### Q0746
+Return true if 's' is likely a number
+
+### Q0747
+Combine a :class:`.Date` and a :class:`.Time` to a :class:`DateTime`.
+
+:param date: the date
+:type date: Date
+:param time: the time
+:type time: Time
+
+:rtype: DateTime
+
+:raises AssertionError: if the parameter types don't match.
+
+### Q0748
+Verify a value is a string.
+
+Check if the value is a string, if so, return the value as is or None.
+
+Args:
+    value: Value to check.
+
+Returns:
+    Value is string or None.
+
+Raises:
+    ValueError
+
+### Q0749
+Initializers for an BuildObject.
+
+Args:
+    file_name: Name of the file to build.
+    priority: Integer priority, lower will be built first.
+    configuration: Configuration to build
+
+### Q0750
+prints a banner of the form with a frame of # around the txt::
+
+# --------------------------
+# txt
+# --------------------------
+
+:param color: prints in the given color
+:param label: adds a label
+:param debug: prints only if debug is true
+:param txt: a text message to be printed
+:type txt: string
+:param c: the character used instead of c
+:type c: character
+
+### Q0751
+Build up version string, with post-release "local version identifier".
+
+Our goal: TAG[+DISTANCE.gHEX[.dirty]] . Note that if you
+get a tagged build and then dirty it, you'll get TAG+0.gHEX.dirty
+
+Exceptions:
+1: no tags. git_describe was just HEX. 0+untagged.DISTANCE.gHEX[.dirty]
+
+### Q0752
+Given a dict of configuration filename to corresponding parsed configuration, and parsed
+command-line arguments as a dict from subparser name to a parsed namespace of arguments, run
+each configuration file and yield a series of logging.LogRecord instances containing summary
+information about each run.
+
+As a side effect of running through these configuration files, output their JSON results, if
+any, to stdout.
+
+### Q0753
+Execute a command and return its output
+
+### Q0754
+Decorator for tagging experimental functions and methods.
+
+::
+
+    @experimental("'foo' is an experimental function and may be "
+                  "removed in a future release")
+    def foo(x):
+        pass
+
+### Q0755
+Update the status.last_applied_manifest of an application from spec.manifests
+
+Args:
+    app (krake.data.kubernetes.Application): Application to update
+
+This function is called on application creation and updates. The
+last_applied_manifest of an application is initialized as a copy of spec.manifest,
+and is augmented by all known observed fields not yet initialized (i.e. all observed
+fields or resources which are present in the current last_applied_manifest but not
+in the spec.manifest)
+
+### Q0756
+Generate a basic auth token for a given user and password.
+
+This will set the scheme to "basic" for the auth token.
+
+:param user: user name, this will set the
+:type user: str
+:param password: current password, this will set the credentials
+:type password: str
+:param realm: specifies the authentication provider
+:type realm: str or None
+
+:return: auth token for use with :meth:`GraphDatabase.driver` or
+    :meth:`AsyncGraphDatabase.driver`
+:rtype: :class:`neo4j.Auth`
+
+### Q0757
+executes kill with the given arguments
+:param args:
+:return:
+
+### Q0758
+Given parsed command-line arguments as an argparse.ArgumentParser instance, the configuration
+filename, several different configuration dicts, local and remote paths to Borg, a local Borg
+version string, and a repository name, run all actions from the command-line arguments on the
+given repository.
+
+Yield JSON output strings from executing any actions that produce JSON.
+
+Raise OSError or subprocess.CalledProcessError if an error occurs running a command for an
+action or a hook. Raise ValueError if the arguments or configuration passed to action are
+invalid.
+
+### Q0759
+Remove a slice of the testcase between `self.parts[start:stop]`, preserving
+non-reducible parts.
+
+Slice indices are between 0 and len(self), which may not be = len(self.parts)
+if any parts are marked non-reducible.
+
+Args:
+    start: Slice start index
+    stop: Slice stop index
+
+### Q0760
+executes rm tree with the given arguments
+:param args:
+:return:
+
+### Q0761
+Get the Bugzilla parameters for the search query
+
+### Q0762
+Get the daylight saving time adjustment (DST).
+
+See :meth:`.Time.dst`.
+
+### Q0763
+Create complete hooks volume and volume mount sub-resources
+
+Complete hook volume gives access to hook's secret, which stores
+Krake CAs and client certificates to communicate with the Krake API.
+Complete hook volume mount puts the volume into the application
+
+Args:
+    secret_name (str): Secret name
+    volume_name (str): Volume name
+    mount_path (list): Volume mount path
+
+Returns:
+    list: List of complete hook volume and volume mount sub-resources
+
+### Q0764
+Remove a given resource from the last_observed_manifest after its deletion
+
+Args:
+    app (krake.data.kubernetes.Application): Application the service belongs to
+    resource (dict): Kubernetes object description as specified in the
+        specification of the application.
+
+### Q0765
+sets the title of the terminal
+
+:param name: the title
+:type name: str
+:return: void
+:rtype: void
+
+### Q0766
+:class:`.DateTime` from a time stamp (seconds since unix epoch).
+
+Returns the `DateTime` as local date `DateTime` in UTC.
+
+:rtype: DateTime
+
+### Q0767
+Expand pattern into an (almost) equivalent one, but with single Either.
+
+Example: ((-a | -b) (-c | -d)) => (-a -c | -a -d | -b -c | -b -d)
+Quirks: [-a] => (-a), (-a...) => (-a -a)
+
+### Q0768
+Return the UTC offset of this time.
+
+:return: None if this is a local time (:attr:`.tzinfo` is None), else
+    returns `self.tzinfo.utcoffset(self)`.
+:rtype: datetime.timedelta
+
+:raises ValueError: if `self.tzinfo.utcoffset(self)` is not None and a
+    :class:`timedelta` with a magnitude greater equal 1 day or that is
+    not a whole number of minutes.
+:raises TypeError: if `self.tzinfo.utcoffset(self)` does return anything but
+    None or a :class:`datetime.timedelta`.
+
+### Q0769
+Fixture to create a Keycloak instance running in the background. The instance is
+stopped after a test that uses this fixture finished.
+
+Returns:
+    KeycloakInfo: the different values needed to connect to the running instance.
+
+### Q0770
+returns all lines that come before a particular line
+:param lines:
+:param what:
+:return:
+
+### END (110 prompts). Now reply with the 110 JSON lines, one per line.

@@ -1,0 +1,110 @@
+{"id":"Q0001","func":1,"param":0,"dep":1,"ctx":1,"why":"Unspecified dehydrated representation, unknown Date interface, project serialization conventions"}
+{"id":"Q0002","func":0,"param":0,"dep":1,"ctx":1,"why":"Unknown get_autofix_change contract, project bug and change representations"}
+{"id":"Q0003","func":0,"param":0,"dep":0,"ctx":1,"why":"Existing _DatetimeWithFold implementation and fold storage"}
+{"id":"Q0004","func":0,"param":0,"dep":0,"ctx":1,"why":"Storage of algebra-specific elements and types"}
+{"id":"Q0005","func":0,"param":1,"dep":1,"ctx":1,"why":"Unclear base_groups mapping semantics, unknown plugin and parser interfaces, project specification structure"}
+{"id":"Q0006","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"Q0007","func":0,"param":0,"dep":0,"ctx":1,"why":"Internal representation of Duration days"}
+{"id":"Q0008","func":1,"param":0,"dep":0,"ctx":1,"why":"Unspecified extra content, existing string representation conventions"}
+{"id":"Q0009","func":0,"param":0,"dep":1,"ctx":1,"why":"Unknown image service construction API, project default service configuration"}
+{"id":"Q0010","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"Q0011","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"Q0012","func":1,"param":0,"dep":0,"ctx":1,"why":"Raw versus decoded payload unspecified, Slap payload structure unknown"}
+{"id":"Q0013","func":0,"param":0,"dep":1,"ctx":1,"why":"Unknown custom Date interface, project date representation"}
+{"id":"Q0014","func":1,"param":0,"dep":0,"ctx":1,"why":"Direct versus inherited interfaces unspecified, specification storage unknown"}
+{"id":"Q0015","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"Q0016","func":0,"param":0,"dep":1,"ctx":1,"why":"Default ContextFilter and callback contracts missing, project logging defaults unknown"}
+{"id":"Q0017","func":0,"param":0,"dep":0,"ctx":1,"why":"Source and storage of time components unknown"}
+{"id":"Q0018","func":1,"param":0,"dep":0,"ctx":1,"why":"Success criteria unspecified, API response representation unknown"}
+{"id":"Q0019","func":0,"param":0,"dep":1,"ctx":1,"why":"Plugin import API missing, registry format and rejection conventions unknown"}
+{"id":"Q0020","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"Q0021","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"Q0022","func":1,"param":1,"dep":0,"ctx":0,"why":"UUID generation algorithm unspecified, name could denote namespace UUID or textual name"}
+{"id":"Q0023","func":1,"param":0,"dep":1,"ctx":1,"why":"Target exception transformation unspecified, exception class interfaces missing, project image error mappings unknown"}
+{"id":"Q0024","func":0,"param":0,"dep":0,"ctx":1,"why":"Complete project SUFFIX_FORMAT_MAP contents missing"}
+{"id":"Q0025","func":1,"param":0,"dep":1,"ctx":1,"why":"Options and configuration values unspecified, pytest registration interface missing, project test configuration unknown"}
+{"id":"Q0026","func":0,"param":0,"dep":1,"ctx":0,"why":"neo4j.Auth constructor contract missing"}
+{"id":"Q0027","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"Q0028","func":1,"param":0,"dep":0,"ctx":1,"why":"Logger behavior and destinations unspecified, OCFL validation logging conventions unknown"}
+{"id":"Q0029","func":1,"param":1,"dep":0,"ctx":0,"why":"Bounding width versus minimum geometric width unclear, polygon representation unspecified"}
+{"id":"Q0030","func":1,"param":0,"dep":1,"ctx":1,"why":"Flag type structure unspecified, complex type construction API missing, project type system unknown"}
+{"id":"Q0031","func":1,"param":1,"dep":0,"ctx":1,"why":"Merge ordering and duplicate policy unspecified, cur representation unclear, project list format unknown"}
+{"id":"Q0032","func":0,"param":1,"dep":1,"ctx":1,"why":"Observation schema entry meanings unclear, update_last_observed_manifest_dict contract missing, list control dictionary format unknown"}
+{"id":"Q0033","func":0,"param":0,"dep":1,"ctx":1,"why":"Interface inheritance API missing, project interface model unknown"}
+{"id":"Q0034","func":1,"param":0,"dep":1,"ctx":1,"why":"Resolution behavior unspecified, dict_merge contract missing, project merge conventions unknown"}
+{"id":"Q0035","func":0,"param":0,"dep":1,"ctx":1,"why":"Custom Duration construction interface missing, internal duration representation unknown"}
+{"id":"Q0036","func":0,"param":0,"dep":1,"ctx":1,"why":"Custom Date constructor missing, project date construction conventions unknown"}
+{"id":"Q0037","func":1,"param":0,"dep":1,"ctx":1,"why":"Certificate identity and validity unspecified, configuration and CertificatePair interfaces missing, project certificate policies unknown"}
+{"id":"Q0038","func":0,"param":0,"dep":0,"ctx":1,"why":"Frequency axis and intensity storage unknown"}
+{"id":"Q0039","func":0,"param":1,"dep":1,"ctx":1,"why":"Platform value representation unclear, configuration creation API missing, project configuration storage unknown"}
+{"id":"Q0040","func":0,"param":0,"dep":0,"ctx":1,"why":"Project enum definition and destination attribute unknown"}
+{"id":"Q0041","func":0,"param":0,"dep":1,"ctx":1,"why":"Custom Date construction interface missing, project date representation unknown"}
+{"id":"Q0042","func":0,"param":0,"dep":1,"ctx":1,"why":"Plugin addition API missing, project specification validation rules unknown"}
+{"id":"Q0043","func":0,"param":0,"dep":0,"ctx":1,"why":"Cache retention configuration source unknown"}
+{"id":"Q0044","func":1,"param":0,"dep":0,"ctx":1,"why":"Email content unspecified, project templates and message data unknown"}
+{"id":"Q0045","func":0,"param":0,"dep":1,"ctx":1,"why":"Custom Date constructor missing, project date representation unknown"}
+{"id":"Q0046","func":0,"param":0,"dep":1,"ctx":1,"why":"Interface removal API missing, project interface declaration mechanism unknown"}
+{"id":"Q0047","func":1,"param":0,"dep":0,"ctx":1,"why":"Deletion targets and selection criteria unspecified, planb-swiftsync.del structure unknown"}
+{"id":"Q0048","func":0,"param":0,"dep":1,"ctx":1,"why":"Observer shutdown interface missing, controller observer registry and resource keys unknown"}
+{"id":"Q0049","func":1,"param":1,"dep":0,"ctx":1,"why":"File applicability and search scope unspecified, basename role unclear, project build rule conventions unknown"}
+{"id":"Q0050","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"Q0051","func":0,"param":1,"dep":0,"ctx":0,"why":"Accepted integer representations and coercible input types unclear"}
+{"id":"Q0052","func":0,"param":0,"dep":0,"ctx":1,"why":"Received argument storage and specification associations unknown"}
+{"id":"Q0053","func":0,"param":0,"dep":1,"ctx":1,"why":"Standard callback interfaces missing, project internal link classification unknown"}
+{"id":"Q0054","func":1,"param":0,"dep":0,"ctx":1,"why":"URI component determining plugin name unspecified, project plugin naming conventions unknown"}
+{"id":"Q0055","func":1,"param":0,"dep":0,"ctx":1,"why":"State initialization requirements unspecified, existing validation state fields unknown"}
+{"id":"Q0056","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"Q0057","func":1,"param":0,"dep":1,"ctx":1,"why":"Column selection unspecified, acol_manager access interface missing, current table representation unknown"}
+{"id":"Q0058","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"Q0059","func":0,"param":0,"dep":0,"ctx":1,"why":"Timezone storage on the existing time object unknown"}
+{"id":"Q0060","func":1,"param":0,"dep":0,"ctx":0,"why":"Accepted Matrix identifier categories and matching criteria unspecified"}
+{"id":"Q0061","func":0,"param":0,"dep":1,"ctx":1,"why":"Custom Time construction interface missing, project time and timezone storage unknown"}
+{"id":"Q0062","func":1,"param":0,"dep":0,"ctx":0,"why":"Exact dot disambiguation and separator tokenization rules incomplete"}
+{"id":"Q0063","func":1,"param":0,"dep":0,"ctx":1,"why":"Store information fields unspecified, project store data source and structure unknown"}
+{"id":"Q0064","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"Q0065","func":1,"param":0,"dep":0,"ctx":1,"why":"File classification criteria unspecified, document filename and language conventions unknown"}
+{"id":"Q0066","func":1,"param":0,"dep":0,"ctx":1,"why":"Required response to changes unspecified, existing dependency and state model unknown"}
+{"id":"Q0067","func":1,"param":0,"dep":0,"ctx":1,"why":"Record comparison semantics unspecified, record field structure and ordering unknown"}
+{"id":"Q0068","func":0,"param":0,"dep":0,"ctx":1,"why":"Existing time axis storage unknown"}
+{"id":"Q0069","func":1,"param":1,"dep":0,"ctx":1,"why":"Sort criteria and context updates unspecified, point representation unclear, project context structure unknown"}
+{"id":"Q0070","func":0,"param":0,"dep":1,"ctx":1,"why":"PluginManager constructor missing, project plugin configuration conventions unknown"}
+{"id":"Q0071","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"Q0072","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"Q0073","func":0,"param":0,"dep":1,"ctx":1,"why":"acol_manager type lookup API missing, project pointer and object representation unknown"}
+{"id":"Q0074","func":0,"param":1,"dep":1,"ctx":1,"why":"Schema representation unclear, comment insertion API missing, project schema and mapping conventions unknown"}
+{"id":"Q0075","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"Q0076","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"Q0077","func":0,"param":0,"dep":0,"ctx":1,"why":"Parser collection and subparser relationships unknown"}
+{"id":"Q0078","func":1,"param":1,"dep":0,"ctx":1,"why":"Discrete versus interpolated coordinate unspecified, string versus datetime input unclear, spectrogram time axis representation unknown"}
+{"id":"Q0079","func":1,"param":0,"dep":0,"ctx":1,"why":"Overall parser operation unspecified, surrounding parser implementation unknown"}
+{"id":"Q0080","func":0,"param":0,"dep":0,"ctx":1,"why":"Current component identity and storage unknown"}
+{"id":"Q0081","func":0,"param":0,"dep":0,"ctx":1,"why":"Internal representation of Duration months"}
+{"id":"Q0082","func":1,"param":0,"dep":1,"ctx":1,"why":"Target exception transformation unspecified, exception class interfaces missing, project exception mappings unknown"}
+{"id":"Q0083","func":1,"param":1,"dep":0,"ctx":1,"why":"Required operation unspecified, accepted parameter style identifiers unclear, existing SQL parser conventions unknown"}
+{"id":"Q0084","func":0,"param":0,"dep":0,"ctx":1,"why":"Krake shutdown URL pattern and secret key conventions unknown"}
+{"id":"Q0085","func":0,"param":1,"dep":1,"ctx":1,"why":"Positional plotting arguments unclear, plotting API contract missing, spectrum data storage unknown"}
+{"id":"Q0086","func":0,"param":1,"dep":0,"ctx":0,"why":"Command arguments could be a string or an argument sequence"}
+{"id":"Q0087","func":1,"param":0,"dep":0,"ctx":1,"why":"Frequency rebinning and intensity aggregation method unspecified, spectrum storage unknown"}
+{"id":"Q0088","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"Q0089","func":1,"param":0,"dep":0,"ctx":1,"why":"Date inclusion condition and subject format unspecified, project email conventions unknown"}
+{"id":"Q0090","func":1,"param":0,"dep":0,"ctx":1,"why":"Query-to-context mapping behavior unspecified, project routing context format unknown"}
+{"id":"Q0091","func":1,"param":0,"dep":0,"ctx":1,"why":"Date exclusion criteria unspecified, project date handling rules unknown"}
+{"id":"Q0092","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"Q0093","func":0,"param":0,"dep":1,"ctx":1,"why":"Duration constructor contract missing, project duration component representation unknown"}
+{"id":"Q0094","func":0,"param":0,"dep":1,"ctx":1,"why":"ApiObject and ResourceRef interfaces missing, project resource identity fields unknown"}
+{"id":"Q0095","func":0,"param":0,"dep":0,"ctx":1,"why":"Project MIN_YEAR and MAX_YEAR bounds unknown"}
+{"id":"Q0096","func":1,"param":0,"dep":1,"ctx":1,"why":"Certificate loading versus generation unspecified, certificate handling API missing, repository CA configuration unknown"}
+{"id":"Q0097","func":1,"param":0,"dep":0,"ctx":0,"why":"Whether excluding xref also removes its enclosed text is unspecified"}
+{"id":"Q0098","func":1,"param":0,"dep":1,"ctx":1,"why":"Previous revision attribution unclear, revision history access API missing, project revision representation unknown"}
+{"id":"Q0099","func":1,"param":0,"dep":0,"ctx":1,"why":"Version range grouping policy unspecified, supported versions and preference order unknown"}
+{"id":"Q0100","func":0,"param":0,"dep":0,"ctx":1,"why":"Protocol version capability rules and connection version storage unknown"}
+{"id":"Q0101","func":0,"param":0,"dep":0,"ctx":1,"why":"Existing response header storage unknown"}
+{"id":"Q0102","func":0,"param":0,"dep":0,"ctx":1,"why":"Internal DateTime date representation unknown"}
+{"id":"Q0103","func":0,"param":0,"dep":1,"ctx":1,"why":"Message fetching API missing, outstanding message tracking and classification unknown"}
+{"id":"Q0104","func":1,"param":1,"dep":1,"ctx":1,"why":"Validation criteria unspecified, data structure unclear, validator interface missing, project validation rules unknown"}
+{"id":"Q0105","func":1,"param":0,"dep":1,"ctx":1,"why":"Precedence threshold and finalization semantics unspecified, AST node interfaces missing, project parser representation unknown"}
+{"id":"Q0106","func":0,"param":1,"dep":0,"ctx":1,"why":"Inventory entry representation unclear, project inventory layout and content verification rules unknown"}
+{"id":"Q0107","func":0,"param":0,"dep":1,"ctx":1,"why":"add_project interface missing, project static library configuration conventions unknown"}
+{"id":"Q0108","func":0,"param":0,"dep":1,"ctx":0,"why":"psutil process iteration and attribute access interfaces unspecified"}
+{"id":"Q0109","func":0,"param":0,"dep":1,"ctx":1,"why":"Plugin manager addition API missing, supported plugin types and rejection conventions unknown"}
+{"id":"Q0110","func":0,"param":0,"dep":0,"ctx":1,"why":"Project configuration list attribute and Configuration class location unknown"}

@@ -1,0 +1,89 @@
+{"id":"S001","func":1,"param":1,"dep":0,"ctx":0,"why":"Raw or parsed response unclear | Timeout units unspecified"}
+{"id":"S002","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"S003","func":1,"param":1,"dep":1,"ctx":0,"why":"Processing operation undefined | Input structure unspecified | Cache backend interface unspecified"}
+{"id":"S004","func":1,"param":1,"dep":1,"ctx":1,"why":"Pagination ordering unspecified | Filter value representation unclear | Connection pool interface missing | Project filter schema and response conventions missing"}
+{"id":"S005","func":0,"param":0,"dep":1,"ctx":1,"why":"Loader and training interfaces missing | Project configuration and evaluation schema unavailable"}
+{"id":"S006","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"S007","func":0,"param":0,"dep":1,"ctx":1,"why":"Queue and preprocessing interfaces missing | Project retry and acknowledgment conventions unavailable"}
+{"id":"S008","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"S009","func":1,"param":1,"dep":1,"ctx":0,"why":"Transformations and output undefined | Input representation and configuration structure unclear | Validation and cleaning utilities unspecified"}
+{"id":"S010","func":0,"param":0,"dep":1,"ctx":1,"why":"Authentication and cache interfaces missing | Project session and audit conventions unavailable"}
+{"id":"S011","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"S012","func":0,"param":0,"dep":1,"ctx":1,"why":"Verifier and session store interfaces missing | Project authentication result and session structures unavailable"}
+{"id":"S013","func":1,"param":0,"dep":1,"ctx":1,"why":"Node representation in output unspecified | Handler and registry interfaces missing | Project structure and node definitions unavailable"}
+{"id":"S014","func":0,"param":1,"dep":1,"ctx":1,"why":"Test identifier format and configuration structure unclear | Validator and report interfaces missing | Project test execution conventions unavailable"}
+{"id":"S015","func":0,"param":0,"dep":1,"ctx":1,"why":"Fixture loader and database reset interfaces missing | Project environment configuration schema unavailable"}
+{"id":"S016","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"S017","func":0,"param":1,"dep":1,"ctx":0,"why":"Output destination representation unclear | External logging utility unspecified"}
+{"id":"S018","func":0,"param":1,"dep":1,"ctx":1,"why":"Error tolerance scale and configuration structure unclear | Pipeline orchestrator interface missing | Project dataset and load result definitions unavailable"}
+{"id":"S019","func":1,"param":1,"dep":1,"ctx":1,"why":"Record return representation unspecified | Filter keys and value types unclear | Database connection interface unspecified | Database schema unavailable"}
+{"id":"S020","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"S021","func":1,"param":0,"dep":1,"ctx":1,"why":"Profile ordering and serialized fields unspecified | ORM and pagination helper interfaces missing | Project model and response conventions unavailable"}
+{"id":"S022","func":0,"param":1,"dep":1,"ctx":1,"why":"Request and authentication configuration structures unclear | Token and permission utility interfaces missing | Framework and authorization conventions unavailable"}
+{"id":"S023","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"S024","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"S025","func":0,"param":0,"dep":1,"ctx":1,"why":"Parser and indexing interfaces missing | Custom log format and retry conventions unavailable"}
+{"id":"S026","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"S027","func":1,"param":0,"dep":1,"ctx":1,"why":"Field omission and custom type conversion rules undefined | Sanitizer and payload interfaces missing | Project validation and serialization conventions unavailable"}
+{"id":"S028","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"S029","func":1,"param":1,"dep":0,"ctx":0,"why":"Returned value conversion rules unspecified | Configuration file syntax and comment format unclear"}
+{"id":"S030","func":0,"param":0,"dep":1,"ctx":1,"why":"Registry and node handler interfaces missing | Project parsing rules and tree structures unavailable"}
+{"id":"S031","func":0,"param":0,"dep":1,"ctx":1,"why":"Cache client and session factory interfaces missing | Project session representation and validity rules unavailable"}
+{"id":"S032","func":0,"param":0,"dep":1,"ctx":1,"why":"Schema loader and compression interfaces missing | Custom binary format and compatibility rules unavailable"}
+{"id":"S033","func":0,"param":0,"dep":1,"ctx":1,"why":"Registry and handler interfaces missing | Project ETL configuration and node structures unavailable"}
+{"id":"S034","func":0,"param":0,"dep":1,"ctx":1,"why":"Serializer and validator interfaces missing | User model metadata and sensitivity classifications unavailable"}
+{"id":"S035","func":0,"param":0,"dep":1,"ctx":1,"why":"Structure and registry interfaces missing | Project node assembly conventions unavailable"}
+{"id":"S036","func":1,"param":0,"dep":1,"ctx":1,"why":"Normalization across all or selected features unclear | Model and importance helper interfaces missing | Project model registry and preprocessing conventions unavailable"}
+{"id":"S037","func":0,"param":0,"dep":1,"ctx":1,"why":"Transformation and insertion helper interfaces missing | Project pipeline configuration and logging conventions unavailable"}
+{"id":"S038","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"S039","func":0,"param":0,"dep":1,"ctx":1,"why":"AuthClient and session store interfaces missing | Project expiration and logging policies unavailable"}
+{"id":"S040","func":0,"param":1,"dep":0,"ctx":0,"why":"Expiry format and time units unspecified"}
+{"id":"S041","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"S042","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"S043","func":0,"param":0,"dep":1,"ctx":1,"why":"Token validator and user lookup interfaces missing | Project authentication and request conventions unavailable"}
+{"id":"S044","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"S045","func":0,"param":0,"dep":1,"ctx":1,"why":"Webhook validator and dispatcher interfaces missing | Project event schema and response conventions unavailable"}
+{"id":"S046","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"S047","func":0,"param":0,"dep":1,"ctx":1,"why":"Serializer and storage client interfaces missing | Global logging configuration and entry structures unavailable"}
+{"id":"S048","func":0,"param":0,"dep":1,"ctx":1,"why":"Configuration loader and aggregator interfaces missing | Project logging format and fallback policies unavailable"}
+{"id":"S049","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"S050","func":0,"param":1,"dep":0,"ctx":0,"why":"Output destination type unspecified"}
+{"id":"S051","func":0,"param":0,"dep":1,"ctx":1,"why":"Authentication and cache invalidation interfaces missing | Project refresh flow and asynchronous conventions unavailable"}
+{"id":"S052","func":1,"param":0,"dep":0,"ctx":0,"why":"Cache validity and freshness criteria unspecified"}
+{"id":"S053","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"S054","func":0,"param":1,"dep":0,"ctx":0,"why":"Query parameter representation and timeout units unclear"}
+{"id":"S055","func":1,"param":0,"dep":0,"ctx":0,"why":"Multiclass coefficient aggregation into one score per feature unspecified"}
+{"id":"S056","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"S057","func":0,"param":1,"dep":1,"ctx":1,"why":"Order item and quantity representation unclear | Inventory and repository interfaces missing | Project order schema and pricing rules unavailable"}
+{"id":"S058","func":1,"param":0,"dep":1,"ctx":1,"why":"Record selection order under the limit unspecified | Database access interface missing | Activity table schema and connection configuration unavailable"}
+{"id":"S059","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"S060","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"S061","func":0,"param":0,"dep":1,"ctx":1,"why":"Internal record parser interface missing | Project record schema unavailable"}
+{"id":"S062","func":1,"param":0,"dep":1,"ctx":1,"why":"Active user criterion undefined | Database query helpers unspecified | Project database schema and session representation unavailable"}
+{"id":"S063","func":0,"param":0,"dep":1,"ctx":1,"why":"Cache backend and hashing utility interfaces missing | Existing caching infrastructure configuration unavailable"}
+{"id":"S064","func":0,"param":0,"dep":1,"ctx":1,"why":"Validation and anonymization utility interfaces missing | Project schema mappings and compliance rules unavailable"}
+{"id":"S065","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"S066","func":0,"param":1,"dep":1,"ctx":1,"why":"Configuration keys and ignored field representation unclear | Parsing helper and StandardRecord interfaces missing | Project normalization rules and encoding defaults unavailable"}
+{"id":"S067","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"S068","func":0,"param":0,"dep":1,"ctx":1,"why":"Test runner and reset handler interfaces missing | Project test registry and summary structures unavailable"}
+{"id":"S069","func":0,"param":0,"dep":1,"ctx":1,"why":"Cache client and merger interfaces missing | Project cache serialization and merge conventions unavailable"}
+{"id":"S070","func":0,"param":1,"dep":1,"ctx":1,"why":"Credential structure and verification method representation unclear | Authentication backend interface missing | Project lockout policy and attempt tracking unavailable"}
+{"id":"S071","func":1,"param":1,"dep":1,"ctx":0,"why":"Required transformations undefined | Source and destination representations and configuration structure unclear | Extraction and loading modules unspecified"}
+{"id":"S072","func":0,"param":0,"dep":0,"ctx":1,"why":"API pagination parameters and response structure unavailable"}
+{"id":"S073","func":0,"param":1,"dep":1,"ctx":0,"why":"Suite representation and delay units unclear | Test suite execution interface unspecified"}
+{"id":"S074","func":1,"param":0,"dep":1,"ctx":0,"why":"Archive destination unspecified | File information expected by retention policy unclear"}
+{"id":"S075","func":0,"param":0,"dep":1,"ctx":1,"why":"Configuration loader and deployment manager interfaces missing | Project deployment configuration and result conventions unavailable"}
+{"id":"S076","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"S077","func":0,"param":0,"dep":1,"ctx":1,"why":"parse_line configuration interface missing | Project parser conventions and LogEntry definition unavailable"}
+{"id":"S078","func":1,"param":0,"dep":1,"ctx":1,"why":"Record selection order under the limit unspecified | Database access interface missing | Project user record schema and connection configuration unavailable"}
+{"id":"S079","func":0,"param":0,"dep":1,"ctx":1,"why":"Session store and token utility interfaces missing | Project session state and expiration conventions unavailable"}
+{"id":"S080","func":0,"param":0,"dep":1,"ctx":1,"why":"Export pipeline interface missing | Project session directory and storage conventions unavailable"}
+{"id":"S081","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"S082","func":0,"param":0,"dep":1,"ctx":1,"why":"Parsing and formatting helper interfaces missing | Project log naming and timestamp conventions unavailable"}
+{"id":"S083","func":0,"param":0,"dep":1,"ctx":1,"why":"Authentication and connection pool interfaces missing | Transaction schema and TransactionRecord definition unavailable"}
+{"id":"S084","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"S085","func":0,"param":1,"dep":1,"ctx":1,"why":"Identifier meaning and filter representation unclear | Database connection interface unspecified | Database schema unavailable"}
+{"id":"S086","func":0,"param":0,"dep":1,"ctx":1,"why":"Test runner and report interfaces missing | Project TestConfig structure and retry conventions unavailable"}
+{"id":"S087","func":0,"param":0,"dep":1,"ctx":1,"why":"Cache client and invalidation interfaces missing | Project TTL defaults and caching rules unavailable"}
+{"id":"S088","func":0,"param":0,"dep":1,"ctx":1,"why":"Refresh validation and JWT generation interfaces missing | Project token format and authentication configuration unavailable"}
+{"id":"S089","func":1,"param":1,"dep":0,"ctx":0,"why":"Model architecture and training objective unspecified | Dataset format and training option representations unclear"}

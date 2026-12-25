@@ -1,0 +1,110 @@
+{"id":"Q0221","func":1,"param":0,"dep":0,"ctx":1,"why":"Unclear initialization steps | Missing storage root layout and defaults"}
+{"id":"Q0222","func":0,"param":0,"dep":1,"ctx":1,"why":"Missing mangle calling interface | Missing Krake hook resource and observer schema conventions"}
+{"id":"Q0223","func":1,"param":0,"dep":0,"ctx":1,"why":"Unclear whether to return selected times or background values | Missing channel and time data layout"}
+{"id":"Q0224","func":0,"param":0,"dep":1,"ctx":1,"why":"Missing DateTime constructor interface | Unknown project DateTime representation"}
+{"id":"Q0225","func":0,"param":0,"dep":1,"ctx":1,"why":"Missing _get_resource_name_regex interface | Unknown resource-specific validation rules"}
+{"id":"Q0226","func":0,"param":0,"dep":1,"ctx":1,"why":"Missing Date.to_ordinal contract | Unknown DateTime date representation"}
+{"id":"Q0227","func":1,"param":1,"dep":1,"ctx":1,"why":"Unclear how defaults are applied | Ambiguous args and kargs structure | Missing get_configuration_settings interface | Unknown configuration conventions"}
+{"id":"Q0228","func":1,"param":0,"dep":0,"ctx":1,"why":"Unspecified epoch result unit and representation | Unknown clock implementation"}
+{"id":"Q0229","func":0,"param":0,"dep":1,"ctx":1,"why":"Missing custom Date access interface | Unknown project date representation"}
+{"id":"Q0230","func":0,"param":0,"dep":0,"ctx":1,"why":"Unknown source object's date fields"}
+{"id":"Q0231","func":0,"param":0,"dep":1,"ctx":1,"why":"Missing CA signing interface | Unknown certificate authority configuration and storage conventions"}
+{"id":"Q0232","func":0,"param":0,"dep":0,"ctx":1,"why":"Primary instance attributes are unidentified"}
+{"id":"Q0233","func":0,"param":0,"dep":0,"ctx":1,"why":"Missing inventory state schema and validation rules"}
+{"id":"Q0234","func":1,"param":0,"dep":1,"ctx":1,"why":"Unclear default setup and return behavior | Missing AnsibleLoader initialization interface | Unknown vault test setup conventions"}
+{"id":"Q0235","func":1,"param":0,"dep":1,"ctx":1,"why":"Unspecified initial configuration actions | Missing plugin configuration API details | Unknown project initialization requirements"}
+{"id":"Q0236","func":0,"param":0,"dep":0,"ctx":1,"why":"Unknown object name attribute"}
+{"id":"Q0237","func":0,"param":1,"dep":1,"ctx":1,"why":"Query representation is unclear | Missing bug retrieval API | Unknown bug tracker and result structure"}
+{"id":"Q0238","func":1,"param":1,"dep":0,"ctx":1,"why":"Unspecified special conversion behavior | Unknown input string syntax | Missing color and keyword conversion conventions"}
+{"id":"Q0239","func":1,"param":0,"dep":0,"ctx":1,"why":"Unclear validation result and reporting behavior | Missing applicable OCFL validation conventions"}
+{"id":"Q0240","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"Q0241","func":1,"param":0,"dep":0,"ctx":1,"why":"Total nanoseconds or fractional component unclear | Unknown Duration storage representation"}
+{"id":"Q0242","func":1,"param":1,"dep":1,"ctx":1,"why":"Unspecified storage destination and behavior | Unknown image data format | Missing storage and image creation interfaces | Unknown project image model"}
+{"id":"Q0243","func":0,"param":0,"dep":1,"ctx":1,"why":"Missing remote lookup and Profile construction interfaces | Unknown federation discovery and mapping conventions"}
+{"id":"Q0244","func":0,"param":0,"dep":1,"ctx":1,"why":"Missing CommentedMap comment access interface | Unknown commented-out sentinel representation"}
+{"id":"Q0245","func":0,"param":0,"dep":1,"ctx":1,"why":"Missing expression traversal and symbol access interfaces | Unknown symbol-to-object associations"}
+{"id":"Q0246","func":0,"param":0,"dep":1,"ctx":1,"why":"Missing interface declaration API | Unknown direct declaration storage conventions"}
+{"id":"Q0247","func":0,"param":0,"dep":0,"ctx":1,"why":"Unknown object path resolution and digest cache conventions"}
+{"id":"Q0248","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"Q0249","func":0,"param":0,"dep":0,"ctx":1,"why":"Missing plugin configuration file layout"}
+{"id":"Q0250","func":0,"param":0,"dep":0,"ctx":1,"why":"Unknown mechanism for applying declarations after class creation"}
+{"id":"Q0251","func":0,"param":0,"dep":0,"ctx":1,"why":"Missing short-code mappings and suffix naming conventions"}
+{"id":"Q0252","func":0,"param":0,"dep":0,"ctx":1,"why":"Unknown template filename source and naming convention"}
+{"id":"Q0253","func":0,"param":1,"dep":0,"ctx":1,"why":"IDE type representation is unclear | Missing supported IDE types and validation rules"}
+{"id":"Q0254","func":0,"param":1,"dep":0,"ctx":0,"why":"Expression representation and input syntax are unspecified"}
+{"id":"Q0255","func":0,"param":1,"dep":1,"ctx":1,"why":"Timeout unit is unspecified | Missing authentication object interface | Unknown client configuration conventions"}
+{"id":"Q0256","func":0,"param":0,"dep":1,"ctx":1,"why":"Missing custom Date access interface | Unknown project date representation"}
+{"id":"Q0257","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"Q0258","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"Q0259","func":0,"param":0,"dep":1,"ctx":1,"why":"Missing plugin discovery interface | Unknown installed and available plugin registries"}
+{"id":"Q0260","func":0,"param":0,"dep":1,"ctx":1,"why":"Missing Time.tzname contract | Unknown internal time representation"}
+{"id":"Q0261","func":0,"param":0,"dep":0,"ctx":1,"why":"Unknown source of the link-time code generation setting"}
+{"id":"Q0262","func":1,"param":1,"dep":0,"ctx":1,"why":"Unspecified tick label format | Unknown time scale and origin of x | Missing time-axis labeling conventions"}
+{"id":"Q0263","func":1,"param":0,"dep":0,"ctx":1,"why":"Unspecified status information to return | Unknown status fields and formatting conventions"}
+{"id":"Q0264","func":1,"param":1,"dep":0,"ctx":0,"why":"Unclear which version components to return | Unknown input file format"}
+{"id":"Q0265","func":1,"param":0,"dep":1,"ctx":1,"why":"Unspecified sample elements and table aggregation | Missing KafkaTable construction interface | Unknown database setup and result conventions"}
+{"id":"Q0266","func":0,"param":0,"dep":1,"ctx":1,"why":"Missing application retrieval and Status construction interfaces | Unknown Observer state and resource mapping"}
+{"id":"Q0267","func":1,"param":1,"dep":0,"ctx":0,"why":"Unclear whether to return output or exit status | Argument string or argument sequence unclear"}
+{"id":"Q0268","func":0,"param":1,"dep":0,"ctx":0,"why":"Argument string or argument sequence unclear"}
+{"id":"Q0269","func":0,"param":0,"dep":1,"ctx":1,"why":"Missing YAML loader and include handling interfaces | Unknown include syntax and resolution rules"}
+{"id":"Q0270","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"Q0271","func":0,"param":0,"dep":1,"ctx":0,"why":"Missing Loguru multiprocess configuration interface"}
+{"id":"Q0272","func":1,"param":0,"dep":1,"ctx":1,"why":"Unspecified verification checks | Missing File complex type interface | Unknown project type validity rules"}
+{"id":"Q0273","func":1,"param":0,"dep":0,"ctx":0,"why":"Supported compression formats are unspecified"}
+{"id":"Q0274","func":0,"param":0,"dep":1,"ctx":1,"why":"Missing plugin installation interface | Unknown workspace setup and plugin configuration structure"}
+{"id":"Q0275","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"Q0276","func":0,"param":0,"dep":0,"ctx":1,"why":"Unknown input file class attributes and FileTypes conventions"}
+{"id":"Q0277","func":0,"param":0,"dep":1,"ctx":1,"why":"Missing rows.Source constructor interface | Unknown Source metadata representation"}
+{"id":"Q0278","func":0,"param":0,"dep":1,"ctx":1,"why":"Missing add_project calling interface | Unknown command-line project configuration conventions"}
+{"id":"Q0279","func":0,"param":0,"dep":1,"ctx":1,"why":"Missing RESET message and queue processing interfaces | Unknown connection state and messaging protocol"}
+{"id":"Q0280","func":1,"param":1,"dep":0,"ctx":0,"why":"Unclear whether to return output or exit status | Argument string or argument sequence unclear"}
+{"id":"Q0281","func":0,"param":1,"dep":0,"ctx":1,"why":"Unspecified semantics of strict and compatibility options | Unknown legacy resolution order and logging conventions"}
+{"id":"Q0282","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"Q0283","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"Q0284","func":1,"param":0,"dep":1,"ctx":1,"why":"Unspecified serialized output representation | Missing Duration component access interface | Unknown dehydration format"}
+{"id":"Q0285","func":0,"param":0,"dep":1,"ctx":1,"why":"Missing expression traversal and construction interfaces | Unknown expression tree and operator conventions"}
+{"id":"Q0286","func":0,"param":0,"dep":0,"ctx":1,"why":"Unknown location of the Date component within DateTime"}
+{"id":"Q0287","func":0,"param":0,"dep":0,"ctx":1,"why":"Existing directory removal implementation is unavailable"}
+{"id":"Q0288","func":0,"param":0,"dep":1,"ctx":1,"why":"Missing entity conversion and signing interfaces | Unknown protocol-specific entity selection rules"}
+{"id":"Q0289","func":0,"param":0,"dep":1,"ctx":1,"why":"Missing Time constructor interface | Unknown custom Time construction conventions"}
+{"id":"Q0290","func":1,"param":0,"dep":0,"ctx":1,"why":"Unclear what to check or update | Unknown meaning and storage of planb-swiftsync.utime"}
+{"id":"Q0291","func":1,"param":0,"dep":0,"ctx":0,"why":"Unspecified sampling and field type inference rules"}
+{"id":"Q0292","func":0,"param":0,"dep":0,"ctx":1,"why":"Missing surface geometry and building orientation conventions"}
+{"id":"Q0293","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"Q0294","func":1,"param":0,"dep":1,"ctx":1,"why":"Conflicting local and UTC date requirements | Missing Date constructor interface | Unknown custom Date representation"}
+{"id":"Q0295","func":1,"param":1,"dep":0,"ctx":0,"why":"Unclear whether to return output or exit status | Argument string or argument sequence unclear"}
+{"id":"Q0296","func":0,"param":0,"dep":1,"ctx":1,"why":"Missing Time constructor interface | Unknown custom time representation and precision"}
+{"id":"Q0297","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"Q0298","func":0,"param":0,"dep":1,"ctx":1,"why":"Missing plugin detection and rows.Table import interfaces | Unknown plugin registry and table conventions"}
+{"id":"Q0299","func":1,"param":0,"dep":1,"ctx":1,"why":"Expected resolve result is unspecified | Missing Flag.resolve calling interface | Unknown Flag resolution rules"}
+{"id":"Q0300","func":0,"param":0,"dep":1,"ctx":1,"why":"Missing remote endpoint discovery interface | Unknown private delivery protocol conventions"}
+{"id":"Q0301","func":1,"param":1,"dep":0,"ctx":1,"why":"Unspecified description contents and format | Unknown file record structure | Missing project file metadata conventions"}
+{"id":"Q0302","func":0,"param":0,"dep":1,"ctx":1,"why":"Missing Application and service data access interfaces | Unknown observation schema and list control dictionary format"}
+{"id":"Q0303","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"Q0304","func":0,"param":0,"dep":0,"ctx":1,"why":"Unknown UUID shortening and encoding convention"}
+{"id":"Q0305","func":1,"param":0,"dep":1,"ctx":1,"why":"Unspecified recursive search and exclusion precedence | Missing FileTypes matching interface | Unknown project source classification conventions"}
+{"id":"Q0306","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"Q0307","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"Q0308","func":0,"param":0,"dep":0,"ctx":1,"why":"Unknown source of the IDE preference"}
+{"id":"Q0309","func":1,"param":1,"dep":0,"ctx":0,"why":"Unclear whether to return output or exit status | Argument string or argument sequence unclear"}
+{"id":"Q0310","func":0,"param":1,"dep":1,"ctx":1,"why":"Template-specific keyword meanings are unspecified | Missing template class interfaces | Unknown available templates and field mappings"}
+{"id":"Q0311","func":1,"param":0,"dep":1,"ctx":1,"why":"Unspecified NestedDict behavior | Missing complex type framework interface | Unknown project type definition conventions"}
+{"id":"Q0312","func":0,"param":0,"dep":0,"ctx":1,"why":"Unknown backup log path configuration"}
+{"id":"Q0313","func":0,"param":0,"dep":1,"ctx":0,"why":"Missing aiohttp request interface for submitting the command"}
+{"id":"Q0314","func":0,"param":0,"dep":1,"ctx":1,"why":"Missing DateTime and Duration construction interfaces | Unknown custom temporal arithmetic conventions"}
+{"id":"Q0315","func":1,"param":0,"dep":0,"ctx":0,"why":"Unspecified boolean conversion rules for nonboolean values"}
+{"id":"Q0316","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"Q0317","func":1,"param":0,"dep":1,"ctx":1,"why":"Unspecified frequency ordering and overlapping frequency handling | Missing spectrogram construction interface | Unknown spectrogram data layout"}
+{"id":"Q0318","func":1,"param":0,"dep":1,"ctx":1,"why":"Unspecified slice selection | Missing acol_manager and table3d access interfaces | Unknown table storage conventions"}
+{"id":"Q0319","func":0,"param":0,"dep":0,"ctx":1,"why":"Unknown state block access and diagnostic reporting conventions"}
+{"id":"Q0320","func":0,"param":0,"dep":1,"ctx":1,"why":"Missing custom Lena exception interfaces | Unknown project exception definitions and locations"}
+{"id":"Q0321","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"Q0322","func":0,"param":0,"dep":1,"ctx":1,"why":"Missing plugin manager testing interface | Unknown spec entry point validity rules"}
+{"id":"Q0323","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"Q0324","func":1,"param":1,"dep":1,"ctx":1,"why":"Unspecified command result to return | Command string or argument sequence unclear | Missing StopWatch interface | Unknown timing and reporting conventions"}
+{"id":"Q0325","func":0,"param":0,"dep":0,"ctx":1,"why":"Unknown expression class hierarchy and argument storage"}
+{"id":"Q0326","func":0,"param":0,"dep":1,"ctx":1,"why":"Missing MagnumConfiguration constructor interface | Unknown controller configuration sources and defaults"}
+{"id":"Q0327","func":0,"param":0,"dep":1,"ctx":1,"why":"Missing Source constructor interface | Unknown Source metadata requirements"}
+{"id":"Q0328","func":0,"param":0,"dep":1,"ctx":1,"why":"Missing page retrieval and ListedOrigin construction interfaces | Unknown arch page structure and pagination conventions"}
+{"id":"Q0329","func":0,"param":0,"dep":1,"ctx":1,"why":"Missing DirEntry constructor interface | Unknown project directory entry representation"}
+{"id":"Q0330","func":1,"param":0,"dep":1,"ctx":1,"why":"Unspecified PKI fixture contents and lifecycle | Missing PKI setup interfaces | Unknown test fixture and certificate conventions"}

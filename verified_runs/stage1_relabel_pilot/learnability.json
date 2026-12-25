@@ -1,0 +1,92 @@
+{
+  "prompts": 287,
+  "tasks": 267,
+  "annotators": [
+    "openai:gpt-4.1-mini",
+    "gemini:gemini-2.5-flash",
+    "sarvam:deepseekv4.1-flash-1214"
+  ],
+  "results": {
+    "old (released, majority of copies)": {
+      "predict every type": {
+        "macro_f1": 0.651
+      },
+      "source": {
+        "macro_f1": 0.669,
+        "sd": 0.0,
+        "per_type_f1": {
+          "Functional": 0.843,
+          "Parametric": 0.65,
+          "Dependency": 0.549,
+          "Contextual": 0.637
+        },
+        "mean_auc": 0.589
+      },
+      "tfidf": {
+        "macro_f1": 0.658,
+        "sd": 0.007,
+        "per_type_f1": {
+          "Functional": 0.838,
+          "Parametric": 0.62,
+          "Dependency": 0.528,
+          "Contextual": 0.645
+        },
+        "mean_auc": 0.66
+      },
+      "bge": {
+        "macro_f1": 0.645,
+        "sd": 0.002,
+        "per_type_f1": {
+          "Functional": 0.838,
+          "Parametric": 0.625,
+          "Dependency": 0.483,
+          "Contextual": 0.633
+        },
+        "mean_auc": 0.604
+      }
+    },
+    "new (prompt-only, 3-LLM majority)": {
+      "predict every type": {
+        "macro_f1": 0.725
+      },
+      "source": {
+        "macro_f1": 0.726,
+        "sd": 0.002,
+        "per_type_f1": {
+          "Functional": 0.894,
+          "Parametric": 0.669,
+          "Dependency": 0.561,
+          "Contextual": 0.779
+        },
+        "mean_auc": 0.602
+      },
+      "tfidf": {
+        "macro_f1": 0.757,
+        "sd": 0.008,
+        "per_type_f1": {
+          "Functional": 0.902,
+          "Parametric": 0.672,
+          "Dependency": 0.598,
+          "Contextual": 0.856
+        },
+        "mean_auc": 0.753
+      },
+      "bge": {
+        "macro_f1": 0.741,
+        "sd": 0.006,
+        "per_type_f1": {
+          "Functional": 0.879,
+          "Parametric": 0.655,
+          "Dependency": 0.581,
+          "Contextual": 0.85
+        },
+        "mean_auc": 0.711
+      }
+    }
+  },
+  "annotator_vs_annotator_macro_f1": {
+    "openai:gpt-4.1-mini vs gemini:gemini-2.5-flash": 0.764,
+    "openai:gpt-4.1-mini vs sarvam:deepseekv4.1-flash-1214": 0.675,
+    "gemini:gemini-2.5-flash vs sarvam:deepseekv4.1-flash-1214": 0.68
+  }
+}

@@ -1,0 +1,100 @@
+{"id": "Q0991", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: exact schema format and write target unclear; dep: uses project slugify/schema helpers; ctx: depends on repo table structure and output format rules"}
+{"id": "Q0992", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: unclear whether to return bool or raise and how values are passed; ctx: depends on how validators are attached to attributes in the repo"}
+{"id": "Q0993", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "Q0994", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: traversal order and deduplication unspecified; ctx: depends on repo project and subproject structure"}
+{"id": "Q0995", "func": 0, "param": 1, "dep": 1, "ctx": 1, "why": "param: representation of C is unclear; dep: ro function interface not described; ctx: depends on repo ro function and class representation"}
+{"id": "Q0996", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: ListLine constructor not described; ctx: depends on repo _comm attribute and ListLine class"}
+{"id": "Q0997", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: polling interval, timeout, and scrape detection unclear; dep: needs HTTP or Prometheus client utility; ctx: depends on repo Prometheus server setup"}
+{"id": "Q0998", "func": 1, "param": 1, "dep": 0, "ctx": 0, "why": "func: list vs generator and matching mode unclear; param: unclear if lines is str or iterable and what is substring or regex"}
+{"id": "Q0999", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: needs project OCFL object detection and logging helpers; ctx: depends on repo storage root attribute and OCFL layout"}
+{"id": "Q1000", "func": 1, "param": 0, "dep": 0, "ctx": 0, "why": "func: exact nested list/tuple shape and cycle handling unspecified"}
+{"id": "Q1001", "func": 1, "param": 1, "dep": 0, "ctx": 0, "why": "func: return value and error handling unspecified; param: unclear if args is a list or a string"}
+{"id": "Q1002", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: depends on where the MFC flag is stored in the repo"}
+{"id": "Q1003", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: best-guess heuristic and exception type unspecified; ctx: depends on repo C3 state and base structures"}
+{"id": "Q1004", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: depends on repo config or endpoint resolution rules"}
+{"id": "Q1005", "func": 1, "param": 1, "dep": 1, "ctx": 1, "why": "func: parsed return structure unspecified; param: argv and option definition inputs unclear; dep: needs parser helpers for longer/shorts/arguments; ctx: depends on repo CLI parser AST"}
+{"id": "Q1006", "func": 1, "param": 0, "dep": 0, "ctx": 0, "why": "func: overwrite vs append and specific negative error codes unspecified"}
+{"id": "Q1007", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: validation and global vs instance scope unspecified; ctx: depends on repo UUID generator state"}
+{"id": "Q1008", "func": 1, "param": 0, "dep": 0, "ctx": 0, "why": "func: newline stripping, case sensitivity, and no-match return value unclear"}
+{"id": "Q1009", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: ClockTime and Date interfaces not described; ctx: depends on repo Date and ClockTime classes"}
+{"id": "Q1010", "func": 1, "param": 1, "dep": 0, "ctx": 1, "why": "func: merge ordering, deduplication, and write behaviour unclear; param: success_fp content format unspecified; ctx: depends on repo .cur file path and format"}
+{"id": "Q1011", "func": 1, "param": 0, "dep": 0, "ctx": 0, "why": "func: radians vs degrees and signed vs unsigned angle unspecified"}
+{"id": "Q1012", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: LenaValueError class not described; ctx: depends on repo LenaValueError exception"}
+{"id": "Q1013", "func": 0, "param": 1, "dep": 1, "ctx": 1, "why": "param: expr representation is unclear; dep: needs repo expression/logic classes; ctx: depends on repo boolean AST model"}
+{"id": "Q1014", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: neo4j.Auth constructor signature not described; ctx: depends on repo neo4j.Auth class"}
+{"id": "Q1015", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: config contents, output path, and return value unspecified; ctx: depends on repo ansible config template and conventions"}
+{"id": "Q1016", "func": 1, "param": 1, "dep": 1, "ctx": 1, "why": "func: supported plugin commands and actions unspecified; param: parser API and args format unclear; dep: needs infrared parser and plugin manager classes; ctx: depends on repo CLI architecture"}
+{"id": "Q1017", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: default config values unspecified; dep: ApiConfiguration constructor not described; ctx: depends on repo ApiConfiguration schema"}
+{"id": "Q1018", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: dict keys and data source unspecified; dep: needs project image lookup helper; ctx: depends on repo image storage and schema"}
+{"id": "Q1019", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: compiled regex vs pattern string unspecified; ctx: depends on repo definition of un-normalized digest format"}
+{"id": "Q1020", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: hCard-to-profile field mappings unspecified; dep: DiasporaProfile constructor not described; ctx: depends on repo DiasporaProfile schema"}
+{"id": "Q1021", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: DateTime and Time interfaces not described; ctx: depends on repo DateTime internal attributes"}
+{"id": "Q1022", "func": 1, "param": 0, "dep": 0, "ctx": 0, "why": "func: recursive conversion of nested objects and None-field handling unspecified"}
+{"id": "Q1023", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: file format, contents, and output path unspecified; ctx: depends on repo project file structure"}
+{"id": "Q1024", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: depends on how the date object stores its month in the repo"}
+{"id": "Q1025", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: desired fromutc behaviour beyond CPython checks is unstated; ctx: depends on repo tzinfo subclass"}
+{"id": "Q1026", "func": 1, "param": 1, "dep": 0, "ctx": 1, "why": "func: which defaults to set is unspecified; param: expected keys in kargs are unclear; ctx: depends on repo project attributes and defaults"}
+{"id": "Q1027", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "Q1028", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: directlyProvides and declaration helpers not described; ctx: depends on repo zope.interface internals"}
+{"id": "Q1029", "func": 1, "param": 1, "dep": 0, "ctx": 0, "why": "func: return value and error handling unspecified; param: unclear if args is a list or a string"}
+{"id": "Q1030", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: MIME-to-plugin mapping rules unspecified; ctx: depends on repo plugin registry"}
+{"id": "Q1031", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: disambiguation rule for a/am and side effects unspecified; ctx: depends on repo fuzzy parser state and tokens"}
+{"id": "Q1032", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: depends on repo terminal or UI color mechanism"}
+{"id": "Q1033", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: interface declaration classes and helpers not described; ctx: depends on repo interface storage model"}
+{"id": "Q1034", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: which characters count as part of a number is unspecified; ctx: depends on repo parser buffer and cursor attributes"}
+{"id": "Q1035", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: metadata and axis slicing semantics unspecified; dep: spectrogram class constructor not described; ctx: depends on repo spectrogram attributes"}
+{"id": "Q1036", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: unclear whether to return True, False, or a condition; ctx: depends on repo base tool convention"}
+{"id": "Q1037", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "Q1038", "func": 1, "param": 1, "dep": 0, "ctx": 0, "why": "func: encoding and recursive conversion unspecified; param: unclear if data is a single string or nested containers"}
+{"id": "Q1039", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: depends on repo parser and option spec attributes"}
+{"id": "Q1040", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "Q1041", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: depends on how the date object stores its date fields in the repo"}
+{"id": "Q1042", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: adaptation lookup and failure behaviour unspecified; dep: needs repo adapter registry/interface utilities; ctx: depends on repo interface/adapter system"}
+{"id": "Q1043", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: test cases and expected resolve outputs unspecified; dep: IniType.resolve interface not described; ctx: depends on repo IniType implementation and test setup"}
+{"id": "Q1044", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: which metadata fields to extract and merge unspecified; ctx: depends on repo server info attributes and metadata format"}
+{"id": "Q1045", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: sample generation and config merge rules unspecified; dep: needs YAML and schema/config helpers; ctx: depends on repo config format and schema conventions"}
+{"id": "Q1046", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: download source, target, and return value unspecified; dep: ProcessRecordFailure and download helpers not described; ctx: depends on repo record and downloader setup"}
+{"id": "Q1047", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: validation rules and error behaviour unspecified; dep: enums.ProjectTypes interface not described; ctx: depends on repo enum and target attribute"}
+{"id": "Q1048", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: remote fetch details and None conditions unspecified; dep: handle_receive and Entity interfaces not described; ctx: depends on repo federation fetch and entity model"}
+{"id": "Q1049", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: coordinate units, rounding, and out-of-range behaviour unspecified; ctx: depends on repo spectrogram time-axis attributes"}
+{"id": "Q1050", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: what entry data/format to store is unspecified; ctx: depends on repo success list structure"}
+{"id": "Q1051", "func": 1, "param": 1, "dep": 0, "ctx": 0, "why": "func: return value and error handling unspecified; param: unclear if args is a list or a string"}
+{"id": "Q1052", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: which test directories/files to create and return unspecified; ctx: depends on repo test layout"}
+{"id": "Q1053", "func": 1, "param": 0, "dep": 0, "ctx": 0, "why": "func: exact nanosecond precision/rounding algorithm unspecified"}
+{"id": "Q1054", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: depends on repo terminal or UI color mechanism"}
+{"id": "Q1055", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: which fields to convert and mutate vs copy unspecified; ctx: depends on repo image schema and timestamp format"}
+{"id": "Q1056", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: truncation vs rounding of nanoseconds and timezone handling unspecified; ctx: depends on repo datetime class attributes"}
+{"id": "Q1057", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: unclear if test or guard and exact expected behaviour; dep: needs repo interface declaration utilities; ctx: depends on repo **provides** implementation"}
+{"id": "Q1058", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: needs repo AND/OR term classes; ctx: depends on repo boolean expression AST"}
+{"id": "Q1059", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: depends on how the time object stores its components in the repo"}
+{"id": "Q1060", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: LenaTypeError class not described; ctx: depends on repo LenaTypeError exception"}
+{"id": "Q1061", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: Duration constructor not described; ctx: depends on repo Duration class attributes"}
+{"id": "Q1062", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "Q1063", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: LenaValueError class not described; ctx: depends on repo LenaValueError exception"}
+{"id": "Q1064", "func": 1, "param": 0, "dep": 0, "ctx": 0, "why": "func: return type (int vs bool) and exact fold calculation for unambiguous times unspecified"}
+{"id": "Q1065", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "Q1066", "func": 1, "param": 1, "dep": 0, "ctx": 0, "why": "func: index format for 1D vs multidimensional bins unspecified; param: bins data structure type is unclear"}
+{"id": "Q1067", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: field extraction and merge logic unspecified; dep: Application class and manifest helpers not described; ctx: depends on repo Application schema and mangling rules"}
+{"id": "Q1068", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: help URL, output stream, and exit code unspecified; ctx: depends on repo help link and CLI conventions"}
+{"id": "Q1069", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: how and where to record the error is unspecified; ctx: depends on repo OCFL error-tracking structure"}
+{"id": "Q1070", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "Q1071", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "Q1072", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: depends on repo data structure storing tag values"}
+{"id": "Q1073", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: definition and return type of SourceSize unspecified; ctx: depends on repo root resolution and SourceSize meaning"}
+{"id": "Q1074", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: depends on repo product name, version, and user-agent format"}
+{"id": "Q1075", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: inputs, cache key, and return value unspecified; dep: needs repo declaration classes; ctx: depends on repo declaration caching model"}
+{"id": "Q1076", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: what extra data fields to return is unspecified; ctx: depends on repo needinfo template variables"}
+{"id": "Q1077", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: description format and validity criteria unspecified; ctx: depends on repo solution record fields"}
+{"id": "Q1078", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: exact repr string format and sort key unspecified; ctx: depends on class attributes in the repo"}
+{"id": "Q1079", "func": 1, "param": 1, "dep": 0, "ctx": 1, "why": "func: override precedence, ordering, and deduplication unspecified; param: format of override checks (strings vs dicts) unclear; ctx: depends on repo DEFAULT_CHECKS constant"}
+{"id": "Q1080", "func": 1, "param": 1, "dep": 0, "ctx": 0, "why": "func: definition of polygon azimuth and angle units unspecified; param: poly representation type is unclear"}
+{"id": "Q1081", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: expected failure mode or exception unspecified; dep: InfraredPluginManger interface not described; ctx: depends on repo plugin manager API and test conventions"}
+{"id": "Q1082", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: depends on how documentation is stored on objects in the repo"}
+{"id": "Q1083", "func": 1, "param": 0, "dep": 0, "ctx": 0, "why": "func: exact inner element type (tuple vs list) for multidimensional output unspecified"}
+{"id": "Q1084", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "Q1085", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: log level and line stripping unspecified; ctx: depends on repo process stderr and logger attributes"}
+{"id": "Q1086", "func": 1, "param": 1, "dep": 1, "ctx": 1, "why": "func: exact simplification rules unspecified; param: types of expr and operation_inst unclear; dep: needs repo expression/operation classes; ctx: depends on repo boolean AST"}
+{"id": "Q1087", "func": 1, "param": 1, "dep": 0, "ctx": 0, "why": "func: return value and error handling unspecified; param: unclear if args is a list or a string"}
+{"id": "Q1088", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: ClockTime constructor not described; ctx: depends on repo object attributes and ClockTime class"}
+{"id": "Q1089", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: Date constructor not described; ctx: depends on repo custom Date class"}
+{"id": "Q1090", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: int vs float return type and timezone/epoch choice unspecified; ctx: depends on repo date class attributes"}

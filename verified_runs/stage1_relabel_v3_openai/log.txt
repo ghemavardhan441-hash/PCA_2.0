@@ -1,0 +1,10 @@
+key check OK: openai:gpt-5.5
+key check OK: openai:gpt-4.1-mini
+779 labelled rows with a prompt -> 301 unique prompts ({'coderEval': 192, 'swe-bench': 109})
+--ids: labelling 50 prompts listed in data/stage1_relabel_calibration_ids.csv ({'coderEval': 32, 'swe-bench': 18})
+Definitions: v3; output folder: outputs/stage1_relabel_v3
+openai:gpt-5.5: 0 cached, 50 to label
+  openai:gpt-5.5: STOPPED after 5 failed prompts in a row. Last error: LLMError: openai:gpt-5.5 failed after 1 attempts: Error code: 429 - {'error': {'message': 'You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organizati
+openai:gpt-4.1-mini: 0 cached, 50 to label
+  openai:gpt-4.1-mini: STOPPED after 5 failed prompts in a row. Last error: LLMError: openai:gpt-4.1-mini failed after 1 attempts: Error code: 429 - {'error': {'message': 'You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organ
+No prompt was labelled by all annotators ({'openai:gpt-5.5': 11, 'openai:gpt-4.1-mini': 0} labelled). See the errors in raw/*.jsonl; no agreement statistics written.

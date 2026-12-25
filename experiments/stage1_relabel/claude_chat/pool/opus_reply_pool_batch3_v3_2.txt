@@ -1,0 +1,110 @@
+{"id": "Q0221", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: which files/layout to create unclear; dep: filesystem/namaste helpers unnamed; ctx: storage root class attributes unknown"}
+{"id": "Q0222", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: exact hook resources to inject unspecified; dep: mangle method and hook classes undescribed; ctx: Krake manifest/observer schema structures"}
+{"id": "Q0223", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: what to return or set as background unclear; ctx: class data layout unknown"}
+{"id": "Q0224", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: how to build project DateTime/Clock not described; ctx: project time classes"}
+{"id": "Q0225", "func": 0, "param": 1, "dep": 1, "ctx": 1, "why": "param: name is str but described as multiple names; dep: _get_resource_name_regex interface not described; ctx: project ValidationError/regex conventions"}
+{"id": "Q0226", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: how DateTime stores its date"}
+{"id": "Q0227", "func": 1, "param": 1, "dep": 1, "ctx": 1, "why": "func: what initializing defaults does is unclear; param: format of args/kargs defaults; dep: get_configuration_settings interface; ctx: project config structure"}
+{"id": "Q0228", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: return type/format unspecified; dep: project ClockTime type; ctx: clock class internals"}
+{"id": "Q0229", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: Date internal representation"}
+{"id": "Q0230", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: Date class attributes"}
+{"id": "Q0231", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: key type, validity, file locations open; dep: CA/crypto tooling and Certificate tuple unnamed; ctx: repository CA layout"}
+{"id": "Q0232", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: which attributes are primary"}
+{"id": "Q0233", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: which validation checks to perform; dep: error reporting method; ctx: inventory validator structure"}
+{"id": "Q0234", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: what the method returns/does unclear; dep: AnsibleLoader construction undescribed; ctx: test class structure"}
+{"id": "Q0235", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: what configuration to perform unstated; ctx: project test setup"}
+{"id": "Q0236", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: which attribute holds the name"}
+{"id": "Q0237", "func": 1, "param": 1, "dep": 1, "ctx": 1, "why": "func: what retrieving bugs entails; param: query format unknown; dep: bug tracker client unnamed; ctx: project tracker setup"}
+{"id": "Q0238", "func": 1, "param": 1, "dep": 0, "ctx": 1, "why": "func: color/subdict processing rules unspecified; param: input string format unknown; ctx: project string conventions"}
+{"id": "Q0239", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: checks and return value unspecified; dep: object validator unnamed; ctx: storage root class internals"}
+{"id": "Q0240", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "Q0241", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: Duration internal storage"}
+{"id": "Q0242", "func": 1, "param": 1, "dep": 1, "ctx": 1, "why": "func: where/how to store unspecified; param: image data format; dep: image model class; ctx: project storage"}
+{"id": "Q0243", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: fetch/parse profile helpers unnamed; ctx: federation protocol internals"}
+{"id": "Q0244", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: CommentedMap comment API not described; ctx: sentinel value convention"}
+{"id": "Q0245", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: expression/symbol class structure"}
+{"id": "Q0246", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: Provides/normalize helpers undescribed; ctx: zope declaration internals"}
+{"id": "Q0247", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: digest computation and logging helpers; ctx: validator class structure"}
+{"id": "Q0248", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: which attribute holds the file path"}
+{"id": "Q0249", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: plugins conf file format"}
+{"id": "Q0250", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: classImplements/class advice helpers undescribed; ctx: zope interface internals"}
+{"id": "Q0251", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: suffix order/separator unspecified; dep: short-code methods of IDE/platform enums; ctx: project enums"}
+{"id": "Q0252", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: template filename location"}
+{"id": "Q0253", "func": 1, "param": 1, "dep": 1, "ctx": 1, "why": "func: validation behaviour and None handling; param: value as string or enum; dep: IDE type enum lookup; ctx: project enums"}
+{"id": "Q0254", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: project normalization/AND-OR classes; ctx: expression library internals"}
+{"id": "Q0255", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: class attributes and error type"}
+{"id": "Q0256", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: Date internal representation"}
+{"id": "Q0257", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "Q0258", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: where component name is stored"}
+{"id": "Q0259", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: output format unspecified; dep: plugin manager unnamed; ctx: plugin registry"}
+{"id": "Q0260", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: how time part is stored"}
+{"id": "Q0261", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: attribute holding the setting"}
+{"id": "Q0262", "func": 1, "param": 1, "dep": 0, "ctx": 1, "why": "func: label format unspecified; param: units of x; ctx: time axis representation"}
+{"id": "Q0263", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: content of status string; ctx: object status fields"}
+{"id": "Q0264", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: what version info to extract; ctx: version file format"}
+{"id": "Q0265", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: stream/table names and elements unspecified; dep: KafkaTable and send helper; ctx: test fixture conventions"}
+{"id": "Q0266", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: how status is built from resources; dep: Status/k8s client APIs; ctx: Krake observer internals"}
+{"id": "Q0267", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: project execute helper; ctx: shell wrapper conventions"}
+{"id": "Q0268", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: project execute helper; ctx: shell wrapper conventions"}
+{"id": "Q0269", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: YAML include constructor; ctx: project include mechanism"}
+{"id": "Q0270", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: Date attributes"}
+{"id": "Q0271", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: sinks/format/level unspecified; ctx: project log config"}
+{"id": "Q0272", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: what to verify; dep: file complex type class; ctx: test conventions"}
+{"id": "Q0273", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "Q0274", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: what constructor sets up; dep: workspace/plugin managers; ctx: project classes"}
+{"id": "Q0275", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: class internal storage"}
+{"id": "Q0276", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: class attributes and FileTypes handling"}
+{"id": "Q0277", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: detection and download details; dep: rows.Source and download helpers; ctx: rows internals"}
+{"id": "Q0278", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: project settings for tool unspecified; dep: add_project interface; ctx: project structure"}
+{"id": "Q0279", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: queue/send/fetch methods and RESET code; ctx: Bolt connection internals"}
+{"id": "Q0280", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: project execute helper; ctx: shell wrapper conventions"}
+{"id": "Q0281", "func": 0, "param": 1, "dep": 1, "ctx": 1, "why": "param: strict/log_changed_ro/use_legacy_ro semantics; dep: C3 implementation class; ctx: zope ro module"}
+{"id": "Q0282", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "Q0283", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: self._year attribute and parser state"}
+{"id": "Q0284", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: output structure unspecified; dep: Structure class; ctx: packstream format"}
+{"id": "Q0285", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: expression class structure"}
+{"id": "Q0286", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: DateTime internal date"}
+{"id": "Q0287", "func": 1, "param": 0, "dep": 0, "ctx": 0, "why": "func: handler vs wrapper behaviour unstated"}
+{"id": "Q0288", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: mapping rules to outbound entity; dep: protocol entity classes; ctx: federation entities"}
+{"id": "Q0289", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: Time constructor"}
+{"id": "Q0290", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: what to check/update unclear; dep: utime module; ctx: planb internals"}
+{"id": "Q0291", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: table naming/sampling details; dep: field detection utilities; ctx: rows library internals"}
+{"id": "Q0292", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: angle reference/units; dep: surface normal helper; ctx: building surface class"}
+{"id": "Q0293", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "Q0294", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: local vs UTC contradiction; ctx: Date construction"}
+{"id": "Q0295", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: project execute helper; ctx: shell wrapper conventions"}
+{"id": "Q0296", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: Time constructor"}
+{"id": "Q0297", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: which tags are signature tags"}
+{"id": "Q0298", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: source detection and import functions; ctx: rows plugin system"}
+{"id": "Q0299", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: expected values unspecified; dep: Flag type; ctx: test conventions"}
+{"id": "Q0300", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: endpoint URL form; ctx: user/protocol attributes"}
+{"id": "Q0301", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: description format; ctx: file record fields"}
+{"id": "Q0302", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: observed manifest update helpers; ctx: Krake manifest structures"}
+{"id": "Q0303", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "Q0304", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: alphabet attribute"}
+{"id": "Q0305", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: FileTypes lookup helpers; ctx: project attributes"}
+{"id": "Q0306", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "Q0307", "func": 1, "param": 0, "dep": 0, "ctx": 0, "why": "func: defaults for optional fields unspecified"}
+{"id": "Q0308", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: selection rule unspecified; ctx: IDE enums/platform settings"}
+{"id": "Q0309", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: project execute helper; ctx: shell wrapper conventions"}
+{"id": "Q0310", "func": 1, "param": 1, "dep": 1, "ctx": 1, "why": "func: document fields; param: template-specific kwargs; dep: template classes; ctx: project templates"}
+{"id": "Q0311", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: construction details; dep: NestedDict class; ctx: complex type framework"}
+{"id": "Q0312", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: backup log path convention"}
+{"id": "Q0313", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "Q0314", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: Duration constructor; ctx: DateTime internals"}
+{"id": "Q0315", "func": 1, "param": 0, "dep": 0, "ctx": 0, "why": "func: conversion rules and return contradiction"}
+{"id": "Q0316", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: Date internal storage"}
+{"id": "Q0317", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: frequency merge rules; dep: spectrogram constructor; ctx: spectrogram class"}
+{"id": "Q0318", "func": 1, "param": 1, "dep": 1, "ctx": 1, "why": "func: which slice; param: slice parameters; dep: acol_manager API; ctx: o2scl internals"}
+{"id": "Q0319", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: errors to emit; dep: error reporting methods; ctx: inventory validator"}
+{"id": "Q0320", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: project exception classes"}
+{"id": "Q0321", "func": 0, "param": 1, "dep": 0, "ctx": 0, "why": "param: conflict_resolver signature"}
+{"id": "Q0322", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: what makes entry point valid; dep: plugin manager API; ctx: spec file format"}
+{"id": "Q0323", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "Q0324", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: return value unspecified; dep: StopWatch interface; ctx: project shell utilities"}
+{"id": "Q0325", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: expression class hierarchy"}
+{"id": "Q0326", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: configuration values; dep: MagnumConfiguration constructor; ctx: Krake config"}
+{"id": "Q0327", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: fields to fill; dep: Source class; ctx: rows internals"}
+{"id": "Q0328", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: pages to parse; dep: ListedOrigin and page fetcher; ctx: lister internals"}
+{"id": "Q0329", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: DirEntry constructor; ctx: project filesystem classes"}
+{"id": "Q0330", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: what fixture provides; dep: PKI helper classes; ctx: test setup"}

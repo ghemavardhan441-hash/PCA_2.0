@@ -1,0 +1,93 @@
+{
+  "unique_prompts": 301,
+  "labelled_by_all": 287,
+  "failed_calls": {
+    "openai:gpt-4.1-mini": 0,
+    "gemini:gemini-2.5-flash": 14,
+    "sarvam:deepseekv4.1-flash-1214": 0
+  },
+  "prevalence": {
+    "Functional": {
+      "openai:gpt-4.1-mini": 0.92,
+      "gemini:gemini-2.5-flash": 0.763,
+      "sarvam:deepseekv4.1-flash-1214": 0.679,
+      "majority": 0.808,
+      "released_labels": 0.728
+    },
+    "Parametric": {
+      "openai:gpt-4.1-mini": 0.502,
+      "gemini:gemini-2.5-flash": 0.61,
+      "sarvam:deepseekv4.1-flash-1214": 0.432,
+      "majority": 0.498,
+      "released_labels": 0.463
+    },
+    "Dependency": {
+      "openai:gpt-4.1-mini": 0.443,
+      "gemini:gemini-2.5-flash": 0.613,
+      "sarvam:deepseekv4.1-flash-1214": 0.167,
+      "majority": 0.39,
+      "released_labels": 0.324
+    },
+    "Contextual": {
+      "openai:gpt-4.1-mini": 0.603,
+      "gemini:gemini-2.5-flash": 0.592,
+      "sarvam:deepseekv4.1-flash-1214": 0.686,
+      "majority": 0.638,
+      "released_labels": 0.467
+    }
+  },
+  "pairwise_cohen_kappa": {
+    "Functional": {
+      "openai:gpt-4.1-mini vs gemini:gemini-2.5-flash": 0.313,
+      "openai:gpt-4.1-mini vs sarvam:deepseekv4.1-flash-1214": 0.252,
+      "gemini:gemini-2.5-flash vs sarvam:deepseekv4.1-flash-1214": 0.467
+    },
+    "Parametric": {
+      "openai:gpt-4.1-mini vs gemini:gemini-2.5-flash": 0.184,
+      "openai:gpt-4.1-mini vs sarvam:deepseekv4.1-flash-1214": 0.373,
+      "gemini:gemini-2.5-flash vs sarvam:deepseekv4.1-flash-1214": 0.398
+    },
+    "Dependency": {
+      "openai:gpt-4.1-mini vs gemini:gemini-2.5-flash": 0.355,
+      "openai:gpt-4.1-mini vs sarvam:deepseekv4.1-flash-1214": 0.223,
+      "gemini:gemini-2.5-flash vs sarvam:deepseekv4.1-flash-1214": 0.128
+    },
+    "Contextual": {
+      "openai:gpt-4.1-mini vs gemini:gemini-2.5-flash": 0.631,
+      "openai:gpt-4.1-mini vs sarvam:deepseekv4.1-flash-1214": 0.411,
+      "gemini:gemini-2.5-flash vs sarvam:deepseekv4.1-flash-1214": 0.484
+    }
+  },
+  "fleiss_kappa": {
+    "Functional": 0.334,
+    "Parametric": 0.312,
+    "Dependency": 0.178,
+    "Contextual": 0.508
+  },
+  "unanimous": {
+    "Functional": 0.666,
+    "Parametric": 0.484,
+    "Dependency": 0.404,
+    "Contextual": 0.655
+  },
+  "majority_vs_released": {
+    "Functional": {
+      "kappa": 0.331,
+      "agreement": 0.76
+    },
+    "Parametric": {
+      "kappa": 0.624,
+      "agreement": 0.812
+    },
+    "Dependency": {
+      "kappa": 0.177,
+      "agreement": 0.62
+    },
+    "Contextual": {
+      "kappa": 0.377,
+      "agreement": 0.683
+    }
+  },
+  "mean_fleiss_kappa": 0.333,
+  "human_audit_items": 100
+}

@@ -1,0 +1,89 @@
+{"id":"S179","func":0,"param":1,"dep":1,"ctx":1,"why":"Transformation configuration format unspecified | Helper interfaces missing | Pipeline conventions unknown"}
+{"id":"S180","func":1,"param":1,"dep":0,"ctx":0,"why":"Model architecture and training objective unspecified | Dataset format unclear"}
+{"id":"S181","func":0,"param":0,"dep":1,"ctx":1,"why":"Registry and Handler interfaces missing | Configuration rules and transformation ordering unknown"}
+{"id":"S182","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"S183","func":0,"param":1,"dep":1,"ctx":1,"why":"Query parameter formats unclear | Internal validation and retrieval interfaces missing | Session permissions and response conventions unknown"}
+{"id":"S184","func":0,"param":1,"dep":1,"ctx":1,"why":"Filter and date range formats unspecified | Preprocessing helper interface missing | Analytics aggregation conventions unknown"}
+{"id":"S185","func":0,"param":1,"dep":1,"ctx":0,"why":"Destination and level representations unclear | Required logging framework unspecified"}
+{"id":"S186","func":0,"param":1,"dep":1,"ctx":1,"why":"Transformation and storage configuration formats unspecified | Validator and sink interfaces missing | Project schemas and StorageResult structure unknown"}
+{"id":"S187","func":0,"param":0,"dep":1,"ctx":1,"why":"Compression and header builder interfaces missing | Custom binary protocol and supported types unknown"}
+{"id":"S188","func":0,"param":0,"dep":1,"ctx":1,"why":"Validation utilities and database connector interfaces missing | Field mappings and warehouse schema unknown"}
+{"id":"S189","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"S190","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"S191","func":0,"param":0,"dep":1,"ctx":1,"why":"Registry and deployment Handler interfaces missing | Node structure and deployment configuration unknown"}
+{"id":"S192","func":0,"param":0,"dep":0,"ctx":1,"why":"Previous best validation loss storage and logging conventions unknown"}
+{"id":"S193","func":1,"param":0,"dep":1,"ctx":1,"why":"Relevant node selection and linking criteria unspecified | Registry and Handler interfaces missing | Project fixture structure unknown"}
+{"id":"S194","func":0,"param":0,"dep":1,"ctx":1,"why":"Central test runner and logger interfaces missing | Report schema and CI conventions unknown"}
+{"id":"S195","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"S196","func":0,"param":1,"dep":0,"ctx":0,"why":"Expiration could represent a duration or an absolute timestamp"}
+{"id":"S197","func":1,"param":1,"dep":1,"ctx":0,"why":"Metric averaging strategy unspecified | Test data described as both strings and labeled tuples | Model inference interface unspecified"}
+{"id":"S198","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"S199","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"S200","func":1,"param":1,"dep":1,"ctx":1,"why":"Processing operations and return forms undecided | Mode values and configuration structure unclear | Required external services unspecified | Runtime setup and supported modes unknown"}
+{"id":"S201","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"S202","func":0,"param":0,"dep":1,"ctx":1,"why":"Internal filtering and compression utilities unspecified | Existing archive structure unknown"}
+{"id":"S203","func":1,"param":0,"dep":0,"ctx":0,"why":"None return annotation conflicts with returning cached responses"}
+{"id":"S204","func":0,"param":0,"dep":1,"ctx":1,"why":"Validator, factory and registry interfaces missing | Project plugin registration conventions unknown"}
+{"id":"S205","func":0,"param":0,"dep":1,"ctx":1,"why":"Shared enrichment interface missing | Canonical transformation rules and event schemas unknown"}
+{"id":"S206","func":1,"param":1,"dep":0,"ctx":0,"why":"Exact severity matching versus minimum severity filtering undecided | Log format and date cutoff representation unclear"}
+{"id":"S207","func":0,"param":0,"dep":1,"ctx":1,"why":"Central caching layer interface missing | Project TTL and error response conventions unknown"}
+{"id":"S208","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"S209","func":0,"param":0,"dep":1,"ctx":1,"why":"Encoder, validator and SerializedOutput interfaces missing | Configuration schema and preprocessing rules unknown"}
+{"id":"S210","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"S211","func":0,"param":0,"dep":1,"ctx":1,"why":"Model serialization and configuration interfaces incomplete | Custom encoding and metadata protocol unknown"}
+{"id":"S212","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"S213","func":0,"param":0,"dep":1,"ctx":1,"why":"Serializer, date formatter and validator interfaces missing | Project profile schema and formatting conventions unknown"}
+{"id":"S214","func":0,"param":0,"dep":1,"ctx":1,"why":"Token validator and error handler interfaces missing | Application middleware and session conventions unknown"}
+{"id":"S215","func":0,"param":1,"dep":1,"ctx":1,"why":"Webhook payload field structure unspecified | Handler and Registry interfaces missing | Event configuration and application state schema unknown"}
+{"id":"S216","func":0,"param":1,"dep":1,"ctx":1,"why":"File content encoding and entry boundaries unspecified | Validator and serializer interfaces missing | Predefined entry schema unknown"}
+{"id":"S217","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"S218","func":0,"param":0,"dep":1,"ctx":1,"why":"Session cache and custom exception interfaces missing | Service endpoint and application caching conventions unknown"}
+{"id":"S219","func":0,"param":0,"dep":1,"ctx":1,"why":"Transaction retrieval interface unspecified | Database access configuration and schema unavailable"}
+{"id":"S220","func":0,"param":0,"dep":1,"ctx":1,"why":"Custom JSON encoder interface missing | Profile schema, indentation and logging conventions unknown"}
+{"id":"S221","func":0,"param":1,"dep":1,"ctx":1,"why":"Dataset batch layout unspecified | Model initialization and training helper interfaces missing | Predefined architecture and checkpoint conventions unknown"}
+{"id":"S222","func":0,"param":0,"dep":1,"ctx":1,"why":"Executor and TestReport interfaces missing | Test environment setup and reporting conventions unknown"}
+{"id":"S223","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"S224","func":0,"param":0,"dep":1,"ctx":1,"why":"Validator, deployment factory and rollback interfaces missing | Deployment configuration schema and execution conventions unknown"}
+{"id":"S225","func":0,"param":0,"dep":1,"ctx":1,"why":"Training pipeline, tracker and callback interfaces missing | TFRecord layout, configuration schema and metrics conventions unknown"}
+{"id":"S226","func":1,"param":0,"dep":1,"ctx":1,"why":"Sensitive field masking versus omission and flag precedence unclear | Serialization helper interfaces missing | User schema and sensitive data export rules unknown"}
+{"id":"S227","func":0,"param":0,"dep":1,"ctx":1,"why":"Message serializer and queue client interfaces missing | Messaging configuration and serialization conventions unknown"}
+{"id":"S228","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"S229","func":0,"param":0,"dep":1,"ctx":1,"why":"Project logging and settings interfaces unspecified | Log locations, rotation rules and exception conventions unknown"}
+{"id":"S230","func":1,"param":1,"dep":0,"ctx":0,"why":"Normalization method and scale unspecified | Record and field selector representations unclear"}
+{"id":"S231","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"S232","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"S233","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"S234","func":1,"param":0,"dep":1,"ctx":1,"why":"Refresh could reload values or extend expiration | Cache client and validation helper interfaces missing | Cache serialization and expiry conventions unknown"}
+{"id":"S235","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"S236","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"S237","func":0,"param":0,"dep":1,"ctx":1,"why":"Default scope and pagination helper interfaces missing | Project ORM model and tenant scoping conventions unknown"}
+{"id":"S238","func":0,"param":0,"dep":1,"ctx":1,"why":"Caching, serialization and data retrieval interfaces missing | User cache structure and staleness rules unknown"}
+{"id":"S239","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"S240","func":0,"param":0,"dep":1,"ctx":1,"why":"Validator and serializer class interfaces missing | Expected schema and custom type conventions unknown"}
+{"id":"S241","func":1,"param":1,"dep":1,"ctx":1,"why":"Load destination and return form unspecified | Source and configuration representations unclear | Parsing and validation utilities unspecified | Existing transformation and loading conventions unknown"}
+{"id":"S242","func":1,"param":1,"dep":1,"ctx":1,"why":"Required initialization steps and resulting environment unspecified | Configuration and resource representations unclear | Testing framework unspecified | External environment setup requirements unknown"}
+{"id":"S243","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"S244","func":0,"param":0,"dep":1,"ctx":1,"why":"Structure traversal, Registry lookup and Node construction interfaces missing | Project schema representation and ORM mapping conventions unknown"}
+{"id":"S245","func":0,"param":1,"dep":1,"ctx":1,"why":"Configuration keys and filter representations unspecified | Test loader, runner and TestReport interfaces missing | Suite discovery and reporting conventions unknown"}
+{"id":"S246","func":0,"param":1,"dep":1,"ctx":0,"why":"Accepted data representations and format-specific options unclear | Required external serialization library unspecified"}
+{"id":"S247","func":0,"param":0,"dep":1,"ctx":1,"why":"Registry validation and Structure construction interfaces missing | Proprietary file grammar and parsing conventions unknown"}
+{"id":"S248","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"S249","func":0,"param":1,"dep":1,"ctx":1,"why":"Exclusion patterns could use glob or regular expression syntax | Compression utility and CLI logger interfaces missing | Project backup configuration unknown"}
+{"id":"S250","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"S251","func":1,"param":1,"dep":1,"ctx":1,"why":"Validation split and required performance metrics unspecified | Model configuration structure unclear | Loading, preprocessing and logging interfaces missing | Standard training pipeline conventions unknown"}
+{"id":"S252","func":0,"param":0,"dep":1,"ctx":1,"why":"Generic serialization helper interface missing | User properties and format-specific filtering conventions unknown"}
+{"id":"S253","func":0,"param":0,"dep":1,"ctx":1,"why":"Registry registration interface missing | Project handler mapping structure unknown"}
+{"id":"S254","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"S255","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"S256","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"S257","func":1,"param":1,"dep":1,"ctx":1,"why":"Processing steps and summary contents unspecified | CLI input and configuration formats unclear | Parsing and reporting helper interfaces missing | Project CLI and report conventions unknown"}
+{"id":"S258","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"S259","func":1,"param":1,"dep":1,"ctx":1,"why":"Cleaning and normalization operations unspecified | Batch element and configuration structures unclear | External transformation utilities unnamed | Existing utility and configuration conventions unknown"}
+{"id":"S260","func":1,"param":1,"dep":0,"ctx":0,"why":"Model architecture and training objective unspecified | Dataset format, learning rate scale and epoch meaning unclear"}
+{"id":"S261","func":0,"param":0,"dep":1,"ctx":1,"why":"Registry, session Node and middleware interfaces missing | Authentication rules and request context structure unknown"}
+{"id":"S262","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"S263","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"S264","func":0,"param":0,"dep":1,"ctx":1,"why":"Validator, authentication middleware, handlers and Response interfaces missing | Endpoint mappings and response conventions unknown"}
+{"id":"S265","func":1,"param":1,"dep":0,"ctx":0,"why":"Supported serialization formats and output representation unspecified | Input data, format identifiers and option meanings unclear"}
+{"id":"S266","func":0,"param":0,"dep":1,"ctx":1,"why":"Validator, signature verifier, task queue and logging interfaces missing | Webhook processing and response conventions unknown"}
+{"id":"S267","func":0,"param":0,"dep":0,"ctx":0,"why":""}

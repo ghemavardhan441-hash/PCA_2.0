@@ -1,0 +1,110 @@
+{"id": "Q0881", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: return format of address unspecified; ctx: relies on server connection attributes"}
+{"id": "Q0882", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: client configuration and storage unspecified; dep: client class not named; ctx: depends on project client setup"}
+{"id": "Q0883", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: comparison assertion or return value unspecified; dep: YAML library or helper not named; ctx: depends on project YAML conventions"}
+{"id": "Q0884", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: tokenizer, Symbol, ParseError, and TOKEN_* interfaces not described; ctx: depends on repo algebra and tokenize spec"}
+{"id": "Q0885", "func": 1, "param": 1, "dep": 1, "ctx": 1, "why": "func: return value and error handling unspecified; param: args format unclear; dep: cm command or runner wrapper not described; ctx: depends on project command execution conventions"}
+{"id": "Q0886", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: merge precedence and list-merging rules unspecified; dep: YAML loader and include handler not described; ctx: depends on existing config loading code"}
+{"id": "Q0887", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: direct vs inherited membership unspecified; ctx: depends on repo specification and interface representation"}
+{"id": "Q0888", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: validation rules and failure behavior unspecified; ctx: depends on class attribute and project validation rules"}
+{"id": "Q0889", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: which fields to return and structure unspecified; ctx: depends on project database schema and model"}
+{"id": "Q0890", "func": 1, "param": 0, "dep": 0, "ctx": 0, "why": "func: source of sets and return type unspecified"}
+{"id": "Q0891", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: mapping from INI entries to arguments and return value unspecified; ctx: depends on answers INI structure and argument schema"}
+{"id": "Q0892", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: IRPluginManager interface not described; ctx: depends on InfraRed git plugin structure and fixture setup"}
+{"id": "Q0893", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: DateTime and Time.hour interfaces not described; ctx: depends on repo DateTime class structure"}
+{"id": "Q0894", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: tag representation and ordering unspecified; ctx: depends on where tags are stored in repo"}
+{"id": "Q0895", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: duration namedtuple class not defined; ctx: depends on repo Duration hydration conventions"}
+{"id": "Q0896", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: DateTime class constructor not described; ctx: depends on repo DateTime class"}
+{"id": "Q0897", "func": 0, "param": 1, "dep": 0, "ctx": 0, "why": "param: flags and mask bit-meaning and format unclear"}
+{"id": "Q0898", "func": 1, "param": 1, "dep": 0, "ctx": 0, "why": "func: exact output string layout combining names and bounds unspecified; param: coord_fmt placeholder syntax unclear"}
+{"id": "Q0899", "func": 1, "param": 1, "dep": 1, "ctx": 1, "why": "func: transformation rules and return vs mutation unspecified; param: args element format unclear; dep: custom type converters not named; ctx: depends on project custom types"}
+{"id": "Q0900", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: HTTP client and parser helpers not named; ctx: depends on self.repos and origin URL setup"}
+{"id": "Q0901", "func": 0, "param": 1, "dep": 0, "ctx": 1, "why": "param: location configuration dict schema unclear; ctx: depends on repo path naming convention"}
+{"id": "Q0902", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: in-place mutation vs returning new specification unspecified; ctx: depends on repo specification representation"}
+{"id": "Q0903", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: depends on repo interface implementation mechanism"}
+{"id": "Q0904", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: source of configuration values unspecified; dep: KubernetesConfiguration constructor not described; ctx: depends on repo controller config defaults"}
+{"id": "Q0905", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: leaf value and mutation vs return unspecified; ctx: depends on repo observer schema format"}
+{"id": "Q0906", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: Time.utc_offset interface not described; ctx: depends on repo DateTime and Time classes"}
+{"id": "Q0907", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: query matching and return format unspecified; ctx: depends on where attribute descriptions are stored"}
+{"id": "Q0908", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: ID format or generation method unspecified; ctx: depends on connection class attributes"}
+{"id": "Q0909", "func": 1, "param": 1, "dep": 1, "ctx": 1, "why": "func: output config format and placeholder values unspecified; param: schema format unclear; dep: comment-preserving serializer not named; ctx: depends on repo config schema and format"}
+{"id": "Q0910", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: depends on where the current alphabet is stored"}
+{"id": "Q0911", "func": 1, "param": 1, "dep": 1, "ctx": 1, "why": "func: return value and error handling unspecified; param: args format unclear; dep: command runner helper not named; ctx: depends on project command conventions"}
+{"id": "Q0912", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: how validation failures or warnings are reported unspecified; dep: registered_extensions and validator helpers not described; ctx: depends on repo validator structure and error codes"}
+{"id": "Q0913", "func": 0, "param": 1, "dep": 0, "ctx": 0, "why": "param: tz representation (tzinfo vs string) unclear"}
+{"id": "Q0914", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "Q0915", "func": 1, "param": 0, "dep": 0, "ctx": 0, "why": "func: tolerance threshold and return value unspecified"}
+{"id": "Q0916", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: exact update and merge rules unspecified; dep: update_last_applied_manifest_list_from_spec interface not described; ctx: depends on repo manifest and observer schema"}
+{"id": "Q0917", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "Q0918", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: InfraredPluginManager removal and inspection API not described; ctx: depends on repo plugin manager and config file"}
+{"id": "Q0919", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "Q0920", "func": 1, "param": 0, "dep": 0, "ctx": 0, "why": "func: recursive matching, directory structure preservation, and overwrite behavior unspecified"}
+{"id": "Q0921", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: which attributes trigger loading and return behavior unspecified; dep: file-loading helper not named; ctx: depends on class lazy-loading structure"}
+{"id": "Q0922", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: desired action and output unspecified; dep: error class or helper not named; ctx: depends on repo error and context format"}
+{"id": "Q0923", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: exact string formatting of log entries unspecified; ctx: depends on validation log structure on self"}
+{"id": "Q0924", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "Q0925", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: error scenario and expected error unspecified; dep: InfraredPluginManager API and exception classes not described; ctx: depends on repo plugin manager error behavior"}
+{"id": "Q0926", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: workspace creation steps and return value unspecified; dep: workspace class or manager not named; ctx: depends on repo workspace layout"}
+{"id": "Q0927", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: histogram class attributes not described; ctx: depends on repo histogram representation"}
+{"id": "Q0928", "func": 1, "param": 0, "dep": 0, "ctx": 0, "why": "func: default reachability criterion and return value unspecified"}
+{"id": "Q0929", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: key transformation rules and mutation vs return unspecified; ctx: depends on repo XML-to-entity mapping"}
+{"id": "Q0930", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: Duration class constructor and attributes not described; ctx: depends on repo Duration implementation"}
+{"id": "Q0931", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: failure return value and vertex test criteria unspecified; dep: unit_normal helper not described; ctx: depends on repo polygon representation"}
+{"id": "Q0932", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: process manager or state API not named; ctx: depends on how master process is identified in repo"}
+{"id": "Q0933", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: depends on file entry path attributes in repo"}
+{"id": "Q0934", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: validation failure behavior (assert vs return bool) unspecified; dep: InfraredPluginManager API not described; ctx: depends on repo plugins config file format"}
+{"id": "Q0935", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: validation rules, precedence, and print format unspecified; ctx: depends on project argument conventions"}
+{"id": "Q0936", "func": 1, "param": 1, "dep": 0, "ctx": 1, "why": "func: initialization steps and side effects on subparser unspecified; param: spec_dict schema unclear; ctx: depends on repo class and CLI spec format"}
+{"id": "Q0937", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: version parsing pattern and failure return unspecified; ctx: depends on project name and starting path"}
+{"id": "Q0938", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: which plugin and properties to test unspecified; dep: InfraredPluginManager and plugin interfaces not described; ctx: depends on repo built-in plugins"}
+{"id": "Q0939", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: certificate generation library or helper not named; ctx: depends on repo CA cert and TLS config"}
+{"id": "Q0940", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: evaluation method interface not described; ctx: depends on repo expression class structure"}
+{"id": "Q0941", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: depends on repo date/time class internal representation"}
+{"id": "Q0942", "func": 0, "param": 1, "dep": 1, "ctx": 1, "why": "param: platform value type or format unclear; dep: configuration class API not described; ctx: depends on repo configuration storage and defaults"}
+{"id": "Q0943", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: depends on record internal storage in repo"}
+{"id": "Q0944", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: Time class interface not described; ctx: depends on repo Time representation"}
+{"id": "Q0945", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: top-level vs recursive removal and empty result behavior unspecified; dep: expression class interface not described; ctx: depends on repo expression AST"}
+{"id": "Q0946", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: handling of process_record results and return value unspecified; dep: process_record interface not described; ctx: depends on repo source list attribute"}
+{"id": "Q0947", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: single-pass vs recursive substitution order unspecified; dep: expression class interface not described; ctx: depends on repo expression AST"}
+{"id": "Q0948", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "Q0949", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: check criteria and return or exception behavior unspecified; dep: Glance or Nova client API not described; ctx: depends on repo OpenStack client setup"}
+{"id": "Q0950", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: logging dict handlers, formatters, and levels unspecified; ctx: depends on project logging configuration schema"}
+{"id": "Q0951", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: path-to-identifier conversion rules unspecified; ctx: depends on repo identifier scheme"}
+{"id": "Q0952", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: InfraredPluginManager API and mock targets not described; ctx: depends on repo git plugin installation flow"}
+{"id": "Q0953", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: expression and boolean operator classes not described; ctx: depends on repo expression hierarchy"}
+{"id": "Q0954", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: date return type and target entity unspecified; ctx: depends on where change date is stored in repo"}
+{"id": "Q0955", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: InfraredPluginManager update API not described; ctx: depends on repo git plugin fixture and error types"}
+{"id": "Q0956", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: test inputs and expected outputs unspecified; dep: NestedList class and resolve interface not described; ctx: depends on repo NestedList implementation"}
+{"id": "Q0957", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: packstream and output queue APIs not described; ctx: depends on repo Bolt connection and COMMIT format"}
+{"id": "Q0958", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: Duration and Date class interfaces not described; ctx: depends on repo Date arithmetic rules"}
+{"id": "Q0959", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: Date class interface not described; ctx: depends on repo Date representation"}
+{"id": "Q0960", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: line width and terminal detection criteria unspecified; ctx: depends on repo terminal helper or settings"}
+{"id": "Q0961", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: queue, send, and consume APIs not described; ctx: depends on repo Bolt HELLO payload and protocol state"}
+{"id": "Q0962", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: Project class type not described; ctx: depends on how dependent projects are stored"}
+{"id": "Q0963", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: parameters, return format, and error handling unspecified; dep: HTTP client library or session not named; ctx: depends on repo API client setup"}
+{"id": "Q0964", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: exact key and value regex rules unspecified; ctx: depends on Krake label rules and caching"}
+{"id": "Q0965", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: depends on spectrogram data and colorbar attributes on self"}
+{"id": "Q0966", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: identifier-to-path mapping rules unspecified; ctx: depends on repo path layout convention"}
+{"id": "Q0967", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: validator options and state to initialize unspecified; dep: helper components not named; ctx: depends on repo OCFL validator class"}
+{"id": "Q0968", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: client type and configuration unspecified; dep: client class not named; ctx: depends on repo client setup"}
+{"id": "Q0969", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: update_last_observed_manifest_list interface not described; ctx: depends on repo observer schema format"}
+{"id": "Q0970", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: invariant checks and failure behavior unspecified; ctx: depends on repo object invariants"}
+{"id": "Q0971", "func": 1, "param": 1, "dep": 1, "ctx": 1, "why": "func: return value and error handling unspecified; param: args format unclear; dep: command runner wrapper not named; ctx: depends on project command conventions"}
+{"id": "Q0972", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: digest algorithm and validation result handling unspecified; dep: validator helpers not described; ctx: depends on repo OCFL inventory digest format"}
+{"id": "Q0973", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: command flags and error or return handling unspecified; dep: rdiff-backup-delete invocation helper not described; ctx: depends on entry and repo path attributes"}
+{"id": "Q0974", "func": 0, "param": 1, "dep": 1, "ctx": 1, "why": "param: config sequence and schema dict structures unclear; dep: YAML comment API not named; ctx: depends on repo config and schema conventions"}
+{"id": "Q0975", "func": 1, "param": 1, "dep": 0, "ctx": 0, "why": "func: 32-bit execution mechanism and error handling unspecified; param: command string vs list format unclear"}
+{"id": "Q0976", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: Time class interface not described; ctx: depends on repo Time representation"}
+{"id": "Q0977", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "Q0978", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: directories to create and return value unspecified; ctx: depends on repo file test layout"}
+{"id": "Q0979", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: desired operation on header dict completely unspecified; ctx: depends on repo context for this header dict"}
+{"id": "Q0980", "func": 1, "param": 1, "dep": 1, "ctx": 1, "why": "func: exact gevent patching operations unspecified; param: aggressive behavior unclear; dep: logging_init interface not described; ctx: depends on repo initialization conventions"}
+{"id": "Q0981", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: update behavior and duplicate handling unspecified; ctx: depends on self.codes data structure"}
+{"id": "Q0982", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: Time class interface not described; ctx: depends on repo Time representation and ISO formatting"}
+{"id": "Q0983", "func": 1, "param": 0, "dep": 0, "ctx": 0, "why": "func: return value vs exception on invalid handle unspecified"}
+{"id": "Q0984", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: parsing action and return value unspecified; dep: parser framework not named; ctx: depends on repo grammar and chars definition"}
+{"id": "Q0985", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: ssh command behavior unspecified; dep: infrared parser and ssh helpers not described; ctx: depends on InfraRed CLI and inventory architecture"}
+{"id": "Q0986", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: HDF5 library API not specified; ctx: depends on O2scl HDF5 string array encoding"}
+{"id": "Q0987", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "Q0988", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: depends on where spec is stored and its schema"}
+{"id": "Q0989", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: supported Bolt versions and failure handling unspecified; dep: socket or handshake helpers not described; ctx: depends on repo Bolt connection class"}
+{"id": "Q0990", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: KubernetesController, Application, Cluster, and observer APIs not described; ctx: depends on repo observer registry and background task setup"}

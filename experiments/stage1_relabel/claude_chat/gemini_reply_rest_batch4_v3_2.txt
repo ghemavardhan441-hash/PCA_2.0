@@ -1,0 +1,50 @@
+{"id": "R152", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: depends on Django's error reporting and credential cleansing code"}
+{"id": "R153", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: must call borgmatic's unnamed argument parser APIs; ctx: depends on borgmatic's CLI parser structure"}
+{"id": "R154", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: IRValidatorException interface and YAML validator are undescribed; ctx: required YAML fields schema is repo-specific"}
+{"id": "R155", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: hook method name, signature, and exact behaviour are left open; ctx: depends on Django's InlineModelAdmin formset construction"}
+{"id": "R156", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: C optimization module and requirement check utility are unnamed; ctx: depends on project's optimization module name and config"}
+{"id": "R157", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: deprecation timeline and transition behaviour are open; dep: Django deprecation warning class is unnamed; ctx: depends on Sitemap implementation and deprecation policy"}
+{"id": "R158", "func": 0, "param": 1, "dep": 1, "ctx": 1, "why": "param: unclear how path vs pyfs root is passed; dep: OCFL validator and pyfs APIs are unnamed; ctx: depends on project's OCFL validation implementation"}
+{"id": "R159", "func": 1, "param": 1, "dep": 1, "ctx": 1, "why": "func: attributes to add and linkification behaviour are unspecified; param: text format (plain, HTML, Markdown) is unclear; dep: linkification/HTML library or utility is unnamed; ctx: link attributes and processing rules are repo-specific"}
+{"id": "R160", "func": 0, "param": 1, "dep": 0, "ctx": 0, "why": "param: supported unit suffixes, case sensitivity, and fractional formats for size are unspecified"}
+{"id": "R161", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: depends on the class's internal data structure for insertion order"}
+{"id": "R162", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: depends on how the class internally tracks most-recently-used order"}
+{"id": "R163", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: depends on Django's runserver and management command check handling"}
+{"id": "R164", "func": 1, "param": 1, "dep": 0, "ctx": 1, "why": "func: tag syntax, code block syntax, and whether returned tags include markers are unspecified; param: text markup format is unclear; ctx: depends on project's tag and markup conventions"}
+{"id": "R165", "func": 1, "param": 0, "dep": 0, "ctx": 0, "why": "func: unclear which exceptions are caught vs raised and how non-POST method interacts with requests.post"}
+{"id": "R166", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: depends on Django's template filter registration and safeseq/escape implementation"}
+{"id": "R167", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: Bolt protocol handler classes are unnamed; ctx: depends on where and how supported Bolt handlers are registered in the repo"}
+{"id": "R168", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: return value and identification criteria are unspecified; dep: Diaspora payload parser/checker helpers are unnamed; ctx: depends on the request object structure and repo's Diaspora payload formats"}
+{"id": "R169", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: depends on Django's diffsettings command implementation"}
+{"id": "R170", "func": 1, "param": 0, "dep": 0, "ctx": 0, "why": "func: unclear what 'abort' should do (raise an exception, return a value, or exit)"}
+{"id": "R171", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: unclear whether rescaling mutates or returns a new graph and exact scale calculation; dep: LenaValueError is named without interface/module; ctx: depends on Graph's internal fields, coordinates, and error storage"}
+{"id": "R172", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: behaviour and structure of the created IniType are unspecified; dep: IniType interface is undescribed; ctx: depends on repo's IniType and complex type system"}
+{"id": "R173", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: depends on Django's ModelChoiceField validation implementation"}
+{"id": "R174", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: depends on repo's Namaste tag conventions and path/filesystem handling"}
+{"id": "R175", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "R176", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: depends on Django's HttpResponse content conversion code"}
+{"id": "R177", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: unclear what version info, format, and default value to return; dep: version-retrieval utility or metadata source is unnamed; ctx: depends on how the project stores and exposes version info"}
+{"id": "R178", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: Django's autoreload signal/API is unnamed; ctx: depends on Django's cached template loader and template backend code"}
+{"id": "R179", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: depends on Django's technical 404 debug view formatting code"}
+{"id": "R180", "func": 1, "param": 0, "dep": 0, "ctx": 0, "why": "func: unclear which quote characters to remove and whether to strip only outer quotes or all quotes"}
+{"id": "R181", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: config loading and validation functions are unnamed; ctx: depends on repo's config format, validation rules, and logging conventions"}
+{"id": "R182", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: unclear what to return or raise on verification success or failure; dep: XML signature verification library/utility is unnamed; ctx: depends on repo's message representation and author key lookup"}
+{"id": "R183", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: leaves choice between setting vs env var and its name/values open; ctx: depends on Django's async_unsafe check implementation"}
+{"id": "R184", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: nested dict edge behaviours and level=0 semantics are deferred to intersection; ctx: relies on repo's intersection function for specification details"}
+{"id": "R185", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: depends on Django's BaseFormSet and formsets.py implementation"}
+{"id": "R186", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: ValidationError interface and regex constants are undescribed; ctx: label key/value regexes and exact error templates are repo-specific"}
+{"id": "R187", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: depends on Django's migration loader and **file** check location"}
+{"id": "R188", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: key flattening rules and included properties are unspecified; dep: plugin spec loader/parser is unnamed; ctx: depends on repo's plugin spec format and structure"}
+{"id": "R189", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: depends on Django's AdminSite and LogEntry retrieval code"}
+{"id": "R190", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: nested dict difference details and level=0 behaviour are deferred to intersection; ctx: relies on repo's intersection function for specification details"}
+{"id": "R191", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: depends on Django's path()/re_path()/_path implementation"}
+{"id": "R192", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: include resolution, merge precedence, and return/mutation behaviour are unspecified; dep: spec file loader utility is unnamed; ctx: depends on repo's spec file format and include directive syntax"}
+{"id": "R193", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: matching algorithm, number of suggestions, and output format are unspecified; ctx: depends on Django's management command dispatch code"}
+{"id": "R194", "func": 1, "param": 1, "dep": 0, "ctx": 1, "why": "func: return value or exception behaviour on invalid choices is unspecified; param: structure/type of args is unclear; ctx: depends on where available choices are defined in the repo"}
+{"id": "R195", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: log string format and how prefix is applied are unspecified; ctx: depends on validation log class structure and formatting conventions"}
+{"id": "R196", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: depends on where Django's syndication feeds instantiate SimplerXMLGenerator"}
+{"id": "R197", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: spec CLI option definitions/handlers are unnamed; ctx: depends on the repo's spec CLI options and subparser conventions"}
+{"id": "R198", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: depends on Django's Index, UniqueConstraint, and BaseDatabaseSchemaEditor implementations"}
+{"id": "R199", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "R200", "func": 0, "param": 1, "dep": 0, "ctx": 0, "why": "param: unit/type of the TTL value (seconds, milliseconds, or timedelta) is unspecified"}
+{"id": "R201", "func": 1, "param": 1, "dep": 1, "ctx": 1, "why": "func: how files are matched to XML basenames is unspecified; param: xml_filename type (str) conflicts with plural description and files element format is unclear; dep: Package class constructor is undescribed; ctx: depends on repo's Package class and file-grouping conventions"}

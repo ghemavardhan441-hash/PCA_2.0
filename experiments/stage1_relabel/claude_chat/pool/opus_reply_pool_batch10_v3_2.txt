@@ -1,0 +1,100 @@
+{"id": "Q0991", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: schema content per format and write target unspecified; dep: slugify utility not named; ctx: project's table/field data structures"}
+{"id": "Q0992", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: how the attribute's validation function is found and called is not given; ctx: project's attribute/validator mechanism"}
+{"id": "Q0993", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "Q0994", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: how projects and sub projects are stored in the solution"}
+{"id": "Q0995", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: ro is named but its interface is not described; ctx: project's resolution-order helpers"}
+{"id": "Q0996", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: which lines to yield and how is open; dep: ListLine constructor not described; ctx: _comm structure unknown"}
+{"id": "Q0997", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: how to query the Prometheus server is not given; ctx: server address/config not given"}
+{"id": "Q0998", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "Q0999", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: filesystem/error-logging helpers not named; ctx: project's storage root abstraction and logging style"}
+{"id": "Q1000", "func": 1, "param": 0, "dep": 0, "ctx": 0, "why": "func: exact shape of the nested list/tuple structure is not defined"}
+{"id": "Q1001", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "Q1002", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: what 'use of MFC boolean' returns is unclear; ctx: where the project stores this setting"}
+{"id": "Q1003", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: 'best guess' behaviour is undefined; ctx: class state used by the C3 computation"}
+{"id": "Q1004", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: the project's endpoint rules and configuration are not given"}
+{"id": "Q1005", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: parsers for longer/shorts and argument classes not described; ctx: project's token and pattern classes"}
+{"id": "Q1006", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "Q1007", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: how the class stores the alphabet is not given"}
+{"id": "Q1008", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "Q1009", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: ClockTime construction not described; ctx: project's Date/ClockTime internals"}
+{"id": "Q1010", "func": 1, "param": 1, "dep": 1, "ctx": 1, "why": "func: merge semantics undefined; param: format of success_fp contents unknown; dep: merge_success interface not described; ctx: .cur list structure"}
+{"id": "Q1011", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "Q1012", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "Q1013", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: expression classes and simplification helpers not named; ctx: project's expression representation"}
+{"id": "Q1014", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: neo4j.Auth constructor arguments not described; ctx: named project class whose interface is not given"}
+{"id": "Q1015", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: file contents and location unspecified; ctx: project's ansible settings"}
+{"id": "Q1016", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: which commands and what each does is open; dep: plugin manager API not described; ctx: infrared project structure"}
+{"id": "Q1017", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: ApiConfiguration construction not described; ctx: project's config fields"}
+{"id": "Q1018", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: which image data goes in the dict; dep: image lookup API not named; ctx: project's image storage"}
+{"id": "Q1019", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: exact regex to return is open; ctx: project's digest format rules"}
+{"id": "Q1020", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: which fields to parse is open; dep: DiasporaProfile constructor and HTML parser not described; ctx: federation entity classes"}
+{"id": "Q1021", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: how DateTime stores its time component"}
+{"id": "Q1022", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "Q1023", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: project file content/format unspecified; dep: generator helpers not named; ctx: project's file format and paths"}
+{"id": "Q1024", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: internal storage of the date's fields"}
+{"id": "Q1025", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: what the code should do with these checks is not stated; ctx: surrounding tzinfo implementation"}
+{"id": "Q1026", "func": 1, "param": 1, "dep": 0, "ctx": 1, "why": "func: which defaults to set; param: contents of kargs unknown; ctx: project's default values"}
+{"id": "Q1027", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "Q1028", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: spec-building and already-declared check helpers not described; ctx: zope.interface declaration internals"}
+{"id": "Q1029", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "Q1030", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: project's MIME-type-to-plugin mapping"}
+{"id": "Q1031", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: how to 'deal with' the false flag is open; ctx: parser state and tokens"}
+{"id": "Q1032", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: project's terminal color mechanism"}
+{"id": "Q1033", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: declaration lookup helpers not described; ctx: zope.interface internals"}
+{"id": "Q1034", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: which characters count as part of a number; ctx: lexer state access"}
+{"id": "Q1035", "func": 0, "param": 1, "dep": 1, "ctx": 1, "why": "param: meaning and axes of the slices unclear; dep: spectrogram constructor not described; ctx: spectrogram internals"}
+{"id": "Q1036", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "Q1037", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "Q1038", "func": 1, "param": 0, "dep": 0, "ctx": 0, "why": "func: target string type and encoding unspecified"}
+{"id": "Q1039", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: how option specs and parsers are stored"}
+{"id": "Q1040", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "Q1041", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: date internals used for the calendar computation"}
+{"id": "Q1042", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: adaptation behaviour/fallback open; dep: adapter hooks not named; ctx: interface class internals"}
+{"id": "Q1043", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: inputs and expected values of the test unspecified; dep: IniType.resolve interface not described; ctx: project's complex type framework"}
+{"id": "Q1044", "func": 1, "param": 1, "dep": 0, "ctx": 1, "why": "func: which server fields to update; param: metadata format unknown; ctx: server info structure"}
+{"id": "Q1045", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: schema loading, config parsing and merge helpers not named; ctx: project's config generation code"}
+{"id": "Q1046", "func": 0, "param": 1, "dep": 1, "ctx": 1, "why": "param: record format unknown; dep: download helper and ProcessRecordFailure not described; ctx: destination and project conventions"}
+{"id": "Q1047", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: backing attribute and error style for validation"}
+{"id": "Q1048", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: fetch and handle_receive interfaces not described; ctx: federation entity handling"}
+{"id": "Q1049", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: parse_time usage not described; ctx: spectrogram time-axis attributes"}
+{"id": "Q1050", "func": 0, "param": 1, "dep": 0, "ctx": 1, "why": "param: what a 'success' value is is unclear; ctx: success list location"}
+{"id": "Q1051", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "Q1052", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: which dirs to create is open; ctx: project's test layout"}
+{"id": "Q1053", "func": 1, "param": 0, "dep": 0, "ctx": 0, "why": "func: precision/rounding method for the remainder unspecified"}
+{"id": "Q1054", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: project's terminal color mechanism"}
+{"id": "Q1055", "func": 0, "param": 1, "dep": 0, "ctx": 1, "why": "param: image structure and timestamp format unknown; ctx: which fields are timestamps"}
+{"id": "Q1056", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: DateTime internal fields"}
+{"id": "Q1057", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: mechanism and behaviour for instances unspecified; ctx: zope __provides__ internals"}
+{"id": "Q1058", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: AND/OR term classes not described; ctx: project's expression classes"}
+{"id": "Q1059", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: Time internal fields"}
+{"id": "Q1060", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "Q1061", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: Duration constructor not described; ctx: Duration internal fields"}
+{"id": "Q1062", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "Q1063", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "Q1064", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "Q1065", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "Q1066", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "Q1067", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: manifest/observer helpers not described; ctx: krake Application structure"}
+{"id": "Q1068", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: which help link and exit code the project uses"}
+{"id": "Q1069", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: what recording the error means is unspecified; ctx: project's error tracking structure"}
+{"id": "Q1070", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "Q1071", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "Q1072", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: where tag values are stored"}
+{"id": "Q1073", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: where SourceSize is defined for repo files"}
+{"id": "Q1074", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: project's user agent format and version info"}
+{"id": "Q1075", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: declaration classes not described; ctx: zope declaration internals"}
+{"id": "Q1076", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: which extra data to return; ctx: needinfo template fields"}
+{"id": "Q1077", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: description format and validity rule undefined; ctx: solution record structure"}
+{"id": "Q1078", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: repr format unspecified; ctx: which values the object holds"}
+{"id": "Q1079", "func": 1, "param": 0, "dep": 0, "ctx": 0, "why": "func: how override checks combine with config checks is unclear"}
+{"id": "Q1080", "func": 1, "param": 1, "dep": 0, "ctx": 0, "why": "func: definition of a polygon's azimuth open; param: format of poly unknown"}
+{"id": "Q1081", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: InfraredPluginManager add API not described; ctx: expected exception and fixtures"}
+{"id": "Q1082", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: where the object's documentation comes from"}
+{"id": "Q1083", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "Q1084", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "Q1085", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: which process stderr and logger to use"}
+{"id": "Q1086", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: flatten/simplify helpers and expression classes not described; ctx: project's expression model"}
+{"id": "Q1087", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "Q1088", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: ClockTime constructor not described; ctx: source object internals"}
+{"id": "Q1089", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "Q1090", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: date internal representation"}

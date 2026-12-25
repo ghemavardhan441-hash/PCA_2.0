@@ -1,0 +1,110 @@
+{"id": "Q0001", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: target dehydrated format unspecified; dep: Date class interface missing; ctx: project Date class and serialization format unknown"}
+{"id": "Q0002", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: how fixes are applied or returned is open; dep: get_autofix_change interface not described; ctx: repo bug-fixing workflow and get_autofix_change unknown"}
+{"id": "Q0003", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: _DatetimeWithFold constructor interface not described; ctx: repo _DatetimeWithFold class internals unknown"}
+{"id": "Q0004", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: how algebra elements and types are stored on self is unknown"}
+{"id": "Q0005", "func": 0, "param": 1, "dep": 1, "ctx": 1, "why": "param: base_groups dict structure unclear; dep: InfraredPlugin and SpecParser interfaces not described; ctx: repo plugin spec, vars, and parser conventions unknown"}
+{"id": "Q0006", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: how validation failures are reported is open; ctx: where root, expected_files, and expected_dirs live is unknown"}
+{"id": "Q0007", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: internal attribute storing days on Duration is unknown"}
+{"id": "Q0008", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: what extra data and format to return is open; ctx: object attributes and **str** format in repo unknown"}
+{"id": "Q0009", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: how to create or get default image_service is unnamed; ctx: repo image service factory and default service unknown"}
+{"id": "Q0010", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "Q0011", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "Q0012", "func": 1, "param": 1, "dep": 0, "ctx": 1, "why": "func: return format of extracted payload is open; param: input type of Slap XML is unclear; ctx: Slap XML schema and payload location unknown"}
+{"id": "Q0013", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: .Date class interface not described; ctx: repo .Date representation unknown"}
+{"id": "Q0014", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: order and inclusion of inherited interfaces is open; ctx: how interfaces are stored on the specification is unknown"}
+{"id": "Q0015", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "Q0016", "func": 1, "param": 1, "dep": 1, "ctx": 1, "why": "func: default log format, rotation settings, and reset behavior unspecified; param: log_callback signature unclear; dep: pysolbase.ContextFilter.ContextFilter interface not described; ctx: project logging defaults and ContextFilter implementation unknown"}
+{"id": "Q0017", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: internal attributes storing time components on class are unknown"}
+{"id": "Q0018", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: success criterion for the API call is unspecified; ctx: response object structure in repo is unknown"}
+{"id": "Q0019", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: plugin import function and expected exception are unnamed; ctx: repo plugin import API and registry format unknown"}
+{"id": "Q0020", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: how parent element is accessed and etree library/namespace used in repo unknown"}
+{"id": "Q0021", "func": 0, "param": 1, "dep": 0, "ctx": 1, "why": "param: type and meaning of configuration input unclear; ctx: BuildError attributes and parent class init unknown"}
+{"id": "Q0022", "func": 1, "param": 0, "dep": 0, "ctx": 0, "why": "func: UUID version, return type, and how name maps to namespace are open"}
+{"id": "Q0023", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: exception transformation mapping is unspecified; dep: target exception classes or helper are unnamed; ctx: repo image exception hierarchy and mapping rules unknown"}
+{"id": "Q0024", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: depends on SUFFIX_FORMAT_MAP defined in the repository"}
+{"id": "Q0025", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: which CLI options and ini values to register is unspecified; ctx: project-specific pytest options and config values unknown"}
+{"id": "Q0026", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: neo4j.Auth constructor interface not described; ctx: repo neo4j.Auth class implementation unknown"}
+{"id": "Q0027", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: exact logging config dict structure and returned function signature are open; ctx: Krake logging configuration schema unknown"}
+{"id": "Q0028", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: logger handlers, format, level, and state to initialize are open; ctx: repo OCFL validation logger conventions unknown"}
+{"id": "Q0029", "func": 0, "param": 1, "dep": 0, "ctx": 1, "why": "param: representation and type of poly unclear; ctx: how polygons are represented in repo unknown"}
+{"id": "Q0030", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: Flag complex type fields and behavior are unspecified; dep: complex type base class or factory is unnamed; ctx: repo type system and Flag definition unknown"}
+{"id": "Q0031", "func": 1, "param": 1, "dep": 0, "ctx": 1, "why": "func: merge strategy (sorted, dedup, concat) is open; param: types and formats of success_fps and cur are unclear; ctx: repo .cur file format and merge rules unknown"}
+{"id": "Q0032", "func": 1, "param": 1, "dep": 1, "ctx": 1, "why": "func: length control dict format and recursive matching rules unspecified; param: observed_resource schema and response formats unclear; dep: update_last_observed_manifest_dict interface not described; ctx: repo manifest structure and helper unknown"}
+{"id": "Q0033", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: how interface extension hierarchy is stored on self is unknown"}
+{"id": "Q0034", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: merge resolution behavior and return value are unspecified; ctx: how dict_merge is structured and used in repo unknown"}
+{"id": "Q0035", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: .Duration constructor and attributes not described; ctx: repo .Duration class internals unknown"}
+{"id": "Q0036", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: .Date constructor interface not described; ctx: repo .Date class implementation unknown"}
+{"id": "Q0037", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: certificate subject, validity, key params, and extensions unspecified; dep: CompleteHookConfiguration, CertificatePair, and signing helpers not described; ctx: repo cert config and signing conventions unknown"}
+{"id": "Q0038", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: how frequency axis and intensity data are stored on self is unknown"}
+{"id": "Q0039", "func": 0, "param": 1, "dep": 1, "ctx": 1, "why": "param: type/format of platform unclear; dep: Configuration class constructor not described; ctx: how configurations are stored and created in repo unknown"}
+{"id": "Q0040", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: enums.PlatformTypes interface not described; ctx: target attribute on self and validation error convention unknown"}
+{"id": "Q0041", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: .Date constructor interface not described; ctx: repo .Date class implementation unknown"}
+{"id": "Q0042", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: plugin add API and expected exception are unnamed; ctx: repo plugin manager API and spec file format unknown"}
+{"id": "Q0043", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: where cache retention days setting is stored in repo is unknown"}
+{"id": "Q0044", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: email title/body content and return format are unspecified; ctx: repo email templates and data sources unknown"}
+{"id": "Q0045", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: Date constructor interface not described; ctx: repo Date class implementation unknown"}
+{"id": "Q0046", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: how directly provided interfaces are stored on objects in repo unknown"}
+{"id": "Q0047", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: what to delete and how from planb-swiftsync.del is unspecified; ctx: file path and format of planb-swiftsync.del unknown"}
+{"id": "Q0048", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: KubernetesController, Application, Cluster, and observer stop APIs not described; ctx: repo controller observer storage and lifecycle unknown"}
+{"id": "Q0049", "func": 1, "param": 1, "dep": 0, "ctx": 1, "why": "func: directory traversal scope and return order are open; param: how basename filters or selects rules is unclear; ctx: repo build_rules discovery rules unknown"}
+{"id": "Q0050", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "Q0051", "func": 1, "param": 0, "dep": 0, "ctx": 0, "why": "func: coercion vs strict int check, inclusive bounds, and failure exception are open"}
+{"id": "Q0052", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: how specs and received arguments are stored on self is unknown"}
+{"id": "Q0053", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: which callbacks to run and how internal links are detected is open; dep: standard callback functions are unnamed; ctx: repo callback system and link representation unknown"}
+{"id": "Q0054", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: how plugin name is derived from the URI is unspecified; ctx: repo URI-to-plugin naming rules unknown"}
+{"id": "Q0055", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: which state attributes to reset and to what values is unspecified; ctx: class validation state attributes in repo unknown"}
+{"id": "Q0056", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "Q0057", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: acol_manager interface to access table columns not described; ctx: repo acol_manager and table structure unknown"}
+{"id": "Q0058", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "Q0059", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: internal attribute storing tzinfo on this class is unknown"}
+{"id": "Q0060", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: which Matrix identifier types/sigils are accepted is open; ctx: what value 'this' refers to and repo Matrix ID rules unknown"}
+{"id": "Q0061", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: Time class constructor interface not described; ctx: repo Time class and self time/tzinfo attributes unknown"}
+{"id": "Q0062", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: return style (single token vs list), punctuation handling, and dot disambiguation rules are open; ctx: lexer state and parser token expectations in repo unknown"}
+{"id": "Q0063", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: dict keys and data source for stores are unspecified; ctx: repo store representation and retrieval unknown"}
+{"id": "Q0064", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "Q0065", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: classification rules for xml, rendition, and assets are unspecified; ctx: repo document file naming conventions unknown"}
+{"id": "Q0066", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: what caches or state to recompute or propagate on change is unspecified; ctx: class bases, dependents, and state in repo unknown"}
+{"id": "Q0067", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: exact comparison rules for Sequence vs Mapping are open; ctx: how fields and keys are stored on Record in repo unknown"}
+{"id": "Q0068", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: how time axis is stored on self is unknown"}
+{"id": "Q0069", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: sort condition, sort key/order, and context updates are unspecified; ctx: points and context structures in repo unknown"}
+{"id": "Q0070", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: PluginManager constructor interface not described; ctx: repo PluginManager and default plugins conf format unknown"}
+{"id": "Q0071", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: exact conditions for optional version segments and input source are open; ctx: how git version metadata is provided in repo unknown"}
+{"id": "Q0072", "func": 1, "param": 0, "dep": 0, "ctx": 0, "why": "func: whether numeric strings, bools, or integral floats count as integers is open"}
+{"id": "Q0073", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: acol_manager interface to query object type not described; ctx: repo acol_manager pointer structure unknown"}
+{"id": "Q0074", "func": 1, "param": 1, "dep": 1, "ctx": 1, "why": "func: how comments are attached and nested fields handled is open; param: schema and config mapping formats unclear; dep: commented-mapping class/library is unnamed; ctx: repo schema and config mapping conventions unknown"}
+{"id": "Q0075", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "Q0076", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: how named attributes and parent are accessed on self in repo unknown"}
+{"id": "Q0077", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: iteration order and yielded item format are open; ctx: how main parsers and subparsers are stored on self unknown"}
+{"id": "Q0078", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: whether x-coordinate is integer index, float index, or offset is open; ctx: spectrogram time axis representation on self unknown"}
+{"id": "Q0079", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: function purpose and return value are not stated; ctx: enclosing parser and return type in repo unknown"}
+{"id": "Q0080", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: where current component name is stored in repo is unknown"}
+{"id": "Q0081", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: internal attribute storing months on Duration is unknown"}
+{"id": "Q0082", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: exception transformation mapping is unspecified; dep: target exception classes or helper are unnamed; ctx: repo exception hierarchy and mapping rules unknown"}
+{"id": "Q0083", "func": 1, "param": 1, "dep": 0, "ctx": 1, "why": "func: what the function or property does is not stated; param: valid SQL parameter style names are unclear; ctx: enclosing class and supported styles in repo unknown"}
+{"id": "Q0084", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: Secret dict schema, data keys, encoding, and hook URL path are unspecified; ctx: Krake shutdown hook secret format unknown"}
+{"id": "Q0085", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: plot type, scale, and axis formatting are unspecified; ctx: spectrum data attributes and plotting conventions on self unknown"}
+{"id": "Q0086", "func": 1, "param": 1, "dep": 0, "ctx": 1, "why": "func: return value (stdout, exit code, tuple) is open; param: format of args (list vs str) is unclear; ctx: repo shell execution conventions unknown"}
+{"id": "Q0087", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: rebinning interpolation method and in-place vs new object return are open; ctx: frequency axis and data storage on self unknown"}
+{"id": "Q0088", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: .LenaValueError exception class interface/import not described; ctx: repo .LenaValueError exception unknown"}
+{"id": "Q0089", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: subject template and date format/placement are unspecified; ctx: repo email subject conventions unknown"}
+{"id": "Q0090", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: keys and structure of routing context dictionary are unspecified; ctx: repo routing context schema unknown"}
+{"id": "Q0091", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: condition for ignoring the date is unspecified; ctx: repo config/state rules for ignoring dates unknown"}
+{"id": "Q0092", "func": 1, "param": 0, "dep": 0, "ctx": 0, "why": "func: general precision/rounding rule beyond two examples is open"}
+{"id": "Q0093", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: Duration constructor interface not described; ctx: repo Duration class implementation unknown"}
+{"id": "Q0094", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: ResourceRef and ApiObject interfaces not described; ctx: repo ResourceRef and ApiObject field mapping unknown"}
+{"id": "Q0095", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: MIN_YEAR and MAX_YEAR constants in repo are unknown"}
+{"id": "Q0096", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: whether to load or generate CA cert and its parameters is open; dep: certificate library/helper is unnamed; ctx: repo CA storage and cert conventions unknown"}
+{"id": "Q0097", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: return format (XML string vs plain text) and xref tail handling are open; ctx: XML element structure in repo unknown"}
+{"id": "Q0098", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: date type/format and revision inclusion semantics are open; ctx: how item revisions and dates are stored in repo unknown"}
+{"id": "Q0099", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: which protocol versions, preference order, and representation to return are unspecified; ctx: repo supported protocol versions and types unknown"}
+{"id": "Q0100", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: which connection versions support server-side buffering is unspecified; ctx: how connection version is stored and protocol rules in repo unknown"}
+{"id": "Q0101", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: how response headers are stored on self in repo unknown"}
+{"id": "Q0102", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: how DateTime stores its date/day attribute in repo unknown"}
+{"id": "Q0103", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: where messages come from, how detail vs summary are distinguished, and how they are handled is open; dep: message-fetching method is unnamed; ctx: repo messaging client and protocol unknown"}
+{"id": "Q0104", "func": 1, "param": 1, "dep": 0, "ctx": 1, "why": "func: validation rules and failure reporting are unspecified; param: type/structure of data is unclear; ctx: repo data schema and validation conventions unknown"}
+{"id": "Q0105", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: precedence rules and AST finalization semantics are unspecified; dep: AST node classes are unnamed; ctx: repo AST structure and parser state unknown"}
+{"id": "Q0106", "func": 1, "param": 1, "dep": 0, "ctx": 1, "why": "func: content validation checks and error reporting are unspecified; param: inventory type and structure unclear; ctx: repo inventory format and validation rules unknown"}
+{"id": "Q0107", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: add_project signature and static library option not described; ctx: repo add_project method and project type constants unknown"}
+{"id": "Q0108", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "Q0109", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: InfraredPluginManger add-plugin API and expected exception not described; ctx: repo plugin manager API and supported types unknown"}
+{"id": "Q0110", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: Configuration class for type check not provided; ctx: repo Configuration class and project configurations list attribute unknown"}

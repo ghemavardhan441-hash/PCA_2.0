@@ -1,0 +1,110 @@
+{"id": "Q0771", "func": 1, "param": 0, "dep": 0, "ctx": 0, "why": "func: memmap mode and array library unspecified"}
+{"id": "Q0772", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: DateTime class interface undescribed; ctx: relies on project DateTime class"}
+{"id": "Q0773", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "Q0774", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: structure and behavior of complex type unspecified; dep: project complex type class unnamed; ctx: relies on project type system"}
+{"id": "Q0775", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "Q0776", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: how constant background is computed or subtracted is unspecified; ctx: depends on image/data representation in project"}
+{"id": "Q0777", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: classImplementsOnly and IDeclaration interfaces undescribed; ctx: relies on zope.interface class-definition advice mechanism"}
+{"id": "Q0778", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: what to return or raise on invalid/unregistered entries is unspecified; ctx: relies on storage root layout and registered_extensions property"}
+{"id": "Q0779", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: exact error summary format and log structure unspecified; ctx: relies on project logger and logging conventions"}
+{"id": "Q0780", "func": 1, "param": 1, "dep": 1, "ctx": 1, "why": "func: file inclusion criteria and base/relative path handling unspecified; param: acceptable_list element structure unclear; dep: SourceFile class interface undescribed; ctx: relies on project SourceFile and scanning rules"}
+{"id": "Q0781", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: Symbol, TOKEN_*, ParseError, and BooleanAlgebra interfaces undescribed; ctx: relies on project token constants and error classes"}
+{"id": "Q0782", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "Q0783", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: background calculation algorithm and return value unspecified; ctx: depends on project image data structure"}
+{"id": "Q0784", "func": 1, "param": 0, "dep": 0, "ctx": 0, "why": "func: how URL/source is provided and where temp file is stored unspecified"}
+{"id": "Q0785", "func": 1, "param": 1, "dep": 0, "ctx": 1, "why": "func: INI format, output path/return value, and merging logic unspecified; param: spec_defaults structure unclear; ctx: relies on project answers INI schema"}
+{"id": "Q0786", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "Q0787", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: relies on project record object structure"}
+{"id": "Q0788", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "Q0789", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: parameters, auth, headers, and return value unspecified; dep: internal HTTP/API client helper unnamed; ctx: relies on project API client conventions"}
+{"id": "Q0790", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: URIRef, Literal, BNode interfaces undescribed; ctx: relies on project Identifier classes"}
+{"id": "Q0791", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: value range, exporter setup, and fixture return unspecified; dep: exporter/metric helper class unnamed; ctx: relies on project test fixtures and metrics framework"}
+{"id": "Q0792", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "Q0793", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: which Object settings and CLI flags to add are unspecified; ctx: relies on project Object settings definitions"}
+{"id": "Q0794", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: _get_resource_name_regex and ValidationError interfaces undescribed; ctx: relies on Krake namespace validation rules"}
+{"id": "Q0795", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: ContextFilter interface undescribed; ctx: relies on pysolbase logging structure"}
+{"id": "Q0796", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: fallback format, input source, and return structure unspecified; dep: Magic Envelope parser unnamed; ctx: relies on project Magic Envelope handling"}
+{"id": "Q0797", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: Date.weekday interface undescribed; ctx: relies on project Date class"}
+{"id": "Q0798", "func": 1, "param": 0, "dep": 0, "ctx": 0, "why": "func: whether to mutate in place or return new dict, and nested dict handling unspecified"}
+{"id": "Q0799", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: how bold face is applied or represented is unspecified; ctx: relies on project font/style object"}
+{"id": "Q0800", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: where the exclusion list comes from is unspecified; ctx: relies on project configuration or Bugzilla domain rules"}
+{"id": "Q0801", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: encoding scheme and which unsafe chars to decode are unspecified; ctx: relies on project identifier encoding convention"}
+{"id": "Q0802", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: how template filename is resolved is unspecified; ctx: relies on project template naming/path conventions"}
+{"id": "Q0803", "func": 1, "param": 1, "dep": 0, "ctx": 1, "why": "func: return value and stdout/stderr handling unspecified; param: whether args is string or list unclear; ctx: relies on project command execution helper"}
+{"id": "Q0804", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: how size is measured (bytes, length, custom weight) unspecified; ctx: relies on project cache element structure"}
+{"id": "Q0805", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: relies on project expression tree and symbol representation"}
+{"id": "Q0806", "func": 1, "param": 0, "dep": 0, "ctx": 0, "why": "func: input domain, amplitude, and exact formula for combining two gaussians unspecified"}
+{"id": "Q0807", "func": 1, "param": 0, "dep": 0, "ctx": 0, "why": "func: which command to run and how to parse output for non-gzip files unspecified"}
+{"id": "Q0808", "func": 1, "param": 1, "dep": 0, "ctx": 1, "why": "func: return type when _preload_content is True and error handling unspecified; param: structure of query_params, headers, body, post_params unclear; ctx: relies on project REST client/urllib3 wrapper"}
+{"id": "Q0809", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: what choice function returns or does is unspecified; ctx: relies on project cache class attributes"}
+{"id": "Q0810", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "Q0811", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: no behavior or action described; dep: Application class interface undescribed; ctx: relies on Krake hook logic"}
+{"id": "Q0812", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "Q0813", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: GOODBYE message builder/sender unnamed; ctx: relies on project socket wrapper and defunct flag"}
+{"id": "Q0814", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: DateTime and Date.year_month_day interfaces undescribed; ctx: relies on project Date/DateTime classes"}
+{"id": "Q0815", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: exact git describe flags and output parsing format unspecified; ctx: relies on project versioning scheme"}
+{"id": "Q0816", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "Q0817", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "Q0818", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: DateTime class interface undescribed; ctx: relies on project DateTime internal representation"}
+{"id": "Q0819", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: relies on project cache attribute storing max size"}
+{"id": "Q0820", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: which plugins to add and what assertions to make unspecified; dep: InfraredPluginManger interface undescribed; ctx: relies on project plugin test setup"}
+{"id": "Q0821", "func": 1, "param": 0, "dep": 0, "ctx": 0, "why": "func: file path/location and comparison rules (order/whitespace) unspecified"}
+{"id": "Q0822", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "Q0823", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: relies on project MIN_YEAR and MAX_YEAR constants"}
+{"id": "Q0824", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: how ISSN is encoded in the zip URI is unspecified; ctx: relies on project URI naming convention"}
+{"id": "Q0825", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: relies on project time object attributes"}
+{"id": "Q0826", "func": 1, "param": 0, "dep": 0, "ctx": 0, "why": "func: exact precision/rounding algorithm for floating-point addition unspecified"}
+{"id": "Q0827", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: how the chain is traversed is unspecified; ctx: relies on project object hierarchy/chain structure"}
+{"id": "Q0828", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: how ATL boolean is read/decoded from input is unspecified; ctx: relies on project binary/ATL parsing context"}
+{"id": "Q0829", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: how messages are received, categorized, and stored unspecified; dep: server/protocol message reader unnamed; ctx: relies on project protocol and connection state"}
+{"id": "Q0830", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: input structure and how branch/tag/distance/dirty are supplied unspecified; ctx: relies on project versioneer/version formatting conventions"}
+{"id": "Q0831", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: what the handler does with each bug is unspecified; ctx: relies on project Bugzilla query framework"}
+{"id": "Q0832", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: Time class interface undescribed; ctx: relies on project Time class"}
+{"id": "Q0833", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "Q0834", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "Q0835", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: what files and config content to create for temporary IR unspecified; dep: IR setup/config helper unnamed; ctx: relies on project Infrared layout"}
+{"id": "Q0836", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: IDeclaration interface undescribed; ctx: relies on zope.interface declaration storage"}
+{"id": "Q0837", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: how foreground color is applied or represented is unspecified; ctx: relies on project terminal/color object"}
+{"id": "Q0838", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: what AST node or value to return for the grammar rule unspecified; dep: seq parser method interface undescribed; ctx: relies on project parser framework"}
+{"id": "Q0839", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: where TLS config values come from is unspecified; dep: TlsClientConfiguration interface undescribed; ctx: relies on project controllers configuration"}
+{"id": "Q0840", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "Q0841", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: Date class interface undescribed; ctx: relies on project Date attribute"}
+{"id": "Q0842", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: how project type is determined is unspecified; dep: enums.ProjectTypes interface undescribed; ctx: relies on project enums and detection logic"}
+{"id": "Q0843", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: exact data structure to build and file format to parse unspecified; ctx: relies on project session_statistics format and class attributes"}
+{"id": "Q0844", "func": 1, "param": 1, "dep": 0, "ctx": 1, "why": "func: precedence and merging logic between CLI, answers, and defaults unspecified; param: default_getter_func signature unclear; ctx: relies on project spec/answers structure"}
+{"id": "Q0845", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: which attributes to initialize and to what values unspecified; ctx: relies on project class definition"}
+{"id": "Q0846", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: relies on project boolean expression AST classes"}
+{"id": "Q0847", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: what action to take on failure is unspecified; ctx: relies on project Bugzilla error handling"}
+{"id": "Q0848", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: how root path/URL and pyfs options are obtained unspecified; ctx: relies on project OCFL storage root attributes"}
+{"id": "Q0849", "func": 0, "param": 1, "dep": 0, "ctx": 0, "why": "param: exact types/shapes of 1D vs multidimensional bins and edges unclear"}
+{"id": "Q0850", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: packstream/outgoing queue interface undescribed; ctx: relies on project connection outgoing queue and GOODBYE message format"}
+{"id": "Q0851", "func": 1, "param": 1, "dep": 0, "ctx": 1, "why": "func: return value and stdout/stderr handling unspecified; param: whether args is string or list unclear; ctx: relies on project command execution helper"}
+{"id": "Q0852", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: exact sentinel string and commenting rules unspecified; ctx: relies on project config generation sentinel convention"}
+{"id": "Q0853", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: whether to return os.getcwd() or a stored project working directory unspecified; ctx: relies on project object state"}
+{"id": "Q0854", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: full date parsing grammar and return structure when fuzzy_with_tokens is False unspecified; dep: parserinfo interface undescribed; ctx: relies on dateutil parser internals"}
+{"id": "Q0855", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: Duration class interface undescribed; ctx: relies on project Duration class"}
+{"id": "Q0856", "func": 1, "param": 1, "dep": 1, "ctx": 1, "why": "func: exact execution order, action dispatch, and hook behavior unspecified; param: config dict and subparser namespace structure unclear; dep: action and hook runner functions unnamed; ctx: relies on borgmatic action/hook architecture"}
+{"id": "Q0857", "func": 1, "param": 0, "dep": 0, "ctx": 0, "why": "func: XML library/node type to return and multi-key dict handling unspecified"}
+{"id": "Q0858", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: exact validation rules and error reporting unspecified; ctx: relies on OCFL inventory versions schema"}
+{"id": "Q0859", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: XML-to-entity mapping rules unspecified; dep: entity classes and network key fetcher unnamed; ctx: relies on project protocol and entity models"}
+{"id": "Q0860", "func": 0, "param": 1, "dep": 1, "ctx": 1, "why": "param: bufsize and copy_buf parameter sources unclear; dep: Source, FillRequestSeq, FillComputeSeq, Sequence interfaces undescribed; ctx: relies on project pipeline sequence classes"}
+{"id": "Q0861", "func": 1, "param": 1, "dep": 0, "ctx": 1, "why": "func: return value and stdout/stderr handling unspecified; param: whether args is string or list unclear; ctx: relies on project command execution helper"}
+{"id": "Q0862", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: what extra data to return is unspecified; ctx: relies on project template context"}
+{"id": "Q0863", "func": 1, "param": 1, "dep": 0, "ctx": 1, "why": "func: file format and update/merge semantics unspecified; param: added_fp format unclear; ctx: relies on planb-swiftsync.cur file structure"}
+{"id": "Q0864", "func": 1, "param": 1, "dep": 0, "ctx": 1, "why": "func: how **init**.py is updated/formatted and role of class_name unspecified; param: purpose of class_name unclear; ctx: relies on project package template"}
+{"id": "Q0865", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: relies on project attribute/flag storing fork master state"}
+{"id": "Q0866", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: relies on project lexer/scanner cursor state"}
+{"id": "Q0867", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: date range calculation and return format unspecified; ctx: relies on project Bugzilla query conventions"}
+{"id": "Q0868", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: relies on project date object attributes"}
+{"id": "Q0869", "func": 1, "param": 1, "dep": 1, "ctx": 1, "why": "func: exact Kubernetes Secret dict keys and encoding unspecified; param: ca_certs element format unclear; dep: CertificatePair interface undescribed; ctx: relies on Krake complete hook secret schema"}
+{"id": "Q0870", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: order preservation when removing duplicates unspecified; dep: get_chained_list interface undescribed; ctx: relies on project parent-chaining object model"}
+{"id": "Q0871", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "Q0872", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: exact semantics and return type of adding specifications/interfaces unspecified; dep: specification/interface classes unnamed; ctx: relies on zope.interface specification model"}
+{"id": "Q0873", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "Q0874", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "Q0875", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: input structure and how tag/distance/dirty are supplied unspecified; ctx: relies on project version formatting conventions"}
+{"id": "Q0876", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: no task or behavior described, only XML snippet; ctx: relies on project XML processing logic"}
+{"id": "Q0877", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: structure and behavior of NestedList type unspecified; dep: NestedList class interface undescribed; ctx: relies on project complex type system"}
+{"id": "Q0878", "func": 1, "param": 0, "dep": 0, "ctx": 0, "why": "func: which stream (stdout/stderr) to check is unspecified"}
+{"id": "Q0879", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: what overriding behavior the side effect should perform unspecified; dep: clone_from interface undescribed; ctx: relies on project test suite mocking conventions"}
+{"id": "Q0880", "func": 1, "param": 0, "dep": 0, "ctx": 0, "why": "func: which terminal emulators to support on non-Windows OSes and wait/blocking behavior unspecified"}

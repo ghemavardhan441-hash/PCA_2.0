@@ -1,0 +1,110 @@
+{"id": "Q0001", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: dehydrated output form unspecified; dep: packstream structure type not named; ctx: project serialization format"}
+{"id": "Q0002", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: what autofixing does is unspecified; dep: get_autofix_change interface not described; ctx: project's bug/fix model"}
+{"id": "Q0003", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: _DatetimeWithFold construction not described; ctx: project's fold-aware datetime class"}
+{"id": "Q0004", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: algebra's attributes holding these elements not given"}
+{"id": "Q0005", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: SpecParser and InfraredPlugin interfaces not described; ctx: plugin spec/vars layout"}
+{"id": "Q0006", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: how failures are reported (return, raise, log) is open; dep: filesystem/logging helpers not named; ctx: OCFL validator error conventions"}
+{"id": "Q0007", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: Duration's internal storage not given"}
+{"id": "Q0008", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: which extra data to return is open; ctx: class state not given"}
+{"id": "Q0009", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: image service class and default-service factory not named; ctx: project's image service setup"}
+{"id": "Q0010", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "Q0011", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "Q0012", "func": 1, "param": 1, "dep": 0, "ctx": 1, "why": "func: form of extracted payload (raw or decoded) open; param: Slap XML as string or parsed element; ctx: Diaspora Slap protocol details"}
+{"id": "Q0013", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: Date's internal representation not given"}
+{"id": "Q0014", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: declared interfaces only or including bases; ctx: specification's internal storage"}
+{"id": "Q0015", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "Q0016", "func": 1, "param": 1, "dep": 1, "ctx": 1, "why": "func: log format and rotation settings unspecified; param: log_callback semantics unclear; dep: pysolbase ContextFilter interface not described; ctx: project logging conventions"}
+{"id": "Q0017", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: Time's internal fields not given"}
+{"id": "Q0018", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: success criterion unspecified; ctx: API response structure unknown"}
+{"id": "Q0019", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: plugin import method and expected exception not named; ctx: project's plugin registry and test fixtures"}
+{"id": "Q0020", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "Q0021", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "Q0022", "func": 1, "param": 1, "dep": 0, "ctx": 0, "why": "func: which UUID version/algorithm to use; param: whether name is a namespace UUID or a name string"}
+{"id": "Q0023", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: how the exception is transformed is open; dep: translation helper not named; ctx: project's image exception types"}
+{"id": "Q0024", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "Q0025", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: which options and ini values to register; ctx: project's test options"}
+{"id": "Q0026", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: neo4j.Auth constructor not described; ctx: project's Auth class"}
+{"id": "Q0027", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: Krake logging configuration structure"}
+{"id": "Q0028", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: what logger state to initialize is open; ctx: project's validation logger design"}
+{"id": "Q0029", "func": 0, "param": 1, "dep": 0, "ctx": 0, "why": "param: polygon representation unspecified"}
+{"id": "Q0030", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: what a Flag complex type is; dep: complex-type base class not named; ctx: project's type system"}
+{"id": "Q0031", "func": 0, "param": 1, "dep": 1, "ctx": 1, "why": "param: cur as path, list or file object unclear; dep: _merge_multi_success interface not described; ctx: project's .cur file format"}
+{"id": "Q0032", "func": 0, "param": 1, "dep": 1, "ctx": 1, "why": "param: observed_resource schema format unclear; dep: update_last_observed_manifest_dict interface not described; ctx: list length control dict format"}
+{"id": "Q0033", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: interface's internal implied/bases storage"}
+{"id": "Q0034", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: what resolving dict_merge means; dep: dict_merge not described; ctx: project's merge mechanism"}
+{"id": "Q0035", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: Duration constructor and fields not given"}
+{"id": "Q0036", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "Q0037", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: certificate subject and validity unspecified; dep: crypto library and CertificatePair not described; ctx: hook configuration structure"}
+{"id": "Q0038", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: spectrogram's freq_axis/data layout not given"}
+{"id": "Q0039", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: Configuration class constructor not described; ctx: project's configuration list"}
+{"id": "Q0040", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: what None means and how invalid values are rejected; ctx: attribute storage and enums module"}
+{"id": "Q0041", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: how Date is built from the clock"}
+{"id": "Q0042", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: plugin add method and expected exception not named; ctx: project's plugin spec and test fixtures"}
+{"id": "Q0043", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: where the cache retention setting is stored"}
+{"id": "Q0044", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: email title/body content unspecified; ctx: project data and templates"}
+{"id": "Q0045", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "Q0046", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: directlyProvides/directlyProvidedBy not named; ctx: project's declaration machinery"}
+{"id": "Q0047", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: what is deleted and how is unspecified; dep: storage deletion API not named; ctx: planb-swiftsync .del file format"}
+{"id": "Q0048", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: observer stop API not described; ctx: controller's observer registry"}
+{"id": "Q0049", "func": 1, "param": 1, "dep": 1, "ctx": 1, "why": "func: directory traversal and stop rules unspecified; param: role of basename unclear; dep: module loader not named; ctx: build_rules conventions"}
+{"id": "Q0050", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "Q0051", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: project's error type for invalid input"}
+{"id": "Q0052", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: structure of received arguments and specs"}
+{"id": "Q0053", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: what counts as an internal link; dep: standard callbacks not named; ctx: project's link handling"}
+{"id": "Q0054", "func": 1, "param": 1, "dep": 0, "ctx": 1, "why": "func: how the name is derived; param: URI kind/format; ctx: project's plugin naming rules"}
+{"id": "Q0055", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: which state to initialize; ctx: validator's attributes"}
+{"id": "Q0056", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "Q0057", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: which column to return; dep: acol_manager interface not described; ctx: project's table storage"}
+{"id": "Q0058", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "Q0059", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: Time's internal tzinfo attribute"}
+{"id": "Q0060", "func": 1, "param": 0, "dep": 0, "ctx": 0, "why": "func: which identifier forms count and how strict"}
+{"id": "Q0061", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: DateTime's internal time/tz fields"}
+{"id": "Q0062", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: exact token rules for dots and whitespace not fully defined; ctx: lexer's stream and token stack state"}
+{"id": "Q0063", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: which store fields go in the dicts; ctx: where stores come from"}
+{"id": "Q0064", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "Q0065", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: rules mapping files to roles unspecified; ctx: SciELO package naming rules"}
+{"id": "Q0066", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: what to update on change unspecified; dep: resolution-order/dependents helpers not named; ctx: interface specification internals"}
+{"id": "Q0067", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: Record's keys/values internals"}
+{"id": "Q0068", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: time axis attribute of the object"}
+{"id": "Q0069", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: sort key and context update unspecified; ctx: project's context structure"}
+{"id": "Q0070", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: PluginManager constructor not described; ctx: plugins conf format"}
+{"id": "Q0071", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: structure of version pieces input"}
+{"id": "Q0072", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "Q0073", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: acol_manager interface not described; ctx: project's object storage"}
+{"id": "Q0074", "func": 0, "param": 1, "dep": 1, "ctx": 1, "why": "param: schema format unspecified; dep: comment-capable YAML mapping API not named; ctx: project's schema and config structures"}
+{"id": "Q0075", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "Q0076", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: parent link and attribute storage"}
+{"id": "Q0077", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: what is yielded unspecified; ctx: where parsers are stored"}
+{"id": "Q0078", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: spectrogram start time and time axis attributes"}
+{"id": "Q0079", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: only a parameter is described, code's behaviour open; ctx: parser class it belongs to"}
+{"id": "Q0080", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: where the component name is defined"}
+{"id": "Q0081", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: Duration's internal storage"}
+{"id": "Q0082", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: transformation unspecified; dep: translation helper not named; ctx: project's exception types"}
+{"id": "Q0083", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: class attribute holding in_style"}
+{"id": "Q0084", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: secret data keys and hook URL format"}
+{"id": "Q0085", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: spectrum's data and axis attributes"}
+{"id": "Q0086", "func": 1, "param": 1, "dep": 0, "ctx": 1, "why": "func: whether to return or print output; param: args format; ctx: project's shell execution helper"}
+{"id": "Q0087", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: in-place or new object and resampling method; dep: interpolation method not named; ctx: spectrogram attributes"}
+{"id": "Q0088", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "Q0089", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: subject text and date format unspecified; ctx: project's email conventions"}
+{"id": "Q0090", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "Q0091", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: criterion for ignoring the date unspecified; ctx: project's state/config"}
+{"id": "Q0092", "func": 1, "param": 0, "dep": 0, "ctx": 0, "why": "func: precision/rounding approach beyond the examples is open"}
+{"id": "Q0093", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: Duration constructor not described; ctx: project's Duration class"}
+{"id": "Q0094", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: ResourceRef/ApiObject fields not described; ctx: project's data model"}
+{"id": "Q0095", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "Q0096", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: certificate parameters unspecified; dep: certificate tooling not named; ctx: repository's CA storage"}
+{"id": "Q0097", "func": 1, "param": 0, "dep": 0, "ctx": 0, "why": "func: whether xref elements or only their tags are dropped"}
+{"id": "Q0098", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: which dates and revision semantics unclear; ctx: item's revision history structure"}
+{"id": "Q0099", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: protocol handler registry not named; ctx: supported versions defined in project"}
+{"id": "Q0100", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: which connection versions support it"}
+{"id": "Q0101", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: where response headers are stored"}
+{"id": "Q0102", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: DateTime's internal date attribute"}
+{"id": "Q0103", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: message-fetch method not named; ctx: connection's response queues"}
+{"id": "Q0104", "func": 1, "param": 1, "dep": 1, "ctx": 1, "why": "func: what validation checks; param: data format unknown; dep: validator not named; ctx: project's validation rules"}
+{"id": "Q0105", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: AST shape and precedence handling open; ctx: parser's operation stack"}
+{"id": "Q0106", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: which checks and how errors are reported; dep: digest/filesystem helpers not named; ctx: OCFL validator conventions"}
+{"id": "Q0107", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: add_project interface not described; ctx: project build structures"}
+{"id": "Q0108", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "Q0109", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: plugin add method and expected exception not named; ctx: project fixture and plugin types"}
+{"id": "Q0110", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: where the configurations list is stored"}

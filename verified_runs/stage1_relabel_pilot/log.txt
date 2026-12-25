@@ -1,0 +1,149 @@
+key check OK: openai:gpt-4.1-mini
+key check OK: gemini:gemini-2.5-flash
+key check FAILED: deepseek:deepseek-v4-flash: LLMError: deepseek:deepseek-v4-flash failed after 1 attempts: Error code: 401 - {'error': {'message': 'Authentication Fails, Your api key: ****4oC6 is invalid (request_id: 8c9811e4-e592-4819-9422-71ccdcf94ea4)', 'type': 'authentication_error', 'param': None, 'code': 'authentication_error'}}
+key check OK: openai:gpt-4.1-mini
+key check OK: gemini:gemini-2.5-flash
+key check FAILED: sarvam:deepseekv4.1-flash-1214: LLMError: sarvam:deepseekv4.1-flash-1214 failed after 1 attempts: Error code: 403 - {'error': {'message': 'Invalid or missing authentication credentials', 'code': 'invalid_api_key_error', 'request_id': '20261223_4294add4-c799-465d-b3d6-4eed52a886f5'}}
+key check OK: openai:gpt-4.1-mini
+key check FAILED: gemini:gemini-2.5-flash: LLMError: gemini:gemini-2.5-flash failed after 1 attempts: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+key check FAILED: sarvam:deepseekv4.1-flash-1214: LLMError: sarvam:deepseekv4.1-flash-1214 failed after 1 attempts: Error code: 403 - {'error': {'message': 'Invalid or missing authentication credentials', 'code': 'invalid_api_key_error', 'request_id': '20261223_ad79cf18-7133-4eba-b042-eda193e5564b'}}
+key check OK: openai:gpt-4.1-mini
+key check OK: gemini:gemini-2.5-flash
+key check OK: sarvam:deepseekv4.1-flash-1214
+key check OK: openai:gpt-4.1-mini
+key check OK: gemini:gemini-2.5-flash
+key check OK: sarvam:deepseekv4.1-flash-1214
+key check OK: openai:gpt-4.1-mini
+key check OK: gemini:gemini-2.5-flash
+key check OK: sarvam:deepseekv4.1-flash-1214
+779 labelled rows with a prompt -> 301 unique prompts ({'coderEval': 192, 'swe-bench': 109})
+--limit: labelling the first 10 prompts only
+openai:gpt-4.1-mini: 0 cached, 10 to label
+  openai:gpt-4.1-mini: 10/10 done, 10 labelled so far
+gemini:gemini-2.5-flash: 0 cached, 10 to label
+  gemini:gemini-2.5-flash: 10/10 done, 10 labelled so far
+sarvam:deepseekv4.1-flash-1214: 0 cached, 10 to label
+  sarvam:deepseekv4.1-flash-1214: 10/10 done, 10 labelled so far
+# Prompt-only relabelling pilot
+
+Unique prompts: 10; labelled by all 3 annotators: 10. Failed calls: {'openai:gpt-4.1-mini': 0, 'gemini:gemini-2.5-flash': 0, 'sarvam:deepseekv4.1-flash-1214': 0}.
+
+| Type | Fleiss κ | Unanimous | Majority prevalence | Released-label prevalence | κ majority vs released |
+|---|---|---|---|---|---|
+| Functional | 0.722 | 80% | 0.6 | 0.7 | -0.087 |
+| Parametric | 0.33 | 50% | 0.5 | 0.7 | 0.2 |
+| Dependency | 0.722 | 80% | 0.4 | 0.5 | 0.4 |
+| Contextual | 0.426 | 60% | 0.3 | 0.5 | 0.6 |
+
+Mean Fleiss κ: **0.55** (0.41–0.60 moderate, 0.61–0.80 substantial).
+
+Pairwise Cohen κ:
+```
+{
+ "Functional": {
+  "openai:gpt-4.1-mini vs gemini:gemini-2.5-flash": 0.783,
+  "openai:gpt-4.1-mini vs sarvam:deepseekv4.1-flash-1214": 0.6,
+  "gemini:gemini-2.5-flash vs sarvam:deepseekv4.1-flash-1214": 0.8
+ },
+ "Parametric": {
+  "openai:gpt-4.1-mini vs gemini:gemini-2.5-flash": 0.4,
+  "openai:gpt-4.1-mini vs sarvam:deepseekv4.1-flash-1214": 0.194,
+  "gemini:gemini-2.5-flash vs sarvam:deepseekv4.1-flash-1214": 0.6
+ },
+ "Dependency": {
+  "openai:gpt-4.1-mini vs gemini:gemini-2.5-flash": 0.8,
+  "openai:gpt-4.1-mini vs sarvam:deepseekv4.1-flash-1214": 0.783,
+  "gemini:gemini-2.5-flash vs sarvam:deepseekv4.1-flash-1214": 0.6
+ },
+ "Contextual": {
+  "openai:gpt-4.1-mini vs gemini:gemini-2.5-flash": 0.737,
+  "openai:gpt-4.1-mini vs sarvam:deepseekv4.1-flash-1214": 0.444,
+  "gemini:gemini-2.5-flash vs sarvam:deepseekv4.1-flash-1214": 0.286
+ }
+}
+```
+
+Human audit sheets: human_audit_annotator_A.xlsx / _B.xlsx (100 prompts, blinded).
+key check OK: openai:gpt-4.1-mini
+key check OK: gemini:gemini-2.5-flash
+key check OK: sarvam:deepseekv4.1-flash-1214
+779 labelled rows with a prompt -> 301 unique prompts ({'coderEval': 192, 'swe-bench': 109})
+openai:gpt-4.1-mini: 10 cached, 291 to label
+  openai:gpt-4.1-mini: 25/291 done, 35 labelled so far
+  openai:gpt-4.1-mini: 50/291 done, 60 labelled so far
+  openai:gpt-4.1-mini: 75/291 done, 85 labelled so far
+  openai:gpt-4.1-mini: 100/291 done, 110 labelled so far
+  openai:gpt-4.1-mini: 125/291 done, 135 labelled so far
+  openai:gpt-4.1-mini: 150/291 done, 160 labelled so far
+  openai:gpt-4.1-mini: 175/291 done, 185 labelled so far
+  openai:gpt-4.1-mini: 200/291 done, 210 labelled so far
+  openai:gpt-4.1-mini: 225/291 done, 235 labelled so far
+  openai:gpt-4.1-mini: 250/291 done, 260 labelled so far
+  openai:gpt-4.1-mini: 275/291 done, 285 labelled so far
+  openai:gpt-4.1-mini: 291/291 done, 301 labelled so far
+gemini:gemini-2.5-flash: 10 cached, 291 to label
+  gemini:gemini-2.5-flash: 25/291 done, 33 labelled so far
+  gemini:gemini-2.5-flash: 50/291 done, 58 labelled so far
+  gemini:gemini-2.5-flash: 75/291 done, 83 labelled so far
+  gemini:gemini-2.5-flash: 100/291 done, 106 labelled so far
+  gemini:gemini-2.5-flash: 125/291 done, 131 labelled so far
+  gemini:gemini-2.5-flash: 150/291 done, 156 labelled so far
+  gemini:gemini-2.5-flash: 175/291 done, 178 labelled so far
+  gemini:gemini-2.5-flash: 200/291 done, 201 labelled so far
+  gemini:gemini-2.5-flash: 225/291 done, 226 labelled so far
+  gemini:gemini-2.5-flash: 250/291 done, 249 labelled so far
+  gemini:gemini-2.5-flash: 275/291 done, 272 labelled so far
+  gemini:gemini-2.5-flash: 291/291 done, 287 labelled so far
+sarvam:deepseekv4.1-flash-1214: 10 cached, 291 to label
+  sarvam:deepseekv4.1-flash-1214: 25/291 done, 35 labelled so far
+  sarvam:deepseekv4.1-flash-1214: 50/291 done, 60 labelled so far
+  sarvam:deepseekv4.1-flash-1214: 75/291 done, 85 labelled so far
+  sarvam:deepseekv4.1-flash-1214: 100/291 done, 110 labelled so far
+  sarvam:deepseekv4.1-flash-1214: 125/291 done, 135 labelled so far
+  sarvam:deepseekv4.1-flash-1214: 150/291 done, 160 labelled so far
+  sarvam:deepseekv4.1-flash-1214: 175/291 done, 185 labelled so far
+  sarvam:deepseekv4.1-flash-1214: 200/291 done, 210 labelled so far
+  sarvam:deepseekv4.1-flash-1214: 225/291 done, 235 labelled so far
+  sarvam:deepseekv4.1-flash-1214: 250/291 done, 260 labelled so far
+  sarvam:deepseekv4.1-flash-1214: 275/291 done, 285 labelled so far
+  sarvam:deepseekv4.1-flash-1214: 291/291 done, 301 labelled so far
+# Prompt-only relabelling pilot
+
+Unique prompts: 301; labelled by all 3 annotators: 287. Failed calls: {'openai:gpt-4.1-mini': 0, 'gemini:gemini-2.5-flash': 14, 'sarvam:deepseekv4.1-flash-1214': 0}.
+
+| Type | Fleiss κ | Unanimous | Majority prevalence | Released-label prevalence | κ majority vs released |
+|---|---|---|---|---|---|
+| Functional | 0.334 | 67% | 0.808 | 0.728 | 0.331 |
+| Parametric | 0.312 | 48% | 0.498 | 0.463 | 0.624 |
+| Dependency | 0.178 | 40% | 0.39 | 0.324 | 0.177 |
+| Contextual | 0.508 | 66% | 0.638 | 0.467 | 0.377 |
+
+Mean Fleiss κ: **0.333** (0.41–0.60 moderate, 0.61–0.80 substantial).
+
+Pairwise Cohen κ:
+```
+{
+ "Functional": {
+  "openai:gpt-4.1-mini vs gemini:gemini-2.5-flash": 0.313,
+  "openai:gpt-4.1-mini vs sarvam:deepseekv4.1-flash-1214": 0.252,
+  "gemini:gemini-2.5-flash vs sarvam:deepseekv4.1-flash-1214": 0.467
+ },
+ "Parametric": {
+  "openai:gpt-4.1-mini vs gemini:gemini-2.5-flash": 0.184,
+  "openai:gpt-4.1-mini vs sarvam:deepseekv4.1-flash-1214": 0.373,
+  "gemini:gemini-2.5-flash vs sarvam:deepseekv4.1-flash-1214": 0.398
+ },
+ "Dependency": {
+  "openai:gpt-4.1-mini vs gemini:gemini-2.5-flash": 0.355,
+  "openai:gpt-4.1-mini vs sarvam:deepseekv4.1-flash-1214": 0.223,
+  "gemini:gemini-2.5-flash vs sarvam:deepseekv4.1-flash-1214": 0.128
+ },
+ "Contextual": {
+  "openai:gpt-4.1-mini vs gemini:gemini-2.5-flash": 0.631,
+  "openai:gpt-4.1-mini vs sarvam:deepseekv4.1-flash-1214": 0.411,
+  "gemini:gemini-2.5-flash vs sarvam:deepseekv4.1-flash-1214": 0.484
+ }
+}
+```
+
+Human audit sheets: human_audit_annotator_A.xlsx / _B.xlsx (100 prompts, blinded).

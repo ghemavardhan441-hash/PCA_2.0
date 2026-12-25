@@ -1,0 +1,805 @@
+s_func,s_param,s_dep,s_ctx,y_func,y_param,y_dep,y_ctx,prompt
+0.2983224,0.118160136,0.15876657,0.017354999,0,1,0,0,"Hydrator for `Time` and `LocalTime` values.
+
+:param nanoseconds:
+:param tz:
+:return: Time"
+0.9036437,0.37995562,0.95112544,0.43377608,1,1,1,1,"Dehydrator for Point data.
+
+:param value:
+:type value: Point
+:return:"
+0.9480819,0.9680083,0.25199464,0.1985908,1,1,0,0,Call the given command(s).
+0.86690426,0.017355746,0.4304851,0.51608247,0,0,1,0,"Remove and return a random `(key, value)` pair."
+0.9670592,0.20345388,0.8279489,0.9250579,1,1,1,1,"Create the parameter style converter.
+
+Returns the parameter style converter (:class:`._converting._Converter`)."
+0.9895783,0.92311364,0.7812605,0.38884073,1,1,1,1,Try to identify whether this is a Matrix request
+0.65116245,0.9733949,0.15965353,0.3300981,1,1,0,0,"Check if value of arguments is not longer than length specified.
+
+:param args: The received arguments."
+0.74729216,0.016045159,0.21667594,0.19612513,0,1,0,1,"Wraps the 'ansible-playbook' CLI.
+
+:param ir_workspace: An Infrared Workspace object represents the active
+workspace
+:param ir_plugin: An InfraredPlugin object of the current plugin
+:param playbook_path: the playbook to invoke
+:param verbose: Ansible verbosity level
+:param extra_vars: dict. Passed to Ansible as extra-vars
+:param ansible_args: dict of ansible-playbook arguments to plumb down
+    directly to Ansible."
+0.97690445,0.9799069,0.86398304,0.26737362,0,1,1,0,"Decorator to wrap a function with a memoizing callable that saves
+results in a cache."
+0.5018609,0.8772392,0.044138428,0.007824954,0,1,0,0,"Decorator to wrap a function with a memoizing callable that saves
+up to `maxsize` results based on a Least Frequently Used (LFU)
+algorithm."
+0.99068123,0.9158244,0.649001,0.30121014,1,0,0,1,"Define this to return the implementation in use,
+without the 'Py' or 'Fallback' suffix."
+0.9861514,0.93333817,0.85150677,0.6285948,0,1,0,1,"Compute integral (scale for a histogram).
+
+*bins* contain values, and *edges* form the mesh
+for the integration.
+Their format is defined in :class:`.histogram` description."
+0.9494692,0.8511558,0.05579923,0.047364686,1,1,1,1,"""{
+    ""artigo02-gf03.tiff"": ""/path/artigo02-gf03.tiff"",
+    ""artigo02-gf03.jpg"": ""/path/artigo02-gf03.jpg"",
+    ""artigo02-gf03.png"": ""/path/artigo02-gf03.png"",
+}"
+0.9318079,0.61129737,0.3829018,0.007983536,1,0,0,0,Build a top-level parser and its subparsers and return them as a tuple.
+0.2983224,0.118160136,0.15876657,0.017354999,1,1,0,0,"Hydrator for `Time` and `LocalTime` values.
+
+:param nanoseconds:
+:param tz:
+:return: Time"
+0.9036437,0.37995562,0.95112544,0.43377608,1,1,0,1,"Dehydrator for Point data.
+
+:param value:
+:type value: Point
+:return:"
+0.94684356,0.90469795,0.47314674,0.67200744,1,0,1,1,"Return the keys of the record.
+
+:return: list of key names"
+0.9480819,0.9680083,0.25199464,0.1985908,1,1,0,0,Call the given command(s).
+0.9670592,0.20345388,0.8279489,0.9250579,1,0,1,1,"Create the parameter style converter.
+
+Returns the parameter style converter (:class:`._converting._Converter`)."
+0.7090209,0.8806111,0.015066082,0.032239,1,1,0,0,"Set the bytes used to delimit slice points.
+
+Args:
+    before: Split file before these delimiters.
+    after: Split file after these delimiters."
+0.9895783,0.92311364,0.7812605,0.38884073,1,1,1,0,Try to identify whether this is a Matrix request
+0.87170434,0.0774694,0.9256153,0.84796256,1,0,1,1,Gets the workspace manager.
+0.65116245,0.9733949,0.15965353,0.3300981,0,1,1,0,"Check if value of arguments is not longer than length specified.
+
+:param args: The received arguments."
+0.74729216,0.016045159,0.21667594,0.19612513,1,1,1,1,"Wraps the 'ansible-playbook' CLI.
+
+:param ir_workspace: An Infrared Workspace object represents the active
+workspace
+:param ir_plugin: An InfraredPlugin object of the current plugin
+:param playbook_path: the playbook to invoke
+:param verbose: Ansible verbosity level
+:param extra_vars: dict. Passed to Ansible as extra-vars
+:param ansible_args: dict of ansible-playbook arguments to plumb down
+    directly to Ansible."
+0.97690445,0.9799069,0.86398304,0.26737362,0,1,1,0,"Decorator to wrap a function with a memoizing callable that saves
+results in a cache."
+0.5018609,0.8772392,0.044138428,0.007824954,0,1,0,0,"Decorator to wrap a function with a memoizing callable that saves
+up to `maxsize` results based on a Least Frequently Used (LFU)
+algorithm."
+0.99068123,0.9158244,0.649001,0.30121014,1,0,0,1,"Define this to return the implementation in use,
+without the 'Py' or 'Fallback' suffix."
+0.91616756,0.68706346,0.5185406,0.9815646,1,0,1,1,"Return a true value if we should attempt to use the C optimizations.
+
+This takes into account whether we're on PyPy and the value of the
+``PURE_PYTHON`` environment variable, as defined in `_use_c_impl`."
+0.9861514,0.93333817,0.85150677,0.6285948,1,1,0,1,"Compute integral (scale for a histogram).
+
+*bins* contain values, and *edges* form the mesh
+for the integration.
+Their format is defined in :class:`.histogram` description."
+0.98154,0.7942365,0.6478799,0.07038273,0,1,0,0,"Decorator function to add a new handler to the registry.
+
+Args:
+    hook (HookType): Hook attribute for which to register the handler.
+
+Returns:
+    callable: Decorator for registering listeners for the specified
+    hook."
+0.9935867,0.82642543,0.72958684,0.836074,1,1,1,1,"Each version SHOULD have an inventory up to that point.
+
+Also keep a record of any content digests different from those in the root inventory
+so that we can also check them when validating the content.
+
+version_dirs is an array of version directory names and is assumed to be in
+version sequence (1, 2, 3...)."
+0.9318079,0.61129737,0.3829018,0.007983536,1,0,0,0,Build a top-level parser and its subparsers and return them as a tuple.
+0.2983224,0.118160136,0.15876657,0.017354999,0,1,0,0,"Hydrator for `Time` and `LocalTime` values.
+
+:param nanoseconds:
+:param tz:
+:return: Time"
+0.9036437,0.37995562,0.95112544,0.43377608,1,1,0,1,"Dehydrator for Point data.
+
+:param value:
+:type value: Point
+:return:"
+0.9480819,0.9680083,0.25199464,0.1985908,1,1,1,0,Call the given command(s).
+0.9670592,0.20345388,0.8279489,0.9250579,1,0,1,1,"Create the parameter style converter.
+
+Returns the parameter style converter (:class:`._converting._Converter`)."
+0.9895783,0.92311364,0.7812605,0.38884073,1,1,1,0,Try to identify whether this is a Matrix request
+0.87170434,0.0774694,0.9256153,0.84796256,1,0,1,1,Gets the workspace manager.
+0.65116245,0.9733949,0.15965353,0.3300981,1,1,0,0,"Check if value of arguments is not longer than length specified.
+
+:param args: The received arguments."
+0.74729216,0.016045159,0.21667594,0.19612513,0,1,0,1,"Wraps the 'ansible-playbook' CLI.
+
+:param ir_workspace: An Infrared Workspace object represents the active
+workspace
+:param ir_plugin: An InfraredPlugin object of the current plugin
+:param playbook_path: the playbook to invoke
+:param verbose: Ansible verbosity level
+:param extra_vars: dict. Passed to Ansible as extra-vars
+:param ansible_args: dict of ansible-playbook arguments to plumb down
+    directly to Ansible."
+0.97690445,0.9799069,0.86398304,0.26737362,1,1,1,0,"Decorator to wrap a function with a memoizing callable that saves
+results in a cache."
+0.5018609,0.8772392,0.044138428,0.007824954,0,0,1,0,"Decorator to wrap a function with a memoizing callable that saves
+up to `maxsize` results based on a Least Frequently Used (LFU)
+algorithm."
+0.99068123,0.9158244,0.649001,0.30121014,1,0,0,1,"Define this to return the implementation in use,
+without the 'Py' or 'Fallback' suffix."
+0.9861514,0.93333817,0.85150677,0.6285948,0,1,0,1,"Compute integral (scale for a histogram).
+
+*bins* contain values, and *edges* form the mesh
+for the integration.
+Their format is defined in :class:`.histogram` description."
+0.9494692,0.8511558,0.05579923,0.047364686,1,1,1,1,"""{
+    ""artigo02-gf03.tiff"": ""/path/artigo02-gf03.tiff"",
+    ""artigo02-gf03.jpg"": ""/path/artigo02-gf03.jpg"",
+    ""artigo02-gf03.png"": ""/path/artigo02-gf03.png"",
+}"
+0.98154,0.7942365,0.6478799,0.07038273,0,1,0,1,"Decorator function to add a new handler to the registry.
+
+Args:
+    hook (HookType): Hook attribute for which to register the handler.
+
+Returns:
+    callable: Decorator for registering listeners for the specified
+    hook."
+0.9318079,0.61129737,0.3829018,0.007983536,1,0,0,1,Build a top-level parser and its subparsers and return them as a tuple.
+0.23282577,0.07818878,0.016724875,0.4029912,0,0,0,1,"adding support for self closing tags in syndication feeds
+Description
+
+the code for syndication feeds was written in a time where self closing tags didn't exist. but today, if an element has no text between the tags, the standard is that it should be a self closing tag. python added this functionality in 3.2 to XMLGenerator but django still doesn't use this in generating syndication feeds. this is the matter of passing a single argument to the SimplerXMLGenerator that django uses for generating feeds. since SimplerXMLGenerator directly inherits from pythons XMLGenrator, passing the arguments works with this class too .
+this is my attempt at making it right
+​https://github.com/django/django/pull/14451"
+0.19692622,0.12273742,0.013725296,0.15594639,0,0,0,0,"Django admin allows filtering using the field lookups such as ""in"", but it is impossible to include a value that contains a comma
+Description
+
+The admin site allows you to filter the queryset in the changelist in a plenty of different ways. Notably, it allows you to filter the records by multiple values (if the field's value is one of the specified value options, then such record is considered matching).
+For example, you can test it with a query string like this:
+/admin/auth/user/?username__in=johnny,viola,gordon
+Unfortunately, there is a big limitation at the moment: you can't include a value option that contains a comma (or a few).
+The function that splits the string is prepare_lookup_value, found in ​contrib.admin.util."
+0.99233186,0.6870335,0.86786455,0.7885928,0,0,0,1,"Add a management command to optimize a migration
+Description
+
+		(last modified by Raphael Gaschignard)
+
+Because the migration optimizer still has a bit of trouble with reducing operations, you often want to edit squashed migrations and re-run it through the optimizer.
+The attached patch contains an implementation of a management command, optimizemigration, that will help speed up this process.
+optimizemigration app_name migration_name reads a single migration, pass it through the optimizer, and then rewrite the result to disk. Unlike squashmigrations, this ignores things like the squashed-ness of the migration."
+0.60755837,0.037599772,0.02944257,0.63972247,1,0,0,1,"Allow parallel test runner to work with Windows/macOS `spawn` process start method.
+Description
+
+		(last modified by Brandon Navra)
+
+Python 3.8 on MacOS has changed the default start method for the multiprocessing module from fork to spawn: ​https://docs.python.org/3/library/multiprocessing.html#contexts-and-start-methods.
+When running tests with the --parallel flag, this causes the worker processes to fail with django.core.exceptions.AppRegistryNotReady: Apps aren't loaded yet. as they no longer have a copy of the parent memory state. It can also cause the workers to fail to find the cloned dbs ( {{django.db.utils.OperationalError: FATAL: database ""xxx_1"" does not exist}} ) as the db test prefix is missing.
+I have attached a patch which changes django.test.runner._init_worker (the worker initialiser for ParallelTestSuite) to run django.setup() and set the db name to one with the test_ prefix."
+0.09507965,0.044872258,0.05561985,0.059304584,0,0,0,0,"set_cookie and set_signed_cookie should accept timedelta object for max_age argument
+Description
+
+This already works for get_signed_cookie:
+>>> request.get_signed_cookie(""mykey"", max_age=timedelta(days=3))
+This is due to the underlying behaviour of TimestampSigner, which was fixed to do this in #21363.
+But for set_cookie and set_signed_cookie it accepts only a number:
+>>> response = HttpResponse()
+>>> response.set_cookie(""mykey"", max_age=timedelta(days=3))
+TypeError: int() argument must be a string, a bytes-like object or a number, not 'datetime.timedelta'"
+0.97608393,0.3313687,0.23916906,0.96863693,1,1,1,1,"AppAdmin class for customizing app listing in admin index
+Description
+
+See ​http://code.djangoproject.com/wiki/DjangoSpecifications/NfAdmin/FlexibleAppHandling for details.
+This supplements the app directive.
+As discussed with brosner and jkocherhans in #django-dev:
+<brosner> it looks reasonable, but haven't spent much time thinking about it
+<jkocherhans> mrts: I think this is clearly backwards incompatible with the current nfa api and has to go in pre 1.0 if it goes in at all
+<jkocherhans> I'm a big -1 on the order attribute and -0 on models (maybe just a different syntax), but the other stuff seems reasonable
+<mrts> jkocherhans: what's wrong with ordering?
+<jkocherhans> it just feels like the wrong place to specify it
+<jkocherhans> it's a global issue, and an issue any particular app should handle
+<mrts> my use case: I have a lot of functionality exposed to somewhat dumb users
+<mrts> and they have trouble finding the right bits in the admin interface
+ ordering is only used in context of admin index
+ I would like to put the important apps to top and collapse the rest
+<jkocherhans> exactly. what should 3rd party apps put there? therein lies my objection.
+<mrts> well, I'd say decouple admin from models (as nfa already does) and don't specify any admin options at all -- users are free to customize things with AppAdmin
+<jkocherhans> I guess not if using a AppAdmin class is optional. I was originally thinking it would replace model registration with an admin site.
+<mrts> jkocherhans: yeah, that's what I kinda meant... it looks more coherent this way
+ jkocherhans: and it may solve some of the issues register() currently has
+<jkocherhans> mrts: I'm gonna have to let it sit for awhile. I'm trying to think of what else an AdminApp class would do besides being a coathanger for a few attributes, nothing is coming to mind.
+<mrts> jkocherhans: but jezdez has a point -- it would also provide easy bridging for app instances	
+Example syntax follows.
+class BarModelAdmin(admin.ModelAdmin):
+ description = 'A bar is a bar is a bar'
+ ...
+class FooAppAdmin(admin.AppAdmin):
+	app = settings.INSTALLED_APPS[0]
+	name = ""Foo"" # overrides app().name
+	description = ""An application that does foo""
+	style = {'classes' : ('collapse',)}
+	order = 1
+	models = ( # model order in this list determines their display order in app block
+	 (BarModel, BarModelAdmin),
+	 (BazModel, None), # use default ModelAdmin, don't show description
+ )
+admin.site.register(FooAppAdmin) # no need for the tedious for model in [A, B, C, D]: admin.site.register(model)"
+0.97938263,0.35557067,0.13148576,0.8968105,0,0,0,1,"Add transaction handling to Changelist list_editable processing.
+Description
+
+It seems that changelist_view in Django admin is missing a transaction. Since the view may change data in database, it should be wrapped in a transaction to prevent unexpected states in case of errors."
+0.691658,0.0096030785,0.2033246,0.75478214,1,0,0,1,"Mitigate the BREACH attack
+Description
+
+		(last modified by Nick Pope)
+
+The BREACH attack (​https://breachattack.com/) was published in 2013. The Django project responded soon after (​https://www.djangoproject.com/weblog/2013/aug/06/breach-and-django/) suggesting users to basically stop using gzip. CSRF masking was implemented in 2016 (#20869).
+In April 2022, a paper called ""Heal The Breach"" was published, suggesting a mitigation that does not depend on masking specific tokens or injecting data into HTML. It is rather a generic and effective mitigation. It suggests adding randomness to the compressed response by injecting random bytes in the gzip filename field of the gzip stream: ​https://ieeexplore.ieee.org/document/9754554
+Telling users to disable gzip is not great for bandwidth consumption. I propose that Django should implement ""Heal The Breach"" with sensible default."
+0.75155413,0.009414532,0.068745434,0.2292245,1,0,0,1,"Allow ManyToManyField using a intermediary table to be defined as symmetrical.
+Description
+
+Thanks to the work made by Collin Anderson in #9475 I think we can remove the check
+""fields.E332 Many-to-many fields with intermediate tables must not be symmetrical."" with a little adjustment.
+This change was discussed in the django-dev mailing list ​https://groups.google.com/forum/#!topic/django-developers/BuT0-Uq8pyc.
+This would let have
+class Person(models.Model):
+	name = models.CharField(max_length=20)
+	friends = models.ManyToManyField('self', through='Friendship')
+class Friendship(models.Model):
+	first = models.ForeignKey(Person, models.CASCADE, related_name=""+"")
+	second = models.ForeignKey(Person, models.CASCADE)
+	friendship_date = models.DateTimeField()
+and just do something like
+joe.friends.add(anna, through_defaults={'friendship_date': date.datetime(...)})
+where currently we would have to do
+joe.friends.add(anna, through_defaults={'friendship_date': date.datetime(...)})
+anna.friends.add(joe, through_defaults={'friendship_date': date.datetime(...)})"
+0.8018936,0.009907662,0.069641344,0.25282413,1,0,0,1,"sqlsequencereset should inform that no sequences found.
+Description
+
+This just came up on IRC, because someone was expecting sqlsequencereset to provide resets for the auto-increment values for an SQLite table.
+Running python manage.py sqlsequencereset <myapp> provides no output if there are no results returned by connection.ops.sequence_reset_sql (see ​here)
+So the user has no idea if it failed, succeeded, or they got the invocation wrong (assuming they're not familiar enough with Django to know that invoking it wrong will raise a CommandError).
+I'd suggest it should avoid ambiguity, so if len(statements) == 0 it should raise CommandError and say there's nothing to do. Bonus points if it also sniffs the connection backend to know if there is anything it could do, and if there's not, report that sqlsequencereset isn't necessary/available for that backend."
+0.9222829,0.026215727,0.14014274,0.77293503,0,0,0,0,"Add support for adding non-key columns to indexes
+Description
+
+		(last modified by Hannes Ljungberg)
+
+Postgres got support for the INCLUDE clause in CREATE INDEX. This can be used to add non-key columns to the index.
+CREATE INDEX idx
+	ON t1 ( col1 )
+	INCLUDE ( col2 );
+This allows for Index Only Scans on queries like:
+SELECT col1, col2 FROM t1 WHERE t1 = 'foo';
+More info:
+​https://www.postgresql.org/docs/current/sql-createindex.html
+​https://use-the-index-luke.com/blog/2019-04/include-columns-in-btree-indexes
+​https://www.postgresql.org/docs/current/indexes-index-only-scans.html
+The idea is to add an additional kwarg to Index to support this:
+Index(
+	name='some-idx',
+	fields=['headline'],
+	include=['pub_date']
+)
+One of the biggest possibilities of this feature is to add included columns to unique indexes and use them to perform Index Only Scans. This would require adding the same kwarg to UniqueConstraint. The implementation would be a lot like the condition kwargs to both Index and UniqueConstraint.
+At the moment the only Django-supported database that can use this feature is Postgres but it's also supported by Microsoft SQL Server and IBM Db2 with the same syntax. Because of this I think it shouldn't be implemented as a postgres only feature but exposed on BaseDatabaseSchemaEditor to ease the adding of support when/if sqlite or mariadb/mysql get it."
+0.9158979,0.073166,0.028765835,0.7305862,1,0,0,1,"Support callable values in through_defaults.
+Description
+
+Ticket #9475 gave us through_defaults but unlike the defaults argument of get_or_create [1] or the default argument of any model field, it doesn't allow callable values.
+Callable values are passed through without being evaluated so the exact behavior depends on the fields. With a CharField for example, the repr() of the function will be saved to the database which is most likely not what the user is expecting.
+I took a look at the original ticket and pull request but couldn't find a mention of this use-case (ctrl+F for the word ""callable"") so it seems that it was an oversight rather than a deliberate design decision.
+Code-wise, fixing this is actually pretty straightforward and doesn't seem to cause any regression (see attached pull request).
+[1] ​https://docs.djangoproject.com/en/dev/ref/models/querysets/#django.db.models.query.QuerySet.get_or_create"
+0.9380299,0.026977032,0.27067283,0.86706775,1,0,0,1,"Add support to reset sequences on SQLite
+Description
+
+Can use the internal sqlite_sequence table:
+​https://sqlite.org/fileformat2.html#seqtab"
+0.79909796,0.010339145,0.095003314,0.112142585,0,0,0,0,"Make django.utils.text.slugify() strip dashes and underscores
+Description
+
+		(last modified by Elinaldo do Nascimento Monteiro)
+
+Bug generation slug
+Example:
+from django.utils import text
+text.slugify(""___This is a test ---"")
+output: ___this-is-a-test-
+Improvement after correction
+from django.utils import text
+text.slugify(""___This is a test ---"")
+output: this-is-a-test
+​PR"
+0.9800361,0.07049247,0.13610189,0.6378829,1,1,0,0,"timesince 'depth' parameter
+Description
+
+		(last modified by Toby Such)
+
+Discussed ​here. The timesince function is a bit limiting as it is right now. A depth parameter should be added to configure how many values are shown. The depth parameter should be defaulted to 2 as this is how the current implementation behaves. The existing rule of values having to be adjacent to one another should still remain.
+The logic for calculating the time since, before formatting should also be pulled out of the function and placed in its own so that custom implementations can be created.
+For example:
+With a depth of one it should always display as ""1 week"" or ""3 years"" etc.
+With a depth of two: ""1 week, 3 days"" or ""3 years, 7 months""
+With a depth of three: ""1 week, 3 days, 5 hours"" or ""3 years, 7 months, 2 weeks"""
+0.97226477,0.086987026,0.20034927,0.69239295,0,0,0,1,"Improve error messages from forgetting to call .as_view() on a CBV
+Description
+
+		(last modified by Angus Holder)
+
+We can detect early-on that the user has forgotten to call .as_view() on their CBV when passing it into path(). For:
+urlpatterns = [
+	path('home', HomeView)
+]
+The error currently happens only when you first load the route (rather than when constructing the routes), and looks like
+Internal Server Error: /
+Traceback (most recent call last):
+ File ""C:\Users\Angus\.virtualenvs\django-WBTbdxDv\lib\site-packages\django\core\handlers\exception.py"", line 47, in inner
+	response = get_response(request)
+ File ""C:\Users\Angus\.virtualenvs\django-WBTbdxDv\lib\site-packages\django\core\handlers\base.py"", line 179, in _get_response
+	response = wrapped_callback(request, *callback_args, **callback_kwargs)
+TypeError: __init__() takes 1 positional argument but 2 were given
+Which is especially hard to work out given that the traceback doesn't even include any of the user's own code, and this is an error that's easy for beginners to run into when first using CBVs.
+My PR changes it to fail early, inside the call to django.urls.path(), with a clear error:
+URL route 'foo' should pass in 'EmptyCBView.as_view()' instead of 'EmptyCBView'
+Pull request: ​https://github.com/django/django/pull/13682"
+0.23883192,0.021809168,0.33157393,0.70047903,0,1,0,1,"Add a 'durable' flag to transaction.atomic()
+Description
+
+As discussed ​on Twitter following ​David Seddon's blog post.
+transaction.atomic() guarantees the wrapped database operations is *atomic* - at the end of its wrapped block, operations within that block will all be applied, or all rolled back. In some situations it's also useful to guarantee that the wrapped operations are *durable* - at the end of the wrapped block, all operations have definitely been committed. atomic() doesn't guarantee this at the moment since its use may be wrapped by *another* atomic() higher in the stack, delaying the commit.
+David Seddon's technique to guarantee durability is to wrap atomic() to first check if an atomic() is already active for the current connection (in other words, connection.get_autocommit() returns False), and raise an error if so.
+On Twitter, Ian Foote suggested adding a durable flag to atomic() to add this behaviour to Django, to which Aymeric Augustin said it sounds like a good idea."
+0.92346555,0.16920689,0.08948641,0.9506483,0,0,0,0,"Add support for fixtures compression in dumpdata
+Description
+
+Since loaddata command support compressed fixtures [1] loading, I would propose to add fixtures compression support in dumpdata command.
+[1] ​https://docs.djangoproject.com/en/dev/ref/django-admin/#compressed-fixtures"
+0.23282577,0.07818878,0.016724875,0.4029912,0,0,0,1,"adding support for self closing tags in syndication feeds
+Description
+
+the code for syndication feeds was written in a time where self closing tags didn't exist. but today, if an element has no text between the tags, the standard is that it should be a self closing tag. python added this functionality in 3.2 to XMLGenerator but django still doesn't use this in generating syndication feeds. this is the matter of passing a single argument to the SimplerXMLGenerator that django uses for generating feeds. since SimplerXMLGenerator directly inherits from pythons XMLGenrator, passing the arguments works with this class too .
+this is my attempt at making it right
+​https://github.com/django/django/pull/14451"
+0.19692622,0.12273742,0.013725296,0.15594639,0,0,0,0,"Django admin allows filtering using the field lookups such as ""in"", but it is impossible to include a value that contains a comma
+Description
+
+The admin site allows you to filter the queryset in the changelist in a plenty of different ways. Notably, it allows you to filter the records by multiple values (if the field's value is one of the specified value options, then such record is considered matching).
+For example, you can test it with a query string like this:
+/admin/auth/user/?username__in=johnny,viola,gordon
+Unfortunately, there is a big limitation at the moment: you can't include a value option that contains a comma (or a few).
+The function that splits the string is prepare_lookup_value, found in ​contrib.admin.util."
+0.99233186,0.6870335,0.86786455,0.7885928,0,0,0,1,"Add a management command to optimize a migration
+Description
+
+		(last modified by Raphael Gaschignard)
+
+Because the migration optimizer still has a bit of trouble with reducing operations, you often want to edit squashed migrations and re-run it through the optimizer.
+The attached patch contains an implementation of a management command, optimizemigration, that will help speed up this process.
+optimizemigration app_name migration_name reads a single migration, pass it through the optimizer, and then rewrite the result to disk. Unlike squashmigrations, this ignores things like the squashed-ness of the migration."
+0.60755837,0.037599772,0.02944257,0.63972247,1,0,0,1,"Allow parallel test runner to work with Windows/macOS `spawn` process start method.
+Description
+
+		(last modified by Brandon Navra)
+
+Python 3.8 on MacOS has changed the default start method for the multiprocessing module from fork to spawn: ​https://docs.python.org/3/library/multiprocessing.html#contexts-and-start-methods.
+When running tests with the --parallel flag, this causes the worker processes to fail with django.core.exceptions.AppRegistryNotReady: Apps aren't loaded yet. as they no longer have a copy of the parent memory state. It can also cause the workers to fail to find the cloned dbs ( {{django.db.utils.OperationalError: FATAL: database ""xxx_1"" does not exist}} ) as the db test prefix is missing.
+I have attached a patch which changes django.test.runner._init_worker (the worker initialiser for ParallelTestSuite) to run django.setup() and set the db name to one with the test_ prefix."
+0.09507965,0.044872258,0.05561985,0.059304584,0,1,0,0,"set_cookie and set_signed_cookie should accept timedelta object for max_age argument
+Description
+
+This already works for get_signed_cookie:
+>>> request.get_signed_cookie(""mykey"", max_age=timedelta(days=3))
+This is due to the underlying behaviour of TimestampSigner, which was fixed to do this in #21363.
+But for set_cookie and set_signed_cookie it accepts only a number:
+>>> response = HttpResponse()
+>>> response.set_cookie(""mykey"", max_age=timedelta(days=3))
+TypeError: int() argument must be a string, a bytes-like object or a number, not 'datetime.timedelta'"
+0.97608393,0.3313687,0.23916906,0.96863693,1,1,1,1,"AppAdmin class for customizing app listing in admin index
+Description
+
+See ​http://code.djangoproject.com/wiki/DjangoSpecifications/NfAdmin/FlexibleAppHandling for details.
+This supplements the app directive.
+As discussed with brosner and jkocherhans in #django-dev:
+<brosner> it looks reasonable, but haven't spent much time thinking about it
+<jkocherhans> mrts: I think this is clearly backwards incompatible with the current nfa api and has to go in pre 1.0 if it goes in at all
+<jkocherhans> I'm a big -1 on the order attribute and -0 on models (maybe just a different syntax), but the other stuff seems reasonable
+<mrts> jkocherhans: what's wrong with ordering?
+<jkocherhans> it just feels like the wrong place to specify it
+<jkocherhans> it's a global issue, and an issue any particular app should handle
+<mrts> my use case: I have a lot of functionality exposed to somewhat dumb users
+<mrts> and they have trouble finding the right bits in the admin interface
+ ordering is only used in context of admin index
+ I would like to put the important apps to top and collapse the rest
+<jkocherhans> exactly. what should 3rd party apps put there? therein lies my objection.
+<mrts> well, I'd say decouple admin from models (as nfa already does) and don't specify any admin options at all -- users are free to customize things with AppAdmin
+<jkocherhans> I guess not if using a AppAdmin class is optional. I was originally thinking it would replace model registration with an admin site.
+<mrts> jkocherhans: yeah, that's what I kinda meant... it looks more coherent this way
+ jkocherhans: and it may solve some of the issues register() currently has
+<jkocherhans> mrts: I'm gonna have to let it sit for awhile. I'm trying to think of what else an AdminApp class would do besides being a coathanger for a few attributes, nothing is coming to mind.
+<mrts> jkocherhans: but jezdez has a point -- it would also provide easy bridging for app instances
+Example syntax follows.
+class BarModelAdmin(admin.ModelAdmin):
+ description = 'A bar is a bar is a bar'
+ ...
+class FooAppAdmin(admin.AppAdmin):
+	app = settings.INSTALLED_APPS[0]
+	name = ""Foo"" # overrides app().name
+	description = ""An application that does foo""
+	style = {'classes' : ('collapse',)}
+	order = 1
+	models = ( # model order in this list determines their display order in app block
+	 (BarModel, BarModelAdmin),
+	 (BazModel, None), # use default ModelAdmin, don't show description
+ )
+admin.site.register(FooAppAdmin) # no need for the tedious for model in [A, B, C, D]: admin.site.register(model)"
+0.97938263,0.35557067,0.13148576,0.8968105,0,0,1,0,"Add transaction handling to Changelist list_editable processing.
+Description
+
+It seems that changelist_view in Django admin is missing a transaction. Since the view may change data in database, it should be wrapped in a transaction to prevent unexpected states in case of errors."
+0.691658,0.0096030785,0.2033246,0.75478214,0,0,0,1,"Mitigate the BREACH attack
+Description
+
+		(last modified by Nick Pope)
+
+The BREACH attack (​https://breachattack.com/) was published in 2013. The Django project responded soon after (​https://www.djangoproject.com/weblog/2013/aug/06/breach-and-django/) suggesting users to basically stop using gzip. CSRF masking was implemented in 2016 (#20869).
+In April 2022, a paper called ""Heal The Breach"" was published, suggesting a mitigation that does not depend on masking specific tokens or injecting data into HTML. It is rather a generic and effective mitigation. It suggests adding randomness to the compressed response by injecting random bytes in the gzip filename field of the gzip stream: ​https://ieeexplore.ieee.org/document/9754554
+Telling users to disable gzip is not great for bandwidth consumption. I propose that Django should implement ""Heal The Breach"" with sensible default."
+0.75155413,0.009414532,0.068745434,0.2292245,1,0,0,1,"Allow ManyToManyField using a intermediary table to be defined as symmetrical.
+Description
+
+Thanks to the work made by Collin Anderson in #9475 I think we can remove the check
+""fields.E332 Many-to-many fields with intermediate tables must not be symmetrical."" with a little adjustment.
+This change was discussed in the django-dev mailing list ​https://groups.google.com/forum/#!topic/django-developers/BuT0-Uq8pyc.
+This would let have
+class Person(models.Model):
+	name = models.CharField(max_length=20)
+	friends = models.ManyToManyField('self', through='Friendship')
+class Friendship(models.Model):
+	first = models.ForeignKey(Person, models.CASCADE, related_name=""+"")
+	second = models.ForeignKey(Person, models.CASCADE)
+	friendship_date = models.DateTimeField()
+and just do something like
+joe.friends.add(anna, through_defaults={'friendship_date': date.datetime(...)})
+where currently we would have to do
+joe.friends.add(anna, through_defaults={'friendship_date': date.datetime(...)})
+anna.friends.add(joe, through_defaults={'friendship_date': date.datetime(...)})"
+0.8018936,0.009907662,0.069641344,0.25282413,1,0,0,1,"sqlsequencereset should inform that no sequences found.
+Description
+
+This just came up on IRC, because someone was expecting sqlsequencereset to provide resets for the auto-increment values for an SQLite table.
+Running python manage.py sqlsequencereset <myapp> provides no output if there are no results returned by connection.ops.sequence_reset_sql (see ​here)
+So the user has no idea if it failed, succeeded, or they got the invocation wrong (assuming they're not familiar enough with Django to know that invoking it wrong will raise a CommandError).
+I'd suggest it should avoid ambiguity, so if len(statements) == 0 it should raise CommandError and say there's nothing to do. Bonus points if it also sniffs the connection backend to know if there is anything it could do, and if there's not, report that sqlsequencereset isn't necessary/available for that backend."
+0.9222829,0.026215727,0.14014274,0.77293503,0,0,0,0,"Add support for adding non-key columns to indexes
+Description
+
+		(last modified by Hannes Ljungberg)
+
+Postgres got support for the INCLUDE clause in CREATE INDEX. This can be used to add non-key columns to the index.
+CREATE INDEX idx
+	ON t1 ( col1 )
+	INCLUDE ( col2 );
+This allows for Index Only Scans on queries like:
+SELECT col1, col2 FROM t1 WHERE t1 = 'foo';
+More info:
+​https://www.postgresql.org/docs/current/sql-createindex.html
+​https://use-the-index-luke.com/blog/2019-04/include-columns-in-btree-indexes
+​https://www.postgresql.org/docs/current/indexes-index-only-scans.html
+The idea is to add an additional kwarg to Index to support this:
+Index(
+	name='some-idx',
+	fields=['headline'],
+	include=['pub_date']
+)
+One of the biggest possibilities of this feature is to add included columns to unique indexes and use them to perform Index Only Scans. This would require adding the same kwarg to UniqueConstraint. The implementation would be a lot like the condition kwargs to both Index and UniqueConstraint.
+At the moment the only Django-supported database that can use this feature is Postgres but it's also supported by Microsoft SQL Server and IBM Db2 with the same syntax. Because of this I think it shouldn't be implemented as a postgres only feature but exposed on BaseDatabaseSchemaEditor to ease the adding of support when/if sqlite or mariadb/mysql get it."
+0.9158979,0.073166,0.028765835,0.7305862,1,0,0,1,"Support callable values in through_defaults.
+Description
+
+Ticket #9475 gave us through_defaults but unlike the defaults argument of get_or_create [1] or the default argument of any model field, it doesn't allow callable values.
+Callable values are passed through without being evaluated so the exact behavior depends on the fields. With a CharField for example, the repr() of the function will be saved to the database which is most likely not what the user is expecting.
+I took a look at the original ticket and pull request but couldn't find a mention of this use-case (ctrl+F for the word ""callable"") so it seems that it was an oversight rather than a deliberate design decision.
+Code-wise, fixing this is actually pretty straightforward and doesn't seem to cause any regression (see attached pull request).
+[1] ​https://docs.djangoproject.com/en/dev/ref/models/querysets/#django.db.models.query.QuerySet.get_or_create"
+0.9380299,0.026977032,0.27067283,0.86706775,1,1,1,1,"Add support to reset sequences on SQLite
+Description
+
+Can use the internal sqlite_sequence table:
+​https://sqlite.org/fileformat2.html#seqtab"
+0.79909796,0.010339145,0.095003314,0.112142585,1,0,0,0,"Make django.utils.text.slugify() strip dashes and underscores
+Description
+
+		(last modified by Elinaldo do Nascimento Monteiro)
+
+Bug generation slug
+Example:
+from django.utils import text
+text.slugify(""___This is a test ---"")
+output: ___this-is-a-test-
+Improvement after correction
+from django.utils import text
+text.slugify(""___This is a test ---"")
+output: this-is-a-test
+​PR"
+0.9800361,0.07049247,0.13610189,0.6378829,1,1,0,0,"timesince 'depth' parameter
+Description
+
+		(last modified by Toby Such)
+
+Discussed ​here. The timesince function is a bit limiting as it is right now. A depth parameter should be added to configure how many values are shown. The depth parameter should be defaulted to 2 as this is how the current implementation behaves. The existing rule of values having to be adjacent to one another should still remain.
+The logic for calculating the time since, before formatting should also be pulled out of the function and placed in its own so that custom implementations can be created.
+For example:
+With a depth of one it should always display as ""1 week"" or ""3 years"" etc.
+With a depth of two: ""1 week, 3 days"" or ""3 years, 7 months""
+With a depth of three: ""1 week, 3 days, 5 hours"" or ""3 years, 7 months, 2 weeks"""
+0.97226477,0.086987026,0.20034927,0.69239295,0,0,0,1,"Improve error messages from forgetting to call .as_view() on a CBV
+Description
+
+		(last modified by Angus Holder)
+
+We can detect early-on that the user has forgotten to call .as_view() on their CBV when passing it into path(). For:
+urlpatterns = [
+	path('home', HomeView)
+]
+The error currently happens only when you first load the route (rather than when constructing the routes), and looks like
+Internal Server Error: /
+Traceback (most recent call last):
+ File ""C:\Users\Angus\.virtualenvs\django-WBTbdxDv\lib\site-packages\django\core\handlers\exception.py"", line 47, in inner
+	response = get_response(request)
+ File ""C:\Users\Angus\.virtualenvs\django-WBTbdxDv\lib\site-packages\django\core\handlers\base.py"", line 179, in _get_response
+	response = wrapped_callback(request, *callback_args, **callback_kwargs)
+TypeError: __init__() takes 1 positional argument but 2 were given
+Which is especially hard to work out given that the traceback doesn't even include any of the user's own code, and this is an error that's easy for beginners to run into when first using CBVs.
+My PR changes it to fail early, inside the call to django.urls.path(), with a clear error:
+URL route 'foo' should pass in 'EmptyCBView.as_view()' instead of 'EmptyCBView'
+Pull request: ​https://github.com/django/django/pull/13682"
+0.23883192,0.021809168,0.33157393,0.70047903,1,0,0,1,"Add a 'durable' flag to transaction.atomic()
+Description
+
+As discussed ​on Twitter following ​David Seddon's blog post.
+transaction.atomic() guarantees the wrapped database operations is *atomic* - at the end of its wrapped block, operations within that block will all be applied, or all rolled back. In some situations it's also useful to guarantee that the wrapped operations are *durable* - at the end of the wrapped block, all operations have definitely been committed. atomic() doesn't guarantee this at the moment since its use may be wrapped by *another* atomic() higher in the stack, delaying the commit.
+David Seddon's technique to guarantee durability is to wrap atomic() to first check if an atomic() is already active for the current connection (in other words, connection.get_autocommit() returns False), and raise an error if so.
+On Twitter, Ian Foote suggested adding a durable flag to atomic() to add this behaviour to Django, to which Aymeric Augustin said it sounds like a good idea."
+0.92346555,0.16920689,0.08948641,0.9506483,1,1,0,0,"Add support for fixtures compression in dumpdata
+Description
+
+Since loaddata command support compressed fixtures [1] loading, I would propose to add fixtures compression support in dumpdata command.
+[1] ​https://docs.djangoproject.com/en/dev/ref/django-admin/#compressed-fixtures"
+0.23282577,0.07818878,0.016724875,0.4029912,1,0,1,1,"adding support for self closing tags in syndication feeds
+Description
+
+the code for syndication feeds was written in a time where self closing tags didn't exist. but today, if an element has no text between the tags, the standard is that it should be a self closing tag. python added this functionality in 3.2 to XMLGenerator but django still doesn't use this in generating syndication feeds. this is the matter of passing a single argument to the SimplerXMLGenerator that django uses for generating feeds. since SimplerXMLGenerator directly inherits from pythons XMLGenrator, passing the arguments works with this class too .
+this is my attempt at making it right
+​https://github.com/django/django/pull/14451"
+0.19692622,0.12273742,0.013725296,0.15594639,1,0,0,0,"Django admin allows filtering using the field lookups such as ""in"", but it is impossible to include a value that contains a comma
+Description
+
+The admin site allows you to filter the queryset in the changelist in a plenty of different ways. Notably, it allows you to filter the records by multiple values (if the field's value is one of the specified value options, then such record is considered matching).
+For example, you can test it with a query string like this:
+/admin/auth/user/?username__in=johnny,viola,gordon
+Unfortunately, there is a big limitation at the moment: you can't include a value option that contains a comma (or a few).
+The function that splits the string is prepare_lookup_value, found in ​contrib.admin.util."
+0.99233186,0.6870335,0.86786455,0.7885928,0,0,0,1,"Add a management command to optimize a migration
+Description
+
+		(last modified by Raphael Gaschignard)
+
+Because the migration optimizer still has a bit of trouble with reducing operations, you often want to edit squashed migrations and re-run it through the optimizer.
+The attached patch contains an implementation of a management command, optimizemigration, that will help speed up this process.
+optimizemigration app_name migration_name reads a single migration, pass it through the optimizer, and then rewrite the result to disk. Unlike squashmigrations, this ignores things like the squashed-ness of the migration."
+0.60755837,0.037599772,0.02944257,0.63972247,1,0,0,1,"Allow parallel test runner to work with Windows/macOS `spawn` process start method.
+Description
+
+		(last modified by Brandon Navra)
+
+Python 3.8 on MacOS has changed the default start method for the multiprocessing module from fork to spawn: ​https://docs.python.org/3/library/multiprocessing.html#contexts-and-start-methods.
+When running tests with the --parallel flag, this causes the worker processes to fail with django.core.exceptions.AppRegistryNotReady: Apps aren't loaded yet. as they no longer have a copy of the parent memory state. It can also cause the workers to fail to find the cloned dbs ( {{django.db.utils.OperationalError: FATAL: database ""xxx_1"" does not exist}} ) as the db test prefix is missing.
+I have attached a patch which changes django.test.runner._init_worker (the worker initialiser for ParallelTestSuite) to run django.setup() and set the db name to one with the test_ prefix."
+0.09507965,0.044872258,0.05561985,0.059304584,0,0,0,0,"set_cookie and set_signed_cookie should accept timedelta object for max_age argument
+Description
+
+This already works for get_signed_cookie:
+>>> request.get_signed_cookie(""mykey"", max_age=timedelta(days=3))
+This is due to the underlying behaviour of TimestampSigner, which was fixed to do this in #21363.
+But for set_cookie and set_signed_cookie it accepts only a number:
+>>> response = HttpResponse()
+>>> response.set_cookie(""mykey"", max_age=timedelta(days=3))
+TypeError: int() argument must be a string, a bytes-like object or a number, not 'datetime.timedelta'"
+0.97608393,0.3313687,0.23916906,0.96863693,1,1,0,1,"AppAdmin class for customizing app listing in admin index
+Description
+
+See ​http://code.djangoproject.com/wiki/DjangoSpecifications/NfAdmin/FlexibleAppHandling for details.
+This supplements the app directive.
+As discussed with brosner and jkocherhans in #django-dev:
+<brosner> it looks reasonable, but haven't spent much time thinking about it
+<jkocherhans> mrts: I think this is clearly backwards incompatible with the current nfa api and has to go in pre 1.0 if it goes in at all
+<jkocherhans> I'm a big -1 on the order attribute and -0 on models (maybe just a different syntax), but the other stuff seems reasonable
+<mrts> jkocherhans: what's wrong with ordering?
+<jkocherhans> it just feels like the wrong place to specify it
+<jkocherhans> it's a global issue, and an issue any particular app should handle
+<mrts> my use case: I have a lot of functionality exposed to somewhat dumb users
+<mrts> and they have trouble finding the right bits in the admin interface
+ ordering is only used in context of admin index
+ I would like to put the important apps to top and collapse the rest
+<jkocherhans> exactly. what should 3rd party apps put there? therein lies my objection.
+<mrts> well, I'd say decouple admin from models (as nfa already does) and don't specify any admin options at all -- users are free to customize things with AppAdmin
+<jkocherhans> I guess not if using a AppAdmin class is optional. I was originally thinking it would replace model registration with an admin site.
+<mrts> jkocherhans: yeah, that's what I kinda meant... it looks more coherent this way
+ jkocherhans: and it may solve some of the issues register() currently has
+<jkocherhans> mrts: I'm gonna have to let it sit for awhile. I'm trying to think of what else an AdminApp class would do besides being a coathanger for a few attributes, nothing is coming to mind.
+<mrts> jkocherhans: but jezdez has a point -- it would also provide easy bridging for app instances
+Example syntax follows.
+class BarModelAdmin(admin.ModelAdmin):
+ description = 'A bar is a bar is a bar'
+ ...
+class FooAppAdmin(admin.AppAdmin):
+	app = settings.INSTALLED_APPS[0]
+	name = ""Foo"" # overrides app().name
+	description = ""An application that does foo""
+	style = {'classes' : ('collapse',)}
+	order = 1
+	models = ( # model order in this list determines their display order in app block
+	 (BarModel, BarModelAdmin),
+	 (BazModel, None), # use default ModelAdmin, don't show description
+ )
+admin.site.register(FooAppAdmin) # no need for the tedious for model in [A, B, C, D]: admin.site.register(model)"
+0.97938263,0.35557067,0.13148576,0.8968105,0,0,0,1,"Add transaction handling to Changelist list_editable processing.
+Description
+
+It seems that changelist_view in Django admin is missing a transaction. Since the view may change data in database, it should be wrapped in a transaction to prevent unexpected states in case of errors."
+0.691658,0.0096030785,0.2033246,0.75478214,1,0,0,0,"Mitigate the BREACH attack
+Description
+
+		(last modified by Nick Pope)
+
+The BREACH attack (​https://breachattack.com/) was published in 2013. The Django project responded soon after (​https://www.djangoproject.com/weblog/2013/aug/06/breach-and-django/) suggesting users to basically stop using gzip. CSRF masking was implemented in 2016 (#20869).
+In April 2022, a paper called ""Heal The Breach"" was published, suggesting a mitigation that does not depend on masking specific tokens or injecting data into HTML. It is rather a generic and effective mitigation. It suggests adding randomness to the compressed response by injecting random bytes in the gzip filename field of the gzip stream: ​https://ieeexplore.ieee.org/document/9754554
+Telling users to disable gzip is not great for bandwidth consumption. I propose that Django should implement ""Heal The Breach"" with sensible default."
+0.75155413,0.009414532,0.068745434,0.2292245,1,0,0,1,"Allow ManyToManyField using a intermediary table to be defined as symmetrical.
+Description
+
+Thanks to the work made by Collin Anderson in #9475 I think we can remove the check
+""fields.E332 Many-to-many fields with intermediate tables must not be symmetrical."" with a little adjustment.
+This change was discussed in the django-dev mailing list ​https://groups.google.com/forum/#!topic/django-developers/BuT0-Uq8pyc.
+This would let have
+class Person(models.Model):
+	name = models.CharField(max_length=20)
+	friends = models.ManyToManyField('self', through='Friendship')
+class Friendship(models.Model):
+	first = models.ForeignKey(Person, models.CASCADE, related_name=""+"")
+	second = models.ForeignKey(Person, models.CASCADE)
+	friendship_date = models.DateTimeField()
+and just do something like
+joe.friends.add(anna, through_defaults={'friendship_date': date.datetime(...)})
+where currently we would have to do
+joe.friends.add(anna, through_defaults={'friendship_date': date.datetime(...)})
+anna.friends.add(joe, through_defaults={'friendship_date': date.datetime(...)})"
+0.8018936,0.009907662,0.069641344,0.25282413,1,0,0,1,"sqlsequencereset should inform that no sequences found.
+Description
+
+This just came up on IRC, because someone was expecting sqlsequencereset to provide resets for the auto-increment values for an SQLite table.
+Running python manage.py sqlsequencereset <myapp> provides no output if there are no results returned by connection.ops.sequence_reset_sql (see ​here)
+So the user has no idea if it failed, succeeded, or they got the invocation wrong (assuming they're not familiar enough with Django to know that invoking it wrong will raise a CommandError).
+I'd suggest it should avoid ambiguity, so if len(statements) == 0 it should raise CommandError and say there's nothing to do. Bonus points if it also sniffs the connection backend to know if there is anything it could do, and if there's not, report that sqlsequencereset isn't necessary/available for that backend."
+0.9222829,0.026215727,0.14014274,0.77293503,0,0,0,0,"Add support for adding non-key columns to indexes
+Description
+
+		(last modified by Hannes Ljungberg)
+
+Postgres got support for the INCLUDE clause in CREATE INDEX. This can be used to add non-key columns to the index.
+CREATE INDEX idx
+	ON t1 ( col1 )
+	INCLUDE ( col2 );
+This allows for Index Only Scans on queries like:
+SELECT col1, col2 FROM t1 WHERE t1 = 'foo';
+More info:
+​https://www.postgresql.org/docs/current/sql-createindex.html
+​https://use-the-index-luke.com/blog/2019-04/include-columns-in-btree-indexes
+​https://www.postgresql.org/docs/current/indexes-index-only-scans.html
+The idea is to add an additional kwarg to Index to support this:
+Index(
+	name='some-idx',
+	fields=['headline'],
+	include=['pub_date']
+)
+One of the biggest possibilities of this feature is to add included columns to unique indexes and use them to perform Index Only Scans. This would require adding the same kwarg to UniqueConstraint. The implementation would be a lot like the condition kwargs to both Index and UniqueConstraint.
+At the moment the only Django-supported database that can use this feature is Postgres but it's also supported by Microsoft SQL Server and IBM Db2 with the same syntax. Because of this I think it shouldn't be implemented as a postgres only feature but exposed on BaseDatabaseSchemaEditor to ease the adding of support when/if sqlite or mariadb/mysql get it."
+0.9158979,0.073166,0.028765835,0.7305862,1,0,1,0,"Support callable values in through_defaults.
+Description
+
+Ticket #9475 gave us through_defaults but unlike the defaults argument of get_or_create [1] or the default argument of any model field, it doesn't allow callable values.
+Callable values are passed through without being evaluated so the exact behavior depends on the fields. With a CharField for example, the repr() of the function will be saved to the database which is most likely not what the user is expecting.
+I took a look at the original ticket and pull request but couldn't find a mention of this use-case (ctrl+F for the word ""callable"") so it seems that it was an oversight rather than a deliberate design decision.
+Code-wise, fixing this is actually pretty straightforward and doesn't seem to cause any regression (see attached pull request).
+[1] ​https://docs.djangoproject.com/en/dev/ref/models/querysets/#django.db.models.query.QuerySet.get_or_create"
+0.9380299,0.026977032,0.27067283,0.86706775,1,1,0,0,"Add support to reset sequences on SQLite
+Description
+
+Can use the internal sqlite_sequence table:
+​https://sqlite.org/fileformat2.html#seqtab"
+0.7990984,0.010339154,0.09500355,0.11214253,1,0,0,0,"Make django.utils.text.slugify() strip dashes and underscores
+Description
+
+		(last modified by Elinaldo do Nascimento Monteiro)
+
+Bug generation slug
+Example:
+from django.utils import text
+text.slugify(""___This is a test ---"")
+output: ___this-is-a-test-
+Improvement after correction
+from django.utils import text
+text.slugify(""___This is a test ---"")
+output: this-is-a-test
+​PR"
+0.9800361,0.0704927,0.13610207,0.6378836,0,0,0,0,"timesince 'depth' parameter
+Description
+
+		(last modified by Toby Such)
+
+Discussed ​here. The timesince function is a bit limiting as it is right now. A depth parameter should be added to configure how many values are shown. The depth parameter should be defaulted to 2 as this is how the current implementation behaves. The existing rule of values having to be adjacent to one another should still remain.
+The logic for calculating the time since, before formatting should also be pulled out of the function and placed in its own so that custom implementations can be created.
+For example:
+With a depth of one it should always display as ""1 week"" or ""3 years"" etc.
+With a depth of two: ""1 week, 3 days"" or ""3 years, 7 months""
+With a depth of three: ""1 week, 3 days, 5 hours"" or ""3 years, 7 months, 2 weeks"""
+0.97226477,0.08698734,0.20034873,0.69239277,0,0,1,1,"Improve error messages from forgetting to call .as_view() on a CBV
+Description
+
+		(last modified by Angus Holder)
+
+We can detect early-on that the user has forgotten to call .as_view() on their CBV when passing it into path(). For:
+urlpatterns = [
+	path('home', HomeView)
+]
+The error currently happens only when you first load the route (rather than when constructing the routes), and looks like
+Internal Server Error: /
+Traceback (most recent call last):
+ File ""C:\Users\Angus\.virtualenvs\django-WBTbdxDv\lib\site-packages\django\core\handlers\exception.py"", line 47, in inner
+	response = get_response(request)
+ File ""C:\Users\Angus\.virtualenvs\django-WBTbdxDv\lib\site-packages\django\core\handlers\base.py"", line 179, in _get_response
+	response = wrapped_callback(request, *callback_args, **callback_kwargs)
+TypeError: __init__() takes 1 positional argument but 2 were given
+Which is especially hard to work out given that the traceback doesn't even include any of the user's own code, and this is an error that's easy for beginners to run into when first using CBVs.
+My PR changes it to fail early, inside the call to django.urls.path(), with a clear error:
+URL route 'foo' should pass in 'EmptyCBView.as_view()' instead of 'EmptyCBView'
+Pull request: ​https://github.com/django/django/pull/13682"
+0.23883216,0.021809129,0.33157414,0.70047915,1,0,0,1,"Add a 'durable' flag to transaction.atomic()
+Description
+
+As discussed ​on Twitter following ​David Seddon's blog post.
+transaction.atomic() guarantees the wrapped database operations is *atomic* - at the end of its wrapped block, operations within that block will all be applied, or all rolled back. In some situations it's also useful to guarantee that the wrapped operations are *durable* - at the end of the wrapped block, all operations have definitely been committed. atomic() doesn't guarantee this at the moment since its use may be wrapped by *another* atomic() higher in the stack, delaying the commit.
+David Seddon's technique to guarantee durability is to wrap atomic() to first check if an atomic() is already active for the current connection (in other words, connection.get_autocommit() returns False), and raise an error if so.
+On Twitter, Ian Foote suggested adding a durable flag to atomic() to add this behaviour to Django, to which Aymeric Augustin said it sounds like a good idea."
+0.9234655,0.16920671,0.08948629,0.9506483,1,1,0,0,"Add support for fixtures compression in dumpdata
+Description
+
+Since loaddata command support compressed fixtures [1] loading, I would propose to add fixtures compression support in dumpdata command.
+[1] ​https://docs.djangoproject.com/en/dev/ref/django-admin/#compressed-fixtures"

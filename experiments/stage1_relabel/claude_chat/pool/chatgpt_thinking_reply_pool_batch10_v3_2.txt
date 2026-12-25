@@ -1,0 +1,100 @@
+{"id":"Q0991","func":1,"param":0,"dep":0,"ctx":1,"why":"Schema generation rules unspecified, project output and slugification conventions unknown"}
+{"id":"Q0992","func":0,"param":0,"dep":1,"ctx":1,"why":"Validator calling convention unspecified, attribute validation associations unknown"}
+{"id":"Q0993","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"Q0994","func":1,"param":0,"dep":0,"ctx":1,"why":"Traversal order unspecified, project hierarchy structure unknown"}
+{"id":"Q0995","func":0,"param":0,"dep":1,"ctx":1,"why":"ro interface unspecified, project resolution order implementation unknown"}
+{"id":"Q0996","func":0,"param":0,"dep":1,"ctx":1,"why":"ListLine construction unspecified, _comm structure unknown"}
+{"id":"Q0997","func":0,"param":0,"dep":0,"ctx":1,"why":"Prometheus endpoint and scrape configuration unknown"}
+{"id":"Q0998","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"Q0999","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"Q1000","func":1,"param":0,"dep":0,"ctx":0,"why":"Exact nested tree representation unspecified"}
+{"id":"Q1001","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"Q1002","func":1,"param":0,"dep":0,"ctx":1,"why":"Configured versus detected MFC usage unclear, project settings structure unknown"}
+{"id":"Q1003","func":1,"param":0,"dep":0,"ctx":1,"why":"Fallback selection strategy unspecified, existing C3 candidate state unknown"}
+{"id":"Q1004","func":0,"param":0,"dep":0,"ctx":1,"why":"Public payload endpoint configuration unknown"}
+{"id":"Q1005","func":1,"param":0,"dep":0,"ctx":1,"why":"Parsed result representation unspecified, option definitions unknown"}
+{"id":"Q1006","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"Q1007","func":0,"param":0,"dep":0,"ctx":1,"why":"UUID generator alphabet storage unknown"}
+{"id":"Q1008","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"Q1009","func":0,"param":0,"dep":1,"ctx":1,"why":"ClockTime constructor unspecified, project date representation unknown"}
+{"id":"Q1010","func":1,"param":1,"dep":0,"ctx":1,"why":"Merge and duplicate handling unspecified, success_fp record format unclear, .cur list conventions unknown"}
+{"id":"Q1011","func":1,"param":0,"dep":0,"ctx":0,"why":"Output angle unit unspecified"}
+{"id":"Q1012","func":0,"param":0,"dep":0,"ctx":1,"why":"Project-specific LenaValueError definition required"}
+{"id":"Q1013","func":0,"param":1,"dep":0,"ctx":0,"why":"Expression representation unspecified"}
+{"id":"Q1014","func":0,"param":0,"dep":1,"ctx":0,"why":"neo4j.Auth constructor signature unspecified"}
+{"id":"Q1015","func":1,"param":0,"dep":0,"ctx":1,"why":"Configuration contents unspecified, project Ansible settings unknown"}
+{"id":"Q1016","func":1,"param":0,"dep":1,"ctx":1,"why":"Command behaviors unspecified, plugin manager and parser interfaces unknown, project command definitions missing"}
+{"id":"Q1017","func":0,"param":0,"dep":1,"ctx":1,"why":"ApiConfiguration construction unspecified, project database configuration conventions unknown"}
+{"id":"Q1018","func":1,"param":0,"dep":1,"ctx":1,"why":"Returned image fields unspecified, image retrieval interface unknown, project image storage schema missing"}
+{"id":"Q1019","func":0,"param":0,"dep":0,"ctx":1,"why":"Accepted unnormalized digest syntax unknown"}
+{"id":"Q1020","func":0,"param":0,"dep":1,"ctx":1,"why":"DiasporaProfile constructor unspecified, project profile field mappings unknown"}
+{"id":"Q1021","func":0,"param":0,"dep":0,"ctx":1,"why":"DateTime access to its Time component unknown"}
+{"id":"Q1022","func":0,"param":0,"dep":1,"ctx":0,"why":"Kubernetes attribute mapping interface unspecified"}
+{"id":"Q1023","func":1,"param":0,"dep":0,"ctx":1,"why":"Project file contents and destination unspecified, project file format unknown"}
+{"id":"Q1024","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"Q1025","func":1,"param":0,"dep":0,"ctx":0,"why":"Validation alone versus complete fromutc implementation unclear"}
+{"id":"Q1026","func":1,"param":1,"dep":0,"ctx":1,"why":"Defaults to assign unspecified, argument dictionary contents unclear, project default settings unknown"}
+{"id":"Q1027","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"Q1028","func":0,"param":0,"dep":0,"ctx":1,"why":"Existing module interface specification storage unknown"}
+{"id":"Q1029","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"Q1030","func":0,"param":0,"dep":0,"ctx":1,"why":"Project MIME type to plugin mapping unknown"}
+{"id":"Q1031","func":1,"param":0,"dep":0,"ctx":1,"why":"AM/PM disambiguation criteria unspecified, existing fuzzy parser state unknown"}
+{"id":"Q1032","func":0,"param":0,"dep":0,"ctx":1,"why":"Foreground color target and rendering environment unknown"}
+{"id":"Q1033","func":0,"param":0,"dep":1,"ctx":1,"why":"Interface lookup API unspecified, project interface declaration mechanism unknown"}
+{"id":"Q1034","func":1,"param":0,"dep":0,"ctx":1,"why":"Accepted numeric characters unspecified, parser position and grammar unknown"}
+{"id":"Q1035","func":0,"param":0,"dep":1,"ctx":1,"why":"Spectrogram construction interface unspecified, internal axes and metadata structure unknown"}
+{"id":"Q1036","func":0,"param":0,"dep":0,"ctx":1,"why":"Existing prioritized action and email filtering logic unknown"}
+{"id":"Q1037","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"Q1038","func":1,"param":1,"dep":0,"ctx":0,"why":"Output encoding unspecified, Unicode input representation unclear"}
+{"id":"Q1039","func":0,"param":0,"dep":1,"ctx":1,"why":"Parser option enumeration interface unspecified, option specification organization unknown"}
+{"id":"Q1040","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"Q1041","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"Q1042","func":0,"param":0,"dep":1,"ctx":1,"why":"Adapter lookup interface unspecified, target interface and adaptation rules unknown"}
+{"id":"Q1043","func":1,"param":0,"dep":1,"ctx":1,"why":"Expected return value unspecified, IniType.resolve calling convention unknown, project type semantics missing"}
+{"id":"Q1044","func":1,"param":1,"dep":0,"ctx":1,"why":"Metadata merge policy unspecified, metadata structure unclear, server information model unknown"}
+{"id":"Q1045","func":1,"param":1,"dep":0,"ctx":0,"why":"Sample generation and merge rules unspecified, source configuration serialization format unclear"}
+{"id":"Q1046","func":1,"param":1,"dep":1,"ctx":1,"why":"Download destination unspecified, record representation unclear, record download interface unknown, project processing conventions missing"}
+{"id":"Q1047","func":0,"param":0,"dep":0,"ctx":1,"why":"Project enum definition and backing attribute unknown"}
+{"id":"Q1048","func":0,"param":0,"dep":1,"ctx":1,"why":"handle_receive interface unspecified, project entity retrieval protocol unknown"}
+{"id":"Q1049","func":1,"param":0,"dep":0,"ctx":1,"why":"Coordinate selection between samples unspecified, spectrogram time axis representation unknown"}
+{"id":"Q1050","func":0,"param":0,"dep":0,"ctx":1,"why":"Project success record and list storage unknown"}
+{"id":"Q1051","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"Q1052","func":1,"param":0,"dep":0,"ctx":1,"why":"Directory preparation steps unspecified, expected test fixture layout unknown"}
+{"id":"Q1053","func":1,"param":0,"dep":0,"ctx":0,"why":"General precision and rounding rules unspecified"}
+{"id":"Q1054","func":0,"param":0,"dep":0,"ctx":1,"why":"Foreground rendering environment and default color mechanism unknown"}
+{"id":"Q1055","func":0,"param":1,"dep":0,"ctx":1,"why":"Timestamp encoding unclear, image timestamp field names unknown"}
+{"id":"Q1056","func":0,"param":0,"dep":0,"ctx":1,"why":"Source datetime component storage unknown"}
+{"id":"Q1057","func":0,"param":0,"dep":0,"ctx":1,"why":"Existing __provides__ attribute lookup mechanism unknown"}
+{"id":"Q1058","func":0,"param":1,"dep":0,"ctx":0,"why":"Boolean term representation unspecified"}
+{"id":"Q1059","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"Q1060","func":0,"param":0,"dep":0,"ctx":1,"why":"Project-specific LenaTypeError definition required"}
+{"id":"Q1061","func":0,"param":0,"dep":1,"ctx":1,"why":"Duration constructor unspecified, project duration component storage unknown"}
+{"id":"Q1062","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"Q1063","func":0,"param":0,"dep":0,"ctx":1,"why":"Project-specific LenaValueError definition required"}
+{"id":"Q1064","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"Q1065","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"Q1066","func":1,"param":1,"dep":0,"ctx":0,"why":"Flat versus multidimensional output index unspecified, bins storage shape unclear"}
+{"id":"Q1067","func":0,"param":0,"dep":1,"ctx":1,"why":"Response field access interface unspecified, project observation and manifest matching rules unknown"}
+{"id":"Q1068","func":0,"param":0,"dep":0,"ctx":1,"why":"Project help URL unknown"}
+{"id":"Q1069","func":1,"param":0,"dep":0,"ctx":1,"why":"Logging versus accumulating errors unspecified, project error recording conventions unknown"}
+{"id":"Q1070","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"Q1071","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"Q1072","func":0,"param":0,"dep":0,"ctx":1,"why":"Underlying tag value storage unknown"}
+{"id":"Q1073","func":0,"param":0,"dep":0,"ctx":1,"why":"Repository SourceSize metadata location and format unknown"}
+{"id":"Q1074","func":0,"param":0,"dep":0,"ctx":1,"why":"Project default user agent composition unknown"}
+{"id":"Q1075","func":0,"param":0,"dep":0,"ctx":1,"why":"Declaration representation and cache key conventions unknown"}
+{"id":"Q1076","func":1,"param":0,"dep":0,"ctx":1,"why":"Extra data to collect unspecified, needinfo template requirements unknown"}
+{"id":"Q1077","func":1,"param":1,"dep":0,"ctx":1,"why":"Description contents unspecified, solution record structure unclear, project validity rules unknown"}
+{"id":"Q1078","func":0,"param":0,"dep":0,"ctx":1,"why":"Object value storage and repr conventions unknown"}
+{"id":"Q1079","func":1,"param":1,"dep":0,"ctx":1,"why":"Override precedence unspecified, override entry format unclear, DEFAULT_CHECKS contents unknown"}
+{"id":"Q1080","func":1,"param":1,"dep":0,"ctx":0,"why":"Polygon orientation definition unspecified, polygon coordinate representation unclear"}
+{"id":"Q1081","func":0,"param":0,"dep":1,"ctx":1,"why":"Plugin manager addition interface unspecified, project fixture and failure conventions unknown"}
+{"id":"Q1082","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"Q1083","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"Q1084","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"Q1085","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"Q1086","func":1,"param":1,"dep":1,"ctx":1,"why":"Simplification rules unspecified, expression representation unclear, operation instance interface unknown, project expression model missing"}
+{"id":"Q1087","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"Q1088","func":0,"param":0,"dep":1,"ctx":1,"why":"ClockTime constructor unspecified, source object representation unknown"}
+{"id":"Q1089","func":0,"param":0,"dep":1,"ctx":1,"why":"Date construction interface unspecified, project Date class definition unknown"}
+{"id":"Q1090","func":0,"param":0,"dep":0,"ctx":0,"why":""}

@@ -1,0 +1,254 @@
+{
+  "protocol": "task-level split; otherwise as stage1/03_train.py + 04_evaluate.py",
+  "epochs": 18,
+  "lr": 2e-05,
+  "split_sha256": "2b22a54cc5481ab20bdcee9f38b8d6dd3aa6df7dcb7112867ae6c43ea20db1f4",
+  "runs": [
+    {
+      "seed": 42,
+      "metrics": {
+        "thresholds": {
+          "Functional": 0.38,
+          "Parametric": 0.15,
+          "Dependency": 0.68,
+          "Contextual": 0.3
+        },
+        "test_precision": {
+          "Functional": 0.6413,
+          "Parametric": 0.4483,
+          "Dependency": 0.5312,
+          "Contextual": 0.7246
+        },
+        "test_recall": {
+          "Functional": 0.9516,
+          "Parametric": 0.5909,
+          "Dependency": 0.5862,
+          "Contextual": 0.8772
+        },
+        "test_f1": {
+          "Functional": 0.7662,
+          "Parametric": 0.5098,
+          "Dependency": 0.5574,
+          "Contextual": 0.7937
+        },
+        "test_macro_f1": 0.6568,
+        "test_macro_f1_ci95": [
+          0.5902,
+          0.7142
+        ],
+        "test_roc_auc": {
+          "Functional": 0.4839,
+          "Parametric": 0.6667,
+          "Dependency": 0.7035,
+          "Contextual": 0.7466
+        },
+        "test_ap": {
+          "Functional": 0.5695,
+          "Parametric": 0.7296,
+          "Dependency": 0.5892,
+          "Contextual": 0.7606
+        },
+        "test_confusion_TN_FP_FN_TP": {
+          "Functional": [
+            6,
+            33,
+            3,
+            59
+          ],
+          "Parametric": [
+            25,
+            32,
+            18,
+            26
+          ],
+          "Dependency": [
+            57,
+            15,
+            12,
+            17
+          ],
+          "Contextual": [
+            25,
+            19,
+            7,
+            50
+          ]
+        },
+        "test_positives": {
+          "Functional": 62,
+          "Parametric": 44,
+          "Dependency": 29,
+          "Contextual": 57
+        },
+        "unique_prompt_test_rows": 38,
+        "unique_prompt_test_macro_f1": 0.697,
+        "non_empty_prompt_test_rows": 101,
+        "non_empty_prompt_test_macro_f1": 0.6568
+      }
+    },
+    {
+      "seed": 43,
+      "metrics": {
+        "thresholds": {
+          "Functional": 0.47,
+          "Parametric": 0.15,
+          "Dependency": 0.35,
+          "Contextual": 0.2
+        },
+        "test_precision": {
+          "Functional": 0.6628,
+          "Parametric": 0.64,
+          "Dependency": 0.5,
+          "Contextual": 0.6944
+        },
+        "test_recall": {
+          "Functional": 0.9194,
+          "Parametric": 0.7273,
+          "Dependency": 0.5517,
+          "Contextual": 0.8772
+        },
+        "test_f1": {
+          "Functional": 0.7703,
+          "Parametric": 0.6809,
+          "Dependency": 0.5246,
+          "Contextual": 0.7752
+        },
+        "test_macro_f1": 0.6877,
+        "test_macro_f1_ci95": [
+          0.6227,
+          0.7454
+        ],
+        "test_roc_auc": {
+          "Functional": 0.5457,
+          "Parametric": 0.7656,
+          "Dependency": 0.694,
+          "Contextual": 0.7071
+        },
+        "test_ap": {
+          "Functional": 0.6318,
+          "Parametric": 0.768,
+          "Dependency": 0.4739,
+          "Contextual": 0.7252
+        },
+        "test_confusion_TN_FP_FN_TP": {
+          "Functional": [
+            10,
+            29,
+            5,
+            57
+          ],
+          "Parametric": [
+            39,
+            18,
+            12,
+            32
+          ],
+          "Dependency": [
+            56,
+            16,
+            13,
+            16
+          ],
+          "Contextual": [
+            22,
+            22,
+            7,
+            50
+          ]
+        },
+        "test_positives": {
+          "Functional": 62,
+          "Parametric": 44,
+          "Dependency": 29,
+          "Contextual": 57
+        },
+        "unique_prompt_test_rows": 38,
+        "unique_prompt_test_macro_f1": 0.7601,
+        "non_empty_prompt_test_rows": 101,
+        "non_empty_prompt_test_macro_f1": 0.6877
+      }
+    },
+    {
+      "seed": 44,
+      "metrics": {
+        "thresholds": {
+          "Functional": 0.21,
+          "Parametric": 0.15,
+          "Dependency": 0.41,
+          "Contextual": 0.29
+        },
+        "test_precision": {
+          "Functional": 0.6139,
+          "Parametric": 0.45,
+          "Dependency": 0.5517,
+          "Contextual": 0.662
+        },
+        "test_recall": {
+          "Functional": 1.0,
+          "Parametric": 0.6136,
+          "Dependency": 0.5517,
+          "Contextual": 0.8246
+        },
+        "test_f1": {
+          "Functional": 0.7607,
+          "Parametric": 0.5192,
+          "Dependency": 0.5517,
+          "Contextual": 0.7344
+        },
+        "test_macro_f1": 0.6415,
+        "test_macro_f1_ci95": [
+          0.5781,
+          0.6969
+        ],
+        "test_roc_auc": {
+          "Functional": 0.5428,
+          "Parametric": 0.638,
+          "Dependency": 0.6911,
+          "Contextual": 0.7147
+        },
+        "test_ap": {
+          "Functional": 0.6615,
+          "Parametric": 0.6597,
+          "Dependency": 0.4345,
+          "Contextual": 0.7389
+        },
+        "test_confusion_TN_FP_FN_TP": {
+          "Functional": [
+            0,
+            39,
+            0,
+            62
+          ],
+          "Parametric": [
+            24,
+            33,
+            17,
+            27
+          ],
+          "Dependency": [
+            59,
+            13,
+            13,
+            16
+          ],
+          "Contextual": [
+            20,
+            24,
+            10,
+            47
+          ]
+        },
+        "test_positives": {
+          "Functional": 62,
+          "Parametric": 44,
+          "Dependency": 29,
+          "Contextual": 57
+        },
+        "unique_prompt_test_rows": 38,
+        "unique_prompt_test_macro_f1": 0.681,
+        "non_empty_prompt_test_rows": 101,
+        "non_empty_prompt_test_macro_f1": 0.6415
+      }
+    }
+  ]
+}

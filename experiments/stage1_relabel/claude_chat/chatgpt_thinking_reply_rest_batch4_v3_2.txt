@@ -1,0 +1,50 @@
+{"id":"R152","func":0,"param":0,"dep":0,"ctx":1,"why":"Existing Django error-reporting and credential-cleansing logic is needed"}
+{"id":"R153","func":0,"param":0,"dep":1,"ctx":1,"why":"Parser access interfaces are unspecified, borgmatic's parser structure is unknown"}
+{"id":"R154","func":0,"param":0,"dep":1,"ctx":1,"why":"YAML loading and exception interfaces are unspecified, required fields are unknown"}
+{"id":"R155","func":0,"param":0,"dep":0,"ctx":1,"why":"Existing admin formset initialization logic is needed"}
+{"id":"R156","func":0,"param":0,"dep":1,"ctx":1,"why":"Optimization module is unidentified, project rules for requiring optimizations are missing"}
+{"id":"R157","func":0,"param":0,"dep":0,"ctx":1,"why":"Existing Sitemap implementation and deprecation conventions are needed"}
+{"id":"R158","func":0,"param":0,"dep":1,"ctx":0,"why":"PyFS access interface is unspecified"}
+{"id":"R159","func":1,"param":0,"dep":0,"ctx":0,"why":"Attributes to add and linkification rules are unspecified"}
+{"id":"R160","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"R161","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"R162","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"R163","func":0,"param":0,"dep":0,"ctx":1,"why":"Existing runserver command and system-check execution flow are needed"}
+{"id":"R164","func":1,"param":0,"dep":0,"ctx":0,"why":"Tag recognition and code-block exclusion rules are unspecified"}
+{"id":"R165","func":0,"param":1,"dep":0,"ctx":0,"why":"Method could be an HTTP verb string or a callable"}
+{"id":"R166","func":0,"param":0,"dep":1,"ctx":1,"why":"Escaping and filter registration interfaces are missing, Django filter conventions are needed"}
+{"id":"R167","func":0,"param":0,"dep":1,"ctx":1,"why":"Handler discovery interface is missing, supported handler classes and versions are unknown"}
+{"id":"R168","func":1,"param":1,"dep":0,"ctx":1,"why":"Recognition criteria are unspecified, request representation is unclear, project payload formats are missing"}
+{"id":"R169","func":0,"param":0,"dep":0,"ctx":1,"why":"Existing diffsettings command and settings comparison logic are needed"}
+{"id":"R170","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"R171","func":1,"param":0,"dep":1,"ctx":1,"why":"Scale calculation is unspecified, graph field and exception interfaces are missing, graph storage conventions are unknown"}
+{"id":"R172","func":1,"param":0,"dep":1,"ctx":1,"why":"IniType structure and behavior are unspecified, complex type construction API is missing, project type conventions are unknown"}
+{"id":"R173","func":0,"param":0,"dep":1,"ctx":1,"why":"ValidationError parameter interface is incomplete, existing ModelChoiceField validation logic is needed"}
+{"id":"R174","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"R175","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"R176","func":0,"param":0,"dep":0,"ctx":1,"why":"Existing HttpResponse content conversion implementation is needed"}
+{"id":"R177","func":1,"param":0,"dep":0,"ctx":1,"why":"Version source and returned information are unspecified, project versioning conventions are unknown"}
+{"id":"R178","func":0,"param":0,"dep":1,"ctx":1,"why":"Autoreload integration interfaces are missing, existing template loader and cache configuration are needed"}
+{"id":"R179","func":0,"param":0,"dep":0,"ctx":1,"why":"Existing technical 404 view-name formatting logic is needed"}
+{"id":"R180","func":1,"param":0,"dep":0,"ctx":0,"why":"Whether to remove surrounding quotes or every quote is unspecified"}
+{"id":"R181","func":0,"param":0,"dep":1,"ctx":1,"why":"Configuration parser and validator interfaces are missing, configuration format and validation rules are unknown"}
+{"id":"R182","func":0,"param":0,"dep":1,"ctx":1,"why":"XML signature verification interface is unspecified, author identity and trust rules are missing"}
+{"id":"R183","func":1,"param":0,"dep":0,"ctx":1,"why":"Setting versus environment variable remains undecided, existing async-unsafe check implementation is needed"}
+{"id":"R184","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"R185","func":0,"param":0,"dep":0,"ctx":1,"why":"Existing formset field creation and extra-form identification logic are needed"}
+{"id":"R186","func":0,"param":0,"dep":0,"ctx":1,"why":"Project-specific label key and value regular expressions are missing"}
+{"id":"R187","func":0,"param":0,"dep":0,"ctx":1,"why":"Existing migration discovery code and package checks are needed"}
+{"id":"R188","func":1,"param":0,"dep":0,"ctx":1,"why":"Flattening and nested-key naming rules are unspecified, plugin specification schema and location are unknown"}
+{"id":"R189","func":0,"param":0,"dep":1,"ctx":1,"why":"Model registry and LogEntry lookup interfaces are missing, admin-site registration and logging structures are needed"}
+{"id":"R190","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"R191","func":0,"param":0,"dep":0,"ctx":1,"why":"Existing URL construction and argument validation code is needed"}
+{"id":"R192","func":1,"param":0,"dep":0,"ctx":1,"why":"Include resolution and merging behavior are unspecified, project directive syntax and specification format are missing"}
+{"id":"R193","func":1,"param":0,"dep":0,"ctx":1,"why":"Command matching and suggestion selection rules are unspecified, existing command dispatch logic is needed"}
+{"id":"R194","func":1,"param":1,"dep":0,"ctx":1,"why":"Validation outcome is unspecified, argument representation is unclear, available choice definitions are missing"}
+{"id":"R195","func":1,"param":0,"dep":0,"ctx":1,"why":"Output formatting and prefix placement are unspecified, validation log structure is unknown"}
+{"id":"R196","func":0,"param":0,"dep":0,"ctx":1,"why":"Existing syndication feed generator initialization code is needed"}
+{"id":"R197","func":0,"param":0,"dep":0,"ctx":1,"why":"Project-specific spec command-line options and their definitions are missing"}
+{"id":"R198","func":0,"param":0,"dep":0,"ctx":1,"why":"Existing index, constraint and schema editor implementations are needed"}
+{"id":"R199","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"R200","func":0,"param":1,"dep":0,"ctx":0,"why":"TTL duration unit and representation are unspecified"}
+{"id":"R201","func":0,"param":1,"dep":1,"ctx":1,"why":"XML filename could denote one filename or a matching pattern, Package construction interface is missing, project file association conventions are unknown"}

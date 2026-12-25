@@ -1,0 +1,50 @@
+{"id":"R102","func":0,"param":1,"dep":0,"ctx":0,"why":"Commands could be shell strings, argument lists or callable objects"}
+{"id":"R103","func":0,"param":0,"dep":0,"ctx":1,"why":"Requires existing transaction and TestCase implementation details"}
+{"id":"R104","func":1,"param":0,"dep":1,"ctx":1,"why":"Output representation unspecified, Point interface unknown, project serialization conventions missing"}
+{"id":"R105","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"R106","func":0,"param":0,"dep":0,"ctx":1,"why":"Requires existing migration naming logic"}
+{"id":"R107","func":1,"param":0,"dep":1,"ctx":1,"why":"Expected result format unclear, Infrared object interfaces unspecified, workspace and plugin integration unknown"}
+{"id":"R108","func":0,"param":1,"dep":0,"ctx":1,"why":"Version pieces and style representations unclear, project rendering conventions missing"}
+{"id":"R109","func":1,"param":0,"dep":0,"ctx":1,"why":"Automatic year conversion or improved error reporting left open, existing date parsing logic needed"}
+{"id":"R110","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"R111","func":0,"param":0,"dep":0,"ctx":1,"why":"Inventory structure and content file mapping conventions missing"}
+{"id":"R112","func":0,"param":0,"dep":0,"ctx":1,"why":"Requires existing management command implementation"}
+{"id":"R113","func":1,"param":0,"dep":0,"ctx":1,"why":"Required R options and values unspecified, project configuration requirements missing"}
+{"id":"R114","func":1,"param":0,"dep":0,"ctx":1,"why":"Output destination and conditions undecided, existing migration command logic needed"}
+{"id":"R115","func":1,"param":0,"dep":0,"ctx":1,"why":"Manifest protection and configuration approaches undecided, existing storage implementation needed"}
+{"id":"R116","func":1,"param":0,"dep":0,"ctx":0,"why":"Linked issue and intended Windows shebang handling are insufficiently described"}
+{"id":"R117","func":0,"param":0,"dep":1,"ctx":0,"why":"Ansible configuration manager retrieval API unspecified"}
+{"id":"R118","func":1,"param":0,"dep":0,"ctx":1,"why":"Dictionary value contents unspecified, package file organization conventions missing"}
+{"id":"R119","func":0,"param":1,"dep":0,"ctx":1,"why":"Encoding of literal commas versus separators unspecified, existing admin lookup parsing needed"}
+{"id":"R120","func":0,"param":0,"dep":0,"ctx":1,"why":"Requires existing constraint validation and error construction logic"}
+{"id":"R121","func":0,"param":1,"dep":0,"ctx":1,"why":"Input and output placeholder styles unspecified, project parameter conversion conventions missing"}
+{"id":"R122","func":1,"param":1,"dep":0,"ctx":1,"why":"Inherited attribute inclusion unclear, interface representation unspecified, project attribute storage unknown"}
+{"id":"R123","func":1,"param":0,"dep":1,"ctx":1,"why":"Valid predecessor criteria unspecified, InventoryValidator interface unknown, inventory versioning rules missing"}
+{"id":"R124","func":0,"param":0,"dep":0,"ctx":1,"why":"Underlying collection and key ordering are unknown"}
+{"id":"R125","func":1,"param":1,"dep":0,"ctx":0,"why":"Meaning of the returned type unclear, supported nonsequence inputs unspecified"}
+{"id":"R126","func":0,"param":0,"dep":0,"ctx":1,"why":"Source of the active implementation name unknown"}
+{"id":"R127","func":0,"param":0,"dep":1,"ctx":1,"why":"ValidationError interface unspecified, corresponding regular expression and selection rules missing"}
+{"id":"R128","func":1,"param":0,"dep":0,"ctx":1,"why":"Matrix request identification criteria unspecified, available request attributes unknown"}
+{"id":"R129","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"R130","func":1,"param":0,"dep":0,"ctx":1,"why":"Criteria for required and used digests unclear, manifest schema and reference rules missing"}
+{"id":"R131","func":0,"param":0,"dep":0,"ctx":1,"why":"Requires existing FilePathField and migration serialization logic"}
+{"id":"R132","func":0,"param":0,"dep":0,"ctx":1,"why":"Requires existing URL routing and view validation implementation"}
+{"id":"R133","func":0,"param":0,"dep":0,"ctx":1,"why":"Record field storage and index-to-key mapping unknown"}
+{"id":"R134","func":1,"param":0,"dep":0,"ctx":0,"why":"Tie-breaking between independently ordered elements unspecified"}
+{"id":"R135","func":1,"param":1,"dep":0,"ctx":1,"why":"Error matching criteria unspecified, coordinate representation unclear, error data structure unknown"}
+{"id":"R136","func":1,"param":0,"dep":0,"ctx":1,"why":"Compression formats and selection mechanism unspecified, existing fixture command conventions needed"}
+{"id":"R137","func":0,"param":0,"dep":0,"ctx":1,"why":"Requires existing ORM expression validation and traversal logic"}
+{"id":"R138","func":0,"param":0,"dep":0,"ctx":1,"why":"Requires existing authentication machinery and app initialization logic"}
+{"id":"R139","func":0,"param":0,"dep":0,"ctx":1,"why":"Requires existing Round implementation and database backend conventions"}
+{"id":"R140","func":0,"param":0,"dep":0,"ctx":1,"why":"Requires existing locale recognition and URL routing logic"}
+{"id":"R141","func":1,"param":0,"dep":0,"ctx":1,"why":"AppAdmin responsibilities and registration behavior remain undecided, existing admin architecture needed"}
+{"id":"R142","func":0,"param":1,"dep":0,"ctx":1,"why":"Version identifier format unclear, existing version naming pattern missing"}
+{"id":"R143","func":0,"param":0,"dep":0,"ctx":1,"why":"Requires existing relation field lookup registration and resolution logic"}
+{"id":"R144","func":1,"param":0,"dep":0,"ctx":1,"why":"Requested order versus record order unclear, record field access structure unknown"}
+{"id":"R145","func":0,"param":0,"dep":1,"ctx":1,"why":"Registry registration interface unspecified, project hook and registry structure unknown"}
+{"id":"R146","func":1,"param":0,"dep":0,"ctx":0,"why":"Extraction destination and resulting repository root unspecified"}
+{"id":"R147","func":0,"param":0,"dep":1,"ctx":1,"why":"Converter constructor interface unspecified, project conversion configuration missing"}
+{"id":"R148","func":1,"param":0,"dep":0,"ctx":0,"why":"Example dictionary provides no requested operation"}
+{"id":"R149","func":0,"param":0,"dep":1,"ctx":0,"why":"Zope interface member enumeration and signature inspection APIs unspecified"}
+{"id":"R150","func":0,"param":0,"dep":1,"ctx":0,"why":"Required dateutil timezone constructor arguments unspecified"}
+{"id":"R151","func":1,"param":1,"dep":0,"ctx":0,"why":"Inclusive versus exclusive bounds unclear, argument structure and bound locations unspecified"}

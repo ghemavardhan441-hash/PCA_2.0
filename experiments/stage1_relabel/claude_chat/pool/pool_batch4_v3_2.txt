@@ -1,0 +1,755 @@
+You are annotating code-generation prompts for four types of ambiguity. You see ONLY the prompt text: no code, no function signature, no repository.
+
+Core test for every type: a type is present (1) only if a competent developer who receives just this prompt would have to ask a clarifying question of that type before writing correct code, AND different plausible answers to that question would lead to different code. If a reasonable developer would simply make the obvious choice, mark 0. Shortness alone is never ambiguity. Judge each type on its own; a prompt can have several types or none.
+
+1. Functional (func). Question: "What exactly should the code do?"
+   Mark 1 only when the MAIN behaviour is open: for ordinary, valid input, at least two plausible implementations would return different results or have different side effects (for example: which order, which items to keep, what exactly to return), and the prompt does not decide between them.
+   Do NOT count: unstated error handling, behaviour on invalid, missing or empty input, rare edge cases, or the exact names of things the developer creates, unless the prompt itself raises them or they are central to the task. Also mark 0 when the only open points are about inputs (param), code units to use (dep) or project conventions (ctx).
+   1 e.g. "Remove duplicates from the list" (keep the first or the last occurrence? modify the list in place?).
+   0 e.g. "Return the squares of the numbers in a list, in the same order"; "Return the user's age in whole years from their birth date" (what to do with a missing birth date is an edge case, not the main behaviour).
+
+2. Parametric (param). Question: "What exactly does this input mean?"
+   Mark 1 only when the meaning of an input the prompt mentions cannot be inferred from its name, its description and the task, and plausible readings would change the main code (for example: its unit or scale, its format, or which of several kinds of value it is).
+   Do NOT count: a missing type annotation when the name and the task make the type clear; whether an input may also be None or empty (that is an edge case); the default value of an option, unless the main behaviour depends on it. Mark 0 when the prompt mentions no inputs.
+   1 e.g. "Keep only the results above the threshold" (a percentage, a count or a score?).
+   0 e.g. "Given a list of integers, return their sum"; "Download the page at the given url and return its HTML" (url is clearly a URL string).
+
+3. Dependency (dep). Question: "Which existing function, class, module or utility should the code use, and how is it called?"
+   Mark 1 when a correct solution must use an existing code unit (in the project or in a library) that the prompt does not name, OR that the prompt names but whose interface (arguments, return value, behaviour) the solution needs and the prompt does not describe.
+   Mark 0 when the task can be written with the language and its standard library alone; when every code unit the solution needs is named and described well enough to use; or when the code only uses the obvious standard behaviour of the object it belongs to (for example a dict-like class removing one of its own items).
+   1 e.g. "Validate the request body before saving it" (with which existing validator?); "Wrap the rows in a ResultSet and return it" (ResultSet is named but how to build one is not described).
+   0 e.g. "Return the larger of two numbers using the built-in max function".
+
+4. Contextual (ctx). Question: "What do I need to know about this repository that the prompt does not give me?"
+   Mark 1 when correct code depends on repository-level knowledge that the prompt does not provide: the project's own classes, functions, attributes or data structures that the code must use or change, the existing project code being modified, or the project's conventions, data formats, configuration, naming rules, error or logging style, or domain rules.
+   Mark 0 when the task is self-contained: a competent developer could write correct code from the prompt alone, using the language, its standard library and well-known public libraries.
+   1 e.g. "Return the error in the service's standard error format"; "Wrap the rows in a ResultSet and return it" (how the project's ResultSet is built is not given); "Make the cache drop stale entries on reload" (the project's cache code is not shown).
+   0 e.g. "Return the number of words in a sentence, splitting on whitespace".
+
+Boundary between dep and ctx: dep is about a specific code unit the solution must call or build that the prompt does not name or does not describe; ctx is about repository knowledge the prompt does not provide, including the project's own code. A named project class or function whose interface is not described is therefore both dep and ctx. A project convention, format or rule with no single code unit is ctx only.
+
+Issue reports about an existing project (for example a ticket in a large framework):
+   The code to be changed is the target of the task, not a dependency.
+   func = 1 only if the issue leaves the desired behaviour open (several options, or no concrete outcome); 0 if the expected behaviour is stated.
+   param: apply the normal test to the values, options and settings the issue mentions.
+   dep = 1 only if the fix must call or build another existing function, class or module that the issue does not name or describe.
+   ctx = 1 whenever a correct fix depends on how the existing project code works, which is the normal case for a change inside a large project; ctx = 0 only if the issue itself fully describes what to write.
+
+TASK
+Below are 110 code-generation prompts, each starting with a line "### Q0331", ... Label every prompt independently, using only its own text and the rules above. Apply the core test to each type separately. Do not let earlier prompts influence later ones, and do not look for patterns across the list.
+
+OUTPUT
+Reply with exactly 110 lines and nothing else (no introduction, no markdown fences, no summary). One JSON object per line, in order Q0331 to Q0440:
+{"id": "Q0331", "func": 0 or 1, "param": 0 or 1, "dep": 0 or 1, "ctx": 0 or 1, "why": "one short phrase for each type marked 1"}
+
+PROMPTS
+
+### Q0331
+The day of the date.
+
+:type: int
+
+### Q0332
+True if 'ob' is a class advisor function
+
+### Q0333
+*escape_char* (:class:`str` or :data:`None`) is the escape character
+used to prevent matching a in-style parameter.
+
+### Q0334
+Area of a polygon poly
+
+### Q0335
+The time without timezone info
+
+:rtype: Time
+
+### Q0336
+return all lines that match the pattern
+#TODO: we need an example
+
+:param lines:
+:param pattern:
+:return:
+
+### Q0337
+Compare *self* to *other* based on ``__name__`` and ``__module__``.
+
+Return 0 if they are equal, return 1 if *self* is
+greater than *other*, and return -1 if *self* is less than
+*other*.
+
+If *other* does not have ``__name__`` or ``__module__``, then
+return ``NotImplemented``.
+
+.. caution::
+   This allows comparison to things well outside the type hierarchy,
+   perhaps not symmetrically.
+
+   For example, ``class Foo(object)`` and ``class Foo(Interface)``
+   in the same file would compare equal, depending on the order of
+   operands. Writing code like this by hand would be unusual, but it could
+   happen with dynamic creation of types and interfaces.
+
+None is treated as a pseudo interface that implies the loosest
+contact possible, no contract. For that reason, all interfaces
+sort before None.
+
+### Q0338
+executes cat with the given arguments
+:param args:
+:return:
+
+### Q0339
+Get Common Language Runtime boolean
+
+### Q0340
+Encrypted JSON payload
+
+### Q0341
+*points* is an array of *(coordinate, value)* tuples.
+
+*context* is the same as the most recent context
+during *fill*. Use it to provide a context
+when initializing a :class:`Graph` from existing points.
+
+*scale* sets the scale of the graph.
+It is used during plotting if rescaling is needed.
+
+Graph coordinates are sorted by default.
+This is usually needed to plot graphs of functions.
+If you need to keep the order of insertion, set *sort* to ``False``.
+
+By default, sorting is done using standard Python
+lists and functions. You can disable *sort* and provide your own
+sorting container for *points*.
+Some implementations are compared
+`here <http://www.grantjenks.com/docs/sortedcontainers/performance.html>`_.
+Note that a rescaled graph uses a default list.
+
+Note that :class:`Graph` does not reduce data.
+All filled values will be stored in it.
+To reduce data, use histograms.
+
+### Q0342
+Return a :class:`.DateTime` with one or more components replaced.
+
+See :meth:`.Date.replace` and :meth:`.Time.replace` for available
+arguments.
+
+:rtype: DateTime
+
+### Q0343
+`!=` comparison with :class:`.DateTime` or :class:`datetime.datetime`.
+
+### Q0344
+executes lsb_release command
+:param args:
+:return:
+
+### Q0345
+Fetch the current status of the Cluster monitored by the Observer.
+
+Returns:
+    krake.data.core.Status: the status object created using information from the
+        real world Cluster.
+
+### Q0346
+Update planb-swiftsync.cur by removing all from deleted_fp.
+
+### Q0347
+Delete the given image.
+
+:raises ImageNotFound: if the image does not exist.
+:raises NotAuthorized: if the user is not an owner.
+
+### Q0348
+Create a hooks secret resource.
+
+The hook secret stores Krake authentication token
+and hook URL for given application.
+
+Args:
+    secret_name (str): Secret name
+    name (str): Application name
+    namespace (str): Application namespace
+    resource_namespace (str): Kubernetes namespace where the
+        Secret will be created.
+    api_endpoint (str): Krake API endpoint
+    token (str): Complete hook authentication token
+
+Returns:
+    dict: complete hook secret resource
+
+### Q0349
+Check logical path and accumulate paths/directories for E095b check.
+
+logical_paths and logical_directories are expected to be sets.
+
+Only adds good paths to the accumulated paths/directories.
+
+### Q0350
+Like :func:`str_to_dict`, but return a flat list.
+
+If the string *s* is empty, an empty list is returned.
+This is different from *str.split*: the latter would
+return a list with one empty string.
+Contrarily to :func:`str_to_dict`, this function allows
+an arbitrary number of dots in *s* (or none).
+
+### Q0351
+Get the description for the help
+
+### Q0352
+The seconds of the :class:`Duration`.
+
+:type: int
+
+### Q0353
+Return the current directory.
+:return: A String
+:rtype text_type
+
+### Q0354
+Parse a ISO formatted time string.
+
+Accepted formats:
+    Local times:
+        'hh'
+        'hh:mm'
+        'hh:mm:ss'
+        'hh:mm:ss.ssss...'
+    Times with timezones (UTC offset):
+        '<local time>+hh:mm'
+        '<local time>+hh:mm:ss'
+        '<local time>+hh:mm:ss.ssss....'
+        '<local time>-hh:mm'
+        '<local time>-hh:mm:ss'
+        '<local time>-hh:mm:ss.ssss....'
+
+        Where the UTC offset will only respect hours and minutes.
+        Seconds and sub-seconds are ignored.
+
+:param s: String to parse
+:type s: str
+
+:rtype: Time
+
+:raises ValueError: if the string does not match the required format.
+
+### Q0355
+Distance between two points
+
+### Q0356
+`!=` comparison with :class:`.Time` or :class:`datetime.time`.
+
+### Q0357
+The current size of the cache.
+
+### Q0358
+`>` comparison with :class:`.Time` or :class:`datetime.time`.
+
+### Q0359
+Gets all the options specification as the list of dicts.
+
+### Q0360
+Get date as ISO tuple.
+
+See :meth:`.Date.iso_calendar`
+
+### Q0361
+returns the python and pip version
+:return: python version, pip version
+
+### Q0362
+Handle arguments after they have been parsed.
+
+Args:
+    args: parsed argparse arguments.
+
+### Q0363
+Given a sequence of configuration file override strings in the form of "section.option=value",
+parse and return a sequence of tuples (keys, values), where keys is a sequence of strings. For
+instance, given the following raw overrides:
+
+    ['section.my_option=value1', 'section.other_option=value2']
+
+... return this:
+
+    (
+        (('section', 'my_option'), 'value1'),
+        (('section', 'other_option'), 'value2'),
+    )
+
+Raise ValueError if an override can't be parsed.
+
+### Q0364
+TAG[-DISTANCE-gHEX][-dirty].
+
+Like 'git describe --tags --dirty --always'.
+
+Exceptions:
+1: no tags. HEX[-dirty]  (note: no 'g' prefix)
+
+### Q0365
+Initialize OCFL Inventory Validator.
+
+### Q0366
+Given a `rows.Table` and an URI, detects plugin (from URI) and exports
+
+### Q0367
+Get remote fetch content endpoint.
+
+See: https://diaspora.github.io/diaspora_federation/federation/fetching.html
+
+### Q0368
+`>` comparison with :class:`.Date` or :class:`datetime.date`.
+
+### Q0369
+*seqs* must be a list of Sequence, Source, FillComputeSeq
+or FillRequestSeq sequences.
+If *seqs* is empty, *Split* acts as an empty *Sequence* and
+yields all values it receives.
+
+*bufsize* is the size of the buffer for the input flow.
+If *bufsize* is ``None``,
+whole input flow is materialized in the buffer.
+*bufsize* must be a natural number or ``None``.
+
+*copy_buf* sets whether the buffer should be copied
+during :meth:`run`.
+This is important if different sequences can change input data
+and thus interfere with each other.
+
+Common type:
+    If each sequence from *seqs* has a common type,
+    *Split* creates methods corresponding to this type.
+    For example, if each sequence is *FillCompute*,
+    *Split* creates methods *fill* and *compute*
+    and can be used as a *FillCompute* sequence.
+    *fill* fills all its subsequences (with copies
+    if *copy_buf* is True), and *compute*
+    yields values from all sequences in turn
+    (as would also do *request* or *Source.__call__*).
+
+In case of wrong initialization arguments, :exc:`.LenaTypeError`
+or :exc:`.LenaValueError` is raised.
+
+### Q0370
+Close the connection.
+
+### Q0371
+Get the ISO weekday.
+
+See :meth:`.Date.iso_weekday`
+
+### Q0372
+the name of the os
+:return: the name of the os
+
+### Q0373
+Return an expression where NOTs are only occurring as literals.
+
+### Q0374
+Convert from a native Python :class:`datetime.datetime` value.
+
+:param dt: the datetime to convert
+:type dt: datetime.datetime
+
+:rtype: DateTime
+
+### Q0375
+Adapt an object to the receiver
+
+### Q0376
+Convert from a :class:`.ClockTime` relative to a given epoch.
+
+This method, in contrast to most others of this package, assumes days of
+exactly 24 hours.
+
+:param clock_time: the clock time as :class:`.ClockTime` or as tuple of
+    (seconds, nanoseconds)
+:type clock_time: ClockTime or (float, int)
+:param epoch: the epoch to which `clock_time` is relative
+:type epoch: DateTime
+
+:rtype: Time
+
+### Q0377
+Calls out to Glance for data and writes data.
+
+### Q0378
+Return the current alphabet used for new UUIDs.
+
+### Q0379
+The raw bookmark values.
+
+You should not need to access them unless you want to serialize
+bookmarks.
+
+:return: immutable list of bookmark string values
+:rtype: frozenset[str]
+
+### Q0380
+indent the lines by multiples of ch
+:param lines:
+:param amount:
+:param ch:
+:return:
+
+### Q0381
+This test configures the diode to return a hat profile with the center at 0.0 deg.
+Then it is checked if the monochromator._motor2 is moved to 0.0 deg after the scan and the
+select_center_of_mass() function.
+
+### Q0382
+Each initialization sequence generates flow.
+After its flow is empty, next sequence is called, etc.
+
+This method is available only if each self sequence is a
+:class:`.Source`,
+otherwise runtime :exc:`.LenaAttributeError` is raised.
+
+### Q0383
+Convert to bool
+:param v: bool,str
+:type v: bool,str
+:return: bool
+:rtype bool
+
+### Q0384
+Get code analysis boolean
+
+### Q0385
+Take input data and add lines to `parts` to be reduced.
+
+Args:
+    data: Input data read from the testcase file.
+
+### Q0386
+The day of the week where Monday is 1 and Sunday is 7.
+
+:rtype: int
+
+### Q0387
+`<=` comparison with :class:`.DateTime` or :class:`datetime.datetime`.
+
+### Q0388
+Return the location of the restore log.
+
+### Q0389
+Deep merge the given source configuration dict into the destination configuration CommentedMap,
+favoring values from the source when there are collisions.
+
+The purpose of this is to upgrade configuration files from old versions of borgmatic by adding
+new
+configuration keys and comments.
+
+### Q0390
+Whether or not the next character is part of a word
+
+### Q0391
+Protect the _SERVICES dict
+
+### Q0392
+The date's proleptic Gregorian ordinal.
+
+The corresponding class method for the reverse ordinal-to-date
+transformation is :meth:`.Date.from_ordinal`.
+
+:rtype: int
+
+### Q0393
+Replace always first with the value from second
+
+### Q0394
+Extract date from rdiff-backup filenames.
+
+### Q0395
+Check if the directory entry represent the root of the repository.
+Return True when path is empty.
+
+### Q0396
+shorts ::= '-' ( chars )* [ [ ' ' ] chars ] ;
+
+### Q0397
+executes bash with the given arguments
+:param args:
+:return:
+
+### Q0398
+Implementation detail.
+
+### Q0399
+return second since epoch
+
+### Q0400
+Return a list of dates when backup was executed. This list is
+sorted from old to new (ascending order). To identify dates,
+'mirror_metadata' file located in rdiff-backup-data are used.
+
+### Q0401
+Test that plugins import actually imports the plugins specified in the
+registry file supplied
+:param tmpdir: pytest builtin fixture for creating temp dirs
+:param plugin_manager_fixture: Fixture object which yields
+
+### Q0402
+Produce new Spectrogram that contains spectrograms joined together in
+time.
+
+Parameters
+----------
+specs : list
+    List of spectrograms to join together in time.
+nonlinear : bool
+    If True, leave out gaps between spectrograms. Else, fill them with
+    the value specified in fill.
+maxgap : float, int or None
+    Largest gap to allow in second. If None, allow gap of arbitrary
+    size.
+fill : float or int
+    Value to fill missing values (assuming nonlinear=False) with.
+    Can be LinearTimeSpectrogram.JOIN_REPEAT to repeat the values for
+    the time just before the gap.
+mk_array: function
+    Function that is called to create the resulting array. Can be set
+    to LinearTimeSpectrogram.memap(filename) to create a memory mapped
+    result array.
+
+### Q0403
+:class:`.DateTime` from an ordinal.
+
+For more info about ordinals see :meth:`.Date.from_ordinal`.
+
+:rtype: DateTime
+
+### Q0404
+Return the attribute description for the given name.
+
+### Q0405
+The minute of the :class:`.DateTime`'s time.
+
+See :attr:`.Time.minute`.
+
+### Q0406
+:class:`.Date` from a time stamp (seconds since unix epoch).
+
+:param timestamp: the unix timestamp (seconds since unix epoch).
+:type timestamp: float
+:param tz: timezone. Set to None to create a local :class:`.Date`.
+:type tz: datetime.tzinfo or None
+
+:rtype: Date
+
+:raises OverflowError: if the timestamp is out of the range of values
+    supported by the platform C localtime() function. It’s common for
+    this to be restricted to years from 1970 through 2038.
+
+### Q0407
+This function search for a file entry in the file_statistics compress
+file. Since python gzip.open() seams to be 2 time slower, we directly use
+zlib library on python2.
+
+### Q0408
+returns all lines that come between the markers
+:param lines:
+:param what:
+:return:
+
+### Q0409
+The types for TRUE, FALSE, NOT, AND, OR and Symbol define the boolean
+algebra elements, operations and Symbol variable. They default to the
+standard classes if not provided.
+
+You can customize an algebra by providing alternative subclasses of the
+standard types.
+
+### Q0410
+Return the class name of my_instance, or "Instance.None".
+:param cls: Our class.
+:param my_instance: Instance to use.
+:return: Return the class name of my_instance, or "Instance.None" in case of error/None value.
+
+### Q0411
+Unregister endpoint of Kubernetes Service object on deletion.
+
+Args:
+    app (krake.data.kubernetes.Application): Application the service belongs to
+    resource (dict): Kubernetes object description as specified in the
+        specification of the application.
+
+### Q0412
+Receive a request.
+
+Matrix appservices will deliver 1+ events at a time.
+
+### Q0413
+Automatically determine background.
+
+### Q0414
+Internal method to make api calls using POST.
+
+### Q0415
+Duplicate the current object.
+
+Returns:
+    type(self): A new object with the same type & contents of the original.
+
+### Q0416
+Get the partial email subject
+
+### Q0417
+Add any testcase specific arguments.
+
+Args:
+    parser: argparse object to add arguments to.
+
+### Q0418
+Discover the path to the common/ directory provided by infrared core.
+
+### Q0419
+Get the name of the :class:`.Time`'s timezone.
+
+:returns: None if the time is local (i.e., has no timezone), else return
+    `self.tzinfo.tzname(self)`
+
+:rtype: str or None
+
+### Q0420
+Generate and return a cryptographically secure short random string of `length`.
+
+### Q0421
+Read the error file and return it's content. Raise exception if the
+file can't be read.
+
+### Q0422
+This test configures the diode to return a gaussian profile with the center at 0.2 deg.
+Then it is checked if the monochromator._motor2 is moved to 0.2 deg after the scan and the
+select_maximum() function.
+
+### Q0423
+Return (kind,module,locals,globals) for a frame
+
+'kind' is one of "exec", "module", "class", "function call", or "unknown".
+
+### Q0424
+executes dialof with the given arguments
+:param args:
+:return:
+
+### Q0425
+Return part of spectrogram that lies in [start, end).
+
+Parameters
+----------
+start : None or `~datetime.datetime` or `~sunpy.time.parse_time` compatible string or time string
+    Start time of the part of the spectrogram that is returned. If the
+    measurement only spans over one day, a colon separated string
+    representing the time can be passed.
+end : None or `~datetime.datetime` or `~sunpy.time.parse_time` compatible string or time string
+    See start.
+
+### Q0426
+Returns a dictionary of the response headers.
+
+### Q0427
+Create a configuration for the Garbage Collector.
+
+Returns:
+    ControllerConfiguration: the created configuration.
+
+### Q0428
+Yet another requests.should_bypass_proxies
+Test if proxies should not be used for a particular url.
+
+### Q0429
+Construct parameters for an api call.
+.
+        :param params: An dictionary of key-value pairs to include
+            in the request.
+        :return: A dictionary of k-v pairs to send to the server
+            in the request.
+
+### Q0430
+Constructor.
+
+:param ansible_config: A path to the ansible config
+
+### Q0431
+Convert a string to a color
+
+### Q0432
+Validate a given inventory digest for a given inventory file.
+
+On error throws exception with debugging string intended to
+be presented to a user.
+
+### Q0433
+Called after pytest collection has been performed, may filter or
+re-order the items in-place.
+
+Args:
+    config (pytest.config.Config): config object
+    items (List[pytest.nodes.Item]): list of test item objects
+
+### Q0434
+Return only the path part of an URL.
+
+### Q0435
+Check if the tool must run for this date
+
+### Q0436
+Given a string value, determine its logical type (string, boolean, integer, etc.), and return it
+converted to that type.
+
+Raise ruamel.yaml.error.YAMLError if there's a parse issue with the YAML.
+
+### Q0437
+Check if a backup is in progress for the current repo.
+
+### Q0438
+Return the fields of the record as a list of key and value tuples
+
+:return: a list of value tuples
+:rtype: list
+
+### Q0439
+Obtém o prefixo associado a um arquivo xml
+
+Parameters
+----------
+xml_filename : str
+    Nome de arquivo xml
+
+Returns
+-------
+str
+    Prefixo associado ao arquivo xml
+
+### Q0440
+Creates the Identifier corresponding to the given n3 string.
+
+    >>> from_n3('<http://ex.com/foo>') == URIRef('http://ex.com/foo')
+    True
+    >>> from_n3('"foo"@de') == Literal('foo', lang='de')
+    True
+    >>> from_n3('"""multi\nline\nstring"""@en') == Literal(
+    ...     'multi\nline\nstring', lang='en')
+    True
+    >>> from_n3('42') == Literal(42)
+    True
+    >>> from_n3(Literal(42).n3()) == Literal(42)
+    True
+    >>> from_n3('"42"^^xsd:integer') == Literal(42)
+    True
+    >>> from rdflib import RDFS
+    >>> from_n3('rdfs:label') == RDFS['label']
+    True
+    >>> nsm = NamespaceManager(rdflib.graph.Graph())
+    >>> nsm.bind('dbpedia', 'http://dbpedia.org/resource/')
+    >>> berlin = URIRef('http://dbpedia.org/resource/Berlin')
+    >>> from_n3('dbpedia:Berlin', nsm=nsm) == berlin
+    True
+
+### END (110 prompts). Now reply with the 110 JSON lines, one per line.

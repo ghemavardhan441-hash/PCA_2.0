@@ -1,0 +1,110 @@
+{"id":"Q0331","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"Q0332","func":0,"param":0,"dep":0,"ctx":1,"why":"Class advisor identification rules are unspecified"}
+{"id":"Q0333","func":1,"param":0,"dep":0,"ctx":1,"why":"Required operation is unclear, parameter matching conventions are missing"}
+{"id":"Q0334","func":0,"param":1,"dep":0,"ctx":0,"why":"Polygon representation is unspecified"}
+{"id":"Q0335","func":0,"param":0,"dep":1,"ctx":1,"why":"Time construction interface is missing, custom time representation is unknown"}
+{"id":"Q0336","func":1,"param":1,"dep":0,"ctx":0,"why":"Match scope is unclear, pattern syntax is unspecified"}
+{"id":"Q0337","func":1,"param":0,"dep":0,"ctx":0,"why":"Comparison priority between name and module is unspecified"}
+{"id":"Q0338","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"Q0339","func":1,"param":0,"dep":0,"ctx":1,"why":"Meaning of the CLR boolean is unclear, configuration source is unknown"}
+{"id":"Q0340","func":1,"param":0,"dep":0,"ctx":1,"why":"Payload retrieval or encryption is unclear, encryption conventions are missing"}
+{"id":"Q0341","func":0,"param":1,"dep":0,"ctx":1,"why":"Scale representation is unclear, Graph state conventions are missing"}
+{"id":"Q0342","func":0,"param":0,"dep":1,"ctx":1,"why":"Referenced replacement interfaces are missing, DateTime implementation is unknown"}
+{"id":"Q0343","func":0,"param":0,"dep":1,"ctx":1,"why":"Custom DateTime interface is unspecified, comparison representation is unknown"}
+{"id":"Q0344","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"Q0345","func":0,"param":0,"dep":1,"ctx":1,"why":"Cluster access and Status construction interfaces are missing, Observer state mapping is unknown"}
+{"id":"Q0346","func":0,"param":0,"dep":0,"ctx":1,"why":"Synchronization file formats and entry matching rules are missing"}
+{"id":"Q0347","func":0,"param":1,"dep":1,"ctx":1,"why":"Image reference format is unclear, storage API is unspecified, ownership conventions are missing"}
+{"id":"Q0348","func":0,"param":0,"dep":0,"ctx":1,"why":"Krake hook URL structure and secret key conventions are unspecified"}
+{"id":"Q0349","func":0,"param":0,"dep":0,"ctx":1,"why":"E095b path validity rules are missing"}
+{"id":"Q0350","func":0,"param":0,"dep":0,"ctx":1,"why":"Referenced str_to_dict parsing conventions are missing"}
+{"id":"Q0351","func":1,"param":0,"dep":0,"ctx":1,"why":"Required description content is unclear, help metadata source is unknown"}
+{"id":"Q0352","func":1,"param":0,"dep":0,"ctx":1,"why":"Total seconds versus seconds component is unclear, Duration storage is unknown"}
+{"id":"Q0353","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"Q0354","func":0,"param":0,"dep":1,"ctx":1,"why":"Time constructor interface is missing, custom time precision representation is unknown"}
+{"id":"Q0355","func":0,"param":1,"dep":0,"ctx":0,"why":"Point coordinate representation is unspecified"}
+{"id":"Q0356","func":0,"param":0,"dep":1,"ctx":1,"why":"Custom Time interface is unspecified, comparison representation is unknown"}
+{"id":"Q0357","func":1,"param":0,"dep":0,"ctx":1,"why":"Entry count versus memory size is unclear, cache storage is unknown"}
+{"id":"Q0358","func":0,"param":0,"dep":1,"ctx":1,"why":"Custom Time interface is unspecified, comparison representation is unknown"}
+{"id":"Q0359","func":0,"param":0,"dep":0,"ctx":1,"why":"Option registry and specification dictionary schema are missing"}
+{"id":"Q0360","func":0,"param":0,"dep":1,"ctx":1,"why":"Date.iso_calendar interface is unspecified, project date representation is unknown"}
+{"id":"Q0361","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"Q0362","func":1,"param":0,"dep":0,"ctx":1,"why":"Argument processing actions are unspecified, application argument conventions are missing"}
+{"id":"Q0363","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"Q0364","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"Q0365","func":1,"param":0,"dep":0,"ctx":1,"why":"Required initialization actions are unclear, validator state and configuration are missing"}
+{"id":"Q0366","func":0,"param":0,"dep":1,"ctx":1,"why":"Plugin detection and export interfaces are missing, URI mapping conventions are unknown"}
+{"id":"Q0367","func":1,"param":0,"dep":0,"ctx":1,"why":"Endpoint discovery versus construction is unclear, remote endpoint conventions are missing"}
+{"id":"Q0368","func":0,"param":0,"dep":1,"ctx":1,"why":"Custom Date interface is unspecified, comparison representation is unknown"}
+{"id":"Q0369","func":0,"param":0,"dep":1,"ctx":1,"why":"Sequence execution interfaces are incomplete, project sequence hierarchy is unknown"}
+{"id":"Q0370","func":0,"param":0,"dep":0,"ctx":1,"why":"Connection storage and lifecycle conventions are unknown"}
+{"id":"Q0371","func":0,"param":0,"dep":1,"ctx":1,"why":"Date.iso_weekday interface is unspecified, project date representation is unknown"}
+{"id":"Q0372","func":1,"param":0,"dep":0,"ctx":0,"why":"OS family identifier versus operating system name is unclear"}
+{"id":"Q0373","func":0,"param":0,"dep":0,"ctx":1,"why":"Boolean expression representation and literal conventions are missing"}
+{"id":"Q0374","func":0,"param":0,"dep":1,"ctx":1,"why":"DateTime construction interface is missing, custom datetime representation is unknown"}
+{"id":"Q0375","func":1,"param":0,"dep":1,"ctx":1,"why":"Required adaptation result is unclear, adaptation interface is missing, receiver protocol is unknown"}
+{"id":"Q0376","func":0,"param":0,"dep":1,"ctx":1,"why":"ClockTime and Time interfaces are missing, project temporal representations are unknown"}
+{"id":"Q0377","func":1,"param":0,"dep":1,"ctx":1,"why":"Data selection and write destination are unclear, Glance client interface is missing, storage conventions are unknown"}
+{"id":"Q0378","func":0,"param":0,"dep":0,"ctx":1,"why":"UUID alphabet configuration source is unknown"}
+{"id":"Q0379","func":0,"param":0,"dep":0,"ctx":1,"why":"Internal bookmark storage is unspecified"}
+{"id":"Q0380","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"Q0381","func":0,"param":0,"dep":1,"ctx":1,"why":"Diode configuration and scan interfaces are missing, test fixture setup is unknown"}
+{"id":"Q0382","func":0,"param":0,"dep":1,"ctx":1,"why":"Source invocation interface is missing, sequence storage and type hierarchy are unknown"}
+{"id":"Q0383","func":1,"param":0,"dep":0,"ctx":0,"why":"String truthiness versus explicit boolean token interpretation is unclear"}
+{"id":"Q0384","func":1,"param":0,"dep":0,"ctx":1,"why":"Meaning of the analysis boolean is unclear, configuration source is unknown"}
+{"id":"Q0385","func":1,"param":1,"dep":0,"ctx":1,"why":"Line selection rules are unspecified, input data representation is unclear, parts structure is unknown"}
+{"id":"Q0386","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"Q0387","func":0,"param":0,"dep":1,"ctx":1,"why":"Custom DateTime interface is unspecified, comparison representation is unknown"}
+{"id":"Q0388","func":0,"param":0,"dep":0,"ctx":1,"why":"Restore log location conventions are missing"}
+{"id":"Q0389","func":0,"param":0,"dep":1,"ctx":0,"why":"CommentedMap comment manipulation interface is unspecified"}
+{"id":"Q0390","func":1,"param":0,"dep":0,"ctx":1,"why":"Word character definition is unclear, character cursor representation is unknown"}
+{"id":"Q0391","func":1,"param":0,"dep":0,"ctx":1,"why":"Required protection behavior is unspecified, service dictionary access conventions are unknown"}
+{"id":"Q0392","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"Q0393","func":1,"param":1,"dep":0,"ctx":0,"why":"Mutation versus returning a replacement is unclear, first and second operand meanings are unspecified"}
+{"id":"Q0394","func":0,"param":0,"dep":0,"ctx":1,"why":"rdiff-backup filename date conventions are missing"}
+{"id":"Q0395","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"Q0396","func":1,"param":0,"dep":0,"ctx":1,"why":"Parsing versus validation is unclear, grammar definition of chars is missing"}
+{"id":"Q0397","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"Q0398","func":1,"param":0,"dep":0,"ctx":1,"why":"Required behavior is unspecified, surrounding implementation is missing"}
+{"id":"Q0399","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"Q0400","func":0,"param":0,"dep":0,"ctx":1,"why":"Mirror metadata filename and timestamp conventions are missing"}
+{"id":"Q0401","func":0,"param":1,"dep":1,"ctx":1,"why":"Fixture yield value is unclear, plugin import interface is missing, registry format is unknown"}
+{"id":"Q0402","func":0,"param":0,"dep":1,"ctx":1,"why":"Array factory and Spectrogram interfaces are missing, spectrogram storage conventions are unknown"}
+{"id":"Q0403","func":0,"param":0,"dep":1,"ctx":1,"why":"DateTime construction interface is missing, project ordinal conversion conventions are unknown"}
+{"id":"Q0404","func":0,"param":0,"dep":0,"ctx":1,"why":"Attribute description registry and lookup conventions are missing"}
+{"id":"Q0405","func":0,"param":0,"dep":0,"ctx":1,"why":"DateTime internal time storage is unknown"}
+{"id":"Q0406","func":0,"param":0,"dep":1,"ctx":1,"why":"Custom Date constructor interface is missing, project date representation is unknown"}
+{"id":"Q0407","func":1,"param":0,"dep":0,"ctx":1,"why":"Search result requirements are unclear, file_statistics record format is missing"}
+{"id":"Q0408","func":0,"param":1,"dep":0,"ctx":0,"why":"Meaning and marker representation of what are unspecified"}
+{"id":"Q0409","func":0,"param":0,"dep":1,"ctx":1,"why":"Boolean type construction interfaces are missing, algebra class relationships are unknown"}
+{"id":"Q0410","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"Q0411","func":0,"param":0,"dep":1,"ctx":1,"why":"Application endpoint access interface is missing, endpoint registration conventions are unknown"}
+{"id":"Q0412","func":1,"param":0,"dep":0,"ctx":1,"why":"Event processing and response behavior are unspecified, application request handling conventions are missing"}
+{"id":"Q0413","func":1,"param":0,"dep":0,"ctx":0,"why":"Meaning of background and determination method are unspecified"}
+{"id":"Q0414","func":1,"param":0,"dep":0,"ctx":1,"why":"Request construction and return behavior are unclear, API conventions are missing"}
+{"id":"Q0415","func":1,"param":0,"dep":0,"ctx":0,"why":"Shallow versus deep duplication is unspecified"}
+{"id":"Q0416","func":1,"param":0,"dep":0,"ctx":1,"why":"Required subject portion is unclear, email subject conventions are missing"}
+{"id":"Q0417","func":1,"param":0,"dep":0,"ctx":1,"why":"Arguments to add are unspecified, testcase requirements are unknown"}
+{"id":"Q0418","func":0,"param":0,"dep":0,"ctx":1,"why":"Infrared core package layout is unspecified"}
+{"id":"Q0419","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"Q0420","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"Q0421","func":0,"param":0,"dep":0,"ctx":1,"why":"Error file location is unspecified"}
+{"id":"Q0422","func":0,"param":0,"dep":1,"ctx":1,"why":"Diode configuration and scan interfaces are missing, test fixture setup is unknown"}
+{"id":"Q0423","func":1,"param":0,"dep":0,"ctx":0,"why":"Frame classification criteria and module return representation are unspecified"}
+{"id":"Q0424","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"Q0425","func":0,"param":0,"dep":1,"ctx":1,"why":"Spectrogram slicing and construction interfaces are missing, time axis representation is unknown"}
+{"id":"Q0426","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"Q0427","func":1,"param":0,"dep":1,"ctx":1,"why":"Required configuration values are unspecified, ControllerConfiguration interface is missing, garbage collector settings are unknown"}
+{"id":"Q0428","func":0,"param":0,"dep":1,"ctx":0,"why":"Referenced requests proxy bypass interface and behavior are incomplete"}
+{"id":"Q0429","func":1,"param":0,"dep":0,"ctx":1,"why":"Required parameter transformations are unclear, API parameter conventions are missing"}
+{"id":"Q0430","func":1,"param":0,"dep":0,"ctx":1,"why":"Initialization actions are unspecified, target class state is unknown"}
+{"id":"Q0431","func":1,"param":1,"dep":0,"ctx":0,"why":"Output color representation is unclear, input color encoding is unspecified"}
+{"id":"Q0432","func":0,"param":1,"dep":0,"ctx":1,"why":"Digest representation and algorithm are unclear, inventory checksum conventions are missing"}
+{"id":"Q0433","func":1,"param":0,"dep":0,"ctx":1,"why":"Filtering and ordering behavior is unspecified, project test selection rules are missing"}
+{"id":"Q0434","func":0,"param":0,"dep":0,"ctx":0,"why":""}
+{"id":"Q0435","func":1,"param":0,"dep":0,"ctx":1,"why":"Execution criteria are unspecified, tool scheduling rules are unknown"}
+{"id":"Q0436","func":0,"param":0,"dep":1,"ctx":0,"why":"YAML scalar loading interface is unspecified"}
+{"id":"Q0437","func":0,"param":0,"dep":0,"ctx":1,"why":"Repository backup state and locking conventions are missing"}
+{"id":"Q0438","func":0,"param":0,"dep":0,"ctx":1,"why":"Record field storage and access conventions are unknown"}
+{"id":"Q0439","func":1,"param":0,"dep":0,"ctx":0,"why":"XML namespace prefix versus filename prefix is unclear"}
+{"id":"Q0440","func":0,"param":0,"dep":1,"ctx":0,"why":"NamespaceManager prefix resolution interface is unspecified"}

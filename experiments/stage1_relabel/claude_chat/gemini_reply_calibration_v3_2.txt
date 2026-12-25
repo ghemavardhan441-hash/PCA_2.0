@@ -1,0 +1,50 @@
+{"id": "P01", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: ValidationError interface unstated; ctx: project regex and ValidationError definition unknown"}
+{"id": "P02", "func": 1, "param": 1, "dep": 0, "ctx": 1, "why": "func: extraction rules and return structure unclear; param: issue input type and format unstated; ctx: domain format of issue, number, and suppl unknown"}
+{"id": "P03", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "P04", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: exact signal argument name and value for delete origin open; ctx: depends on Django deletion collector and signal internals"}
+{"id": "P05", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: depends on Django autoreloader implementation"}
+{"id": "P06", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: ValidationError interface unstated; ctx: project label regexes and error formatting conventions unknown"}
+{"id": "P07", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: histogram and graph class interfaces unstated; ctx: depends on repository histogram and graph implementations"}
+{"id": "P08", "func": 0, "param": 1, "dep": 1, "ctx": 1, "why": "param: spec_content could be YAML string, path, or stream; dep: IRValidatorException interface and YAML library unstated; ctx: required spec fields unknown"}
+{"id": "P09", "func": 1, "param": 1, "dep": 0, "ctx": 1, "why": "func: interaction of absolute_max with max_num and form limits unspecified; param: absolute_max default and semantics unstated; ctx: depends on Django formset internals"}
+{"id": "P10", "func": 0, "param": 1, "dep": 0, "ctx": 1, "why": "param: coord dimensionality and format unclear; ctx: depends on repository histogram internal bin and edge representation"}
+{"id": "P11", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: supported in-style parameter formats and class attributes unknown"}
+{"id": "P12", "func": 1, "param": 1, "dep": 0, "ctx": 1, "why": "func: criteria for determining silenced arguments unstated; param: args type and structure unclear; ctx: repository definition of silenced arguments unknown"}
+{"id": "P13", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: depends on Django ModelAdmin and get_inline_instances implementation"}
+{"id": "P14", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: depends on Django json_script implementation and documentation files"}
+{"id": "P15", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: exact behavior of --update on existing migrations unspecified; ctx: depends on Django makemigrations internals"}
+{"id": "P16", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: XRD class and HTTP helper interfaces unstated; ctx: repository host-meta fetching conventions and XRD structure unknown"}
+{"id": "P17", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: open whether to include only cached_property or other descriptors; ctx: depends on Django admindocs model inspection code"}
+{"id": "P18", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: depends on Django Field, Choices, and system check internals"}
+{"id": "P19", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: plugin manager class or factory unnamed; ctx: repository plugin manager storage and initialization unknown"}
+{"id": "P20", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: subparsers and CLI options to build unspecified; ctx: repository CLI commands and arguments unknown"}
+{"id": "P21", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: Response class and output queue interfaces unstated; ctx: repository Bolt DISCARD message and packstream conventions unknown"}
+{"id": "P22", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: repository storage and format of command options unknown"}
+{"id": "P23", "func": 1, "param": 0, "dep": 0, "ctx": 0, "why": "func: exact reduction and ordering rules for base classes open"}
+{"id": "P24", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: CLI arguments to parse and exact return value open; ctx: script CLI specification in repository unknown"}
+{"id": "P25", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: structure of returned dict unspecified; dep: HTTP and webfinger/XRD parsing utilities unnamed; ctx: repository Diaspora webfinger schema and helpers unknown"}
+{"id": "P26", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: depends on Django ASGIHandler request dispatch implementation"}
+{"id": "P27", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: ValidationError interface unstated; ctx: project regex and ValidationError definition unknown"}
+{"id": "P28", "func": 0, "param": 1, "dep": 0, "ctx": 1, "why": "param: whether before/after are single bytes objects or sequences of delimiters unclear; ctx: class attributes for storing delimiters unknown"}
+{"id": "P29", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: repository storage and format of option specifications unknown"}
+{"id": "P30", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: context object and graph class interfaces unstated; ctx: repository graph properties and context conventions unknown"}
+{"id": "P31", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: open between adding a CLI flag or failing gracefully; ctx: depends on Django makemigrations consistency check code"}
+{"id": "P32", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: Krake resource name validation regex rules unknown"}
+{"id": "P33", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "P34", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: depends on Django QuerySet.iterator and prefetch_related internals"}
+{"id": "P35", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: generate_default_observer_schema_list signature unstated; ctx: identifying fields of Kubernetes observer_schema unknown"}
+{"id": "P36", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: what to reset and to what state unspecified; ctx: owning class and internal state unknown"}
+{"id": "P37", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: depends on Django management command options and color styling code"}
+{"id": "P38", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: subclass name, attributes, and behavior unspecified; dep: Point class interface unstated; ctx: repository Point class and subclassing conventions unknown"}
+{"id": "P39", "func": 1, "param": 1, "dep": 0, "ctx": 1, "why": "func: db_default semantics unspecified and title conflicts with body diff; param: allowed types for db_default unstated; ctx: depends on Django Field and schema editor internals"}
+{"id": "P40", "func": 1, "param": 1, "dep": 0, "ctx": 0, "why": "func: dict value representation and duplicate tag handling open; param: XML node type/library unstated"}
+{"id": "P41", "func": 1, "param": 0, "dep": 0, "ctx": 0, "why": "func: how requested actions are identified and how arguments are passed across subparsers open"}
+{"id": "P42", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: workspace manager class or factory unnamed; ctx: repository workspace manager storage and initialization unknown"}
+{"id": "P43", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: depends on Django sensitive_variables decorator implementation"}
+{"id": "P44", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "P45", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: Bookmarks class constructor/interface unstated; ctx: repository Bookmarks implementation and deserialization rules unknown"}
+{"id": "P46", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: depends on Django json_script implementation and documentation"}
+{"id": "P47", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: SQLParams attributes and helper interfaces unstated; ctx: repository SQL parameter styles and conversion rules unknown"}
+{"id": "P48", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: depends on Django ManyToManyField checks and related manager internals"}
+{"id": "P49", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "P50", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: depends on Django PostgreSQL dbshell client implementation"}

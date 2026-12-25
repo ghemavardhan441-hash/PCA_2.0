@@ -1,0 +1,51 @@
+{"id": "R001", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "R002", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: depends on existing contrib.auth form code"}
+{"id": "R003", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: output format and how prefix is applied are open; ctx: structure of the project's validation log not given"}
+{"id": "R004", "func": 1, "param": 1, "dep": 1, "ctx": 1, "why": "func: return bool, list of violations or raise?; param: structure of args unknown; dep: unnamed spec source holding the lengths; ctx: project's argument spec format"}
+{"id": "R005", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "R006", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: must change existing get_inline_instances code"}
+{"id": "R007", "func": 1, "param": 1, "dep": 1, "ctx": 1, "why": "func: which sources and which takes precedence are open; param: format of arguments and spec unknown; dep: unnamed spec and source helpers; ctx: project's spec and config layout"}
+{"id": "R008", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: no concrete API or behaviour for choosing items per language; ctx: depends on existing Sitemap i18n code"}
+{"id": "R009", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: no task stated, only a sample dict; ctx: where the files come from depends on the project"}
+{"id": "R010", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: unnamed registry and constructors of complex types; ctx: project's complex type classes"}
+{"id": "R011", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "R012", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: sensible default and amount of random bytes left open; ctx: depends on existing gzip middleware and compression code"}
+{"id": "R013", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: unnamed helpers that generate schemas and match custom ones; ctx: krake Application and observer schema structure"}
+{"id": "R014", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: depends on Django's SQLite backend operations code"}
+{"id": "R015", "func": 1, "param": 1, "dep": 0, "ctx": 1, "why": "func: what error indices are and where they come from is open; param: coordinate as name, index or value?; ctx: the graph's field layout"}
+{"id": "R016", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: partitioning and return value unspecified; ctx: project's command-running conventions"}
+{"id": "R017", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "R018", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: how the Graph stores its points is not given"}
+{"id": "R019", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "R020", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: unnamed integral helper for histogram bins; ctx: histogram attributes and scale cache"}
+{"id": "R021", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: interface of the named list counterpart not described; ctx: project's observer_schema format"}
+{"id": "R022", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: depends on how existing bulk_create handles returning_fields"}
+{"id": "R023", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: criteria for accepting a tag are unstated; ctx: project's tag rules"}
+{"id": "R024", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: output for soft-applied state left open; ctx: existing showmigrations and recorder code"}
+{"id": "R025", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: depends on existing template engine loader defaults"}
+{"id": "R026", "func": 1, "param": 1, "dep": 1, "ctx": 1, "why": "func: how custom args fit the two-dict return is unclear; param: structure of args unclear; dep: unnamed spec helper to classify args; ctx: project's spec and option conventions"}
+{"id": "R027", "func": 1, "param": 0, "dep": 0, "ctx": 0, "why": "func: how the cache is given and keyed is open"}
+{"id": "R028", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: depends on existing LoginView and LogoutView code"}
+{"id": "R029", "func": 0, "param": 1, "dep": 1, "ctx": 1, "why": "param: tz as offset seconds or zone name?; dep: library's Time and LocalTime constructors not described; ctx: project's time types"}
+{"id": "R030", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "R031", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: interface of the named list counterpart not described; ctx: which identifying fields to copy"}
+{"id": "R032", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: depends on existing Trunc and make_aware code"}
+{"id": "R033", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "R034", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "R035", "func": 0, "param": 1, "dep": 0, "ctx": 1, "why": "param: structure of args and options_spec unclear; ctx: project's required_when condition syntax"}
+{"id": "R036", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: must use unnamed schema editor, state and autodetector APIs; ctx: existing migration operations code"}
+{"id": "R037", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "R038", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: depends on existing FormSet error handling"}
+{"id": "R039", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: where the record stores its keys is not given"}
+{"id": "R040", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: depends on existing debug view and settings code"}
+{"id": "R041", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: how the class tracks LRU order is not given"}
+{"id": "R042", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: depends on ValidationError internals"}
+{"id": "R043", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: depends on existing timesince implementation"}
+{"id": "R044", "func": 1, "param": 1, "dep": 0, "ctx": 1, "why": "func: which URL items count as custom and how to replace them is open; param: format of args unknown; ctx: project's URL placeholder convention"}
+{"id": "R045", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: how arguments are split among several subparsers is open; ctx: project's CLI subcommands and flags"}
+{"id": "R046", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "R047", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: what to return is unspecified; dep: unnamed Structure class; ctx: project's serialization protocol"}
+{"id": "R048", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: depends on existing set_cookie code"}
+{"id": "R049", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: what is dumped and in what format is open; dep: unnamed underlying dump function; ctx: project's serializer"}
+{"id": "R050", "func": 0, "param": 1, "dep": 0, "ctx": 1, "why": "param: format of bins and edges not given; ctx: format defined in the project's histogram class"}
+{"id": "R051", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}

@@ -1,0 +1,78 @@
+{
+  "rows": 798,
+  "task_groups": 278,
+  "overlap_released": {
+    "val": {
+      "rows": 120,
+      "tasks": 104,
+      "rows_whose_task_is_in_train": 109,
+      "rows_whose_prompt_text_is_in_train": 103
+    },
+    "test": {
+      "rows": 120,
+      "tasks": 104,
+      "rows_whose_task_is_in_train": 108,
+      "rows_whose_prompt_text_is_in_train": 103
+    },
+    "train": {
+      "rows": 558,
+      "tasks": 265
+    }
+  },
+  "overlap_task_split": {
+    "val": {
+      "rows": 119,
+      "tasks": 42,
+      "rows_whose_task_is_in_train": 0,
+      "rows_whose_prompt_text_is_in_train": 0
+    },
+    "test": {
+      "rows": 101,
+      "tasks": 38,
+      "rows_whose_task_is_in_train": 0,
+      "rows_whose_prompt_text_is_in_train": 0
+    },
+    "train": {
+      "rows": 578,
+      "tasks": 198
+    }
+  },
+  "augmented_rows": 530,
+  "augmented_identical_to_benchmark": 0,
+  "augmented_sharing_function_name": 0,
+  "empty_prompt_rows": {
+    "train": 13,
+    "val": 2,
+    "test": 4
+  },
+  "empty_prompt_rows_task_split": {
+    "train": 19,
+    "val": 0,
+    "test": 0
+  },
+  "all_positive_baseline_macro_f1": {
+    "released_test": 0.6394,
+    "task_split_test": 0.6338
+  },
+  "label_positives": {
+    "train": [
+      404,
+      242,
+      192,
+      275
+    ],
+    "val": [
+      76,
+      73,
+      29,
+      43
+    ],
+    "test": [
+      62,
+      44,
+      29,
+      57
+    ]
+  },
+  "split_sha256": "2b22a54cc5481ab20bdcee9f38b8d6dd3aa6df7dcb7112867ae6c43ea20db1f4"
+}

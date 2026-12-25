@@ -1,0 +1,595 @@
+You are annotating code-generation prompts for four types of ambiguity. You see ONLY the prompt text: no code, no function signature, no repository.
+
+Core test for every type: a type is present (1) only if a competent developer who receives just this prompt would have to ask a clarifying question of that type before writing correct code, AND different plausible answers to that question would lead to different code. If a reasonable developer would simply make the obvious choice, mark 0. Shortness alone is never ambiguity. Judge each type on its own; a prompt can have several types or none.
+
+1. Functional (func). Question: "What exactly should the code do?"
+   Mark 1 only when the MAIN behaviour is open: for ordinary, valid input, at least two plausible implementations would return different results or have different side effects (for example: which order, which items to keep, what exactly to return), and the prompt does not decide between them.
+   Do NOT count: unstated error handling, behaviour on invalid, missing or empty input, rare edge cases, or the exact names of things the developer creates, unless the prompt itself raises them or they are central to the task. Also mark 0 when the only open points are about inputs (param), code units to use (dep) or project conventions (ctx).
+   1 e.g. "Remove duplicates from the list" (keep the first or the last occurrence? modify the list in place?).
+   0 e.g. "Return the squares of the numbers in a list, in the same order"; "Return the user's age in whole years from their birth date" (what to do with a missing birth date is an edge case, not the main behaviour).
+
+2. Parametric (param). Question: "What exactly does this input mean?"
+   Mark 1 only when the meaning of an input the prompt mentions cannot be inferred from its name, its description and the task, and plausible readings would change the main code (for example: its unit or scale, its format, or which of several kinds of value it is).
+   Do NOT count: a missing type annotation when the name and the task make the type clear; whether an input may also be None or empty (that is an edge case); the default value of an option, unless the main behaviour depends on it. Mark 0 when the prompt mentions no inputs.
+   1 e.g. "Keep only the results above the threshold" (a percentage, a count or a score?).
+   0 e.g. "Given a list of integers, return their sum"; "Download the page at the given url and return its HTML" (url is clearly a URL string).
+
+3. Dependency (dep). Question: "Which existing function, class, module or utility should the code use, and how is it called?"
+   Mark 1 when a correct solution must use an existing code unit (in the project or in a library) that the prompt does not name, OR that the prompt names but whose interface (arguments, return value, behaviour) the solution needs and the prompt does not describe.
+   Mark 0 when the task can be written with the language and its standard library alone; when every code unit the solution needs is named and described well enough to use; or when the code only uses the obvious standard behaviour of the object it belongs to (for example a dict-like class removing one of its own items).
+   1 e.g. "Validate the request body before saving it" (with which existing validator?); "Wrap the rows in a ResultSet and return it" (ResultSet is named but how to build one is not described).
+   0 e.g. "Return the larger of two numbers using the built-in max function".
+
+4. Contextual (ctx). Question: "How is this done in this project?"
+   Mark 1 when correct code depends on project-level knowledge that is not a single code unit and is not given: a convention, data format or schema, configuration, naming rule, error or logging style, or domain rule of the project.
+   Mark 0 when no such knowledge is needed. Do not mark ctx just because the code is a method of a class, because a project or library name appears, or because a code unit is not explained (that is dep).
+   1 e.g. "Return the error in the service's standard error format"; "Name the cache file according to our naming scheme".
+   0 e.g. "Return the number of words in a sentence, splitting on whitespace".
+
+Boundary between dep and ctx: a specific code unit that the solution has to call or build is dep; a project-wide convention, format or rule is ctx. Both can be 1 for the same prompt.
+
+Issue reports about an existing project (for example a ticket in a large framework):
+   The code to be changed is the target of the task, not a dependency, and the fact that it is not shown is not ambiguity by itself.
+   func = 1 only if the issue leaves the desired behaviour open (several options, or no concrete outcome); 0 if the expected behaviour is stated.
+   param: apply the normal test to the values, options and settings the issue mentions.
+   dep = 1 only if the fix must call or build another existing function, class or module that the issue does not name or describe.
+   ctx = 1 only if the expected behaviour depends on a project convention, format or rule that the issue does not state (for example "make it consistent with the other backends" without saying how they behave).
+
+TASK
+Below are 50 code-generation prompts, each starting with a line "### V01", "### V02", ... Label every prompt independently, using only its own text and the rules above. Apply the core test to each type separately. Do not let earlier prompts influence later ones, and do not look for patterns across the list.
+
+OUTPUT
+Reply with exactly 50 lines and nothing else (no introduction, no markdown fences, no summary). One JSON object per line, in order V01 to V50:
+{"id": "V01", "func": 0 or 1, "param": 0 or 1, "dep": 0 or 1, "ctx": 0 or 1, "why": "one short phrase for each type marked 1"}
+
+PROMPTS
+
+### V01
+Add Cache-Control: private to never_cache decorator.
+Description
+
+If a Django user wants to ensure that a resource is not cached.
+The user might use never_cache decorator, however, sometimes it doesn't work as he or she expected, which means the resource is cached by CDN.
+The reason why is that CDN providers cache the resource. For example, Fastly needs to set Cache-Control: private for HTTP header with the origin response. The document is below.
+​https://docs.fastly.com/guides/tutorials/cache-control-tutorial#do-not-cache
+Currently Django's never_cache lacks Cache-Control: private, so I suggest to add this header to a response.
+Thanks,
+
+### V02
+Add makemigrations warning for unique fields with callable defaults
+Description
+
+Callables on properties for ModelFields are used for various reasons. One use case is to autocreate random file names or user passwords if not present.
+The migration seems to call them only once because after the migration every "Buchung" has the same wlan_password.
+My Model:
+def random_wlan_key():
+	return ''.join(random.SystemRandom().choice("1234567890abcdefghkmnpqrstuvwxyz") for i in range(9))
+class Buchung(models.Model):
+	[...]
+	wlan_passwort = models.CharField(max_length=10, default=random_wlan_key)
+The generated migration:
+# -*- coding: utf-8 -*-
+from __future__ import unicode_literals
+from django.db import models, migrations
+import main.models
+class Migration(migrations.Migration):
+	dependencies = [
+		('main', '0001_initial'),
+	]
+	operations = [
+		migrations.AddField(
+			model_name='buchung',
+			name='wlan_passwort',
+			field=models.CharField(default=main.models.random_wlan_key, max_length=10),
+			preserve_default=True,
+		),
+	]
+
+### V03
+Return all subclasses of a class, recursively
+
+### V04
+Raise exceptions in mail_admins()/mail_managers() when settings are not in expected formats.
+Description
+
+Hi,
+First time writing a ticket so I apologize if I do anything improperly here. This issue just arose on a project I've been working on, and it goes as follows:
+Our MANAGERS setting was set like so:
+MANAGERS = ['one@example.com', 'two@example.com']
+And after calling mail_managers, the result was:
+smtplib.SMTPRecipientsRefused: {'=?utf-8?q?h?=': (550, b'5.1.1 <=?utf-8?q?h?=>: Recipient address rejected: User unknown in local recipient table'), '=?utf-8?q?u?=': (550, b'5.1.1 <=?utf-8?q?u?=>: Recipient address rejected: User unknown in local recipient table')}
+After some investigation it became clear that this setting was in the improper format, but that was only because of ​this StackOverflow post. It would be nice if Django failed early if this setting was detected but improperly set, rather than waiting until the consequences become apparent.
+Thank you,
+Kevin
+
+### V05
+Sets the ``tzinfo`` parameter on naive datetimes only
+
+This is useful for example when you are provided a datetime that may have
+either an implicit or explicit time zone, such as when parsing a time zone
+string.
+
+.. doctest::
+
+    >>> from dateutil.tz import tzoffset
+    >>> from dateutil.parser import parse
+    >>> from dateutil.utils import default_tzinfo
+    >>> dflt_tz = tzoffset("EST", -18000)
+    >>> print(default_tzinfo(parse('2014-01-01 12:30 UTC'), dflt_tz))
+    2014-01-01 12:30:00+00:00
+    >>> print(default_tzinfo(parse('2014-01-01 12:30'), dflt_tz))
+    2014-01-01 12:30:00-05:00
+
+:param dt:
+    The datetime on which to replace the time zone
+
+:param tzinfo:
+    The :py:class:`datetime.tzinfo` subclass instance to assign to
+    ``dt`` if (and only if) it is naive.
+
+:return:
+    Returns an aware :py:class:`datetime.datetime`.
+
+### V06
+D.get(k[,d]) -> D[k] if k in D, else d.  d defaults to None.
+
+### V07
+Validate fixity block in inventory.
+
+Check the structure of the fixity block and makes sure that only files
+listed in the manifest are referenced.
+
+### V08
+Supporting robust on_commit handlers.
+Description
+
+		(last modified by Josh Smeaton)
+
+I recently tracked down an issue in my application where some on_commit handlers didn't execute because one of the previous handlers raised an exception. There appears to be no way to execute on_commit handlers *robustly* as you're able to do with signals [0] using send_robust.
+I could sprinkle try/catches around the place, but I'd like to avoid doing so because not all functions that are used as handlers should always swallow exceptions, but could do so when run as on_commit handlers.
+Targeting which handlers can be robust or not would be really useful, for example:
+def update_search(user):
+	# if updating search fails, it's fine, we'll bulk update later anyway
+	transaction.on_commit(lambda: search.update(user), robust=True)
+def trigger_background_task_one(user):
+	# if this task fails, we want to crash
+	transaction.on_commit(lambda: mytask.delay(user_id=user.id))
+Here if search fails to update it doesn't prevent the background task from being scheduled.
+I'm proposing to add a robust kwarg that defaults to False, for backward compatibility, but allows a user to tag specific handlers as such.
+[0] ​https://docs.djangoproject.com/en/4.0/topics/signals/#sending-signals
+
+### V09
+Add a management command to optimize a migration
+Description
+
+		(last modified by Raphael Gaschignard)
+
+Because the migration optimizer still has a bit of trouble with reducing operations, you often want to edit squashed migrations and re-run it through the optimizer.
+The attached patch contains an implementation of a management command, optimizemigration, that will help speed up this process.
+optimizemigration app_name migration_name reads a single migration, pass it through the optimizer, and then rewrite the result to disk. Unlike squashmigrations, this ignores things like the squashed-ness of the migration.
+
+### V10
+Gaussian centered around 0.2 with a sigma of 0.1.
+
+### V11
+Explicitly SameSite: None cookies.
+Description
+
+When setting cookies (with .set_cookie and set_signed_cookie) the default value for the samesite argument is None but the problem here is that Django doesn't do anything with the None value.
+This behaviour used to be fine because most browsers assumed that a missing samesite attribute on a cookie meant None. But now, Chrome has issued a warning that samesite has to be explicitly set to None else the cookies won't be sent for cross-origin requests.
+​https://www.chromestatus.com/feature/5633521622188032
+
+### V12
+Iterate over a string list and remove trailing os seperator characters.
+
+Each string is tested if its length is greater than one and if the last
+character is the pathname seperator. If so, the pathname seperator character
+is removed.
+
+Args:
+    input_list: list of strings
+
+Returns:
+    Processed list of strings
+
+Raises:
+    TypeError
+
+prompt explicitly requires us to process a list of strings, remove the operating system path separator (os.sep) at the end of each string, and give specific conditions:
+The string length must be greater than 1.
+The last character of the string must be os.sep.
+If both conditions are met, the end os.sep is removed; otherwise, keep the string unchanged. In addition, propt also mentions that if the input list is None, an empty list should be returned, and points out that the function may throw a TypeError.
+
+### V13
+Return the interfaces directly provided by the given object
+
+The value returned is an `~zope.interface.interfaces.IDeclaration`.
+
+### V14
+Support setting Secure, HttpOnly, SameSite on the language cookie
+Description
+
+I propose to add the following settings, with the following default values:
+LANGUAGE_COOKIE_SECURE = False
+LANGUAGE_COOKIE_HTTPONLY = False
+LANGUAGE_COOKIE_SAMESITE = None
+The default values maintain the current behavior.
+These settings do not provide much security value, since the language is not secret or sensitive. This was also discussed briefly here: ​https://github.com/django/django/pull/8380#discussion_r112448195. The reasons I'd like to add them are:
+Sometimes auditors require them.
+I personally prefer to set them unless I have a reason *not* to.
+Browsers are starting to strongly nudge toward HttpOnly and Secure when possible, e.g. ​https://webkit.org/blog/8613/intelligent-tracking-prevention-2-1/.
+
+### V15
+Add support for PostgreSQL passfile to dbshell.
+Description
+
+		(last modified by Mariusz Felisiak)
+
+The dbshell management commands all carry the risk of leaking passwords through process information (as noted in a comment in db.backends.mysql.client). As of Django 3.2, there is the settings_to_cmd_args_env class method, which provides an API to generate the environment needed to call the utility.
+Using the environment is somewhat more secure, but the environment of processes can potentially still be read. Both MySQL and PostgreSQL advise against using the respective environment variables.
+Specifying ​a password file works for connections but dbshell doesn't support it, see comment.
+I want to propose a way to solve this. I already did this in django-dbbackup, which also happened to construct a command line before:
+​https://github.com/django-dbbackup/django-dbbackup/pull/385/commits/222152afe9032e98249cada6d7e200a3eb751e63
+The mechanism is that in addition to the environment and args, a temporary file is generated. For PostgreSQL, this is a file in .pgpass format; for MySQL, it could be an options file. I wrapped that handling in a neat context manager.
+For Django itself, I did a quick shot at PostgreSQL as well, as attached in the patch. The patch is not complete, and is only intended as a base for discussion. If we find consensus about the mechanism, I will happily complete it and extend to the other backends.
+
+### V16
+Create a time from ticks (nanoseconds since midnight).
+
+:param ticks: nanoseconds since midnight
+:type ticks: int
+:param tz: optional timezone
+:type tz: datetime.tzinfo
+
+:rtype: Time
+
+:raises ValueError: if ticks is out of bounds
+    (0 <= ticks < 86400000000000)
+
+### V17
+Given a frequency string with a number and a unit of time, return a corresponding
+datetime.timedelta instance or None if the frequency is None or "always".
+
+For instance, given "3 weeks", return datetime.timedelta(weeks=3)
+
+Raise ValueError if the given frequency cannot be parsed.
+
+Given a frequency string containing numbers and time units, return the corresponding datetime.timedelta instance.
+If frequency is None or 'always', None is returned.
+If frequency cannot be parsed, a ValueError is raised.
+For example, given '3 weeks', return datetime.timedelta(weeks=3)."
+
+### V18
+Decorator to wrap a function with a memoizing callable that saves
+up to `maxsize` results based on a Least Frequently Used (LFU)
+algorithm.
+
+### V19
+This function returns the bytes object corresponding to ``obj``
+in case it is a string using UTF-8.
+
+### V20
+Get packages' data from zip_path
+
+Groups files by their XML basename and returns data in dict format.
+
+Parameters
+----------
+zip_path : str
+    zip file path
+Returns
+-------
+dict
+
+### V21
+Normalize declaration arguments
+
+Normalization arguments might contain Declarions, tuples, or single
+interfaces.
+
+Anything but individial interfaces or implements specs will be expanded.
+
+### V22
+Test whether *seq* can be converted to a FillRequestSeq.
+
+True only if it is a FillRequest element
+or contains at least one such,
+and it is not a Source sequence.
+
+### V23
+Add the ability to define comments in table / columns
+Description
+
+		(last modified by Jared Chung)
+
+Database-level comments are valuable for database administrators, data analysts, data scientists, and others who are looking to consume data that is managed by Django. Most Django-supported databases also support table-level and column-level comments. This ticket would add functionality to Django to allow Django users to specify comments for syncdb manage.py to enter into the database.
+....
+....
+new proposal (kimsoungryoul : 2020.03.23)
+We will develop the code such as below
+class AModel(models.Model):
+	 aaa = model.CharField(help_text="i am help_text", db_column_comment="i am db_comment",~~~)
+
+	 class Meta:
+		 db_table = "a_model_example_name"
+		 db_table_comment ="this is a_model comment ~~~~"
+
+### V24
+Given an `args` sequence of expressions, return a new list of expression
+applying absorption and negative absorption.
+
+See https://en.wikipedia.org/wiki/Absorption_law
+
+Absorption::
+
+    A & (A | B) = A, A | (A & B) = A
+
+Negative absorption::
+
+    A & (~A | B) = A & B, A | (~A & B) = A | B
+
+### V25
+Casts arguments to correct types by modifying values_dict param.
+
+By default all the values are strings.
+
+:param parser_name: The command name, e.g. main, virsh, ospd, etc
+:param values_dict: The dict of with arguments
+
+### V26
+Custom collations
+Description
+
+		(last modified by Tom Carrick)
+
+Mailing list, but it didn't get any responses: ​https://groups.google.com/u/2/g/django-developers/c/djMQwwxtCVY
+We have the various CI fields on postgres, but these are ​discouraged since pg12 in favour of ​nondeterministic collations. I think it'd be useful to have a way to do this in Django, though I'm not sure what the API would look like. My initial thought, knowing very little about the ORM, is a Collation class that can be passed into a model field, but I'm not sure.
+​PR
+
+### V27
+cd to obtain the file names, turn it into a list, sort the list for only ignored files, return those files as a single string with each filename separated by a comma.
+
+### V28
+Remove root from path, throw exception on failure.
+
+### V29
+Amend the Bugzilla params
+
+### V30
+Replace value from flows to given register number
+
+'register_value' key in dictionary will be replaced by register number
+given by 'register_number'
+
+:param flow_params: Dictionary containing defined flows
+:param register_number: The number of register where value will be stored
+:param register_value: Key to be replaced by register number
+
+### V31
+Make makemigrations scriptable / script-friendly
+Description
+
+Currently, the makemigrations management command doesn't lend itself well to scripting. For example, it writes its progress output to stdout rather than stderr. Also, there doesn't appear to be a structured / programmatic way to figure out what files it has created.
+My use case is that in my development environment, I'd like to be able to run makemigrations in a Docker container, find out what files were added (e.g. from makemigrations's output), and then copy those files from the Docker container to my development machine so they can be added to source control.
+Currently, there doesn't seem to be an easy way to do this. One way, for example, is to manually read makemigrations's output to find out what apps were affected, and then inspect the directories yourself for the new files.
+Better, for example, would be if makemigrations could write the paths to the created files to stdout.
+
+### V32
+Validates and prints the deprecated arguments.
+
+:param cli_args: the dict of arguments from cli
+:param answer_file_args:  the dict of arguments from files
+
+### V33
+Allow calling reversed() on an OrderedSet
+Description
+
+Currently, ​OrderedSet isn't reversible (i.e. allowed to be passed as an argument to Python's ​reversed()). This would be natural to support given that OrderedSet is ordered. This should be straightforward to add by adding a __reversed__() method to OrderedSet.
+
+### V34
+Each version SHOULD have an inventory up to that point.
+
+Also keep a record of any content digests different from those in the root inventory
+so that we can also check them when validating the content.
+
+version_dirs is an array of version directory names and is assumed to be in
+version sequence (1, 2, 3...).
+
+### V35
+General purpose application logger. Useful mainly for debugging
+
+### V36
+Remove and return the `(key, value)` pair least frequently used.
+
+### V37
+Test whether *seq* can be converted to a FillRequestSeq.
+
+True only if it is a FillRequest element
+or contains at least one such,
+and it is not a Source sequence.
+Test whether *seq* can be converted to FillRequestSeq.
+Only if it is a FillRequest element
+Or at least contain one such element
+And it is true only when it is not a source sequence.
+
+### V38
+Feature/docs: how should url converters decline to match for a named route?
+Description
+
+It is sometimes convenient to have multiple instances of a named route, where the correct one is chosen based on whether the URL converters to_url call succeeds. For example, the attached file has routes like this:
+	path('export/foo/<foo:obj>', index, name='export'),
+	path('export/bar/<bar:obj>', index, name='export'),
+I then wanted to put {% url "export" some_foo_or_bar %} in a generic export template and have the correct URL inserted.
+My first attempt to do this was to raise ValueError in to_url for non-matching values, hoping that it would work the same as to_python where the docs specify that "A ValueError is interpreted as no match."
+That didn't work -- nothing catches the ValueError in to_url -- so I found the workaround demonstrated in the attachment: if to_url returns an empty string (or some string that doesn't match the converter's regex), then the later regex check in _reverse_with_prefix will detect the non-match and everything seems to work out.
+So this is either a feature request or a documentation check. I'm thinking either:
+_reverse_with_prefix could be updated so to_url works the same as to_python, and a ValueError indicates no match (which I think just means wrapping try: ... except ValueError: continue around the appropriate line), or
+the docs could be updated to indicate that, in to_url, a converter should return a non-regex-matching string such as the empty string in order to decline a match.
+
+### V39
+Add support for SCRIPT_NAME in STATIC_URL and MEDIA_URL
+Description
+
+		(last modified by Rostyslav Bryzgunov)
+
+By default, {% static '...' %} tag just appends STATIC_URL in the path. When running on sub-path, using SCRIPT_NAME WSGI param, it results in incorrect static URL - it doesn't prepend SCRIPT_NAME prefix.
+This problem can be solved with prepending SCRIPT_NAME to STATIC_URL in settings.py but that doesn't work when SCRIPT_NAME is a dynamic value.
+This can be easily added into default Django static tag and django.contrib.staticfiles tag as following:
+def render(self, context):
+	url = self.url(context)
+	# Updating url here with request.META['SCRIPT_NAME']
+	if self.varname is None:
+		return url
+	context[self.varname] = url
+		return ''
+On more research I found that FileSystemStorage and StaticFilesStorage ignores SCRIPT_NAME as well.
+We might have to do a lot of changes but I think it's worth the efforts.
+
+### V40
+Return the index of the given item.
+Returns the index of the given item.
+:param key: a key
+:return: index
+:rtype: int
+
+### V41
+Wraps the 'ansible-playbook' CLI.
+
+:param ir_workspace: An Infrared Workspace object represents the active
+workspace
+:param ir_plugin: An InfraredPlugin object of the current plugin
+:param playbook_path: the playbook to invoke
+:param verbose: Ansible verbosity level
+:param extra_vars: dict. Passed to Ansible as extra-vars
+:param ansible_args: dict of ansible-playbook arguments to plumb down
+    directly to Ansible.
+
+### V42
+Add subdomains of localhost to ALLOWED_HOSTS in DEBUG mode
+Description
+
+		(last modified by thenewguy)
+
+It would minimize configuration for new projects if ALLOWED_HOSTS += .localhost? when DEBUG=True
+Chrome resolves *.localhost to localhost without modifying any host files or DNS
+Referencing the project this way makes it easy to test subdomains -> static.localhost, uploads.localhost, www.localhost, etc
+---
+Updated
+---
+Conversation on developer mailing list resulted in decision to reopen and accept ticket. The conversation turned up that this behavior is spec compliant per ​https://tools.ietf.org/html/rfc6761#section-6.3
+
+### V43
+Support a default value for Sum (and possibly other aggregation functions)
+Description
+
+By default, annotate(sum_field = Sum(...)) results in sum_field being NULL if there were no values to sum. In most cases, 0 would be a better option here, for proper sorting in a later order_by, and for comparisons using lt/gt/gte/lte.
+A monkeypatch to implement default values for NULL using COALESCE is available here:
+​http://stackoverflow.com/questions/553038/treat-null-as-0-in-django-model
+
+### V44
+Support callable values in through_defaults.
+Description
+
+Ticket #9475 gave us through_defaults but unlike the defaults argument of get_or_create [1] or the default argument of any model field, it doesn't allow callable values.
+Callable values are passed through without being evaluated so the exact behavior depends on the fields. With a CharField for example, the repr() of the function will be saved to the database which is most likely not what the user is expecting.
+I took a look at the original ticket and pull request but couldn't find a mention of this use-case (ctrl+F for the word "callable") so it seems that it was an oversight rather than a deliberate design decision.
+Code-wise, fixing this is actually pretty straightforward and doesn't seem to cause any regression (see attached pull request).
+[1] ​https://docs.djangoproject.com/en/dev/ref/models/querysets/#django.db.models.query.QuerySet.get_or_create
+
+### V45
+Parse the date/time string into a :class:`datetime.datetime` object.
+
+:param timestr:
+    Any date/time string using the supported formats.
+
+:param default:
+    The default datetime object, if this is a datetime object and not
+    ``None``, elements specified in ``timestr`` replace elements in the
+    default object.
+
+:param ignoretz:
+    If set ``True``, time zones in parsed strings are ignored and a
+    naive :class:`datetime.datetime` object is returned.
+
+:param tzinfos:
+    Additional time zone names / aliases which may be present in the
+    string. This argument maps time zone names (and optionally offsets
+    from those time zones) to time zones. This parameter can be a
+    dictionary with timezone aliases mapping time zone names to time
+    zones or a function taking two parameters (``tzname`` and
+    ``tzoffset``) and returning a time zone.
+
+    The timezones to which the names are mapped can be an integer
+    offset from UTC in seconds or a :class:`tzinfo` object.
+
+    .. doctest::
+       :options: +NORMALIZE_WHITESPACE
+
+        >>> from dateutil.parser import parse
+        >>> from dateutil.tz import gettz
+        >>> tzinfos = {"BRST": -7200, "CST": gettz("America/Chicago")}
+        >>> parse("2012-01-19 17:21:00 BRST", tzinfos=tzinfos)
+        datetime.datetime(2012, 1, 19, 17, 21, tzinfo=tzoffset(u'BRST', -7200))
+        >>> parse("2012-01-19 17:21:00 CST", tzinfos=tzinfos)
+        datetime.datetime(2012, 1, 19, 17, 21,
+                          tzinfo=tzfile('/usr/share/zoneinfo/America/Chicago'))
+
+    This parameter is ignored if ``ignoretz`` is set.
+
+:param \*\*kwargs:
+    Keyword arguments as passed to ``_parse()``.
+
+:return:
+    Returns a :class:`datetime.datetime` object or, if the
+    ``fuzzy_with_tokens`` option is ``True``, returns a tuple, the
+    first element being a :class:`datetime.datetime` object, the second
+    a tuple containing the fuzzy tokens.
+
+:raises ParserError:
+    Raised for invalid or unknown string format, if the provided
+    :class:`tzinfo` is not in a valid format, or if an invalid date
+    would be created.
+
+:raises TypeError:
+    Raised for non-string or character stream input.
+
+:raises OverflowError:
+    Raised if the parsed date exceeds the largest valid C integer on
+    your system.
+
+### V46
+Check if all the required arguments have been provided.
+
+### V47
+Check if a file or directory has already been processed.
+
+To prevent recursion, expand the path name to an absolution path
+call this function with a set that will store all the entries and
+the entry to test. If the entry is already in the set, report the issue
+and return ``True``. Otherwise, add the entry to the set and return
+``False`` to allow the path to be processed.
+
+Args:
+    processed: Set to store processed pathnames
+    path_name: Path to a directory or file
+    verbose: True if verbose output is requested
+
+Returns:
+    True if it's already in the set. False if not.
+
+### V48
+Extend ``vars_dict`` with ``extra-vars``
+
+:param vars_dict: Dictionary to merge extra-vars into
+:param extra_vars: List of extra-vars
+
+### V49
+Deterministically shuffle
+
+### V50
+Allow disabling of all migrations during tests
+Description
+
+As an extension to #24919 a setting DATABASE['TEST']['MIGRATE'] = False should disable all migrations on that particular database. This can be done by hooking into django.db.migrations.loader.MigrationLoader.migrations_module() and returning None.
+
+### END (50 prompts). Now reply with the 50 JSON lines, one per line.

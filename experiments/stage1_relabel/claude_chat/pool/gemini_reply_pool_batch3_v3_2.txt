@@ -1,0 +1,110 @@
+{"id": "Q0221", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: exact initialization steps and return value unspecified; ctx: relies on repository OCFL Storage Root class and layout config"}
+{"id": "Q0222", "func": 1, "param": 1, "dep": 1, "ctx": 1, "why": "func: exact hook injection and schema mangling rules unspecified; param: manifest, schema, and hook_type structures unclear; dep: mangle and CertificatePair interfaces not described; ctx: relies on Krake manifest and observer schema conventions"}
+{"id": "Q0223", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: return value and standard deviation axis unspecified; ctx: relies on how channel and time data are stored on self"}
+{"id": "Q0224", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: DateTime constructor interface not described; ctx: relies on repository DateTime class"}
+{"id": "Q0225", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: _get_resource_name_regex and ValidationError interfaces not described; ctx: relies on Krake resource validation helpers and error class"}
+{"id": "Q0226", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: Date.to_ordinal and DateTime interface not described; ctx: relies on repository DateTime and Date classes"}
+{"id": "Q0227", "func": 1, "param": 1, "dep": 1, "ctx": 1, "why": "func: how defaults are initialized or stored is unspecified; param: args and kargs structures are unclear; dep: get_configuration_settings signature and return value not described; ctx: relies on repository configuration system"}
+{"id": "Q0228", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: return type, unit, and format are unspecified; ctx: relies on repository clock class and return conventions"}
+{"id": "Q0229", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: Date class interface not described; ctx: relies on repository Date attributes"}
+{"id": "Q0230", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: relies on how self stores date fields in the repository"}
+{"id": "Q0231", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: Certificate namedtuple and CA signing utilities not described; ctx: relies on repository CA management and cert storage conventions"}
+{"id": "Q0232", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: relies on which attributes are primary instance attributes in the class"}
+{"id": "Q0233", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: validation rules and error reporting behavior unspecified; ctx: relies on repository inventory state block schema and error reporting"}
+{"id": "Q0234", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: default non-vault behavior and return value unspecified; dep: AnsibleLoader interface not described; ctx: relies on repository test base class and vault setup"}
+{"id": "Q0235", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: specific configuration actions to perform are unspecified; dep: pytest.config.Config usage and project hooks not described; ctx: relies on repository pytest plugin configuration needs"}
+{"id": "Q0236", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: relies on how the object's name is stored or computed in the class"}
+{"id": "Q0237", "func": 1, "param": 1, "dep": 1, "ctx": 1, "why": "func: query execution and return format unspecified; param: query format and type unclear; dep: bug tracker client/API unnamed; ctx: relies on repository bug tracker integration and bug model"}
+{"id": "Q0238", "func": 1, "param": 1, "dep": 0, "ctx": 1, "why": "func: exact parsing and conversion rules for colors, subdicts, and kwargs unspecified; param: input string format unclear; ctx: relies on repository utils.py parsing conventions"}
+{"id": "Q0239", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: validation checks, return value, and optional flag behavior unspecified; ctx: relies on repository OCFL validator classes and error reporting"}
+{"id": "Q0240", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "Q0241", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: relies on how Duration stores nanoseconds internally"}
+{"id": "Q0242", "func": 1, "param": 1, "dep": 1, "ctx": 1, "why": "func: storage mechanism and returned object details unspecified; param: image data format unclear; dep: storage utility and image class unnamed; ctx: relies on repository storage backend and image model"}
+{"id": "Q0243", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: remote discovery/fetch protocol and Profile mapping unspecified; dep: federation.entities.Profile and fetch helpers not described; ctx: relies on federation repository protocols and entity conventions"}
+{"id": "Q0244", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: relies on the repository's commented-out sentinel value and convention"}
+{"id": "Q0245", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: relies on repository expression, symbol, and subexpression structure"}
+{"id": "Q0246", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: IDeclaration and declaration-storage utilities not described; ctx: relies on zope.interface internal declaration representation"}
+{"id": "Q0247", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: mismatch logging, digest calculation, and return value unspecified; dep: digest calculation and error logging helpers unnamed; ctx: relies on repository digests_seen, object paths, and error codes"}
+{"id": "Q0248", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: relies on how the file or path is stored on self"}
+{"id": "Q0249", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: relies on the format and schema of the plugins conf file"}
+{"id": "Q0250", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: classImplements, implementsOnly, and IDeclaration interfaces not described; ctx: relies on zope.interface class-advice mechanism"}
+{"id": "Q0251", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: suffix formatting, separator, order, and shortening rules unspecified; ctx: relies on repository IDE, Platform, and Configuration short codes"}
+{"id": "Q0252", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: relies on repository template filename configuration or convention"}
+{"id": "Q0253", "func": 1, "param": 1, "dep": 0, "ctx": 1, "why": "func: validation rules and failure behavior unspecified; param: allowed IDE type values/type unclear; ctx: relies on repository IDE types and class attribute"}
+{"id": "Q0254", "func": 0, "param": 1, "dep": 1, "ctx": 1, "why": "param: expr representation/type unclear; dep: expression classes to inspect and build CNF unnamed; ctx: relies on repository expression AST representation"}
+{"id": "Q0255", "func": 1, "param": 1, "dep": 1, "ctx": 1, "why": "func: unspecified settings ('etc.'), URL normalization, and error types; param: additional kwargs like timeout and api key unclear; dep: auth and error classes not described; ctx: relies on class attributes and superclass conventions"}
+{"id": "Q0256", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: Date class interface not described; ctx: relies on repository Date attributes"}
+{"id": "Q0257", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "Q0258", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: relies on where and how component name is stored for rsyslog in the repo"}
+{"id": "Q0259", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: output format and plugin details to print unspecified; dep: plugin listing/discovery utility unnamed; ctx: relies on repository plugin registry and CLI output format"}
+{"id": "Q0260", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: Time.tzname delegation interface not described; ctx: relies on repository Time and class structure"}
+{"id": "Q0261", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: relies on which attribute or setting holds the LTCG flag"}
+{"id": "Q0262", "func": 1, "param": 1, "dep": 0, "ctx": 1, "why": "func: tick label formatting rules unspecified; param: x time unit/type and pos meaning unclear; ctx: relies on repository time axis formatter conventions"}
+{"id": "Q0263", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: status string content and format unspecified; ctx: relies on class state attributes and status formatting conventions"}
+{"id": "Q0264", "func": 1, "param": 1, "dep": 0, "ctx": 1, "why": "func: extraction logic and return format unspecified; param: file input type and format unclear; ctx: relies on repository file format and version pattern"}
+{"id": "Q0265", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: stream/table schema, names, and sample elements unspecified; dep: KafkaTable and KSQL client interfaces not described; ctx: relies on repository KSQL test setup and KafkaTable model"}
+{"id": "Q0266", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: how to fetch resource state and map it to Status unspecified; dep: krake.data.core.Status and API client not described; ctx: relies on Observer class and Krake data models"}
+{"id": "Q0267", "func": 1, "param": 1, "dep": 0, "ctx": 1, "why": "func: return value and error handling unspecified; param: args format unclear; ctx: relies on repository command-runner wrapper conventions"}
+{"id": "Q0268", "func": 1, "param": 1, "dep": 0, "ctx": 1, "why": "func: list element format and error handling unspecified; param: args format unclear; ctx: relies on repository command-runner wrapper conventions"}
+{"id": "Q0269", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: recursive include syntax, resolution, and recursion limit unspecified; ctx: relies on repository YAML include conventions"}
+{"id": "Q0270", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: relies on how self stores date components in the repository"}
+{"id": "Q0271", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: log format, sinks, level, and return value unspecified; ctx: relies on repository logging configuration and conventions"}
+{"id": "Q0272", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: verification criteria and assertions unspecified; dep: file complex type class unnamed; ctx: relies on repository complex type framework and test setup"}
+{"id": "Q0273", "func": 1, "param": 0, "dep": 0, "ctx": 0, "why": "func: supported compression formats, detection method, and accepted options unspecified"}
+{"id": "Q0274", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: initialization steps and plugin installation behavior unspecified; dep: plugin manager/installer utilities unnamed; ctx: relies on repository workspace and plugin architecture"}
+{"id": "Q0275", "func": 1, "param": 1, "dep": 0, "ctx": 1, "why": "func: storage mechanism, overwrite behavior, and return value unspecified; param: key and value types/constraints unclear; ctx: relies on class data structure in the repository"}
+{"id": "Q0276", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: enums.FileTypes interface not described; ctx: relies on repository class attributes and FileTypes enum"}
+{"id": "Q0277", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: rows.Source constructor and detection helpers not described; ctx: relies on rows library internal conventions"}
+{"id": "Q0278", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: CLI tool project defaults and options unspecified; dep: add_project signature and behavior not described; ctx: relies on repository project builder conventions"}
+{"id": "Q0279", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: RESET message class and queue/send/consume methods not described; ctx: relies on repository messaging protocol and queue state"}
+{"id": "Q0280", "func": 1, "param": 1, "dep": 0, "ctx": 1, "why": "func: return value and error handling unspecified; param: args format unclear; ctx: relies on repository command-runner wrapper conventions"}
+{"id": "Q0281", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: behavior of strict, log_changed_ro, and use_legacy_ro flags unspecified; dep: legacy RO and logging helpers not described; ctx: relies on zope.interface class/interface structure and legacy RO"}
+{"id": "Q0282", "func": 0, "param": 1, "dep": 0, "ctx": 1, "why": "param: input XML/HTML node type unclear; ctx: relies on which XML/HTML library the repository uses"}
+{"id": "Q0283", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: relies on self._year attribute in the repository class"}
+{"id": "Q0284", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: dehydrated output format and type unspecified; dep: Duration interface and serialization types not described; ctx: relies on repository Duration class and dehydration protocol"}
+{"id": "Q0285", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: expression classes to inspect and construct unnamed; ctx: relies on repository expression AST structure"}
+{"id": "Q0286", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: DateTime and Date.year interface not described; ctx: relies on repository DateTime and Date classes"}
+{"id": "Q0287", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: expected function role, signature, and behavior unspecified; ctx: relies on how rmtree is used or wrapped in the repository"}
+{"id": "Q0288", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: entity-to-protocol mapping and signing logic unspecified; dep: protocol entity classes and signing utilities unnamed; ctx: relies on repository protocol implementation and entity hierarchy"}
+{"id": "Q0289", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: Time constructor interface not described; ctx: relies on repository Time class"}
+{"id": "Q0290", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: check/update conditions, side effects, and return value unspecified; ctx: relies on planb-swiftsync.utime location, format, and repo state"}
+{"id": "Q0291", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: sampling, type detection, table naming, and overwrite behavior unspecified; dep: CSV/SQLite export and type detection utilities unnamed; ctx: relies on repository export architecture and type system"}
+{"id": "Q0292", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: azimuth reference convention, units, and calculation formula unspecified; ctx: relies on repository building and surface data attributes"}
+{"id": "Q0293", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "Q0294", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: Date constructor interface not described; ctx: relies on repository Date class"}
+{"id": "Q0295", "func": 1, "param": 1, "dep": 0, "ctx": 1, "why": "func: return value and error handling unspecified; param: args format unclear; ctx: relies on repository command-runner wrapper conventions"}
+{"id": "Q0296", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: Time constructor interface not described; ctx: relies on repository Time class"}
+{"id": "Q0297", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: relies on XML library used and exact signature tag name/namespace"}
+{"id": "Q0298", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: rows.Table and plugin/encoding detection utilities not described; ctx: relies on rows repository plugin and import architecture"}
+{"id": "Q0299", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: test cases and expected resolve return values unspecified; dep: Flag complex type interface not described; ctx: relies on repository Flag type and test conventions"}
+{"id": "Q0300", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: endpoint discovery logic and return format unspecified; dep: protocol/discovery utilities unnamed; ctx: relies on repository federation protocol and recipient model"}
+{"id": "Q0301", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: output string format and fields to include unspecified; ctx: relies on file record attributes and formatting conventions"}
+{"id": "Q0302", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: manifest update logic, control dict format, and mutation/return unspecified; dep: Application, V1Service, and observer helpers not described; ctx: relies on Krake last_observed_manifest and observer schema conventions"}
+{"id": "Q0303", "func": 1, "param": 1, "dep": 0, "ctx": 1, "why": "func: normal orientation/handedness and return type unspecified; param: point input representation unclear; ctx: relies on repository point/vector types and orientation convention"}
+{"id": "Q0304", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: relies on repository shortened UUID scheme and class attributes"}
+{"id": "Q0305", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: FileTypes and source-file classification helpers not described; ctx: relies on class attributes and repository file-scanning conventions"}
+{"id": "Q0306", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "Q0307", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: relies on repository's supported protocols list and defaults"}
+{"id": "Q0308", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: relies on where preferred IDE is stored or determined in the repo"}
+{"id": "Q0309", "func": 1, "param": 1, "dep": 0, "ctx": 1, "why": "func: return value and error handling unspecified; param: args format unclear; ctx: relies on repository command-runner wrapper conventions"}
+{"id": "Q0310", "func": 1, "param": 1, "dep": 1, "ctx": 1, "why": "func: available templates, default template, and rendering logic unspecified; param: template-specific kwargs unclear; dep: template classes referenced ('see classes') not described; ctx: relies on repository hCard templates"}
+{"id": "Q0311", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: NestedDict complex type behavior and options unspecified; dep: NestedDict/complex type base class not described; ctx: relies on repository complex type framework"}
+{"id": "Q0312", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: relies on repository backup log path configuration"}
+{"id": "Q0313", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: HTTP headers, endpoint path, response parsing, and error handling unspecified; ctx: relies on repository KSQL API conventions"}
+{"id": "Q0314", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: DateTime and Duration interfaces not described; ctx: relies on repository DateTime and Duration classes"}
+{"id": "Q0315", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: accepted convertible values and None handling contradiction unspecified; ctx: relies on repository boolean conversion rules"}
+{"id": "Q0316", "func": 0, "param": 0, "dep": 0, "ctx": 1, "why": "ctx: relies on how the date class stores year in the repository"}
+{"id": "Q0317", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: handling of overlapping frequencies and mismatched time grids unspecified; dep: spectrogram class interface not described; ctx: relies on repository spectrogram representation"}
+{"id": "Q0318", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: slice axis, bounds, and return format unspecified; dep: acol_manager and table3d interfaces not described; ctx: relies on repository acol_manager and table3d conventions"}
+{"id": "Q0319", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: diagnostic error codes, messages, and return value unspecified; dep: error reporting and state block helpers not described; ctx: relies on validate_as_prior_version and repository inventory structure"}
+{"id": "Q0320", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: LenaValueError, LenaTypeError, and LenaKeyError interfaces not described; ctx: relies on repository custom exception classes"}
+{"id": "Q0321", "func": 0, "param": 1, "dep": 0, "ctx": 0, "why": "param: conflict_resolver callback signature and argument order unclear"}
+{"id": "Q0322", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: valid entry point criteria and target spec file unspecified; dep: InfraredPluginManger interface not described; ctx: relies on repository spec file format and plugin manager"}
+{"id": "Q0323", "func": 0, "param": 0, "dep": 0, "ctx": 0, "why": ""}
+{"id": "Q0324", "func": 1, "param": 1, "dep": 1, "ctx": 1, "why": "func: return value, label prefix format, and error handling unspecified; param: command format unclear; dep: StopWatch interface not described; ctx: relies on repository StopWatch and command runner conventions"}
+{"id": "Q0325", "func": 1, "param": 0, "dep": 0, "ctx": 1, "why": "func: exact hash mixing formula and target class unspecified; ctx: relies on repository expression hierarchy and attribute names"}
+{"id": "Q0326", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: configuration values and sources to populate unspecified; dep: MagnumConfiguration constructor and fields not described; ctx: relies on repository Magnum Controller settings"}
+{"id": "Q0327", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: Source class constructor and fields not described; ctx: relies on repository Source class conventions"}
+{"id": "Q0328", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: Arch page URLs, pagination, parsing, and field mapping unspecified; dep: ListedOrigin and HTTP/scraping utilities not described; ctx: relies on repository lister base class and Arch config"}
+{"id": "Q0329", "func": 0, "param": 0, "dep": 1, "ctx": 1, "why": "dep: DirEntry class constructor interface not described; ctx: relies on repository DirEntry class"}
+{"id": "Q0330", "func": 1, "param": 0, "dep": 1, "ctx": 1, "why": "func: PKI artifacts to generate and fixture return/cleanup unspecified; dep: CA/certificate generation utilities unnamed; ctx: relies on repository PKI models and test fixture conventions"}

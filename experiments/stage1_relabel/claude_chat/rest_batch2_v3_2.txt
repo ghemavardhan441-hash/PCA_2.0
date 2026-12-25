@@ -1,0 +1,555 @@
+You are annotating code-generation prompts for four types of ambiguity. You see ONLY the prompt text: no code, no function signature, no repository.
+
+Core test for every type: a type is present (1) only if a competent developer who receives just this prompt would have to ask a clarifying question of that type before writing correct code, AND different plausible answers to that question would lead to different code. If a reasonable developer would simply make the obvious choice, mark 0. Shortness alone is never ambiguity. Judge each type on its own; a prompt can have several types or none.
+
+1. Functional (func). Question: "What exactly should the code do?"
+   Mark 1 only when the MAIN behaviour is open: for ordinary, valid input, at least two plausible implementations would return different results or have different side effects (for example: which order, which items to keep, what exactly to return), and the prompt does not decide between them.
+   Do NOT count: unstated error handling, behaviour on invalid, missing or empty input, rare edge cases, or the exact names of things the developer creates, unless the prompt itself raises them or they are central to the task. Also mark 0 when the only open points are about inputs (param), code units to use (dep) or project conventions (ctx).
+   1 e.g. "Remove duplicates from the list" (keep the first or the last occurrence? modify the list in place?).
+   0 e.g. "Return the squares of the numbers in a list, in the same order"; "Return the user's age in whole years from their birth date" (what to do with a missing birth date is an edge case, not the main behaviour).
+
+2. Parametric (param). Question: "What exactly does this input mean?"
+   Mark 1 only when the meaning of an input the prompt mentions cannot be inferred from its name, its description and the task, and plausible readings would change the main code (for example: its unit or scale, its format, or which of several kinds of value it is).
+   Do NOT count: a missing type annotation when the name and the task make the type clear; whether an input may also be None or empty (that is an edge case); the default value of an option, unless the main behaviour depends on it. Mark 0 when the prompt mentions no inputs.
+   1 e.g. "Keep only the results above the threshold" (a percentage, a count or a score?).
+   0 e.g. "Given a list of integers, return their sum"; "Download the page at the given url and return its HTML" (url is clearly a URL string).
+
+3. Dependency (dep). Question: "Which existing function, class, module or utility should the code use, and how is it called?"
+   Mark 1 when a correct solution must use an existing code unit (in the project or in a library) that the prompt does not name, OR that the prompt names but whose interface (arguments, return value, behaviour) the solution needs and the prompt does not describe.
+   Mark 0 when the task can be written with the language and its standard library alone; when every code unit the solution needs is named and described well enough to use; or when the code only uses the obvious standard behaviour of the object it belongs to (for example a dict-like class removing one of its own items).
+   1 e.g. "Validate the request body before saving it" (with which existing validator?); "Wrap the rows in a ResultSet and return it" (ResultSet is named but how to build one is not described).
+   0 e.g. "Return the larger of two numbers using the built-in max function".
+
+4. Contextual (ctx). Question: "What do I need to know about this repository that the prompt does not give me?"
+   Mark 1 when correct code depends on repository-level knowledge that the prompt does not provide: the project's own classes, functions, attributes or data structures that the code must use or change, the existing project code being modified, or the project's conventions, data formats, configuration, naming rules, error or logging style, or domain rules.
+   Mark 0 when the task is self-contained: a competent developer could write correct code from the prompt alone, using the language, its standard library and well-known public libraries.
+   1 e.g. "Return the error in the service's standard error format"; "Wrap the rows in a ResultSet and return it" (how the project's ResultSet is built is not given); "Make the cache drop stale entries on reload" (the project's cache code is not shown).
+   0 e.g. "Return the number of words in a sentence, splitting on whitespace".
+
+Boundary between dep and ctx: dep is about a specific code unit the solution must call or build that the prompt does not name or does not describe; ctx is about repository knowledge the prompt does not provide, including the project's own code. A named project class or function whose interface is not described is therefore both dep and ctx. A project convention, format or rule with no single code unit is ctx only.
+
+Issue reports about an existing project (for example a ticket in a large framework):
+   The code to be changed is the target of the task, not a dependency.
+   func = 1 only if the issue leaves the desired behaviour open (several options, or no concrete outcome); 0 if the expected behaviour is stated.
+   param: apply the normal test to the values, options and settings the issue mentions.
+   dep = 1 only if the fix must call or build another existing function, class or module that the issue does not name or describe.
+   ctx = 1 whenever a correct fix depends on how the existing project code works, which is the normal case for a change inside a large project; ctx = 0 only if the issue itself fully describes what to write.
+
+TASK
+Below are 50 code-generation prompts, each starting with a line "### R052", ... Label every prompt independently, using only its own text and the rules above. Apply the core test to each type separately. Do not let earlier prompts influence later ones, and do not look for patterns across the list.
+
+OUTPUT
+Reply with exactly 50 lines and nothing else (no introduction, no markdown fences, no summary). One JSON object per line, in order R052 to R101:
+{"id": "R052", "func": 0 or 1, "param": 0 or 1, "dep": 0 or 1, "ctx": 0 or 1, "why": "one short phrase for each type marked 1"}
+
+PROMPTS
+
+### R052
+Update *context* with the properties of this graph.
+
+*context.error* is appended with indices of errors.
+Example subcontext for a graph with fields "E,t,error_E_low":
+{"error": {"x_low": {"index": 2}}}.
+Note that error names are called "x", "y" and "z"
+(this corresponds to first three coordinates,
+if they are present), which allows to simplify plotting.
+Existing values are not removed
+from *context.value* and its subcontexts.
+
+Called on "destruction" of the graph (for example,
+in :class:`.ToCSV`). By destruction we mean conversion
+to another structure (like text) in the flow.
+The graph object is not really destroyed in this process.
+
+### R053
+Format an exception.
+:param e: Any exception instance.
+:type e: Exception
+:param max_level: Maximum call stack level (default 30)
+:type max_level: int
+:param max_path_level: Maximum path level (default 5)
+:type max_path_level: int
+:return The exception readable string
+:rtype str
+
+### R054
+Return attribute names and descriptions defined by interface.
+
+### R055
+Generate a NodeInfo .well-known document.
+
+See spec: http://nodeinfo.diaspora.software
+
+:arg url: The full base url with protocol, ie https://example.com
+:arg document_path: Custom NodeInfo document path if supplied (optional)
+:returns: dict
+
+### R056
+Add a 'durable' flag to transaction.atomic()
+Description
+
+As discussed ​on Twitter following ​David Seddon's blog post.
+transaction.atomic() guarantees the wrapped database operations is *atomic* - at the end of its wrapped block, operations within that block will all be applied, or all rolled back. In some situations it's also useful to guarantee that the wrapped operations are *durable* - at the end of the wrapped block, all operations have definitely been committed. atomic() doesn't guarantee this at the moment since its use may be wrapped by *another* atomic() higher in the stack, delaying the commit.
+David Seddon's technique to guarantee durability is to wrap atomic() to first check if an atomic() is already active for the current connection (in other words, connection.get_autocommit() returns False), and raise an error if so.
+On Twitter, Ian Foote suggested adding a durable flag to atomic() to add this behaviour to Django, to which Aymeric Augustin said it sounds like a good idea.
+
+### R057
+Returning dict with options which deprecate others.
+
+### R058
+Add transaction handling to Changelist list_editable processing.
+Description
+
+It seems that changelist_view in Django admin is missing a transaction. Since the view may change data in database, it should be wrapped in a transaction to prevent unexpected states in case of errors.
+
+### R059
+Return the files in `path`
+
+### R060
+Add --skip-checks option to management commands.
+Description
+
+Management commands already have skip_checks stealth option. I propose exposing this option on the command line. This would allow users to skip checks when running a command from the command line. Sometimes in a development environment, it is nice to move ahead with a task at hand rather than getting side tracked fixing a system check.
+
+### R061
+Remove the last two bytes of data, returning them as a big-endian
+16-bit unsigned integer.
+Delete the last two bytes of the data and return them as big-endian 16-bit unsigned integers.
+
+### R062
+Remove the last two bytes of data, returning them as a big-endian
+16-bit unsigned integer.
+
+### R063
+system checks: admin.E002 could provide a hint but doesn't
+Description
+
+Currently the output is:
+myapp.MyCustomUserModel: (auth.E002) The field named as the 'USERNAME_FIELD' for a custom user model must not be included in 'REQUIRED_FIELDS'.
+because I accidentally had:
+USERNAME_FIELD = "email"
+EMAIL_FIELD = "email"
+REQUIRED_FIELDS = (USERNAME_FIELD, "full_name",)
+Ignoring the fact that Django knows it's wrong to have it in there, and could easily just skip it or warn if it's not set, it doesn't make use of the hints available in system checks.
+I'd like to suggest that a hint could be provided which says which field it's moaning about, something like (open to better wording):
+HINT: Your username field is currently set to "email", you should remove "email" from your required fields definition.
+It's a stupidly little thing, but having not had to make a custom user from scratch for a while, my eyes glazed over the not in must not be and I was confused for all of 2 minutes before actually reading it properly.
+
+### R064
+Write to the specified filename, the provided binary buffer
+Create the file if required.
+:param file_name:  File name.
+:type file_name: str
+:param text_buffer: Text buffer to write.
+:type text_buffer: str
+:param encoding: The encoding to use.
+:type encoding: str
+:param overwrite: If true, file is overwritten.
+:type overwrite: bool
+:return: The number of bytes written or lt 0 if error.
+:rtype int
+
+### R065
+Decorator to wrap a class or instance method with a memoizing
+callable that saves results in a cache.
+
+### R066
+Add SQL comment to describe deliberately no-op migration operations
+Description
+
+Currently when a field migration is a no-op, the operation description is output in SQL, but nothing else. This can be confusing as to which operations are no-ops. It could be clearer if we output an extra SQL comment when there are deliberately no statements to execute for a given migration operation.
+Take for example this output:
+BEGIN;
+--
+-- Alter field name on Author
+--
+ALTER ...;
+--
+-- Alter field title on Book
+--
+COMMIT;
+The Author.name field has an operation applied, whilst Book.title needs no changes to the database. This isn't exactly clear from the output - is the COMMIT part of the Book.title change?
+It could be clearer as:
+BEGIN;
+--
+-- Alter field name on Author
+--
+ALTER ...;
+--
+-- Alter field name on Author
+--
+-- (no-op)
+COMMIT;
+(Or perhaps more verbose wording, like "no SQL to execute")
+I think this can help especially when there are consecutive operations with no-op SQL:
+BEGIN;
+--
+-- Alter field name on Author
+--
+-- (no-op)
+--
+-- Alter field name on Author
+--
+-- (no-op)
+COMMIT;
+(Inspired by #33470, where the OP suggested dropping such migration operation header comments.)
+
+### R067
+Validate a given inventory.
+
+If extract_spec_version is True then will look at the type value to determine
+the specification version. In the case that there is no type value or it isn't
+valid, then other tests will be based on the version given in self.spec_version.
+
+### R068
+Allow autoreloading of `python -m pkg_other_than_django runserver`
+Description
+
+		(last modified by William Schwartz)
+
+​django.utils.autoreload.get_child_arguments detects if Python was launched as python -m django. Currently it detects only when ​-m was passed specifically django (and only in Python environments in which __file__ is set on modules, which is ​not true of all Python environments). Like #32177, this ticket aims to remove one impediment to creating Django-based command-line utilities that have their own ​__main__ sub-module while overriding Django's built-in management commands—in this case, runserver.
+The fix, which I have submitted in the ​attached PR, is to use Python's ​documented way of determining if -m was used in get_child_arguments:
+The top-level __main__ module is always the entry point of a ​complete Python program.
+ __main__.__spec__ is not None ​if and only if Python was launched with -m or the name of a "directory, zipfile or other sys.path entry." In the latter cases, the ​documentation says
+If the script name refers to a directory or zipfile, the script name is added to the start of sys.path and the __main__.py file in that location is executed as the __main__ module.
+Hence __main__.__spec__.parent (which is ​usually but not always __main__.__package__) exists and is the empty string when Python is started with the name of a directory or zip file.
+Therefore Python was started with -m pkg if and only if __main__.__spec__.parent == "pkg".
+Following this algorithm is guaranteed to work as long as Python obeys its own documentation, and has the side benefit of avoiding use of __file__.
+
+### R069
+Use the git command to obtain the file names, turn it into a list, sort the list for only ignored files, return those files as a single string with each filename separated by a comma.
+
+### R070
+Multi-platform variant of shlex.split() for command-line splitting.
+For use with subprocess, for argv injection etc. Using fast REGEX.
+
+platform: 'this' = auto from current platform;
+          1 = POSIX;
+          0 = Windows/CMD
+          (other values reserved)
+
+### R071
+Detection of existing total ordering in admin changelist should take into account UniqueConstraints without conditions.
+Description
+
+I've been fiddling with db indexes lately to improve the performance of an admin view.
+Eventually I found this PR ​https://github.com/django/django/pull/10692 which ensures the records displayed by ChangeList are deterministically ordered.
+Among other things, the code looks for the presence of a unique_together attribute on the Meta class of the model to determine if the model is already totally ordered.
+I think that _get_deterministic_ordering() should check for the presence of UniqueConstraints as well, which currently aren’t considered by the discovery algorithm.
+I noticed the docs currently advise against using unique_together in favor of UniqueConstraint, suggesting the former may be deprecated in the future, so this fix would change that part of the code accordingly.
+I'm willing to submit a PR for this.
+Cheers,
+Fabio
+
+### R072
+Given a timezone-aware datetime in a given timezone, calculates a
+timezone-aware datetime in a new timezone.
+
+Since this is the one time that we *know* we have an unambiguous
+datetime object, we take this opportunity to determine whether the
+datetime is ambiguous and in a "fold" state (e.g. if it's the first
+occurrence, chronologically, of the ambiguous datetime).
+
+:param dt:
+    A timezone-aware :class:`datetime.datetime` object.
+
+### R073
+Allow app_label and class to be specified in the name argument for indexes and constraints.
+Description
+
+Allow %(app_label)s and %(class)s to be specified in name argument for BaseConstraint (CheckConstraint, UniqueConstraint) and Index:
+%(class)s should be replaced by the lowercased name of the child class that the field is used in,
+'%(app_label)s should be replaced by the lowercased name of the app the child class is contained within.
+This should allow for specifying check constraints and partial indexes (which name's are mandatory) in abstract models.
+Based on discussion in #30362.
+
+### R074
+Log when DB transactions are commited and rollbacked.
+Description
+
+Background: I was debugging database calls today with the django.db.backends log.
+Problem: The BEGIN SQL calls show up in the logs, but there is no way to see when the transaction is commited or if it is rolled back.
+As easy solution would be to log commits and rollbacks as well.
+
+### R075
+Dehydrator for `timedelta` values.
+
+:param value:
+:type value: timedelta
+:return:
+
+### R076
+Together with :func:``update_last_applied_manifest_dict_from_resp``, this
+function is called recursively to update a partial ``last_applied_manifest``
+from a partial Kubernetes response
+
+Args:
+    last_applied_manifest (list): partial ``last_applied_manifest`` being
+        updated
+    observer_schema (list): partial ``observer_schema``
+    response (list): partial response from the Kubernetes API.
+
+This function go through all observed fields, and initialized their value in
+last_applied_manifest if they are not yet present
+
+### R077
+Use the git command to obtain the file names, turn it into a list, sort the list for only ignored files, return those files as a single string with each filename separated by a comma.
+"Use the git command to get the file name, convert it into a list, filter out the ignored files and sort it, and return a comma-separated file name string."
+
+### R078
+django.db.backends logging output should include the database alias
+Description
+
+		(last modified by David Winterbottom)
+
+As this is essential information when working with database routing.
+PR: ​https://github.com/django/django/pull/11994
+
+### R079
+Decorator to wrap a function with a memoizing callable that saves
+results in a cache.
+
+### R080
+Decorator to wrap a function with a memoizing callable that saves
+up to `maxsize` results based on a Least Recently Used (LRU)
+algorithm.
+
+### R081
+Allow parallel test runner to work with Windows/macOS `spawn` process start method.
+Description
+
+		(last modified by Brandon Navra)
+
+Python 3.8 on MacOS has changed the default start method for the multiprocessing module from fork to spawn: ​https://docs.python.org/3/library/multiprocessing.html#contexts-and-start-methods.
+When running tests with the --parallel flag, this causes the worker processes to fail with django.core.exceptions.AppRegistryNotReady: Apps aren't loaded yet. as they no longer have a copy of the parent memory state. It can also cause the workers to fail to find the cloned dbs ( {{django.db.utils.OperationalError: FATAL: database "xxx_1" does not exist}} ) as the db test prefix is missing.
+I have attached a patch which changes django.test.runner._init_worker (the worker initialiser for ParallelTestSuite) to run django.setup() and set the db name to one with the test_ prefix.
+
+### R082
+Deprecate passing positional arguments to Signer.
+Description
+
+We discovered a vulnerability in one of our applications recently which was caused by an inaccurate instantiation of django.core.signing.Signer. The developer intended to use the user's email address as the salt for the Signing instance but instead caused it to be used as the key. Here's an example code block that demonstrates the problem:
+signer = Signer(self.context['request'].user.email)
+signed_data = signer.sign_object(dict(
+	license_number='...',
+	product_id='...',
+	device_count='...'
+))
+In our case, this signed data was then being used to verify a later request and generate an active license. This meant that an attacker could feasibly generate their own licenses if they realised that their email address was the key. The fix for this was to add salt= in front of the email variable. It occurred to us that this is a relatively easy mistake to make and could be avoided if the signature of Signer.__init__ was changed thusly:
+- def __init__(self, key=None, sep=':', salt=None, algorithm=None):
++ def __init__(self, *, key=None, sep=':', salt=None, algorithm=None):
+That is, adding a * after self to force the developer to name the parameters.
+
+### R083
+def dehydrate_time(value):
+    """ Dehydrator for `time` values.
+
+    :param value:
+    :type value: Time
+    :returns:
+    """
+
+### R084
+Parse Diaspora webfinger which is either in JSON format (new) or XRD (old).
+
+https://diaspora.github.io/diaspora_federation/discovery/webfinger.html
+
+### R085
+Stop TemplateView automatically passing kwargs into the context
+Description
+
+Only TemplateView pushes self.kwargs to the context. ListView does not, I yet have to check others.
+This is inconsistency and, I think, it should be fixed.
+
+### R086
+Return a true value if we should attempt to use the C optimizations.
+
+This takes into account whether we're on PyPy and the value of the
+``PURE_PYTHON`` environment variable, as defined in `_use_c_impl`.
+
+### R087
+Reset the histogram.
+
+Current context is reset to an empty dict.
+Bins are reinitialized with the *initial_value*
+or with *make_bins()* (depending on the initialization).
+
+### R088
+Remove quote from the given name.
+
+### R089
+Identifica o tipo de arquivo do pacote: `asset` ou `rendition`.
+
+Identifica o tipo de arquivo do pacote e atualiza `packages` com o tipo e
+o endereço do arquivo em análise.
+
+Parameters
+----------
+prefix : str
+    nome do arquivo XML sem extensão
+filename : str
+    filename
+file_folder : str
+    file folder
+
+Returns
+-------
+dict
+
+### R090
+Make validators include the provided value in ValidationError
+Description
+
+It is sometimes desirable to include the provide value in a custom error message. For example:
+“blah” is not a valid email.
+By making built-in validators provide value to ValidationError, one can override an error message and use a %(value)s placeholder.
+This placeholder value matches an example already in the docs:
+​https://docs.djangoproject.com/en/3.0/ref/validators/#writing-validators
+
+### R091
+Make django.utils.text.slugify() strip dashes and underscores
+Description
+
+		(last modified by Elinaldo do Nascimento Monteiro)
+
+Bug generation slug
+Example:
+from django.utils import text
+text.slugify("___This is a test ---")
+output: ___this-is-a-test-
+Improvement after correction
+from django.utils import text
+text.slugify("___This is a test ---")
+output: this-is-a-test
+​PR
+
+### R092
+return 3 points for each vertex of the polygon. This will include the vertex and the 2 points on both sides of the vertex::
+
+polygon with vertices ABCD
+Will return
+DAB, ABC, BCD, CDA -> returns 3tuples
+#A    B    C    D  -> of vertices
+
+### R093
+Given a frequency string with a number and a unit of time, return a corresponding
+datetime.timedelta instance or None if the frequency is None or "always".
+
+For instance, given "3 weeks", return datetime.timedelta(weeks=3)
+
+Raise ValueError if the given frequency cannot be parsed.
+
+### R094
+Together with :func:``update_last_applied_manifest_dict_from_resp``, this
+function is called recursively to update a partial ``last_applied_manifest``
+from a partial Kubernetes response
+
+Together with :func: ' ' update_last_applied_manifest_dict_from_resp ' ', this function is called recursively, updating part of part of Kubernetes response' ' last_applied_manifest ' '
+Args:
+    last_applied_manifest (list): partial ``last_applied_manifest`` being
+        updated
+    observer_schema (list): partial ``observer_schema``
+    response (list): partial response from the Kubernetes API.
+
+This function go through all observed fields, and initialized their value in
+last_applied_manifest if they are not yet present
+
+### R095
+Add support for ./manage.py dbshell -c SQL
+Description
+
+At the moment you cannot run specific SQL directly with dbshell:
+./manage.py dbshell -c "select * from auth_group"
+You have to use pipes, that are not always convenient:
+echo "select * from auth_group" | ./manage.py dbshell
+If we add -c argument, it would be in sync with shell command, where you could provide commands already.
+
+### R096
+Convert text that defaults to 'w:st="' to 'w-st="'
+
+### R097
+Creates a configuration with some simple parameters, which have a default value
+that can be set.
+
+Args:
+    user (str): the name of the user for the static authentication
+    etcd_host (str): the host for the database.
+    etcd_port (int): the port for the database.
+
+Returns:
+    dict: the created configuration.
+
+### R098
+Allow postgresql database connections to use postgres services
+Description
+
+		(last modified by levihb)
+
+Postgres offers a way to make database connections through the use of services, which are basically equivalent to MySQL's options files.
+Server, database, username, etc information is stored by default in ~/.pg_service.conf and takes a very similar format to MySQL cnf files:
+[my_alias]
+host=10.0.19.10
+user=postgres
+dbname=postgres
+port=5432
+And password can be stored in ~/.pgpass under a different format.
+I think being able to just add them to the DATABASES config would be useful, similar to how you can add MySQL cnf files. psycopg2 supports it just fine through the service argument/string connect(service='my_alias') connect('service=my_alias').
+At the moment it can be added like this:
+DATABASES = {
+	'default': {
+		'ENGINE': 'django.db.backends.postgresql',
+		'NAME': 'postgres',
+		'OPTIONS': {'service': 'my_alias'}
+	}
+}
+Which works, however it involves repeating the database name. I don't think the database name should be repeated twice because it couples the config and the service file together, and makes it harder to just move it between different environments. I think ideally you would just specify the service, either like this:
+DATABASES = {
+	'default': {
+		'ENGINE': 'django.db.backends.postgresql',
+		'OPTIONS': {'service': 'my_alias'}
+	}
+}
+Or maybe a better way would be?:
+DATABASES = {
+	'default': {
+		'ENGINE': 'django.db.backends.postgresql',
+		'SERVICE': 'my_alias
+	}
+}
+It seems like something that would be super easy to add. I don't mind creating a pull request for it, but would like to know why it hasn't been added, and how it would be recommended to add it.
+
+### R099
+Allow delete to provide a success message through a mixin.
+Description
+
+Add a mixin to show a message on successful object deletion.
+
+### R100
+Appends a BEGIN message to the output queue.
+
+:param mode: access mode for routing - "READ" or "WRITE" (default)
+:param bookmarks: iterable of bookmark values after which this transaction should begin
+:param metadata: custom metadata dictionary to attach to the transaction
+:param timeout: timeout for transaction execution (seconds)
+:param db: name of the database against which to begin the transaction
+    Requires Bolt 4.0+.
+:param imp_user: the user to impersonate
+    Requires Bolt 4.4+
+:param dehydration_hooks:
+    Hooks to dehydrate types (dict from type (class) to dehydration
+    function). Dehydration functions receive the value and returns an
+    object of type understood by packstream.
+:param hydration_hooks:
+    Hooks to hydrate types (mapping from type (class) to
+    dehydration function). Dehydration functions receive the value of
+    type understood by packstream and are free to return anything.
+:param handlers: handler functions passed into the returned Response object
+:return: Response object
+
+### R101
+Return a bash completion script for the borgmatic command. Produce this by introspecting
+borgmatic's command-line argument parsers.
+
+Returns the bash completion script of the borgmatic command. This is generated by introspecting the borgmatic command line parameter parser.
+
+### END (50 prompts). Now reply with the 50 JSON lines, one per line.
